@@ -59,6 +59,8 @@ class SpotContext:
     rest_days: int | None
     opp_factor: float = 1.0
     injury_factor: float = 1.0
+    opponent: str = ""
+    h2h_logs: list[LogGame] | None = None
 
 
 def norm_cdf(x: float) -> float:
@@ -188,12 +190,44 @@ def project_mean(logs: list[LogGame], stat: str, ctx: SpotContext) -> float:
     mean *= venue_factor(logs, stat, ctx.home, ctx.sport)
     mean *= ctx.opp_factor
     mean *= ctx.injury_factor
+    if ctx.opponent:
+        mean *= h2h_factor(ctx.h2h_logs if ctx.h2h_logs is not None else logs, stat, ctx.opponent)
     if ctx.sport == "NHL" and ctx.rest_days is not None and ctx.rest_days <= 0:
         mean *= 0.97
     season_avg = _avg(logs, stat)
     if season_avg > 0:
         mean = min(mean, season_avg * 2.25 + 1.0)
     return max(0.0, mean)
+
+
+def h2h_games(logs: list[LogGame], opponent: str) -> list[LogGame]:
+    target = opponent.upper()
+    return [game for game in logs if (game.opponent or "").upper() == target]
+
+
+def h2h_factor(logs: list[LogGame], stat: str, opponent: str) -> float:
+    """Move the mean at most 4% when the player has faced this opponent twice."""
+    meetings = h2h_games(logs, opponent)
+    if len(meetings) < 2:
+        return 1.0
+    baseline = _avg(logs, stat)
+    if baseline <= 0:
+        return 1.0
+    return clamp(_avg(meetings, stat) / baseline, 0.96, 1.04)
+
+
+def h2h_summary(logs: list[LogGame], stat: str, opponent: str, line: float, direction: str) -> dict:
+    meetings = h2h_games(logs, opponent)
+    games = len(meetings)
+    if games == 0:
+        return {"h2hGames": 0, "h2hHits": 0, "h2hAvg": None, "h2hOpponent": opponent}
+    hits, _total = _hits(meetings, stat, line, direction)
+    return {
+        "h2hGames": games,
+        "h2hHits": hits,
+        "h2hAvg": round(_avg(meetings, stat), 2),
+        "h2hOpponent": opponent,
+    }
 
 
 def slow_mean(logs: list[LogGame], stat: str, ctx: SpotContext) -> float:

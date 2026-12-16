@@ -20,6 +20,14 @@ UTC = ZoneInfo("UTC")
 USER_AGENT = "KoatKlub/1.0"
 
 
+def merge_logs(current: list, prior: list) -> list:
+    """Current-season games win when an id appears in both feeds."""
+    by_id = {game.game_id: game for game in prior}
+    for game in current:
+        by_id[game.game_id] = game
+    return sorted(by_id.values(), key=lambda game: (game.ct_date, game.game_id))
+
+
 def now_ct() -> datetime:
     return datetime.now(CT)
 

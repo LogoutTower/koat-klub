@@ -25,14 +25,16 @@ An off-day writes an empty board for that sport and exits 0. If both sports fail
 
 ## What a card means
 
-Each ranked play shows the player, matchup, US Central start time, prop, and OVER or UNDER. The projection is the model’s number. **Play up to** is the last half-point line where that edge still exists. On a probability prop (double-double, anytime goal, 2+ points) the same idea is the **shortest American price** that still has edge. L5 and L10 are how many of the last 5 and last 10 games would have won at the posted line, written as `4/5` and `8/10`. The rationale is two sentences filled from those stats. Nothing on the card is written by a language model.
+Each ranked play shows the player, matchup, US Central start time, prop, and OVER or UNDER. The projection is the model’s number. **Play up to** is the last half-point line where that edge still exists. On a probability prop (double-double, anytime goal, 2+ points) the same idea is the **shortest American price** that still has edge. L5 and L10 are how many of the last 5 and last 10 games would have won at the posted line, written as `4/5` and `8/10`. When the player has faced tonight's opponent, the card also shows `H2H 2/3 vs BOS · 26.3 avg`. The rationale is two sentences filled from those stats. Nothing on the card is written by a language model.
+
+The **Top 10** tab ranks Bot's Top 10 across NBA and NHL. The first five include a short "Why it's top 5" list built from the projection, form, minutes, head-to-head, and opponent context. Koat's Top 10 is a separate public list in `public/data/koat_picks.json`. The hourly job never rewrites that file. The crown in the header opens Koat Mode on this phone: pin and order up to 10 plays, add a note on the first five, then publish with a fine-grained GitHub token that stays in this browser's local storage. Receipts keep a separate W–L for Bot's Top 10 and Koat's Top 10. Both stay 0–0 until real games finish.
 
 ## The model
 
 `pipeline/model.py` is the whole formula. Model version is stored on the board.
 
 - Counting props (points, rebounds, assists, threes, goals, shots) project a per-minute rate: 62% of the last 5 games and 38% of the season, times expected minutes (65% last-5 minutes, 35% season minutes).
-- That mean is then adjusted for home/away, opponent defense or pace, back-to-back or extra rest, and a small bump when a high-usage teammate is out.
+- That mean is then adjusted for home/away, opponent defense or pace, back-to-back or extra rest, a small bump when a high-usage teammate is out, and a head-to-head factor capped at ±4% when there are at least two meetings with tonight's opponent.
 - The benchmark line is the season pace with the venue and opponent adjustments only. Recent form, rest, and injuries are the edge. The line snaps to the half point at or below that slow number (`23.8` becomes `23.5`).
 - A play is OVER or UNDER only when the gap clears a minimum edge. Tiny unders (for example under 1.5 threes) are dropped. NHL unders at 0.5 goals, points, or assists are dropped.
 - Main plays also need a real sample, a last-10 hit rate of at least 50%, and a model win probability of at least 56%.
@@ -78,7 +80,7 @@ Requests time out at 25 seconds and retry. Responses are cached under `pipeline/
 
 ## Daily automation
 
-`.github/workflows/daily-update.yml` runs four times a day in US Central standard time: 9:00 AM, 1:00 PM, 4:30 PM, and 6:30 PM CT (`0 15,19 * * *`, `30 22 * * *`, and `30 0 * * *` UTC), and whenever you start it by hand. It grades, rebuilds the board, commits `public/data` only when those files changed, builds the site, and deploys GitHub Pages. Scheduled runs only start after this file is on the default branch. GitHub’s scheduler uses UTC and does not move those hours forward for daylight time.
+`.github/workflows/daily-update.yml` runs every hour (`0 * * * *` UTC) and whenever you start it by hand. That job grades, rebuilds the board, commits `public/data/picks.json`, `receipts.json`, and `backtest.json` only when they changed, builds the site, and deploys GitHub Pages. It does not stage `public/data/koat_picks.json`. A push of that file to `main` runs a second job that only builds and deploys Pages, so a published Koat list goes live without waiting for the next hourly model run. Scheduled runs only start after this file is on the default branch. GitHub’s scheduler uses UTC.
 
 One-time GitHub Pages setup:
 
@@ -87,7 +89,7 @@ One-time GitHub Pages setup:
 3. Optional: add a repository secret named `ODDS_API_KEY`. Leave it unset to keep model benchmarks.
 4. Run the workflow once with **Run workflow** so the first board and the Pages site exist. Later runs are on the cron.
 
-The workflow commits as `Koat Klub`. It only stages `public/data`.
+The workflow commits as `Koat Klub`. The hourly job stages the board files only, never `koat_picks.json`.
 
 ### Vercel or Cloudflare Pages, still $0
 
@@ -97,7 +99,7 @@ Point either host at this repository. Build command `npm run build`. Output dire
 
 ```
 pipeline/          fetch, model, odds slot, grader, backtest
-public/data/       picks, receipts, backtest (the site’s only data)
+public/data/       picks, receipts, backtest, and Koat's published list
 src/               Vite + React board
 .github/workflows/ daily grade, commit, and Pages deploy
 ```

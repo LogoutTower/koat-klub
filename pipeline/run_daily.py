@@ -16,8 +16,8 @@ from datetime import date, datetime
 from pathlib import Path
 
 from pipeline.backtest import walk_forward
-from pipeline.board import build_picks, public_game
-from pipeline.grader import grade_picks, parser_check, summarize_receipts
+from pipeline.board import annotate_bot_top10, build_picks, public_game
+from pipeline.grader import bucket, grade_koat_file, grade_picks, parser_check, summarize_receipts
 from pipeline.nba import fetch_nba
 from pipeline.nhl import fetch_nhl
 from pipeline.odds import fetch_odds, odds_key
@@ -117,6 +117,7 @@ def main(argv: list[str] | None = None) -> int:
             flush=True,
         )
 
+    annotate_bot_top10(picks, live_spots)
     _validate_picks(picks)
     verification = None
     if not args.no_verify:
@@ -173,7 +174,8 @@ def main(argv: list[str] | None = None) -> int:
             "model": {
                 "summary": (
                     "Recent per-minute production (62% last 5, 38% season) times expected minutes, "
-                    "then venue, opponent, rest, and teammate-absence adjustments. "
+                    "then venue, opponent, rest, teammate-absence, and a head-to-head adjustment of at most 4% "
+                    "when the player has faced that opponent at least twice. "
                     "The model line is the season pace with the same venue and opponent adjustments, "
                     "set at the half point above its floor (23.8 becomes 23.5). "
                     "Play up to is the last half point, or the shortest price, where that edge remains. "
@@ -226,8 +228,14 @@ def _receipts(path: Path, fresh: list[dict], client: HttpClient, moment: datetim
     existing = _read_json(path) or {}
     picks = merge_picks(existing.get("picks") or [], fresh)
     notes = grade_picks(client, picks, now=moment)
+    koat = grade_koat_file(client, path.parent / "koat_picks.json", now=moment)
+    notes.extend(koat["notes"])
     picks.sort(key=lambda pick: (pick.get("slateDate") or "", pick.get("startTimeUtc") or ""), reverse=True)
     summary = summarize_receipts(picks)
+    summary["byList"] = {
+        "botTop10": bucket([pick for pick in picks if isinstance(pick.get("botRank"), int)]),
+        "koatTop10": koat["record"],
+    }
     return {
         "updatedAt": iso_z(moment),
         "updatedAtCt": format_ct_stamp(moment),
@@ -236,6 +244,7 @@ def _receipts(path: Path, fresh: list[dict], client: HttpClient, moment: datetim
         "notes": [redact(note) for note in notes],
         **summary,
         "picks": picks,
+        "koatPicks": koat["picks"],
     }
 
 

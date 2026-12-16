@@ -7,7 +7,7 @@ from datetime import date
 
 from pipeline.model import is_double_double
 from pipeline.types import GameInfo, LogGame, PlayerSpot, SportSlate, TeamDefense
-from pipeline.util import CT, HttpClient, fold_name, made_of, num, parse_dt, parse_minutes
+from pipeline.util import CT, HttpClient, fold_name, made_of, merge_logs, num, parse_dt, parse_minutes
 
 SCOREBOARD = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={ymd}"
 STANDINGS = "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
@@ -48,6 +48,8 @@ def fetch_nba(client: HttpClient, slate: date) -> SportSlate:
     athletes = _roster_players(client, board, teams)
     print(f"[nba] fetching {len(athletes)} game logs", flush=True)
     logs_by_id = _fetch_logs(client, athletes, season)
+    prior_by_id = _fetch_logs(client, athletes, season - 1)
+    print(f"[nba] prior season {season - 1} logs fetched", flush=True)
     usage: dict[tuple[str, str], float] = {}
     usage_name: dict[tuple[str, str], float] = {}
     for athlete in athletes:
@@ -57,19 +59,22 @@ def fetch_nba(client: HttpClient, slate: date) -> SportSlate:
             continue
         if not isinstance(payload, dict):
             continue
-        logs = _parse_logs(payload, slate)
-        if len(logs) >= 5:
-            ppg = sum(game.values["points"] for game in logs) / len(logs)
+        current = _parse_logs(payload, slate)
+        prior_payload = prior_by_id.get(athlete["id"])
+        prior = _parse_logs(prior_payload, slate) if isinstance(prior_payload, dict) else []
+        history = merge_logs(current, prior)
+        if len(current) >= 5:
+            ppg = sum(game.values["points"] for game in current) / len(current)
             usage[(athlete["team"], athlete["id"])] = ppg
             usage_name[(athlete["team"], fold_name(athlete["name"]))] = ppg
         out = athlete["id"] in outs.get(athlete["team"], {})
         out_name = fold_name(athlete["name"]) in {fold_name(name) for name in outs.get(athlete["team"], {}).values()}
         if out or out_name:
             continue
-        if len(logs) < 8:
+        if len(current) < 8:
             continue
-        minutes = sum(game.minutes for game in logs) / len(logs)
-        recent_minutes = sum(game.minutes for game in logs[-5:]) / min(5, len(logs))
+        minutes = sum(game.minutes for game in current) / len(current)
+        recent_minutes = sum(game.minutes for game in current[-5:]) / min(5, len(current))
         if minutes < 18 and recent_minutes < 20:
             continue
         board.spots.append(
@@ -86,7 +91,8 @@ def fetch_nba(client: HttpClient, slate: date) -> SportSlate:
                 game_id=athlete["game_id"],
                 start=athlete["start"],
                 headshot=f"https://a.espncdn.com/i/headshots/nba/players/full/{athlete['id']}.png",
-                logs=logs,
+                logs=current,
+                history=history,
             )
         )
     _missing_usage(board, outs, usage, usage_name, threshold=18.0)

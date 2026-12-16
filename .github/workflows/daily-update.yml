@@ -2,8 +2,11 @@ name: Daily board
 
 on:
   schedule:
-    # Refresh every hour on the hour (UTC).
     - cron: "0 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - public/data/koat_picks.json
   workflow_dispatch:
     inputs:
       date:
@@ -16,13 +19,13 @@ permissions:
   pages: write
   id-token: write
 
-concurrency:
-  group: daily-board
-  cancel-in-progress: false
-
 jobs:
   update:
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
+    concurrency:
+      group: daily-board
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -49,13 +52,46 @@ jobs:
         run: |
           git config user.name "Koat Klub"
           git config user.email "koat-klub@users.noreply.github.com"
-          git add public/data
+          git add public/data/picks.json public/data/receipts.json public/data/backtest.json
           if git diff --cached --quiet; then
             echo "Board unchanged."
           else
             git commit -m "Update daily board"
             git push
           fi
+
+      - name: Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Build the site
+        run: |
+          npm ci
+          npm run build
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  publish:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: koat-publish
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
 
       - name: Node
         uses: actions/setup-node@v4

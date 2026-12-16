@@ -1,11 +1,12 @@
 import { useEffect, useMemo, useState } from "react";
 import { ComingSoon, Filters, Header, PropCard, ReceiptsView, SlipBody, SportTabs } from "./components";
 import { copyText, formatAmerican, money, parlayPrice, sameGame, slipText } from "./format";
-import type { BacktestFile, BoardFile, Pick, ReceiptsFile } from "./types";
+import { DRAFT_KEY, TopTen, readDraft, togglePin } from "./top10";
+import type { BacktestFile, BoardFile, KoatFile, Pick, ReceiptsFile } from "./types";
 
 const SLIP_KEY = "koat-klub-slip-v1";
 
-type View = "NBA" | "NHL" | "NFL" | "receipts";
+type View = "NBA" | "NHL" | "NFL" | "top" | "receipts";
 
 export function App() {
   const [board, setBoard] = useState<BoardFile | null>(null);
@@ -23,6 +24,10 @@ export function App() {
   const [copied, setCopied] = useState(false);
   const [stake, setStake] = useState(10);
   const [notice, setNotice] = useState<{ text: string; at: number } | null>(null);
+  const [koatMode, setKoatMode] = useState(false);
+  const [koatFile, setKoatFile] = useState<KoatFile | null>(null);
+  const [draft, setDraft] = useState<KoatFile>(() => readDraft(""));
+  const [extras, setExtras] = useState<Record<string, Pick>>({});
 
   useEffect(() => {
     const base = import.meta.env.BASE_URL;
@@ -38,11 +43,15 @@ export function App() {
       fetch(`${base}data/backtest.json`)
         .then((response) => (response.ok ? (response.json() as Promise<BacktestFile>) : null))
         .catch(() => null),
+      fetch(`${base}data/koat_picks.json`)
+        .then((response) => (response.ok ? (response.json() as Promise<KoatFile>) : null))
+        .catch(() => null),
     ])
-      .then(([nextBoard, nextReceipts, nextBacktest]) => {
+      .then(([nextBoard, nextReceipts, nextBacktest, nextKoat]) => {
         setBoard(nextBoard);
         setReceipts(nextReceipts);
         setBacktest(nextBacktest);
+        setKoatFile(nextKoat);
       })
       .catch((reason: unknown) => {
         setError(reason instanceof Error ? reason.message : "Could not load the board");
@@ -53,17 +62,25 @@ export function App() {
     localStorage.setItem(SLIP_KEY, JSON.stringify(slipIds));
   }, [slipIds]);
 
+  useEffect(() => {
+    localStorage.setItem(DRAFT_KEY, JSON.stringify(draft));
+  }, [draft]);
+
   const picks = board?.picks ?? [];
   const legs = useMemo(
-    () => slipIds.map((id) => picks.find((pick) => pick.id === id)).filter((pick): pick is Pick => Boolean(pick)),
-    [picks, slipIds],
+    () =>
+      slipIds
+        .map((id) => picks.find((pick) => pick.id === id) ?? extras[id])
+        .filter((pick): pick is Pick => Boolean(pick)),
+    [extras, picks, slipIds],
   );
 
   useEffect(() => {
     if (!board) return;
     const live = new Set(board.picks.map((pick) => pick.id));
+    for (const entry of koatFile?.picks ?? []) live.add(entry.pick?.id ?? entry.id);
     setSlipIds((current) => current.filter((id) => live.has(id)));
-  }, [board]);
+  }, [board, koatFile]);
 
   const visible = useMemo(() => {
     if (view !== "NBA" && view !== "NHL") return [];
@@ -86,10 +103,16 @@ export function App() {
     return () => window.clearTimeout(timer);
   }, [notice]);
 
-  function toggleSlip(id: string) {
-    if (slipIds.includes(id)) {
+  function toggleSlip(pickOrId: Pick | string) {
+    const pick = typeof pickOrId === "string" ? (picks.find((item) => item.id === pickOrId) ?? extras[pickOrId]) : pickOrId;
+    if (!pick) {
+      if (typeof pickOrId === "string") setSlipIds(slipIds.filter((item) => item !== pickOrId));
+      return;
+    }
+    setExtras((current) => ({ ...current, [pick.id]: pick }));
+    if (slipIds.includes(pick.id)) {
       setNotice(null);
-      setSlipIds(slipIds.filter((item) => item !== id));
+      setSlipIds(slipIds.filter((item) => item !== pick.id));
       return;
     }
     if (slipIds.length >= 6) {
@@ -97,7 +120,14 @@ export function App() {
       return;
     }
     setNotice(null);
-    setSlipIds([...slipIds, id]);
+    setSlipIds([...slipIds, pick.id]);
+  }
+
+  function pinPick(pick: Pick) {
+    if (!board) return;
+    const next = togglePin(draft, pick, board.meta.slateDate);
+    setDraft(next.file);
+    if (next.notice) setNotice({ text: next.notice, at: Date.now() });
   }
 
   async function onCopy() {
@@ -113,7 +143,7 @@ export function App() {
 
   return (
     <div className="page">
-      <Header meta={board?.meta ?? null} />
+      <Header meta={board?.meta ?? null} koatMode={koatMode} onKoatMode={() => { setKoatMode((on) => !on); setView("top"); }} />
       <SportTabs
         view={view}
         onChange={(next) => {
@@ -141,6 +171,37 @@ export function App() {
       )}
       {board && view === "NFL" && <ComingSoon />}
       {board && receipts && view === "receipts" && <ReceiptsView receipts={receipts} backtest={backtest} />}
+      {board && view === "top" && (
+        <div className="shell">
+          <main>
+            <TopTen
+              slateDate={board.meta.slateDate}
+              picks={picks}
+              published={koatFile}
+              draft={draft}
+              onDraft={setDraft}
+              koatMode={koatMode}
+              openId={openId}
+              slipIds={slipIds}
+              onToggleOpen={(id) => setOpenId((current) => (current === id ? null : id))}
+              onToggleSlip={toggleSlip}
+              onPublished={setKoatFile}
+            />
+            <p className="fine">Research only. Not a sportsbook. Bot ranks and Koat's list are tracked separately on Receipts.</p>
+          </main>
+          <aside className="slip-dock">
+            <h2 style={{ margin: "0 0 4px", fontFamily: "Syne, Outfit, sans-serif", letterSpacing: "-0.04em" }}>Slip</h2>
+            <SlipBody
+              legs={legs}
+              stake={stake}
+              onStake={setStake}
+              onRemove={toggleSlip}
+              onCopy={() => void onCopy()}
+              copied={copied}
+            />
+          </aside>
+        </div>
+      )}
       {board && (view === "NBA" || view === "NHL") && (
         <div className="shell">
           <main>
@@ -184,7 +245,9 @@ export function App() {
                     open={openId === pick.id}
                     inSlip={slipIds.includes(pick.id)}
                     onToggleOpen={() => setOpenId((current) => (current === pick.id ? null : pick.id))}
-                    onToggleSlip={() => toggleSlip(pick.id)}
+                    onToggleSlip={() => toggleSlip(pick)}
+                    pinned={draft.picks.some((entry) => entry.id === pick.id)}
+                    onPin={koatMode ? () => pinPick(pick) : undefined}
                   />
                 ))}
               </div>

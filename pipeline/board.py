@@ -12,6 +12,7 @@ from pipeline.model import (
     double_double_probability,
     finish_eval,
     estimated_american,
+    h2h_summary,
     implied_to_american,
     injury_factor,
     longshot_score,
@@ -157,6 +158,8 @@ def _context(slate: SportSlate, spot: PlayerSpot, stat: str, rest: int | None) -
         rest_days=rest,
         opp_factor=factor,
         injury_factor=injury_factor(slate.sport, stat, missing),
+        opponent=spot.opponent,
+        h2h_logs=spot.history or spot.logs,
     )
 
 
@@ -335,6 +338,7 @@ def _pack(
         "seasonAvg": round(float(season), 3),
         "l5Avg": round(float(l5_avg), 3),
         "l10Avg": round(float(l10_avg), 3),
+        **_h2h_fields(spot, stat, float(line), direction, kind),
         "sampleGames": sample,
         "rationale": rationale,
         "tags": tags,
@@ -345,6 +349,98 @@ def _pack(
         "_minEdge": min_edge,
         "_rest": rest,
     }
+
+
+def _h2h_fields(spot: PlayerSpot, stat: str, line: float, direction: str, kind: str) -> dict:
+    info = h2h_summary(spot.history or spot.logs, stat, spot.opponent, line, direction)
+    games = info["h2hGames"]
+    display = None
+    if games:
+        display = f"H2H {info['h2hHits']}/{games} vs {spot.opponent}"
+        average = info["h2hAvg"]
+        if kind == "mean" and average is not None:
+            places = 2 if spot.sport == "NHL" and stat in {"points", "goals", "assists"} else 1
+            display = f"{display} · {average:.{places}f} avg"
+    return {**info, "h2hDisplay": display}
+
+
+def _bot_key(pick: dict) -> tuple:
+    l10_n = pick.get("l10Games") or 0
+    l5_n = pick.get("l5Games") or 0
+    l10 = (pick.get("l10Hits") or 0) / l10_n if l10_n else 0.0
+    l5 = (pick.get("l5Hits") or 0) / l5_n if l5_n else 0.0
+    score = 0.45 * float(pick.get("edgeScore") or 0) + 35.0 * float(pick.get("prob") or 0) + 12.0 * l10 + 8.0 * l5
+    return (score, float(pick.get("prob") or 0), float(pick.get("edgeScore") or 0))
+
+
+def annotate_bot_top10(picks: list[dict], spots: list[PlayerSpot]) -> None:
+    """Rank the day's board across both sports. Koat's list is not an input."""
+    by_player = {str(spot.player_id): spot for spot in spots}
+    for pick in picks:
+        pick.pop("botRank", None)
+        pick.pop("whyTop5", None)
+    ranked = sorted(picks, key=_bot_key, reverse=True)[:10]
+    for rank, pick in enumerate(ranked, start=1):
+        pick["botRank"] = rank
+        if rank <= 5:
+            pick["whyTop5"] = _why_top5(pick, by_player.get(str(pick.get("playerId"))))
+
+
+def _why_top5(pick: dict, spot: PlayerSpot | None) -> list[str]:
+    label = str(pick.get("statLabel") or "").lower()
+    direction = str(pick.get("direction") or "").lower()
+    chance = f"{float(pick.get('prob') or 0):.0%} model win chance, edge {pick.get('edgeScore')}"
+    if pick.get("projectionKind") == "probability":
+        lead = (
+            f"Projected {pick.get('projectionDisplay')} chance of {label} versus the "
+            f"{pick.get('lineDisplay')} line ({direction}, {chance})."
+        )
+    else:
+        lead = (
+            f"Projected {pick.get('projectionDisplay')} {label} versus a "
+            f"{pick.get('lineDisplay')} line ({direction}, {chance})."
+        )
+    bullets = [lead]
+    form = (
+        f"L5 {_avg_text(pick, 'l5Avg')} and L10 {_avg_text(pick, 'l10Avg')} next to a "
+        f"{_avg_text(pick, 'seasonAvg')} season average"
+    )
+    if spot and spot.logs:
+        recent = spot.logs[-5:]
+        recent_minutes = sum(game.minutes for game in recent) / len(recent)
+        season_minutes = sum(game.minutes for game in spot.logs) / len(spot.logs)
+        unit = "TOI" if pick.get("sport") == "NHL" else "Minutes"
+        form += f". {unit} {recent_minutes:.0f} over the last 5 vs {season_minutes:.0f} on the season"
+    bullets.append(form + ".")
+    games = int(pick.get("h2hGames") or 0)
+    if games > 0 and pick.get("projectionKind") != "probability":
+        average = pick.get("h2hAvg")
+        avg_bit = ""
+        if isinstance(average, (int, float)):
+            places = 2 if pick.get("sport") == "NHL" and pick.get("stat") in {"points", "goals", "assists"} else 1
+            avg_bit = f", {average:.{places}f} average"
+        bullets.append(
+            f"H2H {pick.get('h2hHits')}/{games} vs {pick.get('h2hOpponent')}{avg_bit} at the posted line."
+        )
+    elif games > 0:
+        bullets.append(
+            f"H2H {pick.get('h2hHits')}/{games} vs {pick.get('h2hOpponent')} cleared the posted line."
+        )
+    context = (pick.get("rationale") or ["", ""])[1]
+    if isinstance(context, str) and context.strip():
+        bullets.append(context if context.endswith(".") else f"{context}.")
+    return bullets[:4]
+
+
+def _avg_text(pick: dict, key: str) -> str:
+    value = pick.get(key)
+    if not isinstance(value, (int, float)):
+        return str(value)
+    if pick.get("sport") == "NHL" and pick.get("stat") in {"points", "goals", "assists"}:
+        return f"{value:.2f}"
+    if pick.get("projectionKind") == "probability":
+        return f"{value:.2f}"
+    return f"{value:.1f}"
 
 
 def _quote(price: int | None, prob: float) -> dict:

@@ -2,7 +2,15 @@ import { useEffect, useState } from "react";
 import { formatAmerican, money, oddsLabel, parlayPrice, pct, recordLine, sameGame, signedPct, signedUnits } from "./format";
 import type { BacktestFile, BoardFile, Pick, ReceiptsFile } from "./types";
 
-export function Header({ meta }: { meta: BoardFile["meta"] | null }) {
+export function Header({
+  meta,
+  koatMode,
+  onKoatMode,
+}: {
+  meta: BoardFile["meta"] | null;
+  koatMode: boolean;
+  onKoatMode: () => void;
+}) {
   const [socialNote, setSocialNote] = useState<{ text: string; at: number } | null>(null);
   useEffect(() => {
     if (!socialNote) return;
@@ -17,6 +25,16 @@ export function Header({ meta }: { meta: BoardFile["meta"] | null }) {
           <em>Join The Winners Circle</em>
         </div>
         <div className="socials">
+          <button
+            type="button"
+            className={`icon-btn${koatMode ? " on" : ""}`}
+            aria-pressed={koatMode}
+            aria-label="Koat Mode"
+            title="Koat Mode"
+            onClick={onKoatMode}
+          >
+            <IconCrown />
+          </button>
           <button type="button" className="icon-btn" aria-label="X link coming soon" onClick={() => setSocialNote({ text: "X link coming soon", at: Date.now() })}>
             <IconX />
           </button>
@@ -39,12 +57,13 @@ export function SportTabs({
   onChange,
 }: {
   view: string;
-  onChange: (view: "NBA" | "NHL" | "NFL" | "receipts") => void;
+  onChange: (view: "NBA" | "NHL" | "NFL" | "top" | "receipts") => void;
 }) {
   const tabs = [
     ["NBA", "NBA"],
     ["NHL", "NHL"],
     ["NFL", "NFL"],
+    ["top", "Top 10"],
     ["receipts", "Receipts"],
   ] as const;
   return (
@@ -147,12 +166,22 @@ export function PropCard({
   inSlip,
   onToggleOpen,
   onToggleSlip,
+  rank,
+  why,
+  note,
+  pinned,
+  onPin,
 }: {
   pick: Pick;
   open: boolean;
   inSlip: boolean;
   onToggleOpen: () => void;
   onToggleSlip: () => void;
+  rank?: number;
+  why?: string[];
+  note?: string;
+  pinned?: boolean;
+  onPin?: () => void;
 }) {
   return (
     <article className={`card ${pick.direction}`}>
@@ -166,6 +195,7 @@ export function PropCard({
             {pick.tags.includes("B2B") ? " · B2B" : ""}
           </p>
         </div>
+        {rank ? <span className="rank">#{rank}</span> : null}
         <span className={`side ${pick.direction}`}>{pick.direction}</span>
       </div>
       <p className="matchup">{pick.matchup} · {pick.startTimeCt}</p>
@@ -188,6 +218,7 @@ export function PropCard({
       <div className="pills">
         <span className="pill">L5 {pick.l5}</span>
         <span className="pill">L10 {pick.l10}</span>
+        {pick.h2hDisplay ? <span className="pill h2h">{pick.h2hDisplay}</span> : null}
         <span className="pill edge">Edge {pick.edgeScore}</span>
         {pick.oddsSource !== "fanduel" && <span className="pill model">Model Odds</span>}
       </div>
@@ -198,7 +229,23 @@ export function PropCard({
         <button type="button" className={`slip-btn${inSlip ? " on" : ""}`} aria-pressed={inSlip} onClick={onToggleSlip}>
           {inSlip ? "In slip" : "+ Slip"}
         </button>
+        {onPin && (
+          <button type="button" className={`slip-btn${pinned ? " on" : ""}`} aria-pressed={pinned} onClick={onPin}>
+            {pinned ? "Pinned" : "+ My Top 10"}
+          </button>
+        )}
       </div>
+      {note ? <p className="why">{note}</p> : null}
+      {why && why.length > 0 && (
+        <div className="why-box">
+          <h3>Why it's top 5</h3>
+          <ul>
+            {why.map((line) => (
+              <li key={line}>{line}</li>
+            ))}
+          </ul>
+        </div>
+      )}
       {open && pick.rationale.map((line) => <p className="why" key={line}>{line}</p>)}
     </article>
   );
@@ -345,6 +392,18 @@ export function ReceiptsView({
             </b>
           </article>
         ))}
+        <article>
+          <span>Bot's Top 10</span>
+          <b>
+            {recordLine(receipts.byList?.botTop10 ?? emptyRecord())} · {pct(receipts.byList?.botTop10?.hitRate)}
+          </b>
+        </article>
+        <article>
+          <span>Koat's Top 10</span>
+          <b>
+            {recordLine(receipts.byList?.koatTop10 ?? emptyRecord())} · {pct(receipts.byList?.koatTop10?.hitRate)}
+          </b>
+        </article>
       </div>
       {backtest && (
         <aside className="check">
@@ -406,6 +465,14 @@ function Avatar({ pick }: { pick: Pick }) {
     <div className="avatar" aria-hidden="true">
       {ok && pick.headshot ? <img src={pick.headshot} alt="" onError={() => setOk(false)} /> : pick.player.slice(0, 1)}
     </div>
+  );
+}
+
+function IconCrown() {
+  return (
+    <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true">
+      <path fill="currentColor" d="M2 12.5h12v1.5H2zM2.2 11 1 4.2l3.6 2.4L8 3l3.4 3.6L15 4.2 13.8 11z" />
+    </svg>
   );
 }
 

@@ -2,23 +2,23 @@
   "label": "Walk-forward model check",
   "disclaimer": "Replayed this season's prior games for players on today's slate, using only games already played. Opponent defense and teammate injuries are not applied. Flat 1 unit at -110 is a hypothetical price, not money that was bet. This is not the live receipt record.",
   "overall": {
-    "bets": 1414,
-    "wins": 826,
-    "losses": 588,
+    "bets": 1410,
+    "wins": 825,
+    "losses": 585,
     "pushes": 0,
-    "hitRate": 0.5842,
-    "unitsProfit": 162.9091,
-    "roi": 0.1152
+    "hitRate": 0.5851,
+    "unitsProfit": 165.0,
+    "roi": 0.117
   },
   "bySport": {
     "NBA": {
-      "bets": 707,
-      "wins": 395,
-      "losses": 312,
+      "bets": 703,
+      "wins": 394,
+      "losses": 309,
       "pushes": 0,
-      "hitRate": 0.5587,
-      "unitsProfit": 47.0909,
-      "roi": 0.0666
+      "hitRate": 0.5605,
+      "unitsProfit": 49.1818,
+      "roi": 0.07
     },
     "NHL": {
       "bets": 707,
@@ -59,13 +59,13 @@
       "roi": 0.0739
     },
     "NBA:threes": {
-      "bets": 245,
-      "wins": 137,
-      "losses": 108,
+      "bets": 241,
+      "wins": 136,
+      "losses": 105,
       "pushes": 0,
-      "hitRate": 0.5592,
-      "unitsProfit": 16.5455,
-      "roi": 0.0675
+      "hitRate": 0.5643,
+      "unitsProfit": 18.6364,
+      "roi": 0.0773
     },
     "NHL:assists": {
       "bets": 125,
@@ -104,5 +104,5 @@
       "roi": 0.1128
     }
   },
-  "generatedAt": "2026-12-16T21:52:46Z"
+  "generatedAt": "2026-12-16T23:42:46Z"
 }

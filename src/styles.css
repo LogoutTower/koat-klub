@@ -79,6 +79,7 @@ img { max-width: 100%; display: block; }
   place-items: center;
 }
 .icon-btn:hover, .icon-btn:focus-visible { color: var(--text); border-color: rgba(246,243,236,.28); }
+.icon-btn.on { color: var(--ink); background: var(--lime); border-color: transparent; }
 .stamp {
   margin: 14px 0 0;
   color: var(--muted);
@@ -94,7 +95,7 @@ img { max-width: 100%; display: block; }
 
 .tabs {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 4px;
   margin-top: 16px;
   padding: 4px;
@@ -109,7 +110,8 @@ img { max-width: 100%; display: block; }
   background: transparent;
   color: var(--muted);
   font-weight: 600;
-  font-size: 13px;
+  font-size: 12px;
+  padding: 0 2px;
 }
 .tabs button[aria-selected="true"] {
   background: var(--lime);
@@ -257,8 +259,94 @@ img { max-width: 100%; display: block; }
   place-items: center;
   font-variant-numeric: tabular-nums;
 }
-.pill.edge, .pill.model { color: var(--gold-2); }
-.card-actions { display: flex; gap: 8px; margin-top: 12px; }
+.pill.edge, .pill.model, .pill.h2h { color: var(--gold-2); }
+.rank {
+  height: 28px;
+  min-width: 36px;
+  padding: 0 8px;
+  border-radius: 999px;
+  background: var(--lime);
+  color: var(--ink);
+  font-weight: 700;
+  display: inline-grid;
+  place-items: center;
+}
+.why-box {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(212, 164, 76, 0.08);
+  border: 1px solid var(--line);
+}
+.why-box h3 {
+  margin: 0 0 6px;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--gold-2);
+}
+.why-box ul { margin: 0; padding-left: 18px; }
+.why-box li { margin: 4px 0; color: var(--text); font-size: 14px; line-height: 1.4; }
+.segment {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  margin: 14px 0;
+  padding: 4px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: rgba(255,255,255,.03);
+}
+.segment button {
+  height: 40px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--muted);
+  font-weight: 650;
+}
+.segment button[aria-selected="true"] { background: var(--lime); color: var(--ink); }
+.koat-editor { display: grid; gap: 10px; }
+.finder { display: grid; gap: 6px; }
+.finder button, .nudge button {
+  text-align: left;
+  border: 1px solid var(--line);
+  background: var(--card);
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+.koat-order { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.koat-order li {
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+}
+.koat-order p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+.koat-order textarea {
+  width: 100%;
+  margin-top: 8px;
+  min-height: 64px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  padding: 8px;
+}
+.nudge { display: grid; gap: 6px; }
+.nudge button { width: 40px; text-align: center; padding: 8px; }
+.token { display: grid; gap: 6px; color: var(--muted); font-size: 13px; }
+.token input {
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  padding: 0 12px;
+}
+.back-edit { margin-bottom: 10px; height: 40px; border-radius: 12px; border: 1px solid var(--line); background: transparent; }
+.card-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .card-actions button {
   height: 44px;
   border-radius: 12px;
@@ -266,8 +354,8 @@ img { max-width: 100%; display: block; }
   background: transparent;
   font-weight: 600;
 }
-.ghost { flex: 1; color: var(--muted); }
-.slip-btn { width: 108px; background: transparent; }
+.ghost { flex: 1; min-width: 108px; color: var(--muted); }
+.slip-btn { flex: 1; min-width: 108px; background: transparent; }
 .slip-btn.on { background: var(--lime); color: var(--ink); border-color: transparent; }
 .why {
   margin: 12px 0 0;

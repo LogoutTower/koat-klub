@@ -6,7 +6,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date
 
 from pipeline.types import GameInfo, LogGame, PlayerSpot, SportSlate, TeamDefense
-from pipeline.util import HttpClient, fold_name, parse_dt, parse_minutes
+from pipeline.util import HttpClient, fold_name, merge_logs, parse_dt, parse_minutes
 
 SCHEDULE = "https://api-web.nhle.com/v1/schedule/{day}"
 STANDINGS = "https://api-web.nhle.com/v1/standings/now"
@@ -61,17 +61,22 @@ def fetch_nhl(client: HttpClient, slate: date) -> SportSlate:
     candidates = _candidates(board, club, names, injuries)
     print(f"[nhl] fetching {len(candidates)} game logs", flush=True)
     logs = _fetch_logs(client, candidates, season)
+    prior_logs = _fetch_logs(client, candidates, _prior_season_id(season))
+    print(f"[nhl] prior season {_prior_season_id(season)} logs fetched", flush=True)
     for player in candidates:
         payload = logs.get(player["id"])
         if isinstance(payload, Exception):
             board.warnings.append(f"NHL log skipped for {player['name']}: {payload}")
             continue
-        parsed = _parse_logs(payload if isinstance(payload, dict) else {}, slate)
+        current = _parse_logs(payload if isinstance(payload, dict) else {}, slate)
+        prior_payload = prior_logs.get(player["id"])
+        prior = _parse_logs(prior_payload, slate) if isinstance(prior_payload, dict) else []
+        history = merge_logs(current, prior)
         if player["out"]:
             continue
-        if len(parsed) < 8:
+        if len(current) < 8:
             continue
-        toi = sum(game.minutes for game in parsed) / len(parsed)
+        toi = sum(game.minutes for game in current) / len(current)
         if toi < 12:
             continue
         board.spots.append(
@@ -88,7 +93,8 @@ def fetch_nhl(client: HttpClient, slate: date) -> SportSlate:
                 game_id=player["game_id"],
                 start=player["start"],
                 headshot=player["headshot"],
-                logs=parsed,
+                logs=current,
+                history=history,
             )
         )
     print(f"[nhl] {len(board.spots)} skaters", flush=True)
@@ -97,6 +103,11 @@ def fetch_nhl(client: HttpClient, slate: date) -> SportSlate:
 
 def _season_id(slate: date) -> str:
     start = slate.year if slate.month >= 9 else slate.year - 1
+    return f"{start}{start + 1}"
+
+
+def _prior_season_id(season: str) -> str:
+    start = int(season[:4]) - 1
     return f"{start}{start + 1}"
 
 

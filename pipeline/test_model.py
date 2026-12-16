@@ -13,6 +13,8 @@ from pipeline.model import (
     double_double_probability,
     finish_eval,
     estimated_american,
+    h2h_factor,
+    h2h_summary,
     implied_to_american,
     is_double_double,
     passes_main_gates,
@@ -146,6 +148,22 @@ class MathTests(unittest.TestCase):
         plus = estimated_american(0.35)
         self.assertGreater(plus, 0)
         self.assertLess(plus, implied_to_american(0.35))
+
+    def test_h2h_needs_two_meetings_and_caps_at_four_percent(self):
+        logs = make_logs([20] * 8)
+        for game in logs:
+            game.opponent = "NYK"
+        bos = make_logs([40, 40])
+        for game in bos:
+            game.opponent = "BOS"
+        mixed = logs + bos
+        self.assertEqual(h2h_factor(mixed[:1], "points", "BOS"), 1.0)
+        self.assertEqual(h2h_factor([bos[0]], "points", "BOS"), 1.0)
+        self.assertAlmostEqual(h2h_factor(mixed, "points", "BOS"), 1.04)
+        summary = h2h_summary(mixed, "points", "BOS", 30.5, "OVER")
+        self.assertEqual(summary["h2hGames"], 2)
+        self.assertEqual(summary["h2hHits"], 2)
+        self.assertEqual(summary["h2hOpponent"], "BOS")
         self.assertTrue(implied_edge(0.40, 200))
         self.assertFalse(implied_edge(0.40, -150))
 

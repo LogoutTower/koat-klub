@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import json
 from datetime import date, datetime
+from pathlib import Path
 
 from pipeline.model import is_double_double, profit_units
 from pipeline.util import HttpClient, iso_z, made_of, num, parse_minutes
@@ -199,6 +201,34 @@ def bucket(picks: list[dict]) -> dict:
         "unitsProfit": round(profit, 4) if settled else None,
         "roi": round(profit / risked, 4) if risked else None,
     }
+
+
+def grade_koat_file(client: HttpClient, path: Path, *, now: datetime) -> dict:
+    """Grade Koat's published snapshots. Does not write the file back."""
+    payload: dict = {}
+    if path.exists():
+        try:
+            loaded = json.loads(path.read_text())
+            if isinstance(loaded, dict):
+                payload = loaded
+        except json.JSONDecodeError:
+            payload = {}
+    rows: list[dict] = []
+    for item in payload.get("picks") or []:
+        snap = item.get("pick") if isinstance(item, dict) else None
+        if not isinstance(snap, dict) or not snap.get("gameId") or not snap.get("playerId"):
+            continue
+        row = dict(snap)
+        row["status"] = "PENDING"
+        row["actual"] = None
+        row["profit"] = None
+        row["gradedAt"] = None
+        row["roiIncluded"] = False
+        row["note"] = item.get("note") or None
+        row["koatRank"] = item.get("rank")
+        rows.append(row)
+    notes = grade_picks(client, rows, now=now) if rows else []
+    return {"record": bucket(rows), "picks": rows, "notes": notes}
 
 
 def summarize_receipts(picks: list[dict]) -> dict:

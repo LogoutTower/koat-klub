@@ -56,6 +56,7 @@ class PlayerSpot:
     start: datetime
     headshot: str | None
     logs: list[LogGame]
+    history: list[LogGame] = field(default_factory=list)
     out: bool = False
 
 

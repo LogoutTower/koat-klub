@@ -38,6 +38,14 @@ export interface Pick {
   edgeScore: number;
   l5: string;
   l10: string;
+  h2hGames?: number;
+  h2hHits?: number;
+  h2hAvg?: number | null;
+  h2hOpponent?: string;
+  h2hDisplay?: string | null;
+  botRank?: number;
+  whyTop5?: string[];
+  koatRank?: number;
   seasonAvg: number;
   l5Avg: number;
   l10Avg: number;
@@ -107,7 +115,27 @@ export interface ReceiptsFile {
   record: RecordBucket;
   bySport: Record<string, RecordBucket>;
   byTier: Record<string, RecordBucket>;
+  byList?: {
+    botTop10?: RecordBucket;
+    koatTop10?: RecordBucket;
+  };
   picks: Pick[];
+  koatPicks?: Pick[];
+}
+
+export interface KoatEntry {
+  rank: number;
+  id: string;
+  note: string;
+  pick: Pick;
+}
+
+export interface KoatFile {
+  date: string | null;
+  sports: Array<"NBA" | "NHL">;
+  updatedAt: string | null;
+  updatedAtCt?: string | null;
+  picks: KoatEntry[];
 }
 
 export interface BacktestFile {
