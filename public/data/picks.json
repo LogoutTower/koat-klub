@@ -4,8 +4,8 @@
     "tagline": "Daily Prop Edge",
     "modelVersion": "1.0.0",
     "slateDate": "2026-12-16",
-    "updatedAt": "2026-12-16T23:42:46Z",
-    "updatedAtCt": "Dec 16, 5:42 PM CT",
+    "updatedAt": "2026-12-16T23:45:17Z",
+    "updatedAtCt": "Dec 16, 5:45 PM CT",
     "timezone": "America/Chicago",
     "odds": {
       "enabled": false,
@@ -17,7 +17,7 @@
     "sports": {
       "NBA": {
         "games": 13,
-        "players": 196,
+        "players": 194,
         "main": 12,
         "longshot": 8,
         "status": "ok",
@@ -1216,6 +1216,68 @@
       "roiBasis": "hit-rate-only"
     },
     {
+      "id": "2026-12-16|NBA|4065648|double_double|OVER|0.5|longshot",
+      "sport": "NBA",
+      "slateDate": "2026-12-16",
+      "playerId": "4065648",
+      "player": "Jayson Tatum",
+      "position": "F",
+      "team": "BOS",
+      "teamName": "Boston Celtics",
+      "opponent": "WSH",
+      "opponentName": "Washington Wizards",
+      "matchup": "BOS vs WSH",
+      "home": true,
+      "gameId": "401910117",
+      "startTimeUtc": "2026-12-17T00:00:00Z",
+      "startTimeCt": "Wed 6:00 PM CT",
+      "stat": "double_double",
+      "statLabel": "Double-Double",
+      "direction": "OVER",
+      "tier": "longshot",
+      "projectionKind": "probability",
+      "projection": 0.4619,
+      "projectionDisplay": "46%",
+      "line": 0.5,
+      "lineDisplay": "Yes",
+      "lineSource": "model",
+      "playUpToDisplay": "+149",
+      "playUpToKind": "odds",
+      "priceAmerican": 107,
+      "oddsSource": "model",
+      "oddsDisplay": "Est. +107",
+      "book": null,
+      "prob": 0.4619,
+      "edgeScore": 86,
+      "l5": "4/5",
+      "l10": "6/10",
+      "l5Hits": 4,
+      "l5Games": 5,
+      "l10Hits": 6,
+      "l10Games": 10,
+      "seasonAvg": 0.333,
+      "l5Avg": 0.8,
+      "l10Avg": 0.6,
+      "h2hGames": 2,
+      "h2hHits": 1,
+      "h2hAvg": 0.5,
+      "h2hOpponent": "WSH",
+      "h2hDisplay": "H2H 1/2 vs WSH",
+      "sampleGames": 24,
+      "rationale": [
+        "Projects a 46% chance of a double-double (L5 4/5, L10 6/10, season 33%).",
+        "Playable up to +149 before the edge is gone, home vs WSH (21st of 30 in fewest points allowed, 115.8 vs 112.7 league), with 2 days of rest, with Paul George out."
+      ],
+      "tags": [
+        "Home",
+        "2 days rest",
+        "1 out"
+      ],
+      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065648.png",
+      "units": 0.5,
+      "roiBasis": "hit-rate-only"
+    },
+    {
       "id": "2026-12-16|NBA|5174983|double_double|OVER|0.5|longshot",
       "sport": "NBA",
       "slateDate": "2026-12-16",
@@ -1273,67 +1335,6 @@
         "2 days rest"
       ],
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5174983.png",
-      "units": 0.5,
-      "roiBasis": "hit-rate-only"
-    },
-    {
-      "id": "2026-12-16|NBA|4065648|double_double|OVER|0.5|longshot",
-      "sport": "NBA",
-      "slateDate": "2026-12-16",
-      "playerId": "4065648",
-      "player": "Jayson Tatum",
-      "position": "F",
-      "team": "BOS",
-      "teamName": "Boston Celtics",
-      "opponent": "WSH",
-      "opponentName": "Washington Wizards",
-      "matchup": "BOS vs WSH",
-      "home": true,
-      "gameId": "401910117",
-      "startTimeUtc": "2026-12-17T00:00:00Z",
-      "startTimeCt": "Wed 6:00 PM CT",
-      "stat": "double_double",
-      "statLabel": "Double-Double",
-      "direction": "OVER",
-      "tier": "longshot",
-      "projectionKind": "probability",
-      "projection": 0.451,
-      "projectionDisplay": "45%",
-      "line": 0.5,
-      "lineDisplay": "Yes",
-      "lineSource": "model",
-      "playUpToDisplay": "+156",
-      "playUpToKind": "odds",
-      "priceAmerican": 112,
-      "oddsSource": "model",
-      "oddsDisplay": "Est. +112",
-      "book": null,
-      "prob": 0.451,
-      "edgeScore": 86,
-      "l5": "4/5",
-      "l10": "6/10",
-      "l5Hits": 4,
-      "l5Games": 5,
-      "l10Hits": 6,
-      "l10Games": 10,
-      "seasonAvg": 0.333,
-      "l5Avg": 0.8,
-      "l10Avg": 0.6,
-      "h2hGames": 2,
-      "h2hHits": 1,
-      "h2hAvg": 0.5,
-      "h2hOpponent": "WSH",
-      "h2hDisplay": "H2H 1/2 vs WSH",
-      "sampleGames": 24,
-      "rationale": [
-        "Projects a 45% chance of a double-double (L5 4/5, L10 6/10, season 33%).",
-        "Playable up to +156 before the edge is gone, home vs WSH (21st of 30 in fewest points allowed, 115.8 vs 112.7 league), with 2 days of rest."
-      ],
-      "tags": [
-        "Home",
-        "2 days rest"
-      ],
-      "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4065648.png",
       "units": 0.5,
       "roiBasis": "hit-rate-only"
     },
@@ -1940,7 +1941,7 @@
       "sampleGames": 36,
       "rationale": [
         "Projects 2.7 shots on goal against a 1.5 model line (L5 3.2, L10 2.3, season 1.6).",
-        "Cleared 1.5 in 5/5 and 7/10, away at ANA (8th of 32 in fewest shots against, 25.5 vs 27.1 league)."
+        "Cleared 1.5 in 5/5 and 7/10, away at ANA (8th of 32 in fewest shots against, 25.5 vs 27.2 league)."
       ],
       "tags": [
         "Away"
@@ -2000,7 +2001,7 @@
       "sampleGames": 34,
       "rationale": [
         "Projects 1.7 shots on goal against a 2.5 model line (L5 1.2, L10 1.6, season 1.9).",
-        "Stayed under 2.5 in 5/5 and 8/10, home vs VAN (27th of 32 in fewest shots against, 29.6 vs 27.1 league), with 2 days of rest."
+        "Stayed under 2.5 in 5/5 and 8/10, home vs VAN (27th of 32 in fewest shots against, 29.6 vs 27.2 league), with 2 days of rest."
       ],
       "tags": [
         "Home",
@@ -2031,7 +2032,7 @@
       "direction": "UNDER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 3.4255,
+      "projection": 3.4254,
       "projectionDisplay": "3.4",
       "line": 4.5,
       "lineDisplay": "4.5",
@@ -2061,7 +2062,7 @@
       "sampleGames": 34,
       "rationale": [
         "Projects 3.4 shots on goal against a 4.5 model line (L5 2.6, L10 3.4, season 4.0).",
-        "Stayed under 4.5 in 5/5 and 8/10, home vs VAN (27th of 32 in fewest shots against, 29.6 vs 27.1 league), with 2 days of rest."
+        "Stayed under 4.5 in 5/5 and 8/10, home vs VAN (27th of 32 in fewest shots against, 29.6 vs 27.2 league), with 2 days of rest."
       ],
       "tags": [
         "Home",
@@ -2092,7 +2093,7 @@
       "direction": "OVER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 3.222,
+      "projection": 3.2219,
       "projectionDisplay": "3.2",
       "line": 2.5,
       "lineDisplay": "2.5",
@@ -2122,7 +2123,7 @@
       "sampleGames": 29,
       "rationale": [
         "Projects 3.2 shots on goal against a 2.5 model line (L5 3.0, L10 2.9, season 2.4).",
-        "Cleared 2.5 in 3/5 and 6/10, home vs NYI (23rd of 32 in fewest shots against, 28.8 vs 27.1 league), with Nathan MacKinnon out."
+        "Cleared 2.5 in 3/5 and 6/10, home vs NYI (23rd of 32 in fewest shots against, 28.8 vs 27.2 league), with Nathan MacKinnon out."
       ],
       "tags": [
         "Home",
