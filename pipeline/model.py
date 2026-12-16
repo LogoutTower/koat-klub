@@ -79,6 +79,20 @@ def implied_to_american(probability: float) -> int:
     return int(round(100.0 * (1.0 - q) / q))
 
 
+# Proportional hold near a standard -110/-110 market (about 4.5% vig).
+BOOK_VIG = 0.045
+
+
+def estimated_american(probability: float) -> int:
+    """American price after about 4.5% vig. A coin flip lands near -110.
+
+    This is a model estimate for display and parlays, not a sportsbook quote.
+    """
+    p = min(0.93, max(0.05, float(probability)))
+    implied = min(0.95, p * (1.0 + BOOK_VIG))
+    return implied_to_american(implied)
+
+
 def price_is_playable(book_odds: int, play_up_to: int) -> bool:
     """American odds increase as the payout gets better for the bettor."""
     return book_odds >= play_up_to

@@ -12,6 +12,7 @@ from pipeline.model import (
     book_half,
     double_double_probability,
     finish_eval,
+    estimated_american,
     implied_to_american,
     is_double_double,
     passes_main_gates,
@@ -138,6 +139,13 @@ class MathTests(unittest.TestCase):
         self.assertEqual(profit_units("LOSS", 0.5, -110), -0.5)
         self.assertEqual(profit_units("PUSH", 1, -110), 0)
         self.assertGreater(implied_to_american(0.30), 0)
+        coin = estimated_american(0.5)
+        self.assertLess(coin, implied_to_american(0.5))
+        self.assertGreaterEqual(coin, -120)
+        self.assertLessEqual(coin, -105)
+        plus = estimated_american(0.35)
+        self.assertGreater(plus, 0)
+        self.assertLess(plus, implied_to_american(0.35))
         self.assertTrue(implied_edge(0.40, 200))
         self.assertFalse(implied_edge(0.40, -150))
 

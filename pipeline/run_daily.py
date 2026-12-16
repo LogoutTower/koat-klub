@@ -177,7 +177,8 @@ def main(argv: list[str] | None = None) -> int:
                     "The model line is the season pace with the same venue and opponent adjustments, "
                     "set at the half point above its floor (23.8 becomes 23.5). "
                     "Play up to is the last half point, or the shortest price, where that edge remains. "
-                    "Hit rates count real games that would have won at the posted line."
+                    "Hit rates count real games that would have won at the posted line. "
+                    "Without a sportsbook key, the American number is an estimate: the model's win chance after about 4.5% vig."
                 )
             },
         },

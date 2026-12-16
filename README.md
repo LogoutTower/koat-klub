@@ -43,7 +43,7 @@ Opponent factors and the exact gates live next to the code in `pipeline/model.py
 
 ## FanDuel lines
 
-V1 does not need a key. Leave `ODDS_API_KEY` unset and every line is a model benchmark. The pipeline says so in `picks.json` (`meta.odds.enabled: false`) and on the site.
+V1 does not need a key. Leave `ODDS_API_KEY` unset and every line is a model benchmark. Each card still shows American odds: `Est. -112` is the model’s win chance after about 4.5% vig, labeled `Model Odds`, and it is not a FanDuel quote. The pipeline says so in `picks.json` (`meta.odds.enabled: false`, `oddsSource: "model"`). When the key is set, `oddsSource` is `fanduel` and the number is the live FanDuel price.
 
 To price FanDuel later, set the key from [The Odds API](https://the-odds-api.com/) in the environment, or as a GitHub Actions secret with the same name. Copy `.env.example`. The pipeline then requests FanDuel player props for `basketball_nba` and `icehockey_nhl` and retargets a play onto the book line when the number is close to the model line. If the book number is past “play up to”, or the request fails, that play stays on the model line or is dropped. A bad key does not crash the board. The key is redacted from warnings and is never written into `public/data`.
 
@@ -78,7 +78,7 @@ Requests time out at 25 seconds and retry. Responses are cached under `pipeline/
 
 ## Daily automation
 
-`.github/workflows/daily-update.yml` runs at 13:30 and 16:00 UTC, and whenever you start it by hand. It grades, rebuilds the board, commits `public/data` when the JSON changed, builds the site, and deploys GitHub Pages. Scheduled runs only start after this file is on the default branch.
+`.github/workflows/daily-update.yml` runs four times a day in US Central standard time: 9:00 AM, 1:00 PM, 4:30 PM, and 6:30 PM CT (`0 15,19 * * *`, `30 22 * * *`, and `30 0 * * *` UTC), and whenever you start it by hand. It grades, rebuilds the board, commits `public/data` only when those files changed, builds the site, and deploys GitHub Pages. Scheduled runs only start after this file is on the default branch. GitHub’s scheduler uses UTC and does not move those hours forward for daylight time.
 
 One-time GitHub Pages setup:
 

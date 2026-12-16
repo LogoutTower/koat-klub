@@ -27,25 +27,58 @@ export function combinedProb(legs: Pick[]): number {
   return legs.reduce((product, leg) => product * leg.prob, 1);
 }
 
+export function formatAmerican(odds: number): string {
+  return `${odds > 0 ? "+" : ""}${Math.round(odds)}`;
+}
+
+export function oddsLabel(pick: Pick): string {
+  if (pick.oddsDisplay) return pick.oddsDisplay;
+  if (pick.priceAmerican == null) return "—";
+  const text = formatAmerican(pick.priceAmerican);
+  return pick.oddsSource === "model" ? `Est. ${text}` : text;
+}
+
+export function americanToDecimal(american: number): number {
+  if (american < 0) return 1 + 100 / Math.abs(american);
+  return 1 + american / 100;
+}
+
+export function parlayPrice(legs: Pick[]): { decimal: number; american: number } {
+  const decimal = legs.reduce((product, leg) => {
+    const american = leg.priceAmerican ?? -110;
+    return product * americanToDecimal(american);
+  }, 1);
+  if (decimal <= 1.0001) return { decimal, american: -10000 };
+  const american = decimal >= 2 ? Math.round((decimal - 1) * 100) : Math.round(-100 / (decimal - 1));
+  return { decimal, american };
+}
+
+export function money(value: number): string {
+  return `$${value.toFixed(2)}`;
+}
+
 export function sameGame(legs: Pick[]): boolean {
   return legs.length > 1 && new Set(legs.map((leg) => leg.gameId)).size < legs.length;
 }
 
-export function slipText(legs: Pick[], slateDate: string): string {
-  const probability = combinedProb(legs);
+export function slipText(legs: Pick[], slateDate: string, stake = 10): string {
+  const price = parlayPrice(legs);
+  const payout = stake * price.decimal;
   const correlated = sameGame(legs);
-  const lines = ["KOAT KLUB · Daily Prop Edge", slateDate, ""];
+  const estimated = legs.some((leg) => leg.oddsSource !== "fanduel");
+  const lines = ["KOAT KLUB · Join The Winners Circle", slateDate, ""];
   legs.forEach((leg, index) => {
-    lines.push(`${index + 1}) ${leg.player} ${leg.direction} ${leg.lineDisplay} ${leg.statLabel}`);
+    lines.push(`${index + 1}) ${leg.player} ${leg.direction} ${leg.lineDisplay} ${leg.statLabel} · ${oddsLabel(leg)}`);
     lines.push(`   ${leg.matchup} · ${leg.startTimeCt}`);
     lines.push(
-      `   Proj ${leg.projectionDisplay} · play up to ${leg.playUpToDisplay} · L5 ${leg.l5} · L10 ${leg.l10} · edge ${leg.edgeScore}`,
+      `   Proj ${leg.projectionDisplay} · play up to ${leg.playUpToDisplay} · L5 ${leg.l5} · L10 ${leg.l10}`,
     );
   });
   lines.push("");
-  lines.push(
-    `${legs.length}-leg slip · ${Math.round(probability * 100)}% if independent${correlated ? " · same-game legs" : ""}`,
-  );
+  lines.push(`Parlay ${formatAmerican(price.american)}`);
+  lines.push(`Stake ${money(stake)} · payout ${money(payout)} · profit ${money(payout - stake)}`);
+  if (correlated) lines.push("Same-game legs. The parlay multiplies prices as if they were independent.");
+  lines.push(estimated ? "Odds marked Est. are model prices, not a sportsbook quote." : "FanDuel prices.");
   lines.push("Research only. Not a sportsbook.");
   return lines.join("\n");
 }

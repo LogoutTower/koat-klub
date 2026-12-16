@@ -11,6 +11,7 @@ from pipeline.model import (
     SpotContext,
     double_double_probability,
     finish_eval,
+    estimated_american,
     implied_to_american,
     injury_factor,
     longshot_score,
@@ -321,8 +322,8 @@ def _pack(
         "lineSource": line_source,
         "playUpToDisplay": play_display,
         "playUpToKind": play_kind,
-        "priceAmerican": price,
-        "book": book,
+        **_quote(price, prob),
+        "book": book if price is not None else None,
         "prob": round(clamp(float(prob), 0.01, 0.99), 4),
         "edgeScore": int(score),
         "l5": f"{l5_hits}/{l5_n}",
@@ -344,6 +345,14 @@ def _pack(
         "_minEdge": min_edge,
         "_rest": rest,
     }
+
+
+def _quote(price: int | None, prob: float) -> dict:
+    if price is not None:
+        number = int(price)
+        return {"priceAmerican": number, "oddsSource": "fanduel", "oddsDisplay": f"{number:+d}"}
+    number = estimated_american(prob)
+    return {"priceAmerican": number, "oddsSource": "model", "oddsDisplay": f"Est. {number:+d}"}
 
 
 def _context_clause(slate: SportSlate, spot: PlayerSpot, stat: str, rest: int | None, outs: list[str]) -> str:

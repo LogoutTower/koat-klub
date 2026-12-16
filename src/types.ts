@@ -31,6 +31,8 @@ export interface Pick {
   playUpToDisplay: string;
   playUpToKind: "line" | "odds";
   priceAmerican: number | null;
+  oddsSource?: "fanduel" | "model";
+  oddsDisplay?: string;
   book: string | null;
   prob: number;
   edgeScore: number;

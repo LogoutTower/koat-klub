@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { ComingSoon, Filters, Header, PropCard, ReceiptsView, SlipBody, SportTabs } from "./components";
-import { combinedProb, copyText, sameGame, slipText } from "./format";
+import { copyText, formatAmerican, money, parlayPrice, sameGame, slipText } from "./format";
 import type { BacktestFile, BoardFile, Pick, ReceiptsFile } from "./types";
 
 const SLIP_KEY = "koat-klub-slip-v1";
@@ -21,6 +21,7 @@ export function App() {
   const [slipIds, setSlipIds] = useState<string[]>(() => readSlip());
   const [drawer, setDrawer] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [stake, setStake] = useState(10);
   const [notice, setNotice] = useState<{ text: string; at: number } | null>(null);
 
   useEffect(() => {
@@ -91,8 +92,8 @@ export function App() {
       setSlipIds(slipIds.filter((item) => item !== id));
       return;
     }
-    if (slipIds.length >= 3) {
-      setNotice({ text: "Slip holds 3 legs.", at: Date.now() });
+    if (slipIds.length >= 6) {
+      setNotice({ text: "Slip holds 6 legs.", at: Date.now() });
       return;
     }
     setNotice(null);
@@ -101,7 +102,7 @@ export function App() {
 
   async function onCopy() {
     if (!legs.length || !board) return;
-    const ok = await copyText(slipText(legs, board.meta.slateDate));
+    const ok = await copyText(slipText(legs, board.meta.slateDate, stake > 0 ? stake : 10));
     setCopied(ok);
     window.setTimeout(() => setCopied(false), 1600);
   }
@@ -160,7 +161,7 @@ export function App() {
             </div>
             {!board.meta.odds.enabled && (
               <p className="note">
-                Lines are model benchmarks. Connect a FanDuel feed later and the same cards price the book’s number.
+                Odds marked Est. are model prices with about 4.5% vig, not a FanDuel quote. Lines are model benchmarks until a book feed is connected.
               </p>
             )}
             {notice && <p className="alert" role="status">{notice.text}</p>}
@@ -193,14 +194,23 @@ export function App() {
               <p>
                 {board.meta.model?.summary} Hit rate is how often the last 5 and last 10 games would have won at the posted line.
                 Play up to is the last line, or the shortest price, where that edge remains.
-                {board.meta.odds.enabled ? " Lines shown as FanDuel are live book numbers." : " No sportsbook key is set, so lines are model benchmarks."}
+                {board.meta.odds.enabled
+                  ? " American odds on these cards are FanDuel."
+                  : " American odds marked Est. apply about 4.5% vig to the model’s win chance. They are not a live quote."}
               </p>
             </details>
             <p className="fine">Research only. Not a sportsbook. Every play on the board is visible.</p>
           </main>
           <aside className="slip-dock">
             <h2 style={{ margin: "0 0 4px", fontFamily: "Syne, Outfit, sans-serif", letterSpacing: "-0.04em" }}>Slip</h2>
-            <SlipBody legs={legs} onRemove={toggleSlip} onCopy={() => void onCopy()} copied={copied} />
+            <SlipBody
+              legs={legs}
+              stake={stake}
+              onStake={setStake}
+              onRemove={toggleSlip}
+              onCopy={() => void onCopy()}
+              copied={copied}
+            />
           </aside>
         </div>
       )}
@@ -210,8 +220,8 @@ export function App() {
           <strong>{legs.length ? `${legs.length} leg${legs.length === 1 ? "" : "s"}` : "Slip"}</strong>
           <span className={sameGame(legs) ? "flag" : undefined}>
             {legs.length
-              ? `${Math.round(combinedProb(legs) * 100)}% if independent${sameGame(legs) ? " · same game" : ""}`
-              : "Add up to 3 legs"}
+              ? `${formatAmerican(parlayPrice(legs).american)} · ${money(stake * parlayPrice(legs).decimal)}${sameGame(legs) ? " · same game" : ""}`
+              : "Add up to 6 legs"}
           </span>
         </div>
         <button type="button" className="bar-btn" disabled={!legs.length} onClick={() => setDrawer(true)}>
@@ -226,7 +236,14 @@ export function App() {
           <button type="button" className="scrim" aria-label="Close slip" onClick={() => setDrawer(false)} />
           <div className="drawer" role="dialog" aria-label="Slip">
             <div className="handle" />
-            <SlipBody legs={legs} onRemove={toggleSlip} onCopy={() => void onCopy()} copied={copied} />
+            <SlipBody
+              legs={legs}
+              stake={stake}
+              onStake={setStake}
+              onRemove={toggleSlip}
+              onCopy={() => void onCopy()}
+              copied={copied}
+            />
           </div>
         </>
       )}
@@ -238,7 +255,7 @@ function readSlip(): string[] {
   try {
     const raw = localStorage.getItem(SLIP_KEY);
     const parsed = raw ? (JSON.parse(raw) as unknown) : [];
-    return Array.isArray(parsed) ? parsed.filter((item): item is string => typeof item === "string").slice(0, 3) : [];
+    return Array.isArray(parsed) ? parsed.filter((item): item is string => typeof item === "string").slice(0, 6) : [];
   } catch {
     return [];
   }

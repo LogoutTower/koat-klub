@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { pct, recordLine, sameGame, signedPct, signedUnits } from "./format";
+import { formatAmerican, money, oddsLabel, parlayPrice, pct, recordLine, sameGame, signedPct, signedUnits } from "./format";
 import type { BacktestFile, BoardFile, Pick, ReceiptsFile } from "./types";
 
 export function Header({ meta }: { meta: BoardFile["meta"] | null }) {
@@ -13,11 +13,8 @@ export function Header({ meta }: { meta: BoardFile["meta"] | null }) {
     <header>
       <div className="top">
         <div className="brand">
-          <span className="mark" aria-hidden="true">K</span>
-          <div>
-            <strong>Koat Klub</strong>
-            <em>Daily Prop Edge</em>
-          </div>
+          <img className="logo" alt="Koat Klub" src={`${import.meta.env.BASE_URL}koat-klub-logo.png`} />
+          <em>Join The Winners Circle</em>
         </div>
         <div className="socials">
           <button type="button" className="icon-btn" aria-label="X link coming soon" onClick={() => setSocialNote({ text: "X link coming soon", at: Date.now() })}>
@@ -182,15 +179,17 @@ export function PropCard({
           <b>{pick.playUpToDisplay}</b>
           <span>{pick.playUpToKind === "odds" ? "Shortest price" : "Play up to"}</span>
         </div>
+        <div className="metric">
+          <b>{oddsLabel(pick)}</b>
+          <span>{pick.oddsSource === "fanduel" ? "FanDuel" : "Model odds"}</span>
+        </div>
       </div>
-      <p className="line-note">
-        {lineNote(pick)}
-        {pick.priceAmerican != null ? ` · ${pick.priceAmerican > 0 ? "+" : ""}${pick.priceAmerican}` : ""}
-      </p>
+      <p className="line-note">{lineNote(pick)}</p>
       <div className="pills">
         <span className="pill">L5 {pick.l5}</span>
         <span className="pill">L10 {pick.l10}</span>
         <span className="pill edge">Edge {pick.edgeScore}</span>
+        {pick.oddsSource !== "fanduel" && <span className="pill model">Model Odds</span>}
       </div>
       <div className="card-actions">
         <button type="button" className="ghost" aria-expanded={open} onClick={onToggleOpen}>
@@ -216,38 +215,68 @@ export function ComingSoon() {
 
 export function SlipBody({
   legs,
+  stake,
+  onStake,
   onRemove,
   onCopy,
   copied,
 }: {
   legs: Pick[];
+  stake: number;
+  onStake: (stake: number) => void;
   onRemove: (id: string) => void;
   onCopy: () => void;
   copied: boolean;
 }) {
-  const probability = legs.reduce((product, leg) => product * leg.prob, 1);
+  const price = legs.length ? parlayPrice(legs) : null;
+  const payout = price ? stake * price.decimal : 0;
   const correlated = sameGame(legs);
+  const estimated = legs.some((leg) => leg.oddsSource !== "fanduel");
   return (
     <div>
       <div className="prob-row">
         <div>
-          <b>{legs.length ? `${Math.round(probability * 100)}%` : "—"}</b>
-          <div className="note">Combined, if independent</div>
+          <b>{price ? formatAmerican(price.american) : "—"}</b>
+          <div className="note">Parlay odds</div>
         </div>
         <div>
-          <b>{legs.length}/3</b>
-          <div className="note">Legs</div>
+          <b>{price ? money(payout) : "—"}</b>
+          <div className="note">Total payout</div>
         </div>
       </div>
-      {correlated && (
-        <p className="warn">Same-game legs move together. The percentage above treats them as independent, so read it as a ceiling.</p>
+      <div className="stake">
+        <label htmlFor="stake">Stake ($)</label>
+        <input
+          id="stake"
+          inputMode="decimal"
+          value={Number.isFinite(stake) ? String(stake) : ""}
+          onChange={(event) => {
+            const next = Number(event.target.value);
+            if (event.target.value === "") onStake(0);
+            else if (Number.isFinite(next) && next >= 0) onStake(next);
+          }}
+        />
+        <div className="presets">
+          {[5, 10, 25, 50].map((amount) => (
+            <button key={amount} type="button" aria-pressed={stake === amount} onClick={() => onStake(amount)}>
+              ${amount}
+            </button>
+          ))}
+        </div>
+      </div>
+      <p className="profit">Est. profit {price && stake > 0 ? money(payout - stake) : "—"} · {legs.length}/6 legs</p>
+      {estimated && legs.length > 0 && (
+        <p className="note">Prices marked Est. include about 4.5% vig. They are model odds, not a live book.</p>
       )}
-      {legs.length === 0 && <p className="note">Add up to 3 legs with + Slip. Nothing here is locked.</p>}
+      {correlated && (
+        <p className="warn">Same-game legs move together. This parlay multiplies the prices as if they were independent, so a book may post a different number.</p>
+      )}
+      {legs.length === 0 && <p className="note">Add up to 6 legs with + Slip. Nothing here is locked.</p>}
       {legs.map((leg, index) => (
         <div className="leg" key={leg.id}>
           <div>
             <h4>{index + 1}. {leg.player}</h4>
-            <p>{leg.direction} {leg.lineDisplay} {leg.statLabel}</p>
+            <p>{leg.direction} {leg.lineDisplay} {leg.statLabel} · {oddsLabel(leg)}</p>
             <p>{leg.matchup} · {leg.startTimeCt}</p>
           </div>
           <button type="button" className="icon-x" aria-label={`Remove ${leg.player}`} onClick={() => onRemove(leg.id)}>
