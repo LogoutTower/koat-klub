@@ -1,0 +1,124 @@
+export type Direction = "OVER" | "UNDER";
+export type Tier = "main" | "longshot";
+export type Grade = "PENDING" | "WIN" | "LOSS" | "PUSH" | "VOID";
+
+export interface Pick {
+  id: string;
+  sport: "NBA" | "NHL";
+  slateDate: string;
+  playerId: string;
+  player: string;
+  position: string;
+  team: string;
+  teamName: string;
+  opponent: string;
+  opponentName: string;
+  matchup: string;
+  home: boolean;
+  gameId: string;
+  startTimeUtc: string;
+  startTimeCt: string;
+  stat: string;
+  statLabel: string;
+  direction: Direction;
+  tier: Tier;
+  projectionKind: "mean" | "probability";
+  projection: number;
+  projectionDisplay: string;
+  line: number;
+  lineDisplay: string;
+  lineSource: "model" | "fanduel";
+  playUpToDisplay: string;
+  playUpToKind: "line" | "odds";
+  priceAmerican: number | null;
+  book: string | null;
+  prob: number;
+  edgeScore: number;
+  l5: string;
+  l10: string;
+  seasonAvg: number;
+  l5Avg: number;
+  l10Avg: number;
+  sampleGames: number;
+  rationale: string[];
+  tags: string[];
+  headshot: string | null;
+  units: number;
+  roiBasis: string;
+  status?: Grade;
+  actual?: number | null;
+  profit?: number | null;
+  note?: string | null;
+  assumedPrice?: number | null;
+}
+
+export interface Game {
+  id: string;
+  sport: string;
+  away: string;
+  home: string;
+  label: string;
+  startTimeUtc: string;
+  startTimeCt: string;
+  status: string;
+}
+
+export interface RecordBucket {
+  wins: number;
+  losses: number;
+  pushes: number;
+  voids: number;
+  pending: number;
+  hitRate: number | null;
+  unitsRisked: number;
+  unitsProfit: number | null;
+  roi: number | null;
+}
+
+export interface BoardFile {
+  meta: {
+    product: string;
+    tagline: string;
+    modelVersion: string;
+    slateDate: string;
+    updatedAt: string;
+    updatedAtCt: string;
+    timezone: string;
+    odds: {
+      enabled: boolean;
+      attempted: boolean;
+      book: string;
+      provider: string;
+      offers: number;
+    };
+    sports: Record<string, { games: number; main?: number; longshot?: number; status: string; note?: string }>;
+    warnings: string[];
+    model?: { summary?: string };
+  };
+  games: Game[];
+  picks: Pick[];
+}
+
+export interface ReceiptsFile {
+  updatedAtCt: string;
+  staking: string;
+  record: RecordBucket;
+  bySport: Record<string, RecordBucket>;
+  byTier: Record<string, RecordBucket>;
+  picks: Pick[];
+}
+
+export interface BacktestFile {
+  label: string;
+  disclaimer: string;
+  overall: {
+    bets: number;
+    wins: number;
+    losses: number;
+    pushes: number;
+    hitRate: number | null;
+    unitsProfit: number | null;
+    roi: number | null;
+  };
+  bySport: Record<string, BacktestFile["overall"]>;
+}

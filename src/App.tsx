@@ -1,0 +1,245 @@
+import { useEffect, useMemo, useState } from "react";
+import { ComingSoon, Filters, Header, PropCard, ReceiptsView, SlipBody, SportTabs } from "./components";
+import { combinedProb, copyText, sameGame, slipText } from "./format";
+import type { BacktestFile, BoardFile, Pick, ReceiptsFile } from "./types";
+
+const SLIP_KEY = "koat-klub-slip-v1";
+
+type View = "NBA" | "NHL" | "NFL" | "receipts";
+
+export function App() {
+  const [board, setBoard] = useState<BoardFile | null>(null);
+  const [receipts, setReceipts] = useState<ReceiptsFile | null>(null);
+  const [backtest, setBacktest] = useState<BacktestFile | null>(null);
+  const [error, setError] = useState("");
+  const [view, setView] = useState<View>("NBA");
+  const [tier, setTier] = useState("all");
+  const [side, setSide] = useState("all");
+  const [stat, setStat] = useState("");
+  const [query, setQuery] = useState("");
+  const [openId, setOpenId] = useState<string | null>(null);
+  const [slipIds, setSlipIds] = useState<string[]>(() => readSlip());
+  const [drawer, setDrawer] = useState(false);
+  const [copied, setCopied] = useState(false);
+  const [notice, setNotice] = useState<{ text: string; at: number } | null>(null);
+
+  useEffect(() => {
+    const base = import.meta.env.BASE_URL;
+    Promise.all([
+      fetch(`${base}data/picks.json`).then((response) => {
+        if (!response.ok) throw new Error("Board data is missing");
+        return response.json() as Promise<BoardFile>;
+      }),
+      fetch(`${base}data/receipts.json`).then((response) => {
+        if (!response.ok) throw new Error("Receipts are missing");
+        return response.json() as Promise<ReceiptsFile>;
+      }),
+      fetch(`${base}data/backtest.json`)
+        .then((response) => (response.ok ? (response.json() as Promise<BacktestFile>) : null))
+        .catch(() => null),
+    ])
+      .then(([nextBoard, nextReceipts, nextBacktest]) => {
+        setBoard(nextBoard);
+        setReceipts(nextReceipts);
+        setBacktest(nextBacktest);
+      })
+      .catch((reason: unknown) => {
+        setError(reason instanceof Error ? reason.message : "Could not load the board");
+      });
+  }, []);
+
+  useEffect(() => {
+    localStorage.setItem(SLIP_KEY, JSON.stringify(slipIds));
+  }, [slipIds]);
+
+  const picks = board?.picks ?? [];
+  const legs = useMemo(
+    () => slipIds.map((id) => picks.find((pick) => pick.id === id)).filter((pick): pick is Pick => Boolean(pick)),
+    [picks, slipIds],
+  );
+
+  useEffect(() => {
+    if (!board) return;
+    const live = new Set(board.picks.map((pick) => pick.id));
+    setSlipIds((current) => current.filter((id) => live.has(id)));
+  }, [board]);
+
+  const visible = useMemo(() => {
+    if (view !== "NBA" && view !== "NHL") return [];
+    const needle = query.trim().toLowerCase();
+    return picks.filter((pick) => {
+      if (pick.sport !== view) return false;
+      if (tier === "main" && pick.tier !== "main") return false;
+      if (tier === "longshot" && pick.tier !== "longshot") return false;
+      if (side !== "all" && pick.direction !== side) return false;
+      if (stat && pick.stat !== stat) return false;
+      if (!needle) return true;
+      const blob = `${pick.player} ${pick.team} ${pick.opponent} ${pick.teamName} ${pick.opponentName}`.toLowerCase();
+      return blob.includes(needle);
+    });
+  }, [picks, query, side, stat, tier, view]);
+
+  useEffect(() => {
+    if (!notice) return;
+    const timer = window.setTimeout(() => setNotice(null), 2400);
+    return () => window.clearTimeout(timer);
+  }, [notice]);
+
+  function toggleSlip(id: string) {
+    if (slipIds.includes(id)) {
+      setNotice(null);
+      setSlipIds(slipIds.filter((item) => item !== id));
+      return;
+    }
+    if (slipIds.length >= 3) {
+      setNotice({ text: "Slip holds 3 legs.", at: Date.now() });
+      return;
+    }
+    setNotice(null);
+    setSlipIds([...slipIds, id]);
+  }
+
+  async function onCopy() {
+    if (!legs.length || !board) return;
+    const ok = await copyText(slipText(legs, board.meta.slateDate));
+    setCopied(ok);
+    window.setTimeout(() => setCopied(false), 1600);
+  }
+
+  const sportPicks = view === "NBA" || view === "NHL" ? picks.filter((pick) => pick.sport === view) : [];
+  const games = view === "NBA" || view === "NHL" ? (board?.games.filter((game) => game.sport === view) ?? []) : [];
+  const firstTip = games[0]?.startTimeCt;
+
+  return (
+    <div className="page">
+      <Header meta={board?.meta ?? null} />
+      <SportTabs
+        view={view}
+        onChange={(next) => {
+          setView(next);
+          setStat("");
+          setTier("all");
+          setSide("all");
+          setQuery("");
+          setDrawer(false);
+          setNotice(null);
+        }}
+      />
+      {error && (
+        <div className="error-box">
+          <strong>Board unavailable</strong>
+          <p>{error}</p>
+        </div>
+      )}
+      {!board && !error && (
+        <div className="list" aria-hidden="true">
+          <div className="skeleton" />
+          <div className="skeleton" />
+          <div className="skeleton" />
+        </div>
+      )}
+      {board && view === "NFL" && <ComingSoon />}
+      {board && receipts && view === "receipts" && <ReceiptsView receipts={receipts} backtest={backtest} />}
+      {board && (view === "NBA" || view === "NHL") && (
+        <div className="shell">
+          <main>
+            <Filters
+              sport={view}
+              tier={tier}
+              side={side}
+              stat={stat}
+              query={query}
+              onTier={setTier}
+              onSide={setSide}
+              onStat={setStat}
+              onQuery={setQuery}
+            />
+            <div className="board-meta">
+              <span>{visible.length} {visible.length === 1 ? "play" : "plays"}</span>
+              <span>{games.length} games{firstTip ? ` · first ${firstTip}` : ""}</span>
+            </div>
+            {!board.meta.odds.enabled && (
+              <p className="note">
+                Lines are model benchmarks. Connect a FanDuel feed later and the same cards price the book’s number.
+              </p>
+            )}
+            {notice && <p className="alert" role="status">{notice.text}</p>}
+            {visible.length === 0 ? (
+              <div className="empty">
+                <strong>{sportPicks.length ? "No matches" : "No qualified plays"}</strong>
+                <p>
+                  {sportPicks.length
+                    ? "Nothing on the board matches these filters."
+                    : board.meta.sports[view]?.note ||
+                      "Nothing on this slate cleared the model gates. The board does not pad with filler."}
+                </p>
+              </div>
+            ) : (
+              <div className="list">
+                {visible.map((pick) => (
+                  <PropCard
+                    key={pick.id}
+                    pick={pick}
+                    open={openId === pick.id}
+                    inSlip={slipIds.includes(pick.id)}
+                    onToggleOpen={() => setOpenId((current) => (current === pick.id ? null : pick.id))}
+                    onToggleSlip={() => toggleSlip(pick.id)}
+                  />
+                ))}
+              </div>
+            )}
+            <details className="how">
+              <summary>How a number is built</summary>
+              <p>
+                {board.meta.model?.summary} Hit rate is how often the last 5 and last 10 games would have won at the posted line.
+                Play up to is the last line, or the shortest price, where that edge remains.
+                {board.meta.odds.enabled ? " Lines shown as FanDuel are live book numbers." : " No sportsbook key is set, so lines are model benchmarks."}
+              </p>
+            </details>
+            <p className="fine">Research only. Not a sportsbook. Every play on the board is visible.</p>
+          </main>
+          <aside className="slip-dock">
+            <h2 style={{ margin: "0 0 4px", fontFamily: "Syne, Outfit, sans-serif", letterSpacing: "-0.04em" }}>Slip</h2>
+            <SlipBody legs={legs} onRemove={toggleSlip} onCopy={() => void onCopy()} copied={copied} />
+          </aside>
+        </div>
+      )}
+
+      <div className="slip-bar">
+        <div className="slip-summary">
+          <strong>{legs.length ? `${legs.length} leg${legs.length === 1 ? "" : "s"}` : "Slip"}</strong>
+          <span className={sameGame(legs) ? "flag" : undefined}>
+            {legs.length
+              ? `${Math.round(combinedProb(legs) * 100)}% if independent${sameGame(legs) ? " · same game" : ""}`
+              : "Add up to 3 legs"}
+          </span>
+        </div>
+        <button type="button" className="bar-btn" disabled={!legs.length} onClick={() => setDrawer(true)}>
+          Review
+        </button>
+        <button type="button" className="copy-btn" disabled={!legs.length} onClick={() => void onCopy()}>
+          {copied ? "Copied" : "Copy"}
+        </button>
+      </div>
+      {drawer && (
+        <>
+          <button type="button" className="scrim" aria-label="Close slip" onClick={() => setDrawer(false)} />
+          <div className="drawer" role="dialog" aria-label="Slip">
+            <div className="handle" />
+            <SlipBody legs={legs} onRemove={toggleSlip} onCopy={() => void onCopy()} copied={copied} />
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
+function readSlip(): string[] {
+  try {
+    const raw = localStorage.getItem(SLIP_KEY);
+    const parsed = raw ? (JSON.parse(raw) as unknown) : [];
+    return Array.isArray(parsed) ? parsed.filter((item): item is string => typeof item === "string").slice(0, 3) : [];
+  } catch {
+    return [];
+  }
+}

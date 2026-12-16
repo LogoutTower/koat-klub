@@ -1,0 +1,10 @@
+node_modules/
+dist/
+pipeline/.cache/
+__pycache__/
+*.pyc
+.env
+*.local
+.DS_Store
+public/data/*.tmp
+*.tsbuildinfo

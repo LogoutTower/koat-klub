@@ -1,0 +1,80 @@
+name: Daily board
+
+on:
+  schedule:
+    # 13:30 UTC grades overnight games (morning US Central).
+    # 16:00 UTC refreshes the board before the evening slate.
+    - cron: "30 13 * * *"
+    - cron: "0 16 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: Slate date YYYY-MM-DD in US Central. Leave blank for today.
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-board
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Grade results and build today's board
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: |
+          if [ -n "${{ inputs.date }}" ]; then
+            python -m pipeline.run_daily --date "${{ inputs.date }}"
+          else
+            python -m pipeline.run_daily
+          fi
+
+      - name: Commit the board when it changed
+        run: |
+          git config user.name "Koat Klub"
+          git config user.email "koat-klub@users.noreply.github.com"
+          git add public/data
+          if git diff --cached --quiet; then
+            echo "Board unchanged."
+          else
+            git commit -m "Update daily board"
+            git push
+          fi
+
+      - name: Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Build the site
+        run: |
+          npm ci
+          npm run build
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

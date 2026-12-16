@@ -1,0 +1,107 @@
+# Koat Klub
+
+Daily prop research for the NBA and the NHL. The board projects real public stats, ranks a short list of main plays and longshots, and grades those plays after the games end. V1 runs with no API key and no recurring cost. The NFL tab is a coming-soon state until that slate is modeled.
+
+Every play on the board is visible. There is no paywall.
+
+## Run it locally
+
+Python 3.11+ (stdlib only) and Node 20+.
+
+```bash
+python3 -m pipeline.run_daily
+npm install
+npm run dev
+```
+
+The pipeline writes `public/data/picks.json`, `public/data/receipts.json`, and `public/data/backtest.json`. The site reads those files. `npm run build` typechecks and writes `dist/`. `npm run preview` serves that build.
+
+```bash
+python3 -m pipeline.run_daily --date 2026-12-16   # US Central slate date
+python3 -m unittest pipeline.test_model
+```
+
+An off-day writes an empty board for that sport and exits 0. If both sports fail to fetch, the published JSON is left unchanged and the process exits 1.
+
+## What a card means
+
+Each ranked play shows the player, matchup, US Central start time, prop, and OVER or UNDER. The projection is the model’s number. **Play up to** is the last half-point line where that edge still exists. On a probability prop (double-double, anytime goal, 2+ points) the same idea is the **shortest American price** that still has edge. L5 and L10 are how many of the last 5 and last 10 games would have won at the posted line, written as `4/5` and `8/10`. The rationale is two sentences filled from those stats. Nothing on the card is written by a language model.
+
+## The model
+
+`pipeline/model.py` is the whole formula. Model version is stored on the board.
+
+- Counting props (points, rebounds, assists, threes, goals, shots) project a per-minute rate: 62% of the last 5 games and 38% of the season, times expected minutes (65% last-5 minutes, 35% season minutes).
+- That mean is then adjusted for home/away, opponent defense or pace, back-to-back or extra rest, and a small bump when a high-usage teammate is out.
+- The benchmark line is the season pace with the venue and opponent adjustments only. Recent form, rest, and injuries are the edge. The line snaps to the half point at or below that slow number (`23.8` becomes `23.5`).
+- A play is OVER or UNDER only when the gap clears a minimum edge. Tiny unders (for example under 1.5 threes) are dropped. NHL unders at 0.5 goals, points, or assists are dropped.
+- Main plays also need a real sample, a last-10 hit rate of at least 50%, and a model win probability of at least 56%.
+- Longshots are double-doubles, anytime goals, and 2+ point props that are live but not strong enough to be a main play. A double-double at 62% or better can be a main play.
+- The board caps the list (NBA 12 main / 8 longshot, NHL 10 main / 6 longshot) so one game or one stat cannot fill it.
+
+Opponent factors and the exact gates live next to the code in `pipeline/model.py` and `pipeline/board.py`.
+
+## FanDuel lines
+
+V1 does not need a key. Leave `ODDS_API_KEY` unset and every line is a model benchmark. The pipeline says so in `picks.json` (`meta.odds.enabled: false`) and on the site.
+
+To price FanDuel later, set the key from [The Odds API](https://the-odds-api.com/) in the environment, or as a GitHub Actions secret with the same name. Copy `.env.example`. The pipeline then requests FanDuel player props for `basketball_nba` and `icehockey_nhl` and retargets a play onto the book line when the number is close to the model line. If the book number is past “play up to”, or the request fails, that play stays on the model line or is dropped. A bad key does not crash the board. The key is redacted from warnings and is never written into `public/data`.
+
+Markets used when the key is present:
+
+- NBA: points, rebounds, assists, threes, double-double
+- NHL: points, goals, assists, shots on goal, anytime goal
+
+## Grading
+
+`pipeline/run_daily` grades logged picks from final NBA and NHL box scores before it publishes the new board.
+
+- `WIN`, `LOSS`, or `PUSH` when the player has a final stat line. A push is an exact tie with the line.
+- `VOID` when the player did not play or is missing from a final box. Voids are not wins and are not in ROI.
+- `PENDING` until the game is final. Today’s board is pending. The site shows an em dash for hit rate and ROI until something settles.
+
+The ledger is `public/data/receipts.json`: overall record, NBA, NHL, main plays, and longshots. Main plays are 1 unit. Longshots are 0.5 units. Hit rate is wins / (wins + losses). ROI uses a stored book price when one exists. A model-line main play with no book price is settled at an assumed -110, and the ledger says that -110 was not a quoted line. Longshots without a book price stay in the hit rate and out of ROI.
+
+Publishing today’s board replaces today’s pending rows. Graded rows are kept. The pipeline does not invent results.
+
+`public/data/backtest.json` is a separate walk-forward check: prior games for players on today’s slate, using only games already played, with opponent and injury factors turned off, at a hypothetical flat 1 unit and -110. It is labeled on the Receipts tab and is not the live record.
+
+## Data sources
+
+No key required:
+
+- NBA schedule, standings, injuries, rosters, game logs, and box scores from ESPN’s public site API
+- NHL schedule, club stats, skater game logs, standings, and box scores from `https://api-web.nhle.com/v1`
+- NHL injuries from ESPN’s public NHL injury feed, matched by player name
+
+Requests time out at 25 seconds and retry. Responses are cached under `pipeline/.cache` (not committed). Game times are stored in UTC and shown in US Central.
+
+## Daily automation
+
+`.github/workflows/daily-update.yml` runs at 13:30 and 16:00 UTC, and whenever you start it by hand. It grades, rebuilds the board, commits `public/data` when the JSON changed, builds the site, and deploys GitHub Pages. Scheduled runs only start after this file is on the default branch.
+
+One-time GitHub Pages setup:
+
+1. Push the repository, including the workflow, to the default branch.
+2. In the repository settings, open Pages and set the source to **GitHub Actions**.
+3. Optional: add a repository secret named `ODDS_API_KEY`. Leave it unset to keep model benchmarks.
+4. Run the workflow once with **Run workflow** so the first board and the Pages site exist. Later runs are on the cron.
+
+The workflow commits as `Koat Klub`. It only stages `public/data`.
+
+### Vercel or Cloudflare Pages, still $0
+
+Point either host at this repository. Build command `npm run build`. Output directory `dist`. The site uses relative asset paths, so it works at a project subpath or a domain root. Keep the GitHub Action if you want the JSON to refresh every day; a push of `public/data` is what triggers the host rebuild. You can delete the Pages deploy steps in the workflow if you are not using GitHub Pages. The data commit should stay.
+
+## Layout
+
+```
+pipeline/          fetch, model, odds slot, grader, backtest
+public/data/       picks, receipts, backtest (the site’s only data)
+src/               Vite + React board
+.github/workflows/ daily grade, commit, and Pages deploy
+```
+
+## Honesty
+
+Stats on the cards come from the feeds above. If a fetch fails, that sport keeps its previous same-day board or shows the off-day note. The walk-forward file is a model check on players who are active today, not a promise about future bets. This is research, not a sportsbook.
