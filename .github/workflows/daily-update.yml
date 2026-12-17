@@ -52,7 +52,7 @@ jobs:
         run: |
           git config user.name "Koat Klub"
           git config user.email "koat-klub@users.noreply.github.com"
-          git add public/data/picks.json public/data/receipts.json public/data/backtest.json
+          git add public/data/picks.json public/data/players.json public/data/receipts.json public/data/backtest.json
           if git diff --cached --quiet; then
             echo "Board unchanged."
           else

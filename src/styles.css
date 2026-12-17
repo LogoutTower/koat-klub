@@ -616,6 +616,127 @@ details.how p { color: var(--muted); font-size: 13px; line-height: 1.5; }
   .list { grid-template-columns: 1fr 1fr; }
   .record-grid { grid-template-columns: repeat(4, 1fr); }
 }
+.global-search {
+  position: sticky;
+  top: 0;
+  z-index: 16;
+  margin: 8px -16px 0;
+  padding: 8px 16px 10px;
+  background: rgba(6, 6, 8, 0.94);
+}
+.search-label {
+  display: grid;
+  gap: 6px;
+  color: var(--faint);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.search-field { position: relative; display: block; }
+.search-label input {
+  width: 100%;
+  height: 44px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  padding: 0 64px 0 12px;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 16px;
+  color: var(--text);
+}
+.search-clear {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  height: 28px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--gold-2);
+  font-size: 12px;
+}
+.results { max-height: 260px; overflow: auto; display: grid; gap: 6px; margin-top: 8px; }
+.result {
+  text-align: left;
+  border: 1px solid var(--line);
+  background: var(--card);
+  border-radius: 12px;
+  padding: 8px 10px;
+  display: grid;
+  gap: 2px;
+}
+.result span { color: var(--muted); font-size: 12px; }
+.who .player-link, .stat-row .player-link {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ivory);
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: -0.02em;
+  text-align: left;
+}
+.who .player-link { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.card.tappable { cursor: pointer; }
+.game-stats, .stat-scroll, .chart-scroll, main { min-width: 0; max-width: 100%; }
+.stat-scroll, .chart-scroll { overflow-x: auto; }
+.stat-block { margin-top: 12px; }
+.stat-block h4 { margin: 8px 0 0; font-size: 15px; }
+.stat-team { margin-top: 8px; color: var(--gold-2); font-size: 12px; letter-spacing: 0.06em; }
+.stat-table { min-width: 560px; }
+.stat-row {
+  display: grid;
+  grid-template-columns: 112px repeat(7, 58px);
+  gap: 6px;
+  align-items: center;
+  padding: 7px 0;
+  border-bottom: 1px solid rgba(212, 164, 76, 0.14);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.stat-row.head { color: var(--faint); font-size: 10px; letter-spacing: 0.05em; text-transform: uppercase; }
+.stat-row .player-link { font-size: 13px; }
+.summary-line { margin: 12px 0 4px; font-weight: 650; }
+.chart-block h3 { margin: 14px 0 6px; font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--gold-2); }
+.bar-hit { fill: #7dcea0; }
+.bar-miss { fill: #e07a6f; }
+.bar-push { fill: #e6d7b8; }
+.bar-plain { fill: #d4a44c; }
+.line-mark { stroke: #e8c170; stroke-width: 1.5; }
+.bar-value { fill: #faf3e0; font-size: 10px; font-family: Outfit, sans-serif; }
+.bar-label { fill: #9c8b6e; font-size: 10px; font-family: Outfit, sans-serif; }
+.sheet-scrim { position: fixed; inset: 0; background: rgba(0,0,0,.55); z-index: 40; border: 0; }
+.sheet {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 41;
+  max-height: min(88vh, 760px);
+  overflow: auto;
+  background: #12141a;
+  border-radius: 22px 22px 0 0;
+  padding: 12px 16px calc(18px + var(--safe));
+  border: 1px solid var(--line);
+}
+.sheet-top { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+.sheet-top h2 { margin: 0; font-family: Syne, Outfit, sans-serif; letter-spacing: -0.04em; font-size: 26px; }
+.sheet-top p { margin: 4px 0 10px; color: var(--muted); }
+@media (min-width: 960px) {
+  .sheet {
+    left: 50%;
+    right: auto;
+    bottom: auto;
+    top: 50%;
+    width: min(760px, calc(100% - 48px));
+    transform: translate(-50%, -50%);
+    max-height: 86vh;
+    border-radius: 20px;
+  }
+}
+
 @media (min-width: 960px) {
   .page { padding: 28px 28px 48px; }
   .shell {
@@ -628,7 +749,7 @@ details.how p { color: var(--muted); font-size: 13px; line-height: 1.5; }
   .slip-dock {
     display: block;
     position: sticky;
-    top: 18px;
+    top: 86px;
     margin-top: 14px;
     background: var(--card);
     border: 1px solid var(--line);

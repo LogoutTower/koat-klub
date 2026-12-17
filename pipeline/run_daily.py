@@ -22,6 +22,7 @@ from pipeline.grader import bucket, grade_koat_file, grade_picks, parser_check, 
 from pipeline.nba import fetch_nba
 from pipeline.nhl import fetch_nhl
 from pipeline.odds import fetch_odds, odds_key
+from pipeline.player_file import build_player_file
 from pipeline.types import SportSlate
 from pipeline.util import CT, HttpClient, format_ct_stamp, iso_z, now_ct
 
@@ -93,6 +94,8 @@ def main(argv: list[str] | None = None) -> int:
     catalog: list[dict] = []
     sports_meta: dict[str, dict] = {}
     live_spots = []
+    built_slates = []
+    failed_sports: list[str] = []
     for sport, slate_obj in (("NBA", nba), ("NHL", nhl)):
         if _sport_failed(slate_obj):
             kept = _preserve(previous, sport, slate)
@@ -106,6 +109,7 @@ def main(argv: list[str] | None = None) -> int:
                 "status": "preserved",
                 "note": "Today's fetch failed. The previous board for this sport was left in place.",
             }
+            failed_sports.append(sport)
             continue
         assert slate_obj is not None
         built = build_picks(slate_obj, offers)
@@ -113,6 +117,7 @@ def main(argv: list[str] | None = None) -> int:
         catalog.extend(build_catalog(slate_obj, offers))
         games.extend(public_game(game, project_game(slate_obj, game)) for game in slate_obj.games)
         live_spots.extend(slate_obj.spots)
+        built_slates.append(slate_obj)
         warnings.extend(redact(item) for item in slate_obj.warnings if not item.startswith("__"))
         sports_meta[sport] = {
             "games": len(slate_obj.games),
@@ -133,6 +138,13 @@ def main(argv: list[str] | None = None) -> int:
         row["onBoard"] = row["id"] in chosen_ids
     _validate_picks(picks)
     _validate_picks(catalog)
+    player_file = build_player_file(
+        slate,
+        built_slates,
+        catalog,
+        _read_json(data_dir / "players.json"),
+        failed_sports,
+    )
     verification = None
     if not args.no_verify:
         try:
@@ -207,10 +219,14 @@ def main(argv: list[str] | None = None) -> int:
     }
     receipts = _receipts(data_dir / "receipts.json", picks, client, moment)
     _write_checked(data_dir / "picks.json", board)
+    _write_checked(data_dir / "players.json", player_file, compact=True)
     _write_checked(data_dir / "receipts.json", receipts)
     if backtest is not None:
         _write_checked(data_dir / "backtest.json", backtest)
-    print(f"[koat] wrote {len(picks)} picks", flush=True)
+    print(
+        f"[koat] wrote {len(picks)} picks and {len(player_file['players'])} player logs",
+        flush=True,
+    )
     return 0
 
 
@@ -350,8 +366,11 @@ def _read_json(path: Path) -> dict | None:
     return json.loads(path.read_text())
 
 
-def _write_checked(path: Path, payload: dict) -> None:
-    text = json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+def _write_checked(path: Path, payload: dict, compact: bool = False) -> None:
+    if compact:
+        text = json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n"
+    else:
+        text = json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
     if EMAIL_RE.search(text):
         raise RuntimeError(f"Refusing to write {path.name} because it contains an email address")
     temporary = path.with_suffix(path.suffix + ".tmp")

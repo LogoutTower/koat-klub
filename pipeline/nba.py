@@ -267,6 +267,21 @@ def _fetch_logs(client: HttpClient, athletes: list[dict], season: int) -> dict[s
     return found
 
 
+def nba_values(cells: dict) -> dict[str, float]:
+    """Box-score cells that were actually on the row. Missing steals or blocks stay missing."""
+    values = {
+        "points": num(cells.get("PTS")),
+        "rebounds": num(cells.get("REB")),
+        "assists": num(cells.get("AST")),
+        "threes": made_of(cells.get("3PT")),
+    }
+    if "STL" in cells:
+        values["steals"] = num(cells.get("STL"))
+    if "BLK" in cells:
+        values["blocks"] = num(cells.get("BLK"))
+    return values
+
+
 def _parse_logs(payload: dict, slate: date) -> list[LogGame]:
     labels = payload.get("labels") or []
     events = payload.get("events") or {}
@@ -293,12 +308,7 @@ def _parse_logs(payload: dict, slate: date) -> list[LogGame]:
                 ct_date = parse_dt(meta["gameDate"]).astimezone(CT).date()
                 if ct_date >= slate:
                     continue
-                values = {
-                    "points": num(cells.get("PTS")),
-                    "rebounds": num(cells.get("REB")),
-                    "assists": num(cells.get("AST")),
-                    "threes": made_of(cells.get("3PT")),
-                }
+                values = nba_values(cells)
                 values["double_double"] = 1.0 if is_double_double(values) else 0.0
                 opponent = meta.get("opponent") or {}
                 logs.append(

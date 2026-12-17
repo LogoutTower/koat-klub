@@ -181,6 +181,107 @@ export interface KoatFile {
   picks: KoatEntry[];
 }
 
+export interface StatSide {
+  team: string;
+  opponent: string;
+  value: number | null;
+  rank: number | null;
+  of: number | null;
+  label: string | null;
+}
+
+export interface StatRow {
+  playerId: string;
+  player: string;
+  team: string;
+  position: string;
+  minutes: number | null;
+  season: number | null;
+  l5: number | null;
+  l10: number | null;
+  l10Hits: number | null;
+  l10N: number | null;
+  line: number | null;
+  direction: Direction | null;
+  home: number | null;
+  homeN: number | null;
+  away: number | null;
+  awayN: number | null;
+}
+
+export interface StatCategory {
+  id: string;
+  label: string;
+  group: string;
+  context: { sides: StatSide[]; note: string | null };
+  players: StatRow[];
+}
+
+export interface GameStatBlock {
+  sport: string;
+  pace: { team: string; value: number | null }[];
+  paceNote: string;
+  splitNote: string;
+  categories: StatCategory[];
+}
+
+export interface PlayerGame {
+  date: string;
+  opponent: string;
+  home: boolean;
+  minutes: number | null;
+  prior: boolean;
+  values: Record<string, number>;
+}
+
+export interface StatSummary {
+  season: number | null;
+  l5: number | null;
+  l5Hits: number | null;
+  l5N: number | null;
+  l10: number | null;
+  l10Hits: number | null;
+  l10N: number | null;
+  h2h: number | null;
+  h2hHits: number | null;
+  h2hN: number | null;
+}
+
+export interface PlayerRecord {
+  sport: "NBA" | "NHL";
+  playerId: string;
+  player: string;
+  position: string;
+  team: string;
+  opponent: string;
+  gameId: string;
+  headshot: string | null;
+  minutes: number | null;
+  lines: Record<string, number>;
+  directions: Record<string, Direction>;
+  summary: Record<string, StatSummary>;
+  recent: PlayerGame[];
+  h2h: PlayerGame[];
+}
+
+export interface PlayersFile {
+  slateDate: string;
+  games: Record<string, GameStatBlock>;
+  players: Record<string, PlayerRecord>;
+}
+
+export interface SheetRequest {
+  sport: "NBA" | "NHL";
+  playerId: string;
+  stat: string;
+  line: number | null;
+  direction: Direction | null;
+  player: string;
+  team: string;
+  opponent: string;
+  position?: string;
+}
+
 export interface BacktestFile {
   label: string;
   disclaimer: string;

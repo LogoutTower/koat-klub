@@ -36,6 +36,7 @@ export function TopTen({
   onToggleSlip,
   onPublished,
   pool,
+  onOpenPlayer,
 }: {
   slateDate: string;
   picks: Pick[];
@@ -49,6 +50,7 @@ export function TopTen({
   onToggleSlip: (pick: Pick) => void;
   onPublished: (file: KoatFile) => void;
   pool?: Pick[];
+  onOpenPlayer?: (pick: Pick) => void;
 }) {
   const [side, setSide] = useState<"bot" | "koat">("bot");
   const [preview, setPreview] = useState(false);
@@ -171,6 +173,7 @@ export function TopTen({
               onToggleSlip={() => onToggleSlip(pick)}
               pinned={draft.picks.some((entry) => entry.id === pick.id)}
               onPin={editing ? () => pin(pick) : undefined}
+              onOpenPlayer={onOpenPlayer ? () => onOpenPlayer(pick) : undefined}
             />
           ))}
         </div>
@@ -311,6 +314,7 @@ export function TopTen({
               slipIds={slipIds}
               onToggleOpen={onToggleOpen}
               onToggleSlip={onToggleSlip}
+              onOpenPlayer={onOpenPlayer}
             />
           )}
         </div>
@@ -325,12 +329,14 @@ function KoatPublic({
   slipIds,
   onToggleOpen,
   onToggleSlip,
+  onOpenPlayer,
 }: {
   file: KoatFile;
   openId: string | null;
   slipIds: string[];
   onToggleOpen: (id: string) => void;
   onToggleSlip: (pick: Pick) => void;
+  onOpenPlayer?: (pick: Pick) => void;
 }) {
   return (
     <div className="list">
@@ -348,6 +354,7 @@ function KoatPublic({
           inSlip={slipIds.includes(entry.id)}
           onToggleOpen={() => onToggleOpen(entry.id)}
           onToggleSlip={() => onToggleSlip(entry.pick)}
+          onOpenPlayer={onOpenPlayer ? () => onOpenPlayer(entry.pick) : undefined}
         />
       ))}
     </div>

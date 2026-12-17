@@ -39,6 +39,7 @@ class TeamDefense:
     rank_against: int = 0
     shots_against_per_game: float | None = None
     shots_rank: int | None = None
+    shots_for_per_game: float | None = None
 
 
 @dataclass
@@ -66,6 +67,7 @@ class SportSlate:
     slate_date: date
     games: list[GameInfo] = field(default_factory=list)
     spots: list[PlayerSpot] = field(default_factory=list)
+    goalies: list[PlayerSpot] = field(default_factory=list)
     defense: dict[str, TeamDefense] = field(default_factory=dict)
     league_allowed: float = 0.0
     league_pace: float = 0.0

@@ -172,6 +172,7 @@ export function PropCard({
   note,
   pinned,
   onPin,
+  onOpenPlayer,
 }: {
   pick: Pick;
   open: boolean;
@@ -183,13 +184,20 @@ export function PropCard({
   note?: string;
   pinned?: boolean;
   onPin?: () => void;
+  onOpenPlayer?: () => void;
 }) {
   return (
-    <article className={`card ${pick.direction}`}>
+    <article className={`card ${pick.direction}${onOpenPlayer ? " tappable" : ""}`} onClick={onOpenPlayer}>
       <div className="card-top">
         <Avatar pick={pick} />
         <div className="who">
-          <h3>{pick.player}</h3>
+          {onOpenPlayer ? (
+            <button type="button" className="player-link" onClick={(event) => { event.stopPropagation(); onOpenPlayer(); }}>
+              {pick.player}
+            </button>
+          ) : (
+            <h3>{pick.player}</h3>
+          )}
           <p>
             {pick.team}
             {pick.position ? ` · ${pick.position}` : ""} · {pick.tier === "main" ? "Main" : pick.tier === "longshot" ? "Longshot" : "Read"}
@@ -229,14 +237,14 @@ export function PropCard({
         </p>
       )}
       <div className="card-actions">
-        <button type="button" className="ghost" aria-expanded={open} onClick={onToggleOpen}>
+        <button type="button" className="ghost" aria-expanded={open} onClick={(event) => { event.stopPropagation(); onToggleOpen(); }}>
           {open ? "Hide numbers" : "Why this number"}
         </button>
-        <button type="button" className={`slip-btn${inSlip ? " on" : ""}`} aria-pressed={inSlip} onClick={onToggleSlip}>
+        <button type="button" className={`slip-btn${inSlip ? " on" : ""}`} aria-pressed={inSlip} onClick={(event) => { event.stopPropagation(); onToggleSlip(); }}>
           {inSlip ? "In slip" : "+ Slip"}
         </button>
         {onPin && (
-          <button type="button" className={`slip-btn${pinned ? " on" : ""}`} aria-pressed={pinned} onClick={onPin}>
+          <button type="button" className={`slip-btn${pinned ? " on" : ""}`} aria-pressed={pinned} onClick={(event) => { event.stopPropagation(); onPin(); }}>
             {pinned ? "Unpin" : "Pin"}
           </button>
         )}

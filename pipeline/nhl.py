@@ -98,6 +98,39 @@ def fetch_nhl(client: HttpClient, slate: date) -> SportSlate:
             )
         )
     print(f"[nhl] {len(board.spots)} skaters", flush=True)
+    goalies = _goalie_candidates(board, club, names, injuries)
+    print(f"[nhl] fetching {len(goalies)} goalie logs", flush=True)
+    goalie_logs = _fetch_logs(client, goalies, season)
+    goalie_prior = _fetch_logs(client, goalies, _prior_season_id(season))
+    for player in goalies:
+        payload = goalie_logs.get(player["id"])
+        if isinstance(payload, Exception):
+            board.warnings.append(f"NHL goalie log skipped for {player['name']}: {payload}")
+            continue
+        current = _parse_logs(payload if isinstance(payload, dict) else {}, slate)
+        prior_payload = goalie_prior.get(player["id"])
+        prior = _parse_logs(prior_payload, slate) if isinstance(prior_payload, dict) else []
+        if player["out"] or not current:
+            continue
+        board.goalies.append(
+            PlayerSpot(
+                sport="NHL",
+                player_id=player["id"],
+                player=player["name"],
+                position="G",
+                team=player["team"],
+                team_name=player["team_name"],
+                opponent=player["opponent"],
+                opponent_name=player["opponent_name"],
+                home=player["home"],
+                game_id=player["game_id"],
+                start=player["start"],
+                headshot=player["headshot"],
+                logs=current,
+                history=merge_logs(current, prior),
+            )
+        )
+    print(f"[nhl] {len(board.goalies)} goalies", flush=True)
     return board
 
 
@@ -203,6 +236,9 @@ def _apply_shots(board: SportSlate, club: dict[str, dict]) -> None:
         if played > 0 and against > 0:
             defense.shots_against_per_game = against / played
             shots.append((abbrev, defense.shots_against_per_game))
+        taken = sum(float(skater.get("shots") or 0) for skater in payload.get("skaters") or [])
+        if played > 0 and taken > 0:
+            defense.shots_for_per_game = taken / played
     if not shots:
         return
     board.league_shots_against = sum(value for _abbrev, value in shots) / len(shots)
@@ -301,6 +337,65 @@ def _candidates(board: SportSlate, club: dict[str, dict], names: dict[str, str],
     return players
 
 
+def _goalie_candidates(board: SportSlate, club: dict[str, dict], names: dict[str, str], injuries: dict[str, set[str]]) -> list[dict]:
+    players: list[dict] = []
+    for game in board.games:
+        for abbrev, opponent, home in (
+            (game.home, game.away, True),
+            (game.away, game.home, False),
+        ):
+            payload = club.get(abbrev) or {}
+            out_names = injuries.get(abbrev, set())
+            rows = []
+            for goalie in payload.get("goalies") or []:
+                played = float(goalie.get("gamesPlayed") or 0)
+                if played < 3:
+                    continue
+                rows.append((played, goalie, _person(goalie)))
+            rows.sort(key=lambda item: item[0], reverse=True)
+            for _played, goalie, name in rows[:3]:
+                if not name:
+                    continue
+                players.append(
+                    {
+                        "id": str(goalie.get("playerId")),
+                        "name": name,
+                        "position": "G",
+                        "team": abbrev,
+                        "team_name": names.get(abbrev, abbrev),
+                        "opponent": opponent,
+                        "opponent_name": names.get(opponent, opponent),
+                        "home": home,
+                        "game_id": game.id,
+                        "start": game.start,
+                        "headshot": goalie.get("headshot"),
+                        "out": fold_name(name) in out_names,
+                    }
+                )
+    return players
+
+
+def nhl_values(game: dict) -> dict[str, float]:
+    """Only keys present on the NHL game log. Saves are shots against minus goals against."""
+    values: dict[str, float] = {}
+    if "goals" in game:
+        values["goals"] = float(game.get("goals") or 0)
+    if "assists" in game:
+        values["assists"] = float(game.get("assists") or 0)
+    if "points" in game:
+        values["points"] = float(game.get("points") or 0)
+    elif "goals" in values and "assists" in values:
+        values["points"] = values["goals"] + values["assists"]
+    if "shots" in game:
+        values["sog"] = float(game.get("shots") or 0)
+    if "shotsAgainst" in game and "goalsAgainst" in game:
+        shots = float(game.get("shotsAgainst") or 0)
+        allowed = float(game.get("goalsAgainst") or 0)
+        if shots >= allowed:
+            values["saves"] = shots - allowed
+    return values
+
+
 def _fetch_logs(client: HttpClient, players: list[dict], season: str) -> dict[str, dict | Exception]:
     found: dict[str, dict | Exception] = {}
 
@@ -343,12 +438,7 @@ def _parse_logs(payload: dict, slate: date) -> list[LogGame]:
                 home=game.get("homeRoadFlag") == "H",
                 opponent=game.get("opponentAbbrev") or "",
                 minutes=minutes,
-                values={
-                    "goals": float(game.get("goals") or 0),
-                    "assists": float(game.get("assists") or 0),
-                    "points": float(game.get("points") or 0),
-                    "sog": float(game.get("shots") or 0),
-                },
+                values=nhl_values(game),
             )
         )
         seen.add(game_id)

@@ -3,8 +3,10 @@ import { bookById, readBook, saveBook } from "./books";
 import { ComingSoon, Filters, Header, PropCard, ReceiptsView, SlipBody, SportTabs } from "./components";
 import { copyText, formatAmerican, money, parlayPrice, sameGame, slipText } from "./format";
 import { GameView } from "./game";
+import { GlobalSearch } from "./search";
+import { PlayerSheet } from "./sheet";
 import { DRAFT_KEY, TopTen, readDraft, togglePin } from "./top10";
-import type { BacktestFile, BoardFile, KoatFile, Pick, ReceiptsFile } from "./types";
+import type { BacktestFile, BoardFile, KoatFile, Pick, PlayersFile, ReceiptsFile, SheetRequest, StatRow } from "./types";
 
 const SLIP_KEY = "koat-klub-slip-v1";
 
@@ -32,6 +34,10 @@ export function App() {
   const [extras, setExtras] = useState<Record<string, Pick>>({});
   const [gameId, setGameId] = useState<string | null>(null);
   const [bookId, setBookId] = useState(readBook);
+  const [find, setFind] = useState("");
+  const [logs, setLogs] = useState<PlayersFile | null>(null);
+  const [logsState, setLogsState] = useState<"idle" | "loading" | "ready" | "error">("idle");
+  const [sheet, setSheet] = useState<SheetRequest | null>(null);
 
   useEffect(() => {
     const base = import.meta.env.BASE_URL;
@@ -103,6 +109,23 @@ export function App() {
   }, [picks, query, side, stat, tier, view]);
 
   useEffect(() => {
+    if (!gameId && !sheet) return;
+    if (logs || logsState === "loading" || logsState === "error") return;
+    const base = import.meta.env.BASE_URL;
+    setLogsState("loading");
+    fetch(`${base}data/players.json`)
+      .then((response) => {
+        if (!response.ok) throw new Error("Player logs are missing");
+        return response.json() as Promise<PlayersFile>;
+      })
+      .then((file) => {
+        setLogs(file);
+        setLogsState("ready");
+      })
+      .catch(() => setLogsState("error"));
+  }, [gameId, sheet, logs, logsState]);
+
+  useEffect(() => {
     if (!notice) return;
     const timer = window.setTimeout(() => setNotice(null), 2400);
     return () => window.clearTimeout(timer);
@@ -126,6 +149,37 @@ export function App() {
     }
     setNotice(null);
     setSlipIds([...slipIds, pick.id]);
+  }
+
+  function openPlayer(pick: Pick) {
+    if (pick.sport !== "NBA" && pick.sport !== "NHL") return;
+    setSheet({
+      sport: pick.sport,
+      playerId: pick.playerId,
+      stat: pick.stat,
+      line: pick.line,
+      direction: pick.direction,
+      player: pick.player,
+      team: pick.team,
+      opponent: pick.opponent,
+      position: pick.position,
+    });
+  }
+
+  function openStat(row: StatRow, stat: string) {
+    if (view !== "NBA" && view !== "NHL") return;
+    const game = games.find((item) => item.id === gameId);
+    setSheet({
+      sport: view,
+      playerId: row.playerId,
+      stat,
+      line: row.line,
+      direction: row.direction,
+      player: row.player,
+      team: row.team,
+      opponent: game ? (row.team === game.home ? game.away : game.home) : "",
+      position: row.position,
+    });
   }
 
   function pinPick(pick: Pick) {
@@ -160,8 +214,17 @@ export function App() {
           setDrawer(false);
           setNotice(null);
           setGameId(null);
+          setSheet(null);
         }}
       />
+      {board && (
+        <GlobalSearch
+          query={find}
+          picks={board.catalog?.length ? board.catalog : picks}
+          onQuery={setFind}
+          onOpen={openPlayer}
+        />
+      )}
       {error && (
         <div className="error-box">
           <strong>Board unavailable</strong>
@@ -193,6 +256,7 @@ export function App() {
               onToggleSlip={toggleSlip}
               onPublished={setKoatFile}
               pool={board.catalog?.length ? board.catalog : picks}
+              onOpenPlayer={openPlayer}
             />
             <p className="fine">Research only. Not a sportsbook. Bot ranks and Koat's list are tracked separately on Receipts.</p>
           </main>
@@ -233,6 +297,11 @@ export function App() {
                 onToggleSlip={toggleSlip}
                 pinned={(id) => draft.picks.some((entry) => entry.id === id)}
                 onPin={koatMode ? pinPick : undefined}
+                onOpenPlayer={openPlayer}
+                stats={gameId ? logs?.games[gameId] : undefined}
+                statsLoading={logsState === "idle" || logsState === "loading"}
+                statsError={logsState === "error"}
+                onOpenStat={openStat}
               />
             ) : (
             <>
@@ -279,6 +348,7 @@ export function App() {
                     onToggleSlip={() => toggleSlip(pick)}
                     pinned={draft.picks.some((entry) => entry.id === pick.id)}
                     onPin={koatMode ? () => pinPick(pick) : undefined}
+                    onOpenPlayer={() => openPlayer(pick)}
                   />
                 ))}
               </div>
@@ -346,6 +416,16 @@ export function App() {
             />
           </div>
         </>
+      )}
+      {sheet && (
+        <PlayerSheet
+          key={`${sheet.sport}:${sheet.playerId}:${sheet.stat}`}
+          request={sheet}
+          record={logs?.players[`${sheet.sport}:${sheet.playerId}`]}
+          loading={logsState === "idle" || logsState === "loading"}
+          error={logsState === "error"}
+          onClose={() => setSheet(null)}
+        />
       )}
     </div>
   );

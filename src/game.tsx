@@ -1,5 +1,6 @@
 import { PropCard } from "./components";
-import type { Game, Pick } from "./types";
+import { GameStats } from "./gameStats";
+import type { Game, GameStatBlock, Pick, StatRow } from "./types";
 
 export function GameView({
   game,
@@ -11,6 +12,11 @@ export function GameView({
   onToggleSlip,
   pinned,
   onPin,
+  onOpenPlayer,
+  stats,
+  statsLoading,
+  statsError,
+  onOpenStat,
 }: {
   game: Game;
   props: Pick[];
@@ -21,6 +27,11 @@ export function GameView({
   onToggleSlip: (pick: Pick) => void;
   pinned: (id: string) => boolean;
   onPin?: (pick: Pick) => void;
+  onOpenPlayer?: (pick: Pick) => void;
+  stats?: GameStatBlock;
+  statsLoading?: boolean;
+  statsError?: boolean;
+  onOpenStat?: (row: StatRow, stat: string) => void;
 }) {
   const ranked = [...props].sort((a, b) => b.edgeScore - a.edgeScore || b.prob - a.prob);
   const homeBest = ranked.find((pick) => pick.team === game.home);
@@ -60,6 +71,13 @@ export function GameView({
           </>
         )}
       </article>
+      <GameStats
+        sport={game.sport}
+        block={stats}
+        loading={Boolean(statsLoading)}
+        error={Boolean(statsError)}
+        onPlayer={(row, stat) => onOpenStat?.(row, stat)}
+      />
       <h3 className="section-label">Best on each team</h3>
       <div className="list">
         {awayBest ? (
@@ -71,6 +89,7 @@ export function GameView({
             onToggleSlip={() => onToggleSlip(awayBest)}
             pinned={pinned(awayBest.id)}
             onPin={onPin ? () => onPin(awayBest) : undefined}
+            onOpenPlayer={onOpenPlayer ? () => onOpenPlayer(awayBest) : undefined}
           />
         ) : (
           <div className="empty"><strong>No {game.away} prop</strong><p>Nobody on {game.away} cleared a model side.</p></div>
@@ -84,6 +103,7 @@ export function GameView({
             onToggleSlip={() => onToggleSlip(homeBest)}
             pinned={pinned(homeBest.id)}
             onPin={onPin ? () => onPin(homeBest) : undefined}
+            onOpenPlayer={onOpenPlayer ? () => onOpenPlayer(homeBest) : undefined}
           />
         ) : (
           <div className="empty"><strong>No {game.home} prop</strong><p>Nobody on {game.home} cleared a model side.</p></div>
@@ -107,6 +127,7 @@ export function GameView({
               onToggleSlip={() => onToggleSlip(pick)}
               pinned={pinned(pick.id)}
               onPin={onPin ? () => onPin(pick) : undefined}
+              onOpenPlayer={onOpenPlayer ? () => onOpenPlayer(pick) : undefined}
             />
           ))}
         </div>
