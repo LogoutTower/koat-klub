@@ -199,6 +199,10 @@ def _adopt_line(slate, spot, stat, ctx, evaluation: Eval, offers: list[dict]):
     )
 
 
+def spot_context(slate: SportSlate, spot: PlayerSpot, stat: str, rest: int | None) -> SpotContext:
+    return _context(slate, spot, stat, rest)
+
+
 def _context(slate: SportSlate, spot: PlayerSpot, stat: str, rest: int | None) -> SpotContext:
     defense = slate.defense.get(spot.opponent)
     if defense is None:

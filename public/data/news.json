@@ -1,0 +1,2305 @@
+{
+  "updatedAt": "2026-12-17T05:53:29Z",
+  "updatedAtCt": "Dec 16, 11:53 PM CT",
+  "source": "ESPN public injury and news feeds",
+  "sports": {
+    "NBA": {
+      "ok": true,
+      "stale": false,
+      "updatedAt": "2026-12-17T05:53:29Z",
+      "updatedAtCt": "Dec 16, 11:53 PM CT",
+      "note": null,
+      "injuries": [
+        {
+          "id": "injury-nba-atl-asanewell",
+          "team": "ATL",
+          "teamName": "Atlanta Hawks",
+          "player": "Asa Newell",
+          "status": "Out",
+          "injury": "Toe",
+          "updated": "2026-11-17T21:16Z",
+          "updatedCt": "Tue 3:16 PM CT"
+        },
+        {
+          "id": "injury-nba-atl-cjmccollum",
+          "team": "ATL",
+          "teamName": "Atlanta Hawks",
+          "player": "CJ McCollum",
+          "status": "Out",
+          "injury": "Calf Strain",
+          "updated": "2026-12-15T18:49Z",
+          "updatedCt": "Tue 12:49 PM CT"
+        },
+        {
+          "id": "injury-nba-atl-henriveesaar",
+          "team": "ATL",
+          "teamName": "Atlanta Hawks",
+          "player": "Henri Veesaar",
+          "status": "Out",
+          "injury": "Knee",
+          "updated": "2026-09-21T19:50Z",
+          "updatedCt": "Mon 2:50 PM CT"
+        },
+        {
+          "id": "injury-nba-atl-jalenjohnson",
+          "team": "ATL",
+          "teamName": "Atlanta Hawks",
+          "player": "Jalen Johnson",
+          "status": "Out",
+          "injury": "Ankle Sprain",
+          "updated": "2026-12-14T23:24Z",
+          "updatedCt": "Mon 5:24 PM CT"
+        },
+        {
+          "id": "injury-nba-atl-mouhamedgueye",
+          "team": "ATL",
+          "teamName": "Atlanta Hawks",
+          "player": "Mouhamed Gueye",
+          "status": "Out",
+          "injury": "Foot Fracture",
+          "updated": "2026-12-16T15:46Z",
+          "updatedCt": "Wed 9:46 AM CT"
+        },
+        {
+          "id": "injury-nba-bos-derrickwhite",
+          "team": "BOS",
+          "teamName": "Boston Celtics",
+          "player": "Derrick White",
+          "status": "Out",
+          "injury": "Rest",
+          "updated": "2026-12-16T17:52Z",
+          "updatedCt": "Wed 11:52 AM CT"
+        },
+        {
+          "id": "injury-nba-bos-paulgeorge",
+          "team": "BOS",
+          "teamName": "Boston Celtics",
+          "player": "Paul George",
+          "status": "Out",
+          "injury": "Knee",
+          "updated": "2026-12-16T23:41Z",
+          "updatedCt": "Wed 5:41 PM CT"
+        },
+        {
+          "id": "injury-nba-bos-paytonpritchard",
+          "team": "BOS",
+          "teamName": "Boston Celtics",
+          "player": "Payton Pritchard",
+          "status": "Out",
+          "injury": "Personal",
+          "updated": "2026-12-17T00:12Z",
+          "updatedCt": "Wed 6:12 PM CT"
+        },
+        {
+          "id": "injury-nba-bkn-moritzwagner",
+          "team": "BKN",
+          "teamName": "Brooklyn Nets",
+          "player": "Moritz Wagner",
+          "status": "Out",
+          "injury": "Knee Soreness",
+          "updated": "2026-12-16T22:59Z",
+          "updatedCt": "Wed 4:59 PM CT"
+        },
+        {
+          "id": "injury-nba-bkn-nolantraore",
+          "team": "BKN",
+          "teamName": "Brooklyn Nets",
+          "player": "Nolan Traore",
+          "status": "Out",
+          "injury": "Hamstring Strain",
+          "updated": "2026-11-23T15:22Z",
+          "updatedCt": "Mon 9:22 AM CT"
+        },
+        {
+          "id": "injury-nba-cha-konknueppel",
+          "team": "CHA",
+          "teamName": "Charlotte Hornets",
+          "player": "Kon Knueppel",
+          "status": "Out",
+          "injury": "Hamstring Strain",
+          "updated": "2026-12-10T22:44Z",
+          "updatedCt": "Thu 4:44 PM CT"
+        },
+        {
+          "id": "injury-nba-chi-calebwilson",
+          "team": "CHI",
+          "teamName": "Chicago Bulls",
+          "player": "Caleb Wilson",
+          "status": "Out",
+          "injury": "Hand",
+          "updated": "2026-12-16T22:07Z",
+          "updatedCt": "Wed 4:07 PM CT"
+        },
+        {
+          "id": "injury-nba-cle-naeqwantomlin",
+          "team": "CLE",
+          "teamName": "Cleveland Cavaliers",
+          "player": "Nae'Qwan Tomlin",
+          "status": "Out",
+          "injury": "Back",
+          "updated": "2026-12-14T22:05Z",
+          "updatedCt": "Mon 4:05 PM CT"
+        },
+        {
+          "id": "injury-nba-dal-derecklively",
+          "team": "DAL",
+          "teamName": "Dallas Mavericks",
+          "player": "Dereck Lively II",
+          "status": "Out",
+          "injury": "Foot Surgery",
+          "updated": "2026-12-07T15:11Z",
+          "updatedCt": "Mon 9:11 AM CT"
+        },
+        {
+          "id": "injury-nba-dal-jetthoward",
+          "team": "DAL",
+          "teamName": "Dallas Mavericks",
+          "player": "Jett Howard",
+          "status": "Out",
+          "injury": "Knee",
+          "updated": "2026-12-16T17:46Z",
+          "updatedCt": "Wed 11:46 AM CT"
+        },
+        {
+          "id": "injury-nba-dal-pjwashington",
+          "team": "DAL",
+          "teamName": "Dallas Mavericks",
+          "player": "P.J. Washington",
+          "status": "Out",
+          "injury": "Finger Sprain",
+          "updated": "2026-12-16T23:07Z",
+          "updatedCt": "Wed 5:07 PM CT"
+        },
+        {
+          "id": "injury-nba-dal-sergiodelarrea",
+          "team": "DAL",
+          "teamName": "Dallas Mavericks",
+          "player": "Sergio de Larrea",
+          "status": "Out",
+          "injury": "Knee Strain",
+          "updated": "2026-12-16T17:41Z",
+          "updatedCt": "Wed 11:41 AM CT"
+        },
+        {
+          "id": "injury-nba-dal-tarikbiberovic",
+          "team": "DAL",
+          "teamName": "Dallas Mavericks",
+          "player": "Tarik Biberovic",
+          "status": "Out",
+          "injury": "Heel Inflammation",
+          "updated": "2026-12-01T23:22Z",
+          "updatedCt": "Tue 5:22 PM CT"
+        },
+        {
+          "id": "injury-nba-dal-tobilawal",
+          "team": "DAL",
+          "teamName": "Dallas Mavericks",
+          "player": "Tobi Lawal",
+          "status": "Out",
+          "injury": "Ankle Sprain",
+          "updated": "2026-12-16T21:52Z",
+          "updatedCt": "Wed 3:52 PM CT"
+        },
+        {
+          "id": "injury-nba-den-spencerjones",
+          "team": "DEN",
+          "teamName": "Denver Nuggets",
+          "player": "Spencer Jones",
+          "status": "Out",
+          "injury": "Thumb Sprain",
+          "updated": "2026-12-17T00:06Z",
+          "updatedCt": "Wed 6:06 PM CT"
+        },
+        {
+          "id": "injury-nba-det-cadecunningham",
+          "team": "DET",
+          "teamName": "Detroit Pistons",
+          "player": "Cade Cunningham",
+          "status": "Out",
+          "injury": "Knee",
+          "updated": "2026-12-10T20:24Z",
+          "updatedCt": "Thu 2:24 PM CT"
+        },
+        {
+          "id": "injury-nba-det-isaiahjoe",
+          "team": "DET",
+          "teamName": "Detroit Pistons",
+          "player": "Isaiah Joe",
+          "status": "Out",
+          "injury": "Illness",
+          "updated": "2026-12-16T23:08Z",
+          "updatedCt": "Wed 5:08 PM CT"
+        },
+        {
+          "id": "injury-nba-det-javontegreen",
+          "team": "DET",
+          "teamName": "Detroit Pistons",
+          "player": "Javonte Green",
+          "status": "Out",
+          "injury": "Groin Strain",
+          "updated": "2026-12-15T22:15Z",
+          "updatedCt": "Tue 4:15 PM CT"
+        },
+        {
+          "id": "injury-nba-det-paulreed",
+          "team": "DET",
+          "teamName": "Detroit Pistons",
+          "player": "Paul Reed",
+          "status": "Out",
+          "injury": "Ankle Sprain",
+          "updated": "2026-12-15T22:16Z",
+          "updatedCt": "Tue 4:16 PM CT"
+        },
+        {
+          "id": "injury-nba-det-taureanprince",
+          "team": "DET",
+          "teamName": "Detroit Pistons",
+          "player": "Taurean Prince",
+          "status": "Out",
+          "injury": "Knee Surgery",
+          "updated": "2026-11-24T18:33Z",
+          "updatedCt": "Tue 12:33 PM CT"
+        },
+        {
+          "id": "injury-nba-gs-deanthonymelton",
+          "team": "GS",
+          "teamName": "Golden State Warriors",
+          "player": "De'Anthony Melton",
+          "status": "Out",
+          "injury": "Knee Soreness",
+          "updated": "2026-12-16T23:38Z",
+          "updatedCt": "Wed 5:38 PM CT"
+        },
+        {
+          "id": "injury-nba-gs-jimmybutler",
+          "team": "GS",
+          "teamName": "Golden State Warriors",
+          "player": "Jimmy Butler III",
+          "status": "Out",
+          "injury": "Knee Surgery",
+          "updated": "2026-12-11T01:02Z",
+          "updatedCt": "Thu 7:02 PM CT"
+        },
+        {
+          "id": "injury-nba-gs-kristapsporzingis",
+          "team": "GS",
+          "teamName": "Golden State Warriors",
+          "player": "Kristaps Porzingis",
+          "status": "Out",
+          "injury": "Illness",
+          "updated": "2026-11-06T21:26Z",
+          "updatedCt": "Fri 3:26 PM CT"
+        },
+        {
+          "id": "injury-nba-gs-mosesmoody",
+          "team": "GS",
+          "teamName": "Golden State Warriors",
+          "player": "Moses Moody",
+          "status": "Out",
+          "injury": "Knee Surgery",
+          "updated": "2026-12-11T01:09Z",
+          "updatedCt": "Thu 7:09 PM CT"
+        },
+        {
+          "id": "injury-nba-gs-stephencurry",
+          "team": "GS",
+          "teamName": "Golden State Warriors",
+          "player": "Stephen Curry",
+          "status": "Out",
+          "injury": "Elbow Inflammation",
+          "updated": "2026-12-16T21:34Z",
+          "updatedCt": "Wed 3:34 PM CT"
+        },
+        {
+          "id": "injury-nba-ind-bensheppard",
+          "team": "IND",
+          "teamName": "Indiana Pacers",
+          "player": "Ben Sheppard",
+          "status": "Out",
+          "injury": "Knee",
+          "updated": "2026-10-28T21:41Z",
+          "updatedCt": "Wed 4:41 PM CT"
+        },
+        {
+          "id": "injury-nba-ind-johnnyfurphy",
+          "team": "IND",
+          "teamName": "Indiana Pacers",
+          "player": "Johnny Furphy",
+          "status": "Out",
+          "injury": "Knee",
+          "updated": "2026-12-16T16:24Z",
+          "updatedCt": "Wed 10:24 AM CT"
+        },
+        {
+          "id": "injury-nba-ind-quentonjackson",
+          "team": "IND",
+          "teamName": "Indiana Pacers",
+          "player": "Quenton Jackson",
+          "status": "Out",
+          "injury": "Foot Fracture",
+          "updated": "2026-12-04T18:42Z",
+          "updatedCt": "Fri 12:42 PM CT"
+        },
+        {
+          "id": "injury-nba-ind-tyresehaliburton",
+          "team": "IND",
+          "teamName": "Indiana Pacers",
+          "player": "Tyrese Haliburton",
+          "status": "Day-to-day",
+          "injury": "Leg Soreness",
+          "updated": "2026-12-17T01:43Z",
+          "updatedCt": "Wed 7:43 PM CT"
+        },
+        {
+          "id": "injury-nba-lac-bradleybeal",
+          "team": "LAC",
+          "teamName": "LA Clippers",
+          "player": "Bradley Beal",
+          "status": "Out",
+          "injury": "Knee Inflammation",
+          "updated": "2026-10-15T01:03Z",
+          "updatedCt": "Wed 8:03 PM CT"
+        },
+        {
+          "id": "injury-nba-lac-jordanmiller",
+          "team": "LAC",
+          "teamName": "LA Clippers",
+          "player": "Jordan Miller",
+          "status": "Out",
+          "injury": "Shoulder Surgery",
+          "updated": "2026-08-26T20:04Z",
+          "updatedCt": "Wed 3:04 PM CT"
+        },
+        {
+          "id": "injury-nba-lac-yanickonanniederhauser",
+          "team": "LAC",
+          "teamName": "LA Clippers",
+          "player": "Yanic Konan Niederhauser",
+          "status": "Out",
+          "injury": "Toe Soreness",
+          "updated": "2026-12-16T15:57Z",
+          "updatedCt": "Wed 9:57 AM CT"
+        },
+        {
+          "id": "injury-nba-lal-bronnyjames",
+          "team": "LAL",
+          "teamName": "Los Angeles Lakers",
+          "player": "Bronny James",
+          "status": "Out",
+          "injury": "Illness",
+          "updated": "2026-12-15T23:09Z",
+          "updatedCt": "Tue 5:09 PM CT"
+        },
+        {
+          "id": "injury-nba-lal-cameroncarr",
+          "team": "LAL",
+          "teamName": "Los Angeles Lakers",
+          "player": "Cameron Carr",
+          "status": "Out",
+          "injury": "Illness",
+          "updated": "2026-12-17T00:48Z",
+          "updatedCt": "Wed 6:48 PM CT"
+        },
+        {
+          "id": "injury-nba-mem-cameronboozer",
+          "team": "MEM",
+          "teamName": "Memphis Grizzlies",
+          "player": "Cameron Boozer",
+          "status": "Out",
+          "injury": "Ankle Sprain",
+          "updated": "2026-11-23T23:07Z",
+          "updatedCt": "Mon 5:07 PM CT"
+        },
+        {
+          "id": "injury-nba-mem-ggjackson",
+          "team": "MEM",
+          "teamName": "Memphis Grizzlies",
+          "player": "GG Jackson",
+          "status": "Out",
+          "injury": "Foot Surgery",
+          "updated": "2026-11-17T23:18Z",
+          "updatedCt": "Tue 5:18 PM CT"
+        },
+        {
+          "id": "injury-nba-mem-karimlopez",
+          "team": "MEM",
+          "teamName": "Memphis Grizzlies",
+          "player": "Karim Lopez",
+          "status": "Out",
+          "injury": "Hamstring Strain",
+          "updated": "2026-12-15T23:20Z",
+          "updatedCt": "Tue 5:20 PM CT"
+        },
+        {
+          "id": "injury-nba-mem-lawsonlovering",
+          "team": "MEM",
+          "teamName": "Memphis Grizzlies",
+          "player": "Lawson Lovering",
+          "status": "Day-to-day",
+          "injury": "Toe Sprain",
+          "updated": "2026-12-15T15:22Z",
+          "updatedCt": "Tue 9:22 AM CT"
+        },
+        {
+          "id": "injury-nba-mem-quintenpost",
+          "team": "MEM",
+          "teamName": "Memphis Grizzlies",
+          "player": "Quinten Post",
+          "status": "Out",
+          "injury": "Ankle",
+          "updated": "2026-12-17T00:04Z",
+          "updatedCt": "Wed 6:04 PM CT"
+        },
+        {
+          "id": "injury-nba-mem-richiesaunders",
+          "team": "MEM",
+          "teamName": "Memphis Grizzlies",
+          "player": "Richie Saunders",
+          "status": "Out",
+          "injury": "Knee Surgery",
+          "updated": "2026-11-07T17:24Z",
+          "updatedCt": "Sat 11:24 AM CT"
+        },
+        {
+          "id": "injury-nba-mem-tyjerome",
+          "team": "MEM",
+          "teamName": "Memphis Grizzlies",
+          "player": "Ty Jerome",
+          "status": "Out",
+          "injury": "Hamstring Strain",
+          "updated": "2026-12-10T19:22Z",
+          "updatedCt": "Thu 1:22 PM CT"
+        },
+        {
+          "id": "injury-nba-mil-jaimejaquez",
+          "team": "MIL",
+          "teamName": "Milwaukee Bucks",
+          "player": "Jaime Jaquez Jr.",
+          "status": "Out",
+          "injury": "Ankle Inflammation",
+          "updated": "2026-12-15T22:10Z",
+          "updatedCt": "Tue 4:10 PM CT"
+        },
+        {
+          "id": "injury-nba-mil-kasparasjakucionis",
+          "team": "MIL",
+          "teamName": "Milwaukee Bucks",
+          "player": "Kasparas Jakucionis",
+          "status": "Out",
+          "injury": "Not Injury Related",
+          "updated": "2026-12-16T15:17Z",
+          "updatedCt": "Wed 9:17 AM CT"
+        },
+        {
+          "id": "injury-nba-mil-kylekuzma",
+          "team": "MIL",
+          "teamName": "Milwaukee Bucks",
+          "player": "Kyle Kuzma",
+          "status": "Out",
+          "injury": "Groin Soreness",
+          "updated": "2026-12-17T00:28Z",
+          "updatedCt": "Wed 6:28 PM CT"
+        },
+        {
+          "id": "injury-nba-mil-mylesturner",
+          "team": "MIL",
+          "teamName": "Milwaukee Bucks",
+          "player": "Myles Turner",
+          "status": "Out",
+          "injury": "Knee Sprain",
+          "updated": "2026-11-30T19:18Z",
+          "updatedCt": "Mon 1:18 PM CT"
+        },
+        {
+          "id": "injury-nba-mil-nateament",
+          "team": "MIL",
+          "teamName": "Milwaukee Bucks",
+          "player": "Nate Ament",
+          "status": "Out",
+          "injury": "Back Spasms",
+          "updated": "2026-12-16T18:26Z",
+          "updatedCt": "Wed 12:26 PM CT"
+        },
+        {
+          "id": "injury-nba-min-anthonyedwards",
+          "team": "MIN",
+          "teamName": "Minnesota Timberwolves",
+          "player": "Anthony Edwards",
+          "status": "Out",
+          "injury": "Knee Surgery",
+          "updated": "2026-10-29T18:33Z",
+          "updatedCt": "Thu 1:33 PM CT"
+        },
+        {
+          "id": "injury-nba-min-boneshyland",
+          "team": "MIN",
+          "teamName": "Minnesota Timberwolves",
+          "player": "Bones Hyland",
+          "status": "Out",
+          "injury": "Lower Leg",
+          "updated": "2026-12-17T01:49Z",
+          "updatedCt": "Wed 7:49 PM CT"
+        },
+        {
+          "id": "injury-nba-min-dontedivincenzo",
+          "team": "MIN",
+          "teamName": "Minnesota Timberwolves",
+          "player": "Donte DiVincenzo",
+          "status": "Out",
+          "injury": "Achilles Surgery",
+          "updated": "2026-12-07T20:00Z",
+          "updatedCt": "Mon 2:00 PM CT"
+        },
+        {
+          "id": "injury-nba-min-joanberinger",
+          "team": "MIN",
+          "teamName": "Minnesota Timberwolves",
+          "player": "Joan Beringer",
+          "status": "Out",
+          "injury": "Knee Sprain",
+          "updated": "2026-12-16T17:45Z",
+          "updatedCt": "Wed 11:45 AM CT"
+        },
+        {
+          "id": "injury-nba-min-terrenceshannon",
+          "team": "MIN",
+          "teamName": "Minnesota Timberwolves",
+          "player": "Terrence Shannon Jr.",
+          "status": "Out",
+          "injury": "Wrist Bruise",
+          "updated": "2026-12-16T19:21Z",
+          "updatedCt": "Wed 1:21 PM CT"
+        },
+        {
+          "id": "injury-nba-no-ajjohnson",
+          "team": "NO",
+          "teamName": "New Orleans Pelicans",
+          "player": "AJ Johnson",
+          "status": "Day-to-day",
+          "injury": "Knee Soreness",
+          "updated": "2026-12-16T17:28Z",
+          "updatedCt": "Wed 11:28 AM CT"
+        },
+        {
+          "id": "injury-nba-no-bennedictmathurin",
+          "team": "NO",
+          "teamName": "New Orleans Pelicans",
+          "player": "Bennedict Mathurin",
+          "status": "Out",
+          "injury": "Foot Plantar Fasciitis",
+          "updated": "2026-12-15T23:11Z",
+          "updatedCt": "Tue 5:11 PM CT"
+        },
+        {
+          "id": "injury-nba-no-karlomatkovic",
+          "team": "NO",
+          "teamName": "New Orleans Pelicans",
+          "player": "Karlo Matkovic",
+          "status": "Out",
+          "injury": "Achilles Soreness",
+          "updated": "2026-12-15T23:14Z",
+          "updatedCt": "Tue 5:14 PM CT"
+        },
+        {
+          "id": "injury-nba-ny-jordanclarkson",
+          "team": "NY",
+          "teamName": "New York Knicks",
+          "player": "Jordan Clarkson",
+          "status": "Out",
+          "injury": "Foot Plantar Fasciitis",
+          "updated": "2026-12-16T23:48Z",
+          "updatedCt": "Wed 5:48 PM CT"
+        },
+        {
+          "id": "injury-nba-ny-milesmcbride",
+          "team": "NY",
+          "teamName": "New York Knicks",
+          "player": "Miles McBride",
+          "status": "Out",
+          "injury": "Groin",
+          "updated": "2026-12-15T22:48Z",
+          "updatedCt": "Tue 4:48 PM CT"
+        },
+        {
+          "id": "injury-nba-ny-mohameddiawara",
+          "team": "NY",
+          "teamName": "New York Knicks",
+          "player": "Mohamed Diawara",
+          "status": "Out",
+          "injury": "Calf Strain",
+          "updated": "2026-12-15T22:52Z",
+          "updatedCt": "Tue 4:52 PM CT"
+        },
+        {
+          "id": "injury-nba-okc-alexcaruso",
+          "team": "OKC",
+          "teamName": "Oklahoma City Thunder",
+          "player": "Alex Caruso",
+          "status": "Day-to-day",
+          "injury": "Ankle",
+          "updated": "2026-12-17T05:33Z",
+          "updatedCt": "Wed 11:33 PM CT"
+        },
+        {
+          "id": "injury-nba-okc-casonwallace",
+          "team": "OKC",
+          "teamName": "Oklahoma City Thunder",
+          "player": "Cason Wallace",
+          "status": "Out",
+          "injury": "Shoulder Surgery",
+          "updated": "2026-10-31T01:16Z",
+          "updatedCt": "Fri 8:16 PM CT"
+        },
+        {
+          "id": "injury-nba-okc-chetholmgren",
+          "team": "OKC",
+          "teamName": "Oklahoma City Thunder",
+          "player": "Chet Holmgren",
+          "status": "Out",
+          "injury": "Knee",
+          "updated": "2026-10-31T01:02Z",
+          "updatedCt": "Fri 8:02 PM CT"
+        },
+        {
+          "id": "injury-nba-okc-isaiahhartenstein",
+          "team": "OKC",
+          "teamName": "Oklahoma City Thunder",
+          "player": "Isaiah Hartenstein",
+          "status": "Out",
+          "injury": "Back Spasms",
+          "updated": "2026-12-17T00:22Z",
+          "updatedCt": "Wed 6:22 PM CT"
+        },
+        {
+          "id": "injury-nba-okc-jalenwilliams",
+          "team": "OKC",
+          "teamName": "Oklahoma City Thunder",
+          "player": "Jalen Williams",
+          "status": "Out",
+          "injury": "Leg Fracture",
+          "updated": "2026-11-23T18:43Z",
+          "updatedCt": "Mon 12:43 PM CT"
+        },
+        {
+          "id": "injury-nba-okc-thomassorber",
+          "team": "OKC",
+          "teamName": "Oklahoma City Thunder",
+          "player": "Thomas Sorber",
+          "status": "Out",
+          "injury": "Knee",
+          "updated": "2026-11-18T00:01Z",
+          "updatedCt": "Tue 6:01 PM CT"
+        },
+        {
+          "id": "injury-nba-orl-franzwagner",
+          "team": "ORL",
+          "teamName": "Orlando Magic",
+          "player": "Franz Wagner",
+          "status": "Out",
+          "injury": "Ankle Sprain",
+          "updated": "2026-12-13T21:38Z",
+          "updatedCt": "Sun 3:38 PM CT"
+        },
+        {
+          "id": "injury-nba-orl-izaiyahnelson",
+          "team": "ORL",
+          "teamName": "Orlando Magic",
+          "player": "Izaiyah Nelson",
+          "status": "Out",
+          "injury": "Ankle Surgery",
+          "updated": "2026-12-11T04:48Z",
+          "updatedCt": "Thu 10:48 PM CT"
+        },
+        {
+          "id": "injury-nba-orl-jonathanisaac",
+          "team": "ORL",
+          "teamName": "Orlando Magic",
+          "player": "Jonathan Isaac",
+          "status": "Out",
+          "injury": "Knee",
+          "updated": "2026-12-15T22:34Z",
+          "updatedCt": "Tue 4:34 PM CT"
+        },
+        {
+          "id": "injury-nba-orl-noahpenda",
+          "team": "ORL",
+          "teamName": "Orlando Magic",
+          "player": "Noah Penda",
+          "status": "Out",
+          "injury": "Hamstring Strain",
+          "updated": "2026-12-15T22:37Z",
+          "updatedCt": "Tue 4:37 PM CT"
+        },
+        {
+          "id": "injury-nba-orl-paolobanchero",
+          "team": "ORL",
+          "teamName": "Orlando Magic",
+          "player": "Paolo Banchero",
+          "status": "Out",
+          "injury": "Ankle Sprain",
+          "updated": "2026-12-15T22:33Z",
+          "updatedCt": "Tue 4:33 PM CT"
+        },
+        {
+          "id": "injury-nba-phi-arielhukporti",
+          "team": "PHI",
+          "teamName": "Philadelphia 76ers",
+          "player": "Ariel Hukporti",
+          "status": "Out",
+          "injury": "Achilles Surgery",
+          "updated": "2026-10-06T19:17Z",
+          "updatedCt": "Tue 2:17 PM CT"
+        },
+        {
+          "id": "injury-nba-phi-deanwade",
+          "team": "PHI",
+          "teamName": "Philadelphia 76ers",
+          "player": "Dean Wade",
+          "status": "Out",
+          "injury": "Hamstring",
+          "updated": "2026-12-16T22:14Z",
+          "updatedCt": "Wed 4:14 PM CT"
+        },
+        {
+          "id": "injury-nba-phi-jaylenbrown",
+          "team": "PHI",
+          "teamName": "Philadelphia 76ers",
+          "player": "Jaylen Brown",
+          "status": "Out",
+          "injury": "Hamstring",
+          "updated": "2026-12-16T22:16Z",
+          "updatedCt": "Wed 4:16 PM CT"
+        },
+        {
+          "id": "injury-nba-phi-labaronphilon",
+          "team": "PHI",
+          "teamName": "Philadelphia 76ers",
+          "player": "Labaron Philon Jr.",
+          "status": "Day-to-day",
+          "injury": "Illness",
+          "updated": "2026-12-16T22:14Z",
+          "updatedCt": "Wed 4:14 PM CT"
+        },
+        {
+          "id": "injury-nba-phx-collingillespie",
+          "team": "PHX",
+          "teamName": "Phoenix Suns",
+          "player": "Collin Gillespie",
+          "status": "Out",
+          "injury": "Ankle Sprain",
+          "updated": "2026-12-15T22:23Z",
+          "updatedCt": "Tue 4:23 PM CT"
+        },
+        {
+          "id": "injury-nba-phx-koapeat",
+          "team": "PHX",
+          "teamName": "Phoenix Suns",
+          "player": "Koa Peat",
+          "status": "Out",
+          "injury": "Ankle Soreness",
+          "updated": "2026-12-15T22:26Z",
+          "updatedCt": "Tue 4:26 PM CT"
+        },
+        {
+          "id": "injury-nba-phx-lukekennard",
+          "team": "PHX",
+          "teamName": "Phoenix Suns",
+          "player": "Luke Kennard",
+          "status": "Out",
+          "injury": "Back Sprain",
+          "updated": "2026-12-17T05:01Z",
+          "updatedCt": "Wed 11:01 PM CT"
+        },
+        {
+          "id": "injury-nba-phx-markwilliams",
+          "team": "PHX",
+          "teamName": "Phoenix Suns",
+          "player": "Mark Williams",
+          "status": "Out",
+          "injury": "Shoulder Surgery",
+          "updated": "2026-09-11T16:03Z",
+          "updatedCt": "Fri 11:03 AM CT"
+        },
+        {
+          "id": "injury-nba-por-damianlillard",
+          "team": "POR",
+          "teamName": "Portland Trail Blazers",
+          "player": "Damian Lillard",
+          "status": "Out",
+          "injury": "Calf Soreness",
+          "updated": "2026-12-15T20:08Z",
+          "updatedCt": "Tue 2:08 PM CT"
+        },
+        {
+          "id": "injury-nba-por-jrueholiday",
+          "team": "POR",
+          "teamName": "Portland Trail Blazers",
+          "player": "Jrue Holiday",
+          "status": "Out",
+          "injury": "Shoulder Strain",
+          "updated": "2026-12-16T21:54Z",
+          "updatedCt": "Wed 3:54 PM CT"
+        },
+        {
+          "id": "injury-nba-por-shaedonsharpe",
+          "team": "POR",
+          "teamName": "Portland Trail Blazers",
+          "player": "Shaedon Sharpe",
+          "status": "Out",
+          "injury": "Knee Surgery",
+          "updated": "2026-08-24T20:23Z",
+          "updatedCt": "Mon 3:23 PM CT"
+        },
+        {
+          "id": "injury-nba-por-vitkrejci",
+          "team": "POR",
+          "teamName": "Portland Trail Blazers",
+          "player": "Vit Krejci",
+          "status": "Out",
+          "injury": "Ankle",
+          "updated": "2026-11-11T19:56Z",
+          "updatedCt": "Wed 1:56 PM CT"
+        },
+        {
+          "id": "injury-nba-por-yanghansen",
+          "team": "POR",
+          "teamName": "Portland Trail Blazers",
+          "player": "Yang Hansen",
+          "status": "Out",
+          "injury": "Ankle Sprain",
+          "updated": "2026-12-16T22:03Z",
+          "updatedCt": "Wed 4:03 PM CT"
+        },
+        {
+          "id": "injury-nba-sac-bensimmons",
+          "team": "SAC",
+          "teamName": "Sacramento Kings",
+          "player": "Ben Simmons",
+          "status": "Out",
+          "injury": "Achilles Surgery",
+          "updated": "2026-10-21T04:22Z",
+          "updatedCt": "Tue 11:22 PM CT"
+        },
+        {
+          "id": "injury-nba-sa-deaaronfox",
+          "team": "SA",
+          "teamName": "San Antonio Spurs",
+          "player": "De'Aaron Fox",
+          "status": "Out",
+          "injury": "Hamstring Strain",
+          "updated": "2026-12-14T17:28Z",
+          "updatedCt": "Mon 11:28 AM CT"
+        },
+        {
+          "id": "injury-nba-sa-jaydenquaintance",
+          "team": "SA",
+          "teamName": "San Antonio Spurs",
+          "player": "Jayden Quaintance",
+          "status": "Out",
+          "injury": "Knee Surgery",
+          "updated": "2026-12-14T22:27Z",
+          "updatedCt": "Mon 4:27 PM CT"
+        },
+        {
+          "id": "injury-nba-sa-keldonjohnson",
+          "team": "SA",
+          "teamName": "San Antonio Spurs",
+          "player": "Keldon Johnson",
+          "status": "Out",
+          "injury": "Hamstring Strain",
+          "updated": "2026-12-10T16:22Z",
+          "updatedCt": "Thu 10:22 AM CT"
+        },
+        {
+          "id": "injury-nba-sa-lukekornet",
+          "team": "SA",
+          "teamName": "San Antonio Spurs",
+          "player": "Luke Kornet",
+          "status": "Out",
+          "injury": "Personal",
+          "updated": "2026-12-16T18:50Z",
+          "updatedCt": "Wed 12:50 PM CT"
+        },
+        {
+          "id": "injury-nba-sa-tobiasharris",
+          "team": "SA",
+          "teamName": "San Antonio Spurs",
+          "player": "Tobias Harris",
+          "status": "Out",
+          "injury": "Calf",
+          "updated": "2026-12-16T18:48Z",
+          "updatedCt": "Wed 12:48 PM CT"
+        },
+        {
+          "id": "injury-nba-tor-collinmurrayboyles",
+          "team": "TOR",
+          "teamName": "Toronto Raptors",
+          "player": "Collin Murray-Boyles",
+          "status": "Out",
+          "injury": "Lower Leg Bruise",
+          "updated": "2026-12-16T22:51Z",
+          "updatedCt": "Wed 4:51 PM CT"
+        },
+        {
+          "id": "injury-nba-tor-jamisonbattle",
+          "team": "TOR",
+          "teamName": "Toronto Raptors",
+          "player": "Jamison Battle",
+          "status": "Out",
+          "injury": "Back Soreness",
+          "updated": "2026-12-16T23:13Z",
+          "updatedCt": "Wed 5:13 PM CT"
+        },
+        {
+          "id": "injury-nba-tor-kawhileonard",
+          "team": "TOR",
+          "teamName": "Toronto Raptors",
+          "player": "Kawhi Leonard",
+          "status": "Out",
+          "injury": "Knee Inflammation",
+          "updated": "2026-12-15T15:07Z",
+          "updatedCt": "Tue 9:07 AM CT"
+        },
+        {
+          "id": "injury-nba-tor-traycejacksondavis",
+          "team": "TOR",
+          "teamName": "Toronto Raptors",
+          "player": "Trayce Jackson-Davis",
+          "status": "Out",
+          "injury": "Ankle Sprain",
+          "updated": "2026-12-07T15:38Z",
+          "updatedCt": "Mon 9:38 AM CT"
+        },
+        {
+          "id": "injury-nba-utah-darrynpeterson",
+          "team": "UTAH",
+          "teamName": "Utah Jazz",
+          "player": "Darryn Peterson",
+          "status": "Out",
+          "injury": "Groin Strain",
+          "updated": "2026-12-15T17:32Z",
+          "updatedCt": "Tue 11:32 AM CT"
+        },
+        {
+          "id": "injury-nba-utah-joshgreen",
+          "team": "UTAH",
+          "teamName": "Utah Jazz",
+          "player": "Josh Green",
+          "status": "Out",
+          "injury": "Ankle Sprain",
+          "updated": "2026-12-05T21:34Z",
+          "updatedCt": "Sat 3:34 PM CT"
+        },
+        {
+          "id": "injury-nba-wsh-jamirwatkins",
+          "team": "WSH",
+          "teamName": "Washington Wizards",
+          "player": "Jamir Watkins",
+          "status": "Out",
+          "injury": "Knee Surgery",
+          "updated": "2026-07-30T20:11Z",
+          "updatedCt": "Thu 3:11 PM CT"
+        },
+        {
+          "id": "injury-nba-wsh-justinchampagnie",
+          "team": "WSH",
+          "teamName": "Washington Wizards",
+          "player": "Justin Champagnie",
+          "status": "Out",
+          "injury": "Foot",
+          "updated": "2026-10-28T18:38Z",
+          "updatedCt": "Wed 1:38 PM CT"
+        },
+        {
+          "id": "injury-nba-wsh-tristanvukcevic",
+          "team": "WSH",
+          "teamName": "Washington Wizards",
+          "player": "Tristan Vukcevic",
+          "status": "Out",
+          "injury": "Hip Pinched Nerve",
+          "updated": "2026-12-02T20:48Z",
+          "updatedCt": "Wed 2:48 PM CT"
+        }
+      ],
+      "headlines": [
+        {
+          "id": "headline-50806641",
+          "headline": "Lakers hold off Timberwolves 121-118 with Luka Doncic's 42 points and tough late defense",
+          "blurb": "Luka Doncic returned from injury with a 31-point first quarter, the most in team history, and led the",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401910129",
+          "published": "2026-12-17T05:33:32Z",
+          "timeCt": "Wed 11:33 PM CT"
+        },
+        {
+          "id": "headline-50806591",
+          "headline": "Los Angeles Lakers vs. Minnesota Timberwolves: Game Highlights",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50806591/game-highlights",
+          "published": "2026-12-17T05:22:40Z",
+          "timeCt": "Wed 11:22 PM CT"
+        },
+        {
+          "id": "headline-50423627",
+          "headline": "2026-27 NBA trade grades: Aaron Gordon, Michael Porter Jr. and more deals",
+          "blurb": "We're grading the biggest NBA trades of the season, including the deal that sent Gordon, Nnaji and picks to the Clippers for Hachimura, Jones Jr. and Dunn.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams",
+          "published": "2026-12-17T05:32:09Z",
+          "timeCt": "Wed 11:32 PM CT"
+        },
+        {
+          "id": "headline-50806066",
+          "headline": "Milwaukee Bucks vs. Houston Rockets: Game Highlights",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50806066/game-highlights",
+          "published": "2026-12-17T04:22:35Z",
+          "timeCt": "Wed 10:22 PM CT"
+        },
+        {
+          "id": "headline-50806064",
+          "headline": "Rockets beat Bucks 122-111 to bounce back after losing 2 straight games",
+          "blurb": "Kevin Durant scored 21 points in 29 minutes, and the Houston Rockets easily avoided a third straight loss by beating the Milwaukee Bucks 122-111 on Wednesday night.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401910128",
+          "published": "2026-12-17T04:31:32Z",
+          "timeCt": "Wed 10:31 PM CT"
+        },
+        {
+          "id": "headline-50806057",
+          "headline": "Jalen Brunson's 25 points and clutch play lift the Knicks over the Pelicans 114-113",
+          "blurb": "Jalen Brunson scored five of his 25 points in the final 1:08, and the New York Knicks outlasted the New Orleans Pelicans 114-113 on Wednesday night.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401910126",
+          "published": "2026-12-17T05:01:44Z",
+          "timeCt": "Wed 11:01 PM CT"
+        },
+        {
+          "id": "headline-50806042",
+          "headline": "New York Knicks vs. New Orleans Pelicans: Game Highlights",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50806042/game-highlights",
+          "published": "2026-12-17T04:10:01Z",
+          "timeCt": "Wed 10:10 PM CT"
+        },
+        {
+          "id": "headline-50805945",
+          "headline": "Matas Buzelis scores 19 and reserves help Bulls to biggest win since 2023, 131-96 over Jazz",
+          "blurb": "Matas Buzelis scored 19 points and reserve Buddy Hield added 16 as the Chicago Bulls got 62 points from their bench and routed the Utah Jazz 131-96 on Wednesday night for their…",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401910124",
+          "published": "2026-12-17T03:51:33Z",
+          "timeCt": "Wed 9:51 PM CT"
+        },
+        {
+          "id": "headline-50805911",
+          "headline": "Coward scores 27 points to help the Grizzlies beat the Heat 113-106",
+          "blurb": "Cedric Coward scored 17 of his 27 points in the fourth quarter and the Memphis Grizzlies beat the Miami Heat 113-106 on Wednesday night for their fourth victory in five games.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401910125",
+          "published": "2026-12-17T03:48:33Z",
+          "timeCt": "Wed 9:48 PM CT"
+        },
+        {
+          "id": "headline-50028196",
+          "headline": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+          "blurb": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+          "published": "2026-12-17T04:33:11Z",
+          "timeCt": "Wed 10:33 PM CT"
+        },
+        {
+          "id": "headline-50805886",
+          "headline": "Miami Heat vs. Memphis Grizzlies: Game Highlights",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50805886/game-highlights",
+          "published": "2026-12-17T03:49:53Z",
+          "timeCt": "Wed 9:49 PM CT"
+        },
+        {
+          "id": "headline-50805857",
+          "headline": "Utah Jazz vs. Chicago Bulls: Game Highlights",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50805857/game-highlights",
+          "published": "2026-12-17T03:59:01Z",
+          "timeCt": "Wed 9:59 PM CT"
+        }
+      ]
+    },
+    "NHL": {
+      "ok": true,
+      "stale": false,
+      "updatedAt": "2026-12-17T05:53:29Z",
+      "updatedAtCt": "Dec 16, 11:53 PM CT",
+      "note": null,
+      "injuries": [
+        {
+          "id": "injury-nhl-ana-jeffmalott",
+          "team": "ANA",
+          "teamName": "Anaheim Ducks",
+          "player": "Jeff Malott",
+          "status": "Day-to-day",
+          "injury": "Lower Body",
+          "updated": "2026-12-17T05:15Z",
+          "updatedCt": "Wed 11:15 PM CT"
+        },
+        {
+          "id": "injury-nhl-ana-timwashe",
+          "team": "ANA",
+          "teamName": "Anaheim Ducks",
+          "player": "Tim Washe",
+          "status": "IR",
+          "injury": "Hamstring",
+          "updated": "2026-12-09T21:09Z",
+          "updatedCt": "Wed 3:09 PM CT"
+        },
+        {
+          "id": "injury-nhl-ana-troyterry",
+          "team": "ANA",
+          "teamName": "Anaheim Ducks",
+          "player": "Troy Terry",
+          "status": "Out",
+          "injury": "Lower Body",
+          "updated": "2026-12-10T19:18Z",
+          "updatedCt": "Thu 1:18 PM CT"
+        },
+        {
+          "id": "injury-nhl-bos-davidpastrnak",
+          "team": "BOS",
+          "teamName": "Boston Bruins",
+          "player": "David Pastrnak",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-12-09T21:36Z",
+          "updatedCt": "Wed 3:36 PM CT"
+        },
+        {
+          "id": "injury-nhl-bos-eliaslindholm",
+          "team": "BOS",
+          "teamName": "Boston Bruins",
+          "player": "Elias Lindholm",
+          "status": "IR",
+          "injury": "Wrist Surgery",
+          "updated": "2026-12-01T19:48Z",
+          "updatedCt": "Tue 1:48 PM CT"
+        },
+        {
+          "id": "injury-nhl-bos-hampuslindholm",
+          "team": "BOS",
+          "teamName": "Boston Bruins",
+          "player": "Hampus Lindholm",
+          "status": "Out",
+          "injury": "Upper Body",
+          "updated": "2026-12-15T17:17Z",
+          "updatedCt": "Tue 11:17 AM CT"
+        },
+        {
+          "id": "injury-nhl-bos-nikitazadorov",
+          "team": "BOS",
+          "teamName": "Boston Bruins",
+          "player": "Nikita Zadorov",
+          "status": "IR",
+          "injury": "Forearm Fracture",
+          "updated": "2026-12-12T22:18Z",
+          "updatedCt": "Sat 4:18 PM CT"
+        },
+        {
+          "id": "injury-nhl-buf-mattgrzelcyk",
+          "team": "BUF",
+          "teamName": "Buffalo Sabres",
+          "player": "Matt Grzelcyk",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-10-13T20:51Z",
+          "updatedCt": "Tue 3:51 PM CT"
+        },
+        {
+          "id": "injury-nhl-buf-mattiassamuelsson",
+          "team": "BUF",
+          "teamName": "Buffalo Sabres",
+          "player": "Mattias Samuelsson",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-12-05T22:30Z",
+          "updatedCt": "Sat 4:30 PM CT"
+        },
+        {
+          "id": "injury-nhl-buf-noahostlund",
+          "team": "BUF",
+          "teamName": "Buffalo Sabres",
+          "player": "Noah Ostlund",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-11-28T04:27Z",
+          "updatedCt": "Fri 10:27 PM CT"
+        },
+        {
+          "id": "injury-nhl-cgy-brennanothmann",
+          "team": "CGY",
+          "teamName": "Calgary Flames",
+          "player": "Brennan Othmann",
+          "status": "IR",
+          "injury": "Upper Body",
+          "updated": "2026-12-07T19:33Z",
+          "updatedCt": "Mon 1:33 PM CT"
+        },
+        {
+          "id": "injury-nhl-cgy-jonathanhuberdeau",
+          "team": "CGY",
+          "teamName": "Calgary Flames",
+          "player": "Jonathan Huberdeau",
+          "status": "Day-to-day",
+          "injury": "Upper Body",
+          "updated": "2026-12-16T18:14Z",
+          "updatedCt": "Wed 12:14 PM CT"
+        },
+        {
+          "id": "injury-nhl-cgy-kevinbahl",
+          "team": "CGY",
+          "teamName": "Calgary Flames",
+          "player": "Kevin Bahl",
+          "status": "IR",
+          "injury": "Achilles Surgery",
+          "updated": "2026-11-08T16:17Z",
+          "updatedCt": "Sun 10:17 AM CT"
+        },
+        {
+          "id": "injury-nhl-chi-bowenbyram",
+          "team": "CHI",
+          "teamName": "Chicago Blackhawks",
+          "player": "Bowen Byram",
+          "status": "IR",
+          "injury": "Upper Body",
+          "updated": "2026-12-13T03:26Z",
+          "updatedCt": "Sat 9:26 PM CT"
+        },
+        {
+          "id": "injury-nhl-chi-connorbedard",
+          "team": "CHI",
+          "teamName": "Chicago Blackhawks",
+          "player": "Connor Bedard",
+          "status": "IR",
+          "injury": "Shoulder",
+          "updated": "2026-11-24T02:56Z",
+          "updatedCt": "Mon 8:56 PM CT"
+        },
+        {
+          "id": "injury-nhl-chi-patrickkane",
+          "team": "CHI",
+          "teamName": "Chicago Blackhawks",
+          "player": "Patrick Kane",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-12-13T03:28Z",
+          "updatedCt": "Sat 9:28 PM CT"
+        },
+        {
+          "id": "injury-nhl-col-joshmanson",
+          "team": "COL",
+          "teamName": "Colorado Avalanche",
+          "player": "Josh Manson",
+          "status": "IR",
+          "injury": "Ankle",
+          "updated": "2026-12-09T01:59Z",
+          "updatedCt": "Tue 7:59 PM CT"
+        },
+        {
+          "id": "injury-nhl-col-loganoconnor",
+          "team": "COL",
+          "teamName": "Colorado Avalanche",
+          "player": "Logan O'Connor",
+          "status": "Out",
+          "injury": "Upper Body",
+          "updated": "2026-12-16T18:36Z",
+          "updatedCt": "Wed 12:36 PM CT"
+        },
+        {
+          "id": "injury-nhl-col-mackenzieblackwood",
+          "team": "COL",
+          "teamName": "Colorado Avalanche",
+          "player": "Mackenzie Blackwood",
+          "status": "Out",
+          "injury": "Ankle",
+          "updated": "2026-12-05T22:05Z",
+          "updatedCt": "Sat 4:05 PM CT"
+        },
+        {
+          "id": "injury-nhl-col-nathanmackinnon",
+          "team": "COL",
+          "teamName": "Colorado Avalanche",
+          "player": "Nathan MacKinnon",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-12-15T20:25Z",
+          "updatedCt": "Tue 2:25 PM CT"
+        },
+        {
+          "id": "injury-nhl-col-trentminer",
+          "team": "COL",
+          "teamName": "Colorado Avalanche",
+          "player": "Trent Miner",
+          "status": "Out",
+          "injury": "Lower Body",
+          "updated": "2026-12-17T02:01Z",
+          "updatedCt": "Wed 8:01 PM CT"
+        },
+        {
+          "id": "injury-nhl-dal-lianbichsel",
+          "team": "DAL",
+          "teamName": "Dallas Stars",
+          "player": "Lian Bichsel",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-12-07T18:32Z",
+          "updatedCt": "Mon 12:32 PM CT"
+        },
+        {
+          "id": "injury-nhl-dal-mattduchene",
+          "team": "DAL",
+          "teamName": "Dallas Stars",
+          "player": "Matt Duchene",
+          "status": "IR",
+          "injury": "Abdomen",
+          "updated": "2026-12-07T18:34Z",
+          "updatedCt": "Mon 12:34 PM CT"
+        },
+        {
+          "id": "injury-nhl-dal-radekfaksa",
+          "team": "DAL",
+          "teamName": "Dallas Stars",
+          "player": "Radek Faksa",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-12-07T18:34Z",
+          "updatedCt": "Mon 12:34 PM CT"
+        },
+        {
+          "id": "injury-nhl-dal-tylermyers",
+          "team": "DAL",
+          "teamName": "Dallas Stars",
+          "player": "Tyler Myers",
+          "status": "Out",
+          "injury": "Lower Body",
+          "updated": "2026-12-13T04:15Z",
+          "updatedCt": "Sat 10:15 PM CT"
+        },
+        {
+          "id": "injury-nhl-det-johngibson",
+          "team": "DET",
+          "teamName": "Detroit Red Wings",
+          "player": "John Gibson",
+          "status": "Day-to-day",
+          "injury": "Undisclosed",
+          "updated": "2026-12-16T14:26Z",
+          "updatedCt": "Wed 8:26 AM CT"
+        },
+        {
+          "id": "injury-nhl-det-masonappleton",
+          "team": "DET",
+          "teamName": "Detroit Red Wings",
+          "player": "Mason Appleton",
+          "status": "IR",
+          "injury": "Undisclosed",
+          "updated": "2026-12-05T03:26Z",
+          "updatedCt": "Fri 9:26 PM CT"
+        },
+        {
+          "id": "injury-nhl-det-michaelrasmussen",
+          "team": "DET",
+          "teamName": "Detroit Red Wings",
+          "player": "Michael Rasmussen",
+          "status": "Day-to-day",
+          "injury": "Lower Body",
+          "updated": "2026-12-16T14:26Z",
+          "updatedCt": "Wed 8:26 AM CT"
+        },
+        {
+          "id": "injury-nhl-det-sammontembeault",
+          "team": "DET",
+          "teamName": "Detroit Red Wings",
+          "player": "Sam Montembeault",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-11-23T02:02Z",
+          "updatedCt": "Sun 8:02 PM CT"
+        },
+        {
+          "id": "injury-nhl-edm-filiphallander",
+          "team": "EDM",
+          "teamName": "Edmonton Oilers",
+          "player": "Filip Hallander",
+          "status": "IR",
+          "injury": "Knee Sprain",
+          "updated": "2026-11-28T22:36Z",
+          "updatedCt": "Sat 4:36 PM CT"
+        },
+        {
+          "id": "injury-nhl-edm-frederikandersen",
+          "team": "EDM",
+          "teamName": "Edmonton Oilers",
+          "player": "Frederik Andersen",
+          "status": "IR",
+          "injury": "Knee",
+          "updated": "2026-12-16T23:07Z",
+          "updatedCt": "Wed 5:07 PM CT"
+        },
+        {
+          "id": "injury-nhl-edm-mattiasjanmark",
+          "team": "EDM",
+          "teamName": "Edmonton Oilers",
+          "player": "Mattias Janmark",
+          "status": "IR",
+          "injury": "Undisclosed Surgery",
+          "updated": "2026-12-06T20:47Z",
+          "updatedCt": "Sun 2:47 PM CT"
+        },
+        {
+          "id": "injury-nhl-edm-trentfrederic",
+          "team": "EDM",
+          "teamName": "Edmonton Oilers",
+          "player": "Trent Frederic",
+          "status": "Day-to-day",
+          "injury": "Undisclosed",
+          "updated": "2026-12-15T03:57Z",
+          "updatedCt": "Mon 9:57 PM CT"
+        },
+        {
+          "id": "injury-nhl-edm-zachhyman",
+          "team": "EDM",
+          "teamName": "Edmonton Oilers",
+          "player": "Zach Hyman",
+          "status": "IR",
+          "injury": "Impaired Vision",
+          "updated": "2026-12-05T16:23Z",
+          "updatedCt": "Sat 10:23 AM CT"
+        },
+        {
+          "id": "injury-nhl-fla-jonahgadjovich",
+          "team": "FLA",
+          "teamName": "Florida Panthers",
+          "player": "Jonah Gadjovich",
+          "status": "IR",
+          "injury": "Neck Surgery",
+          "updated": "2026-11-19T16:20Z",
+          "updatedCt": "Thu 10:20 AM CT"
+        },
+        {
+          "id": "injury-nhl-fla-matthewtkachuk",
+          "team": "FLA",
+          "teamName": "Florida Panthers",
+          "player": "Matthew Tkachuk",
+          "status": "Day-to-day",
+          "injury": "Upper Body",
+          "updated": "2026-12-16T14:26Z",
+          "updatedCt": "Wed 8:26 AM CT"
+        },
+        {
+          "id": "injury-nhl-min-kirillkaprizov",
+          "team": "MIN",
+          "teamName": "Minnesota Wild",
+          "player": "Kirill Kaprizov",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-12-12T20:29Z",
+          "updatedCt": "Sat 2:29 PM CT"
+        },
+        {
+          "id": "injury-nhl-min-yakovtrenin",
+          "team": "MIN",
+          "teamName": "Minnesota Wild",
+          "player": "Yakov Trenin",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-12-12T20:33Z",
+          "updatedCt": "Sat 2:33 PM CT"
+        },
+        {
+          "id": "injury-nhl-mtl-chriskreider",
+          "team": "MTL",
+          "teamName": "Montréal Canadiens",
+          "player": "Chris Kreider",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-12-10T17:02Z",
+          "updatedCt": "Thu 11:02 AM CT"
+        },
+        {
+          "id": "injury-nhl-mtl-ivandemidov",
+          "team": "MTL",
+          "teamName": "Montréal Canadiens",
+          "player": "Ivan Demidov",
+          "status": "Out",
+          "injury": "Undisclosed",
+          "updated": "2026-12-15T00:17Z",
+          "updatedCt": "Mon 6:17 PM CT"
+        },
+        {
+          "id": "injury-nhl-mtl-kaidenguhle",
+          "team": "MTL",
+          "teamName": "Montréal Canadiens",
+          "player": "Kaiden Guhle",
+          "status": "IR",
+          "injury": "Upper Body",
+          "updated": "2026-12-12T16:15Z",
+          "updatedCt": "Sat 10:15 AM CT"
+        },
+        {
+          "id": "injury-nhl-njd-brettpesce",
+          "team": "NJD",
+          "teamName": "New Jersey Devils",
+          "player": "Brett Pesce",
+          "status": "IR",
+          "injury": "Neck",
+          "updated": "2026-12-11T22:30Z",
+          "updatedCt": "Fri 4:30 PM CT"
+        },
+        {
+          "id": "injury-nhl-njd-codyglass",
+          "team": "NJD",
+          "teamName": "New Jersey Devils",
+          "player": "Cody Glass",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-12-11T22:28Z",
+          "updatedCt": "Fri 4:28 PM CT"
+        },
+        {
+          "id": "injury-nhl-njd-johnathankovacevic",
+          "team": "NJD",
+          "teamName": "New Jersey Devils",
+          "player": "Johnathan Kovacevic",
+          "status": "IR",
+          "injury": "Ankle",
+          "updated": "2026-12-04T17:06Z",
+          "updatedCt": "Fri 11:06 AM CT"
+        },
+        {
+          "id": "injury-nhl-nyi-alexanderromanov",
+          "team": "NYI",
+          "teamName": "New York Islanders",
+          "player": "Alexander Romanov",
+          "status": "IR",
+          "injury": "Knee Surgery",
+          "updated": "2026-10-19T13:56Z",
+          "updatedCt": "Mon 8:56 AM CT"
+        },
+        {
+          "id": "injury-nhl-nyi-anthonyduclair",
+          "team": "NYI",
+          "teamName": "New York Islanders",
+          "player": "Anthony Duclair",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-11-30T00:38Z",
+          "updatedCt": "Sun 6:38 PM CT"
+        },
+        {
+          "id": "injury-nhl-nyi-kylepalmieri",
+          "team": "NYI",
+          "teamName": "New York Islanders",
+          "player": "Kyle Palmieri",
+          "status": "IR",
+          "injury": "Knee",
+          "updated": "2026-11-27T15:49Z",
+          "updatedCt": "Fri 9:49 AM CT"
+        },
+        {
+          "id": "injury-nhl-nyi-ryanpulock",
+          "team": "NYI",
+          "teamName": "New York Islanders",
+          "player": "Ryan Pulock",
+          "status": "Out",
+          "injury": "Shoulder",
+          "updated": "2026-12-13T17:45Z",
+          "updatedCt": "Sun 11:45 AM CT"
+        },
+        {
+          "id": "injury-nhl-nyr-adamsykora",
+          "team": "NYR",
+          "teamName": "New York Rangers",
+          "player": "Adam Sykora",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-09-29T01:35Z",
+          "updatedCt": "Mon 8:35 PM CT"
+        },
+        {
+          "id": "injury-nhl-nyr-aidanthompson",
+          "team": "NYR",
+          "teamName": "New York Rangers",
+          "player": "Aidan Thompson",
+          "status": "IR",
+          "injury": "Undisclosed",
+          "updated": "2026-09-29T16:39Z",
+          "updatedCt": "Tue 11:39 AM CT"
+        },
+        {
+          "id": "injury-nhl-nyr-albertssmits",
+          "team": "NYR",
+          "teamName": "New York Rangers",
+          "player": "Alberts Smits",
+          "status": "IR",
+          "injury": "Upper Body",
+          "updated": "2026-11-21T16:18Z",
+          "updatedCt": "Sat 10:18 AM CT"
+        },
+        {
+          "id": "injury-nhl-nyr-eelitolvanen",
+          "team": "NYR",
+          "teamName": "New York Rangers",
+          "player": "Eeli Tolvanen",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-12-10T18:18Z",
+          "updatedCt": "Thu 12:18 PM CT"
+        },
+        {
+          "id": "injury-nhl-nyr-gabeperreault",
+          "team": "NYR",
+          "teamName": "New York Rangers",
+          "player": "Gabe Perreault",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-11-26T19:38Z",
+          "updatedCt": "Thu 1:38 PM CT"
+        },
+        {
+          "id": "injury-nhl-nyr-igorshesterkin",
+          "team": "NYR",
+          "teamName": "New York Rangers",
+          "player": "Igor Shesterkin",
+          "status": "IR",
+          "injury": "Knee Surgery",
+          "updated": "2026-10-11T21:06Z",
+          "updatedCt": "Sun 4:06 PM CT"
+        },
+        {
+          "id": "injury-nhl-nyr-joeveleno",
+          "team": "NYR",
+          "teamName": "New York Rangers",
+          "player": "Joe Veleno",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-11-20T16:23Z",
+          "updatedCt": "Fri 10:23 AM CT"
+        },
+        {
+          "id": "injury-nhl-nyr-oliverbjorkstrand",
+          "team": "NYR",
+          "teamName": "New York Rangers",
+          "player": "Oliver Bjorkstrand",
+          "status": "IR",
+          "injury": "Upper Body",
+          "updated": "2026-11-21T16:33Z",
+          "updatedCt": "Sat 10:33 AM CT"
+        },
+        {
+          "id": "injury-nhl-nyr-paveldorofeyev",
+          "team": "NYR",
+          "teamName": "New York Rangers",
+          "player": "Pavel Dorofeyev",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-12-05T21:53Z",
+          "updatedCt": "Sat 3:53 PM CT"
+        },
+        {
+          "id": "injury-nhl-ott-warrenfoegele",
+          "team": "OTT",
+          "teamName": "Ottawa Senators",
+          "player": "Warren Foegele",
+          "status": "IR",
+          "injury": "Jaw Fracture",
+          "updated": "2026-12-07T22:09Z",
+          "updatedCt": "Mon 4:09 PM CT"
+        },
+        {
+          "id": "injury-nhl-ott-williameklund",
+          "team": "OTT",
+          "teamName": "Ottawa Senators",
+          "player": "William Eklund",
+          "status": "IR",
+          "injury": "Ankle",
+          "updated": "2026-12-02T17:56Z",
+          "updatedCt": "Wed 11:56 AM CT"
+        },
+        {
+          "id": "injury-nhl-phi-danvladar",
+          "team": "PHI",
+          "teamName": "Philadelphia Flyers",
+          "player": "Dan Vladar",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-12-07T16:44Z",
+          "updatedCt": "Mon 10:44 AM CT"
+        },
+        {
+          "id": "injury-nhl-phi-nikitagrebenkin",
+          "team": "PHI",
+          "teamName": "Philadelphia Flyers",
+          "player": "Nikita Grebenkin",
+          "status": "IR",
+          "injury": "Back",
+          "updated": "2026-10-10T16:58Z",
+          "updatedCt": "Sat 11:58 AM CT"
+        },
+        {
+          "id": "injury-nhl-pit-egorchinakhov",
+          "team": "PIT",
+          "teamName": "Pittsburgh Penguins",
+          "player": "Egor Chinakhov",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-12-16T16:58Z",
+          "updatedCt": "Wed 10:58 AM CT"
+        },
+        {
+          "id": "injury-nhl-pit-elmersoderblom",
+          "team": "PIT",
+          "teamName": "Pittsburgh Penguins",
+          "player": "Elmer Soderblom",
+          "status": "IR",
+          "injury": "Upper Body",
+          "updated": "2026-12-04T16:08Z",
+          "updatedCt": "Fri 10:08 AM CT"
+        },
+        {
+          "id": "injury-nhl-pit-owenpickering",
+          "team": "PIT",
+          "teamName": "Pittsburgh Penguins",
+          "player": "Owen Pickering",
+          "status": "Out",
+          "injury": "Shoulder Surgery",
+          "updated": "2026-12-16T18:54Z",
+          "updatedCt": "Wed 12:54 PM CT"
+        },
+        {
+          "id": "injury-nhl-pit-ryangraves",
+          "team": "PIT",
+          "teamName": "Pittsburgh Penguins",
+          "player": "Ryan Graves",
+          "status": "IR",
+          "injury": "Knee",
+          "updated": "2026-09-27T15:21Z",
+          "updatedCt": "Sun 10:21 AM CT"
+        },
+        {
+          "id": "injury-nhl-pit-trevorvanriemsdyk",
+          "team": "PIT",
+          "teamName": "Pittsburgh Penguins",
+          "player": "Trevor van Riemsdyk",
+          "status": "IR",
+          "injury": "Upper Body",
+          "updated": "2026-12-14T21:58Z",
+          "updatedCt": "Mon 3:58 PM CT"
+        },
+        {
+          "id": "injury-nhl-sjs-igorchernyshov",
+          "team": "SJS",
+          "teamName": "San Jose Sharks",
+          "player": "Igor Chernyshov",
+          "status": "IR",
+          "injury": "Upper Body",
+          "updated": "2026-12-14T19:55Z",
+          "updatedCt": "Mon 1:55 PM CT"
+        },
+        {
+          "id": "injury-nhl-sjs-quentinmusty",
+          "team": "SJS",
+          "teamName": "San Jose Sharks",
+          "player": "Quentin Musty",
+          "status": "IR",
+          "injury": "Upper Body",
+          "updated": "2026-11-15T23:51Z",
+          "updatedCt": "Sun 5:51 PM CT"
+        },
+        {
+          "id": "injury-nhl-sea-berklycatton",
+          "team": "SEA",
+          "teamName": "Seattle Kraken",
+          "player": "Berkly Catton",
+          "status": "IR",
+          "injury": "Knee Surgery",
+          "updated": "2026-12-02T19:01Z",
+          "updatedCt": "Wed 1:01 PM CT"
+        },
+        {
+          "id": "injury-nhl-sea-jaredmccann",
+          "team": "SEA",
+          "teamName": "Seattle Kraken",
+          "player": "Jared McCann",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-10-25T17:08Z",
+          "updatedCt": "Sun 12:08 PM CT"
+        },
+        {
+          "id": "injury-nhl-sea-mackiesamoskevich",
+          "team": "SEA",
+          "teamName": "Seattle Kraken",
+          "player": "Mackie Samoskevich",
+          "status": "IR",
+          "injury": "Upper Body",
+          "updated": "2026-12-10T17:02Z",
+          "updatedCt": "Thu 11:02 AM CT"
+        },
+        {
+          "id": "injury-nhl-stl-dillondube",
+          "team": "STL",
+          "teamName": "St. Louis Blues",
+          "player": "Dillon Dube",
+          "status": "IR",
+          "injury": "Neck",
+          "updated": "2026-12-07T18:05Z",
+          "updatedCt": "Mon 12:05 PM CT"
+        },
+        {
+          "id": "injury-nhl-stl-robertthomas",
+          "team": "STL",
+          "teamName": "St. Louis Blues",
+          "player": "Robert Thomas",
+          "status": "Day-to-day",
+          "injury": "Lower Body",
+          "updated": "2026-12-16T19:00Z",
+          "updatedCt": "Wed 1:00 PM CT"
+        },
+        {
+          "id": "injury-nhl-stl-toreykrug",
+          "team": "STL",
+          "teamName": "St. Louis Blues",
+          "player": "Torey Krug",
+          "status": "IR",
+          "injury": "Ankle",
+          "updated": "2026-10-13T01:42Z",
+          "updatedCt": "Mon 8:42 PM CT"
+        },
+        {
+          "id": "injury-nhl-stl-tylertucker",
+          "team": "STL",
+          "teamName": "St. Louis Blues",
+          "player": "Tyler Tucker",
+          "status": "IR",
+          "injury": "Knee Surgery",
+          "updated": "2026-12-10T17:10Z",
+          "updatedCt": "Thu 11:10 AM CT"
+        },
+        {
+          "id": "injury-nhl-tbl-andreivasilevskiy",
+          "team": "TBL",
+          "teamName": "Tampa Bay Lightning",
+          "player": "Andrei Vasilevskiy",
+          "status": "Day-to-day",
+          "injury": "Undisclosed",
+          "updated": "2026-12-16T03:29Z",
+          "updatedCt": "Tue 9:29 PM CT"
+        },
+        {
+          "id": "injury-nhl-tbl-brandonhagel",
+          "team": "TBL",
+          "teamName": "Tampa Bay Lightning",
+          "player": "Brandon Hagel",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-12-05T16:12Z",
+          "updatedCt": "Sat 10:12 AM CT"
+        },
+        {
+          "id": "injury-nhl-tbl-conorgeekie",
+          "team": "TBL",
+          "teamName": "Tampa Bay Lightning",
+          "player": "Conor Geekie",
+          "status": "IR",
+          "injury": "Shoulder",
+          "updated": "2026-11-24T15:34Z",
+          "updatedCt": "Tue 9:34 AM CT"
+        },
+        {
+          "id": "injury-nhl-tbl-emillilleberg",
+          "team": "TBL",
+          "teamName": "Tampa Bay Lightning",
+          "player": "Emil Lilleberg",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-12-07T15:54Z",
+          "updatedCt": "Mon 9:54 AM CT"
+        },
+        {
+          "id": "injury-nhl-tbl-nikitakucherov",
+          "team": "TBL",
+          "teamName": "Tampa Bay Lightning",
+          "player": "Nikita Kucherov",
+          "status": "Day-to-day",
+          "injury": "Upper Body",
+          "updated": "2026-12-16T14:26Z",
+          "updatedCt": "Wed 8:26 AM CT"
+        },
+        {
+          "id": "injury-nhl-tbl-pontusholmberg",
+          "team": "TBL",
+          "teamName": "Tampa Bay Lightning",
+          "player": "Pontus Holmberg",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-11-27T19:34Z",
+          "updatedCt": "Fri 1:34 PM CT"
+        },
+        {
+          "id": "injury-nhl-tor-cadewebber",
+          "team": "TOR",
+          "teamName": "Toronto Maple Leafs",
+          "player": "Cade Webber",
+          "status": "IR",
+          "injury": "Elbow",
+          "updated": "2026-09-29T14:55Z",
+          "updatedCt": "Tue 9:55 AM CT"
+        },
+        {
+          "id": "injury-nhl-tor-christanev",
+          "team": "TOR",
+          "teamName": "Toronto Maple Leafs",
+          "player": "Chris Tanev",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-11-30T16:35Z",
+          "updatedCt": "Mon 10:35 AM CT"
+        },
+        {
+          "id": "injury-nhl-tor-elvismerzlikins",
+          "team": "TOR",
+          "teamName": "Toronto Maple Leafs",
+          "player": "Elvis Merzlikins",
+          "status": "IR",
+          "injury": "Shoulder Surgery",
+          "updated": "2026-09-29T14:24Z",
+          "updatedCt": "Tue 9:24 AM CT"
+        },
+        {
+          "id": "injury-nhl-tor-marshallrifai",
+          "team": "TOR",
+          "teamName": "Toronto Maple Leafs",
+          "player": "Marshall Rifai",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-10-23T02:22Z",
+          "updatedCt": "Thu 9:22 PM CT"
+        },
+        {
+          "id": "injury-nhl-tor-maxdomi",
+          "team": "TOR",
+          "teamName": "Toronto Maple Leafs",
+          "player": "Max Domi",
+          "status": "IR",
+          "injury": "Back Surgery",
+          "updated": "2026-09-30T18:51Z",
+          "updatedCt": "Wed 1:51 PM CT"
+        },
+        {
+          "id": "injury-nhl-tor-mileswood",
+          "team": "TOR",
+          "teamName": "Toronto Maple Leafs",
+          "player": "Miles Wood",
+          "status": "IR",
+          "injury": "Undisclosed",
+          "updated": "2026-10-29T00:11Z",
+          "updatedCt": "Wed 7:11 PM CT"
+        },
+        {
+          "id": "injury-nhl-tor-williamvilleneuve",
+          "team": "TOR",
+          "teamName": "Toronto Maple Leafs",
+          "player": "William Villeneuve",
+          "status": "IR",
+          "injury": "Knee Surgery",
+          "updated": "2026-09-29T04:30Z",
+          "updatedCt": "Mon 11:30 PM CT"
+        },
+        {
+          "id": "injury-nhl-uta-mavericlamoureux",
+          "team": "UTA",
+          "teamName": "Utah Mammoth",
+          "player": "Maveric Lamoureux",
+          "status": "IR",
+          "injury": "Shoulder",
+          "updated": "2026-09-28T21:02Z",
+          "updatedCt": "Mon 4:02 PM CT"
+        },
+        {
+          "id": "injury-nhl-uta-michaelcarcone",
+          "team": "UTA",
+          "teamName": "Utah Mammoth",
+          "player": "Michael Carcone",
+          "status": "IR",
+          "injury": "Upper Body Surgery",
+          "updated": "2026-11-25T22:58Z",
+          "updatedCt": "Wed 4:58 PM CT"
+        },
+        {
+          "id": "injury-nhl-uta-mikhailsergachev",
+          "team": "UTA",
+          "teamName": "Utah Mammoth",
+          "player": "Mikhail Sergachev",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-11-30T23:23Z",
+          "updatedCt": "Mon 5:23 PM CT"
+        },
+        {
+          "id": "injury-nhl-van-eliaspettersson",
+          "team": "VAN",
+          "teamName": "Vancouver Canucks",
+          "player": "Elias Pettersson",
+          "status": "Day-to-day",
+          "injury": "Head",
+          "updated": "2026-12-17T03:13Z",
+          "updatedCt": "Wed 9:13 PM CT"
+        },
+        {
+          "id": "injury-nhl-van-filipchytil",
+          "team": "VAN",
+          "teamName": "Vancouver Canucks",
+          "player": "Filip Chytil",
+          "status": "IR",
+          "injury": "Upper Body",
+          "updated": "2026-12-03T18:32Z",
+          "updatedCt": "Thu 12:32 PM CT"
+        },
+        {
+          "id": "injury-nhl-van-guillaumebrisebois",
+          "team": "VAN",
+          "teamName": "Vancouver Canucks",
+          "player": "Guillaume Brisebois",
+          "status": "IR",
+          "injury": "Undisclosed",
+          "updated": "2026-11-13T22:59Z",
+          "updatedCt": "Fri 4:59 PM CT"
+        },
+        {
+          "id": "injury-nhl-van-jakedebrusk",
+          "team": "VAN",
+          "teamName": "Vancouver Canucks",
+          "player": "Jake DeBrusk",
+          "status": "IR",
+          "injury": "Upper Body",
+          "updated": "2026-12-12T20:38Z",
+          "updatedCt": "Sat 2:38 PM CT"
+        },
+        {
+          "id": "injury-nhl-van-mackenziemaceachern",
+          "team": "VAN",
+          "teamName": "Vancouver Canucks",
+          "player": "Mackenzie MacEachern",
+          "status": "IR",
+          "injury": "Undisclosed",
+          "updated": "2026-09-29T17:03Z",
+          "updatedCt": "Tue 12:03 PM CT"
+        },
+        {
+          "id": "injury-nhl-van-thatcherdemko",
+          "team": "VAN",
+          "teamName": "Vancouver Canucks",
+          "player": "Thatcher Demko",
+          "status": "IR",
+          "injury": "Hip Surgery",
+          "updated": "2026-09-28T17:58Z",
+          "updatedCt": "Mon 12:58 PM CT"
+        },
+        {
+          "id": "injury-nhl-van-tomwillander",
+          "team": "VAN",
+          "teamName": "Vancouver Canucks",
+          "player": "Tom Willander",
+          "status": "Out",
+          "injury": "Undisclosed",
+          "updated": "2026-12-17T02:03Z",
+          "updatedCt": "Wed 8:03 PM CT"
+        },
+        {
+          "id": "injury-nhl-van-zeevbuium",
+          "team": "VAN",
+          "teamName": "Vancouver Canucks",
+          "player": "Zeev Buium",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-12-07T18:39Z",
+          "updatedCt": "Mon 12:39 PM CT"
+        },
+        {
+          "id": "injury-nhl-vgk-bretthowden",
+          "team": "VGK",
+          "teamName": "Vegas Golden Knights",
+          "player": "Brett Howden",
+          "status": "IR",
+          "injury": "Arm",
+          "updated": "2026-12-15T19:06Z",
+          "updatedCt": "Tue 1:06 PM CT"
+        },
+        {
+          "id": "injury-nhl-vgk-victorolofsson",
+          "team": "VGK",
+          "teamName": "Vegas Golden Knights",
+          "player": "Victor Olofsson",
+          "status": "Out",
+          "injury": "Undisclosed",
+          "updated": "2026-12-17T02:43Z",
+          "updatedCt": "Wed 8:43 PM CT"
+        },
+        {
+          "id": "injury-nhl-wsh-jakobchychrun",
+          "team": "WSH",
+          "teamName": "Washington Capitals",
+          "player": "Jakob Chychrun",
+          "status": "IR",
+          "injury": "Upper Body",
+          "updated": "2026-11-30T15:11Z",
+          "updatedCt": "Mon 9:11 AM CT"
+        },
+        {
+          "id": "injury-nhl-wsh-jordankyrou",
+          "team": "WSH",
+          "teamName": "Washington Capitals",
+          "player": "Jordan Kyrou",
+          "status": "IR",
+          "injury": "Upper Body",
+          "updated": "2026-11-27T15:11Z",
+          "updatedCt": "Fri 9:11 AM CT"
+        },
+        {
+          "id": "injury-nhl-wpg-dylandemelo",
+          "team": "WPG",
+          "teamName": "Winnipeg Jets",
+          "player": "Dylan DeMelo",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-12-10T16:38Z",
+          "updatedCt": "Thu 10:38 AM CT"
+        },
+        {
+          "id": "injury-nhl-wpg-nickbjugstad",
+          "team": "WPG",
+          "teamName": "Winnipeg Jets",
+          "player": "Nick Bjugstad",
+          "status": "IR",
+          "injury": "Pectoral Surgery",
+          "updated": "2026-10-23T16:48Z",
+          "updatedCt": "Fri 11:48 AM CT"
+        }
+      ],
+      "headlines": [
+        {
+          "id": "headline-50806545",
+          "headline": "New York Islanders vs. Colorado Avalanche: Game Highlights",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50806545/game-highlights",
+          "published": "2026-12-17T05:16:34Z",
+          "timeCt": "Wed 11:16 PM CT"
+        },
+        {
+          "id": "headline-50806537",
+          "headline": "Vancouver Canucks vs. Anaheim Ducks: Game Highlights",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50806537/game-highlights",
+          "published": "2026-12-17T05:13:21Z",
+          "timeCt": "Wed 11:13 PM CT"
+        },
+        {
+          "id": "headline-50806519",
+          "headline": "Nicolas Roy has 1st NHL hat trick as Avalanche beat the Islanders 5-3",
+          "blurb": "Nicolas Roy had his first NHL hat trick, Cale Makar added three assists in his 500th game and the Colorado Avalanche beat the New York Islanders 5-3 on Wednesday night.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/recap?gameId=401892943",
+          "published": "2026-12-17T05:06:32Z",
+          "timeCt": "Wed 11:06 PM CT"
+        },
+        {
+          "id": "headline-50806398",
+          "headline": "Cutter Gauthier breaks a tie with his 29th goal, leads surging Ducks past Canucks 4-2",
+          "blurb": "Cutter Gauthier broke a tie with his NHL-leading 29th goal early in the third period, and Beckett Sennecke had a goal and an assist in the Anaheim Ducks' 4-2 victory over the…",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/recap?gameId=401892944",
+          "published": "2026-12-17T04:54:34Z",
+          "timeCt": "Wed 10:54 PM CT"
+        },
+        {
+          "id": "headline-50805638",
+          "headline": "New York Rangers vs. Philadelphia Flyers: Game Highlights",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50805638/game-highlights",
+          "published": "2026-12-17T03:30:14Z",
+          "timeCt": "Wed 9:30 PM CT"
+        },
+        {
+          "id": "headline-50805498",
+          "headline": "Flyers hold off the Rangers 4-2 for their 3rd straight victory to open 4-game homestand",
+          "blurb": "Matvei Michkov scored early, Joseph Woll made 24 saves and the Philadelphia Flyers beat the New York Rangers 4-2 on Wednesday night for their third straight victory to open a…",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/recap?gameId=401892942",
+          "published": "2026-12-17T03:18:45Z",
+          "timeCt": "Wed 9:18 PM CT"
+        },
+        {
+          "id": "headline-50802572",
+          "headline": "The New Jersey Devils have run out of L's -- in the team store",
+          "blurb": "Star goaltender Connor Hellebuyck's jersey has been so popular since his trade that the team store has run out of one of the letters needed to custom-make the sweater.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50802572/new-jersey-devils-team-store-letter-l",
+          "published": "2026-12-17T00:32:43Z",
+          "timeCt": "Wed 6:32 PM CT"
+        },
+        {
+          "id": "headline-50803060",
+          "headline": "Rangers acquire Victor Mancini, trade Vincent Iorio, pick to Canucks",
+          "blurb": "Victor Mancini is headed back to the Rangers after New York traded defenseman Vincent Iorio and a conditional pick to the Canucks on Wednesday.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50803060/rangers-add-victor-mancini-trade-vincent-iorio-canucks",
+          "published": "2026-12-16T23:14:11Z",
+          "timeCt": "Wed 5:14 PM CT"
+        },
+        {
+          "id": "headline-50801201",
+          "headline": "Kings enter matchup against the Penguins on losing streak",
+          "blurb": "Los Angeles Kings (13-16-2, in the Pacific Division) vs. Pittsburgh Penguins (14-18-2, in the Metropolitan Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401892949",
+          "published": "2026-12-16T19:30:32Z",
+          "timeCt": "Wed 1:30 PM CT"
+        },
+        {
+          "id": "headline-50801179",
+          "headline": "Maple Leafs visit the Devils, try to stop road losing streak",
+          "blurb": "Toronto Maple Leafs (12-17-6, in the Atlantic Division) vs. New Jersey Devils (25-9, in the Metropolitan Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401892948",
+          "published": "2026-12-16T19:28:38Z",
+          "timeCt": "Wed 1:28 PM CT"
+        },
+        {
+          "id": "headline-50801175",
+          "headline": "Flyers in action against the Rangers following shootout win",
+          "blurb": "New York Rangers (18-14-2, in the Metropolitan Division) vs. Philadelphia Flyers (12-17-6, in the Metropolitan Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401892942",
+          "published": "2026-12-16T19:28:34Z",
+          "timeCt": "Wed 1:28 PM CT"
+        },
+        {
+          "id": "headline-50801157",
+          "headline": "Lightning host the Flames, look to end home losing streak",
+          "blurb": "Calgary Flames (14-18-3, in the Pacific Division) vs. Tampa Bay Lightning (18-11-4, in the Atlantic Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401892947",
+          "published": "2026-12-16T19:26:33Z",
+          "timeCt": "Wed 1:26 PM CT"
+        }
+      ]
+    }
+  }
+}

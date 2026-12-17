@@ -41,5 +41,9 @@ test("search matches a player, a team, and a stat alias together", () => {
   assert.deepEqual(filterProps(rows, "tatum 3pm").map((row) => row.stat), ["threes"]);
   assert.deepEqual(filterProps(rows, "bos points").map((row) => row.stat), ["points"]);
   assert.deepEqual(filterProps(rows, "shots").map((row) => row.player), ["Connor McDavid"]);
+  const milestones = [
+    { player: "Jayson Tatum", team: "BOS", opponent: "WSH", stat: "points", statLabel: "Points", sport: "NBA", lineDisplay: "20+" },
+  ];
+  assert.deepEqual(filterProps(milestones, "tatum 20").map((row) => row.lineDisplay), ["20+"]);
   assert.deepEqual(filterProps(rows, "zzz").length, 0);
 });

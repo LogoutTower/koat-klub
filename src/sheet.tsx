@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { Bars } from "./charts";
+import { RungList } from "./milestones";
 import { digitsFor, hitMark, hitText, showNum, statValue } from "./playerMath";
-import type { PlayerGame, PlayerRecord, SheetRequest } from "./types";
+import type { Milestone, PlayerGame, PlayerRecord, SheetRequest } from "./types";
 
 const LABELS: Record<string, string> = {
   points: "Points",
@@ -22,12 +23,20 @@ export function PlayerSheet({
   loading,
   error,
   onClose,
+  rungs,
+  slipIds,
+  onSlip,
+  onInjury,
 }: {
   request: SheetRequest;
   record: PlayerRecord | undefined;
   loading: boolean;
   error: boolean;
   onClose: () => void;
+  rungs?: Milestone[];
+  slipIds?: string[];
+  onSlip?: (rung: Milestone) => void;
+  onInjury?: (id: string | null) => void;
 }) {
   const stats = record ? Object.keys(record.summary) : [request.stat];
   const initial = stats.includes(request.stat) ? request.stat : stats[0];
@@ -70,9 +79,19 @@ export function PlayerSheet({
         {record && (
           <>
             <p className="summary-line">
-              L5 {hitText(summary?.l5Hits, summary?.l5N)} · L10 {hitText(summary?.l10Hits, summary?.l10N)} · H2H{" "}
-              {hitText(summary?.h2hHits, summary?.h2hN)} · Season {showNum(summary?.season, digits)}
+              L5 {markedRate(last5) ?? hitText(summary?.l5Hits, summary?.l5N)} · L10 {markedRate(recent) ?? hitText(summary?.l10Hits, summary?.l10N)} · H2H{" "}
+              {markedRate(h2h) ?? hitText(summary?.h2hHits, summary?.h2hN)} · Season {showNum(summary?.season, digits)}
             </p>
+            {(rungs ?? []).some((rung) => rung.stat === active) ? (
+              <RungList
+                rungs={(rungs ?? []).filter((rung) => rung.stat === active)}
+                slipIds={slipIds ?? []}
+                onSlip={onSlip ?? (() => undefined)}
+                onInjury={onInjury ?? (() => undefined)}
+              />
+            ) : (rungs ?? []).length > 0 ? (
+              <p className="note">No {LABELS[active] ?? active} rungs are close to this projection.</p>
+            ) : null}
             <p className="fine">
               {line == null
                 ? "No line is posted for this stat, so the bars are not marked hit or miss."
@@ -86,6 +105,12 @@ export function PlayerSheet({
       </section>
     </>
   );
+}
+
+function markedRate(rows: { mark: string }[]): string | null {
+  const decided = rows.filter((row) => row.mark === "hit" || row.mark === "miss");
+  if (!decided.length) return null;
+  return `${decided.filter((row) => row.mark === "hit").length}/${decided.length}`;
 }
 
 function chartRows(

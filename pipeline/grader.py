@@ -148,6 +148,25 @@ def grade_picks(client: HttpClient, picks: list[dict], *, now: datetime) -> list
     return notes
 
 
+def _actual_value(pick: dict, values: dict) -> float | None:
+    stat = pick.get("stat")
+    if stat == "pra":
+        if any(key not in values for key in ("points", "rebounds", "assists")):
+            return None
+        return float(values["points"]) + float(values["rebounds"]) + float(values["assists"])
+    return float(values.get(stat, 0.0))
+
+
+def _roi_price(pick: dict) -> int | None:
+    if pick.get("oddsSource") in {"fanduel", "book"} and pick.get("priceAmerican") is not None:
+        return int(pick["priceAmerican"])
+    if pick.get("roiBasis") == "assumed-minus-110":
+        return -110
+    if pick.get("roiBasis") == "model-price" and pick.get("priceAmerican") is not None:
+        return int(pick["priceAmerican"])
+    return None
+
+
 def _settle(pick: dict, player: dict | None, graded_at: str) -> None:
     pick["gradedAt"] = graded_at
     if player is None or player.get("dnp"):
@@ -157,7 +176,11 @@ def _settle(pick: dict, player: dict | None, graded_at: str) -> None:
         pick["roiIncluded"] = False
         pick["note"] = "Did not play." if player else "Player was not in the final box score."
         return
-    actual = float(player["values"].get(pick["stat"], 0.0))
+    actual = _actual_value(pick, player.get("values") or {})
+    if actual is None:
+        pick["gradedAt"] = None
+        pick["note"] = "Box score did not include every part of this stat."
+        return
     line = float(pick["line"])
     if actual == line:
         status = "PUSH"
@@ -168,9 +191,8 @@ def _settle(pick: dict, player: dict | None, graded_at: str) -> None:
     pick["status"] = status
     pick["actual"] = actual
     pick["note"] = None
-    price = pick.get("priceAmerican") if pick.get("oddsSource") in {"fanduel", "book"} else None
-    if price is None and pick.get("roiBasis") == "assumed-minus-110":
-        price = -110
+    price = _roi_price(pick)
+    if price == -110 and pick.get("roiBasis") == "assumed-minus-110":
         pick["assumedPrice"] = -110
     if price is None or status in {"PUSH", "VOID"}:
         pick["profit"] = 0.0 if status in {"PUSH", "VOID"} else None

@@ -19,6 +19,8 @@ from pipeline.backtest import walk_forward
 from pipeline.board import annotate_bot_top10, build_catalog, build_picks, public_game
 from pipeline.team_model import project_game
 from pipeline.grader import bucket, grade_koat_file, grade_picks, parser_check, summarize_receipts
+from pipeline.milestones import build_milestone_file, public_ladder
+from pipeline.news import apply_injury_flags, build_news
 from pipeline.nba import fetch_nba
 from pipeline.nhl import fetch_nhl
 from pipeline.odds import fetch_odds, odds_key
@@ -34,7 +36,8 @@ STAKING = (
     "ROI is profit divided by units risked on settled picks that have a price: "
     "a stored book price, or -110 on a model-line main play. "
     "That -110 is an assumption for the ledger, not a quoted line. "
-    "Longshots without a book price stay in the hit rate and out of ROI."
+    "Longshots without a book price stay in the hit rate and out of ROI. "
+    "Top Milestones are a separate record. A settled rung uses its posted model price, not the board record."
 )
 
 
@@ -217,14 +220,30 @@ def main(argv: list[str] | None = None) -> int:
         "picks": picks,
         "catalog": catalog,
     }
-    receipts = _receipts(data_dir / "receipts.json", picks, client, moment)
+    milestone_file = build_milestone_file(
+        built_slates,
+        _read_json(data_dir / "milestones.json"),
+        failed_sports,
+    )
+    milestone_file["updatedAt"] = iso_z(moment)
+    milestone_file["updatedAtCt"] = format_ct_stamp(moment)
+    news = build_news(client, built_slates, _read_json(data_dir / "news.json"), moment, failed_sports)
+    out_names = {slate.sport: slate.out_names for slate in built_slates}
+    fresh_rows = [row for row in picks + catalog + milestone_file["ladders"] if row.get("sport") not in failed_sports]
+    apply_injury_flags(fresh_rows, news, out_names)
+    top_milestones = [row for row in milestone_file["ladders"] if row.get("topRank")]
+    receipts = _receipts(data_dir / "receipts.json", picks, client, moment, top_milestones)
     _write_checked(data_dir / "picks.json", board)
     _write_checked(data_dir / "players.json", player_file, compact=True)
+    public_milestones = dict(milestone_file)
+    public_milestones["ladders"] = [public_ladder(row) for row in milestone_file["ladders"]]
+    _write_checked(data_dir / "milestones.json", public_milestones, compact=True)
+    _write_checked(data_dir / "news.json", news)
     _write_checked(data_dir / "receipts.json", receipts)
     if backtest is not None:
         _write_checked(data_dir / "backtest.json", backtest)
     print(
-        f"[koat] wrote {len(picks)} picks and {len(player_file['players'])} player logs",
+        f"[koat] wrote {len(picks)} picks, {len(milestone_file['ladders'])} milestones, {len(top_milestones)} top milestones, and {len(player_file['players'])} player logs",
         flush=True,
     )
     return 0
@@ -268,17 +287,21 @@ def _preserve_catalog(previous: dict | None, sport: str, slate: date) -> list[di
     ]
 
 
-def _receipts(path: Path, fresh: list[dict], client: HttpClient, moment: datetime) -> dict:
+def _receipts(path: Path, fresh: list[dict], client: HttpClient, moment: datetime, milestones: list[dict] | None = None) -> dict:
     existing = _read_json(path) or {}
     picks = merge_picks(existing.get("picks") or [], fresh)
     notes = grade_picks(client, picks, now=moment)
+    milestone_rows = merge_milestones(existing.get("milestonePicks") or [], milestones or [])
+    notes.extend(grade_picks(client, milestone_rows, now=moment))
     koat = grade_koat_file(client, path.parent / "koat_picks.json", now=moment)
     notes.extend(koat["notes"])
     picks.sort(key=lambda pick: (pick.get("slateDate") or "", pick.get("startTimeUtc") or ""), reverse=True)
+    milestone_rows.sort(key=lambda pick: (pick.get("slateDate") or "", pick.get("sport") or "", pick.get("topRank") or 99))
     summary = summarize_receipts(picks)
     summary["byList"] = {
         "botTop10": bucket([pick for pick in picks if isinstance(pick.get("botRank"), int)]),
         "koatTop10": koat["record"],
+        "topMilestones": bucket(milestone_rows),
     }
     return {
         "updatedAt": iso_z(moment),
@@ -288,6 +311,7 @@ def _receipts(path: Path, fresh: list[dict], client: HttpClient, moment: datetim
         "notes": [redact(note) for note in notes],
         **summary,
         "picks": picks,
+        "milestonePicks": milestone_rows,
         "koatPicks": koat["picks"],
     }
 
@@ -320,6 +344,46 @@ def merge_picks(existing: list[dict], fresh: list[dict]) -> list[dict]:
             continue
         kept.append(row)
     return kept
+
+
+def merge_milestones(existing: list[dict], fresh: list[dict]) -> list[dict]:
+    """Republish today's Top Milestones. Graded rungs stay put and out of the prop record."""
+    fresh_rows = []
+    for pick in fresh:
+        row = dict(pick)
+        row.setdefault("status", "PENDING")
+        row.setdefault("actual", None)
+        row.setdefault("profit", None)
+        row.setdefault("gradedAt", None)
+        row.setdefault("roiIncluded", False)
+        row.setdefault("note", None)
+        fresh_rows.append(row)
+    fresh_dates = {row.get("slateDate") for row in fresh_rows}
+    graded_keys = {
+        _milestone_key(pick)
+        for pick in existing
+        if pick.get("slateDate") in fresh_dates and pick.get("status") != "PENDING"
+    }
+    kept = [
+        dict(pick)
+        for pick in existing
+        if not (pick.get("status") == "PENDING" and pick.get("slateDate") in fresh_dates)
+    ]
+    for row in fresh_rows:
+        if _milestone_key(row) in graded_keys:
+            continue
+        kept.append(row)
+    return kept
+
+
+def _milestone_key(pick: dict) -> tuple:
+    return (
+        pick.get("slateDate"),
+        pick.get("sport"),
+        str(pick.get("playerId")),
+        pick.get("stat"),
+        pick.get("rung"),
+    )
 
 
 def _key(pick: dict) -> tuple:

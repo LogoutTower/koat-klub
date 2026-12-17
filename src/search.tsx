@@ -16,12 +16,12 @@ export function GlobalSearch({
   return (
     <div className="global-search">
       <label className="search-label">
-        Search all props
+        Search props and milestones
         <span className="search-field">
           <input
             value={query}
             placeholder="Player, team, or stat"
-            aria-label="Search all props"
+            aria-label="Search props and milestones"
             onChange={(event) => onQuery(event.target.value)}
           />
           {query && (
@@ -40,7 +40,7 @@ export function GlobalSearch({
               <button key={pick.id} type="button" className="result" role="option" onClick={() => { onOpen(pick); onQuery(""); }}>
                 <strong>{pick.player}</strong>
                 <span>
-                  {pick.sport} · {pick.team} · {pick.statLabel} {pick.direction} {pick.lineDisplay}
+                  {pick.sport} · {pick.team} · {pick.kind === "milestone" ? `${pick.anytime ? "Anytime goal" : `${pick.lineDisplay} ${pick.statLabel}`}` : `${pick.statLabel} ${pick.direction} ${pick.lineDisplay}`}
                 </span>
               </button>
             ))

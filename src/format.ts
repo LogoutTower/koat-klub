@@ -68,7 +68,10 @@ export function slipText(legs: Pick[], slateDate: string, stake = 10, bookName =
   const estimated = legs.some((leg) => !leg.oddsSource || leg.oddsSource === "model");
   const lines = ["KOAT KLUB · Join The Winners Circle", slateDate, ""];
   legs.forEach((leg, index) => {
-    lines.push(`${index + 1}) ${leg.player} ${leg.direction} ${leg.lineDisplay} ${leg.statLabel} · ${oddsLabel(leg)}`);
+    const legName = leg.kind === "milestone"
+      ? `${leg.anytime ? "Anytime goal" : `${leg.lineDisplay} ${leg.statLabel}`}`
+      : `${leg.direction} ${leg.lineDisplay} ${leg.statLabel}`;
+    lines.push(`${index + 1}) ${leg.player} ${legName} · ${oddsLabel(leg)}`);
     lines.push(`   ${leg.matchup} · ${leg.startTimeCt}`);
     lines.push(
       `   Proj ${leg.projectionDisplay} · play up to ${leg.playUpToDisplay} · L5 ${leg.l5} · L10 ${leg.l10}`,

@@ -23,6 +23,7 @@ export interface Searchable {
   stat: string;
   statLabel: string;
   sport: string;
+  lineDisplay?: string;
 }
 
 export function statValue(values: Record<string, number> | undefined, stat: string): number | null {
@@ -109,7 +110,7 @@ export function filterProps<T extends Searchable>(rows: T[], query: string): T[]
 }
 
 function matches(row: Searchable, token: string): boolean {
-  const blob = [row.player, row.team, row.opponent, row.teamName, row.opponentName, row.statLabel, row.stat, row.sport]
+  const blob = [row.player, row.team, row.opponent, row.teamName, row.opponentName, row.statLabel, row.stat, row.sport, row.lineDisplay]
     .filter(Boolean)
     .join(" ")
     .toLowerCase();

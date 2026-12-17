@@ -94,16 +94,18 @@ img { max-width: 100%; display: block; }
 .stamp b { color: var(--text); font-weight: 600; }
 
 .tabs {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  display: flex;
+  flex-wrap: nowrap;
   gap: 4px;
   margin-top: 16px;
   padding: 4px;
+  overflow-x: auto;
   background: rgba(255,255,255,.03);
   border: 1px solid var(--line);
   border-radius: 16px;
 }
 .tabs button {
+  flex: none;
   height: 40px;
   border: 0;
   border-radius: 12px;
@@ -111,7 +113,7 @@ img { max-width: 100%; display: block; }
   color: var(--muted);
   font-weight: 600;
   font-size: 12px;
-  padding: 0 2px;
+  padding: 0 12px;
 }
 .tabs button[aria-selected="true"] {
   background: var(--lime);
@@ -775,3 +777,63 @@ details.how p { color: var(--muted); font-size: 13px; line-height: 1.5; }
 @media (prefers-reduced-motion: reduce) {
   .skeleton { animation: none; }
 }
+
+.ladder-card, .news-team {
+  margin-top: 12px;
+  padding: 14px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.ladder-card header, .news-team h4 {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0 0 8px;
+}
+.rungs { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.rungs li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 4px 8px;
+  align-items: center;
+}
+.rung-name, .rung-prob, .rung-odds { font-weight: 650; font-size: 13px; }
+.rung-track { grid-column: 1 / -1; height: 8px; border-radius: 99px; background: rgba(255,255,255,.08); overflow: hidden; }
+.rung-track span { display: block; height: 100%; background: var(--lime); }
+.rung-meta { grid-column: 1 / -1; color: var(--faint); font-size: 12px; }
+.rung-odds { color: var(--lime); }
+.rungs .slip-btn { min-width: 88px; height: 32px; }
+.news-team ul, .headlines { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.news-team li, .headlines a {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 8px;
+  align-items: start;
+}
+.headlines a {
+  display: block;
+  margin-top: 10px;
+  padding: 14px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  color: inherit;
+  text-decoration: none;
+}
+.headlines a p, .news-team p { margin: 2px 0 0; color: var(--muted); font-size: 13px; }
+.headlines a span { display: block; margin-top: 6px; color: var(--faint); font-size: 12px; }
+.news-focus { outline: 1px solid var(--lime); border-radius: 10px; }
+.injury-badge {
+  border: 1px solid rgba(212, 164, 76, .55);
+  background: rgba(212, 164, 76, .12);
+  color: #f0d7a2;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  padding: 3px 8px;
+}
+.injury-badge.teammate { border-color: rgba(255,255,255,.2); color: var(--muted); background: transparent; }
+.injury-badge.status-out, .injury-badge.status-ir { border-color: rgba(255, 120, 110, .5); color: #ffb4ad; background: rgba(255, 90, 80, .12); }

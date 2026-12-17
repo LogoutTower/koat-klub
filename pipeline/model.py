@@ -44,6 +44,7 @@ _STD_FLOOR = {
     ("NBA", "rebounds"): 1.8,
     ("NBA", "assists"): 1.4,
     ("NBA", "threes"): 0.8,
+    ("NBA", "pra"): 6.0,
     ("NHL", "points"): 0.55,
     ("NHL", "goals"): 0.32,
     ("NHL", "assists"): 0.45,

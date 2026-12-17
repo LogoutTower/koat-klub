@@ -56,6 +56,11 @@ export interface Pick {
   rationale: string[];
   tags: string[];
   headshot: string | null;
+  kind?: "milestone";
+  rung?: number;
+  anytime?: boolean;
+  topRank?: number | null;
+  injury?: InjuryFlag | null;
   units: number;
   roiBasis: string;
   status?: Grade;
@@ -63,6 +68,12 @@ export interface Pick {
   profit?: number | null;
   note?: string | null;
   assumedPrice?: number | null;
+}
+
+export interface InjuryFlag {
+  status: string | null;
+  newsId: string | null;
+  teammatesOut: string[];
 }
 
 export interface BookQuote {
@@ -161,9 +172,70 @@ export interface ReceiptsFile {
   byList?: {
     botTop10?: RecordBucket;
     koatTop10?: RecordBucket;
+    topMilestones?: RecordBucket;
   };
   picks: Pick[];
+  milestonePicks?: Pick[];
   koatPicks?: Pick[];
+}
+
+export interface Milestone extends Pick {
+  kind: "milestone";
+  rung: number;
+  anytime?: boolean;
+  l5Hits?: number | null;
+  l5N?: number | null;
+  l10Hits?: number | null;
+  l10N?: number | null;
+  seasonHits?: number | null;
+  seasonN?: number | null;
+  topRank: number | null;
+}
+
+export interface MilestonesFile {
+  slateDate: string;
+  updatedAt?: string;
+  updatedAtCt?: string;
+  method: string;
+  ladders: Milestone[];
+}
+
+export interface NewsInjury {
+  id: string;
+  team: string;
+  teamName: string;
+  player: string;
+  status: string;
+  injury: string | null;
+  updated: string | null;
+  updatedCt: string | null;
+}
+
+export interface NewsHeadline {
+  id: string;
+  headline: string;
+  blurb: string | null;
+  source: string;
+  url: string;
+  published: string | null;
+  timeCt: string | null;
+}
+
+export interface NewsSport {
+  ok: boolean;
+  stale: boolean;
+  updatedAt: string | null;
+  updatedAtCt: string | null;
+  note: string | null;
+  injuries: NewsInjury[];
+  headlines: NewsHeadline[];
+}
+
+export interface NewsFile {
+  updatedAt: string;
+  updatedAtCt: string;
+  source?: string;
+  sports: Record<string, NewsSport>;
 }
 
 export interface KoatEntry {

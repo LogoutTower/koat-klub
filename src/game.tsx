@@ -1,7 +1,8 @@
 import { PropCard } from "./components";
 import { GameStats } from "./gameStats";
+import { groupPlayers, RungList } from "./milestones";
 import { activePropFilter, PROP_FILTERS, propInFilter, visiblePropFilters } from "./playerMath";
-import type { Game, GameStatBlock, Pick, StatRow } from "./types";
+import type { Game, GameStatBlock, Milestone, Pick, StatRow } from "./types";
 
 export function GameView({
   game,
@@ -20,6 +21,8 @@ export function GameView({
   onOpenStat,
   propFilter,
   onPropFilter,
+  milestones,
+  onInjury,
 }: {
   game: Game;
   props: Pick[];
@@ -37,12 +40,15 @@ export function GameView({
   onOpenStat?: (row: StatRow, stat: string) => void;
   propFilter: string;
   onPropFilter: (id: string) => void;
+  milestones?: Milestone[];
+  onInjury?: (id: string | null) => void;
 }) {
   const categoryIds = (stats?.categories ?? [])
     .filter((category) => category.players.length > 0)
     .map((category) => category.id);
+  const gameRungs = (milestones ?? []).filter((row) => row.gameId === game.id);
   const chips = visiblePropFilters(game.sport, props.map((pick) => pick.stat), categoryIds);
-  const active = activePropFilter(propFilter, chips);
+  const active = propFilter === "milestones" && gameRungs.length ? "milestones" : activePropFilter(propFilter, chips);
   const activeChip = (PROP_FILTERS[game.sport] ?? []).find((chip) => chip.id === active);
   const ranked = [...props]
     .filter((pick) => propInFilter(pick.stat, active, game.sport))
@@ -87,6 +93,11 @@ export function GameView({
       </article>
       {chips.length > 0 && (
         <div className="prop-filters" role="group" aria-label="Prop filters">
+          {gameRungs.length > 0 && (
+            <button type="button" className="chip" aria-pressed={active === "milestones"} onClick={() => onPropFilter("milestones")}>
+              Milestones
+            </button>
+          )}
           {chips.map((chip) => (
             <button
               key={chip.id}
@@ -100,6 +111,22 @@ export function GameView({
           ))}
         </div>
       )}
+      {active === "milestones" ? (
+        <div className="game-ladders">
+          <h3 className="section-label">Milestones</h3>
+          <p className="note">Rungs close to each projection. The chance is the same model the props use.</p>
+          {groupPlayers(gameRungs).map((group) => (
+            <article key={group.playerId} className="ladder-card">
+              <header>
+                <button type="button" className="player-link" onClick={() => onOpenPlayer?.(group.rungs[0])}>{group.player}</button>
+                <span>{group.team}</span>
+              </header>
+              <RungList rungs={group.rungs} slipIds={slipIds} onSlip={onToggleSlip} onInjury={onInjury ?? (() => undefined)} />
+            </article>
+          ))}
+        </div>
+      ) : (
+      <>
       <GameStats
         sport={game.sport}
         block={stats}
@@ -120,6 +147,7 @@ export function GameView({
             pinned={pinned(awayBest.id)}
             onPin={onPin ? () => onPin(awayBest) : undefined}
             onOpenPlayer={onOpenPlayer ? () => onOpenPlayer(awayBest) : undefined}
+            onInjury={onInjury}
           />
         ) : (
           <div className="empty"><strong>No {game.away}{filterLabel ? ` ${filterLabel}` : ""} prop</strong><p>Nobody on {game.away} cleared a {filterLabel || "model"} side.</p></div>
@@ -134,6 +162,7 @@ export function GameView({
             pinned={pinned(homeBest.id)}
             onPin={onPin ? () => onPin(homeBest) : undefined}
             onOpenPlayer={onOpenPlayer ? () => onOpenPlayer(homeBest) : undefined}
+            onInjury={onInjury}
           />
         ) : (
           <div className="empty"><strong>No {game.home}{filterLabel ? ` ${filterLabel}` : ""} prop</strong><p>Nobody on {game.home} cleared a {filterLabel || "model"} side.</p></div>
@@ -158,9 +187,12 @@ export function GameView({
               pinned={pinned(pick.id)}
               onPin={onPin ? () => onPin(pick) : undefined}
               onOpenPlayer={onOpenPlayer ? () => onOpenPlayer(pick) : undefined}
+              onInjury={onInjury}
             />
           ))}
         </div>
+      )}
+      </>
       )}
     </section>
   );

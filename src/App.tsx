@@ -3,14 +3,16 @@ import { bookById, readBook, saveBook } from "./books";
 import { ComingSoon, Filters, Header, PropCard, ReceiptsView, SlipBody, SportTabs } from "./components";
 import { copyText, formatAmerican, money, parlayPrice, sameGame, slipText } from "./format";
 import { GameView } from "./game";
+import { MilestonesView } from "./milestones";
+import { NewsView } from "./news";
 import { GlobalSearch } from "./search";
 import { PlayerSheet } from "./sheet";
 import { DRAFT_KEY, TopTen, readDraft, togglePin } from "./top10";
-import type { BacktestFile, BoardFile, KoatFile, Pick, PlayersFile, ReceiptsFile, SheetRequest, StatRow } from "./types";
+import type { BacktestFile, BoardFile, KoatFile, MilestonesFile, NewsFile, Pick, PlayersFile, ReceiptsFile, SheetRequest, StatRow } from "./types";
 
 const SLIP_KEY = "koat-klub-slip-v1";
 
-type View = "NBA" | "NHL" | "NFL" | "top" | "receipts";
+type View = "NBA" | "NHL" | "NFL" | "milestones" | "news" | "top" | "receipts";
 
 export function App() {
   const [board, setBoard] = useState<BoardFile | null>(null);
@@ -39,6 +41,11 @@ export function App() {
   const [logsState, setLogsState] = useState<"idle" | "loading" | "ready" | "error">("idle");
   const [sheet, setSheet] = useState<SheetRequest | null>(null);
   const [propFilter, setPropFilter] = useState<{ NBA: string; NHL: string }>({ NBA: "all", NHL: "all" });
+  const [milestones, setMilestones] = useState<MilestonesFile | null>(null);
+  const [news, setNews] = useState<NewsFile | null>(null);
+  const [newsFocus, setNewsFocus] = useState<string | null>(null);
+  const [milestoneSport, setMilestoneSport] = useState<"NBA" | "NHL">("NBA");
+  const [milestoneGame, setMilestoneGame] = useState<string | null>(null);
 
   useEffect(() => {
     const base = import.meta.env.BASE_URL;
@@ -67,6 +74,14 @@ export function App() {
       .catch((reason: unknown) => {
         setError(reason instanceof Error ? reason.message : "Could not load the board");
       });
+    fetch(`${base}data/milestones.json`)
+      .then((response) => (response.ok ? (response.json() as Promise<MilestonesFile>) : null))
+      .then((file) => setMilestones(file))
+      .catch(() => setMilestones(null));
+    fetch(`${base}data/news.json`)
+      .then((response) => (response.ok ? (response.json() as Promise<NewsFile>) : null))
+      .then((file) => setNews(file))
+      .catch(() => setNews(null));
   }, []);
 
   useEffect(() => {
@@ -91,8 +106,9 @@ export function App() {
     const live = new Set(board.picks.map((pick) => pick.id));
     for (const entry of koatFile?.picks ?? []) live.add(entry.pick?.id ?? entry.id);
     for (const row of board.catalog ?? []) live.add(row.id);
+    for (const row of milestones?.ladders ?? []) live.add(row.id);
     setSlipIds((current) => current.filter((id) => live.has(id)));
-  }, [board, koatFile]);
+  }, [board, koatFile, milestones]);
 
   const visible = useMemo(() => {
     if (view !== "NBA" && view !== "NHL") return [];
@@ -183,6 +199,19 @@ export function App() {
     });
   }
 
+  function openInjury(id: string | null) {
+    setNewsFocus(id);
+    setView("news");
+    setSheet(null);
+    setGameId(null);
+    setDrawer(false);
+  }
+
+  useEffect(() => {
+    if (view !== "news" || !newsFocus) return;
+    document.getElementById(newsFocus)?.scrollIntoView({ block: "center" });
+  }, [news, newsFocus, view]);
+
   function pinPick(pick: Pick) {
     if (!board) return;
     const next = togglePin(draft, pick, board.meta.slateDate);
@@ -221,7 +250,7 @@ export function App() {
       {board && (
         <GlobalSearch
           query={find}
-          picks={board.catalog?.length ? board.catalog : picks}
+          picks={[...(board.catalog?.length ? board.catalog : picks), ...(milestones?.ladders ?? [])]}
           onQuery={setFind}
           onOpen={openPlayer}
         />
@@ -240,6 +269,21 @@ export function App() {
         </div>
       )}
       {board && view === "NFL" && <ComingSoon />}
+      {board && view === "milestones" && (
+        <MilestonesView
+          file={milestones}
+          games={board.games}
+          sport={milestoneSport}
+          gameId={milestoneGame}
+          slipIds={slipIds}
+          onSport={(sport) => { setMilestoneSport(sport); setMilestoneGame(null); }}
+          onGame={setMilestoneGame}
+          onSlip={toggleSlip}
+          onOpen={openPlayer}
+          onInjury={openInjury}
+        />
+      )}
+      {board && view === "news" && <NewsView file={news} games={board.games} focusId={newsFocus} />}
       {board && receipts && view === "receipts" && <ReceiptsView receipts={receipts} backtest={backtest} />}
       {board && view === "top" && (
         <div className="shell">
@@ -305,6 +349,8 @@ export function App() {
                 onOpenStat={openStat}
                 propFilter={propFilter[view]}
                 onPropFilter={(id) => setPropFilter((current) => ({ ...current, [view]: id }))}
+                milestones={milestones?.ladders}
+                onInjury={openInjury}
               />
             ) : (
             <>
@@ -352,6 +398,7 @@ export function App() {
                     pinned={draft.picks.some((entry) => entry.id === pick.id)}
                     onPin={koatMode ? () => pinPick(pick) : undefined}
                     onOpenPlayer={() => openPlayer(pick)}
+                    onInjury={openInjury}
                   />
                 ))}
               </div>
@@ -428,6 +475,10 @@ export function App() {
           loading={logsState === "idle" || logsState === "loading"}
           error={logsState === "error"}
           onClose={() => setSheet(null)}
+          rungs={(milestones?.ladders ?? []).filter((rung) => rung.sport === sheet.sport && rung.playerId === sheet.playerId)}
+          slipIds={slipIds}
+          onSlip={toggleSlip}
+          onInjury={openInjury}
         />
       )}
     </div>

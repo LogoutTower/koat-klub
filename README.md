@@ -14,7 +14,7 @@ npm install
 npm run dev
 ```
 
-The pipeline writes `public/data/picks.json`, `public/data/receipts.json`, and `public/data/backtest.json`. The site reads those files. `npm run build` typechecks and writes `dist/`. `npm run preview` serves that build.
+The pipeline writes `public/data/picks.json`, `public/data/players.json`, `public/data/milestones.json`, `public/data/news.json`, `public/data/receipts.json`, and `public/data/backtest.json`. The site reads those files. `npm run build` typechecks and writes `dist/`. `npm run preview` serves that build.
 
 ```bash
 python3 -m pipeline.run_daily --date 2026-12-16   # US Central slate date
@@ -31,7 +31,11 @@ The **Top 10** tab ranks Bot's Top 10 across NBA and NHL. The first five include
 
 NBA and NHL tabs list every game. A game page ranks that game's props by model edge, names the best prop on each team, and shows a moneyline, spread, and total (plus an NHL puck line) from team scoring, pace, home court or ice, and rest. Those prices say Model Odds. If a team's scoring is missing, the page says so and does not invent a number. Filter chips on that page (All, and only the categories that have a prop or a stat row) narrow the stats tables, the ranked props, and the best prop on each team. The last chip stays selected while you change games. The same page has a stats section by prop category. Season, last 5, last 10, and home or away averages come from the player's game log. A cell stays blank when that stat was not in the feed. Opponent rebounds, assists, threes, steals, blocks, and NHL player points allowed are not in the standings feed, so those ranks stay blank. Games with 0:00 or missing minutes are left out of those averages, the charts, and the model. An NBA appearance under 3 minutes is left out the same way. NHL keeps any time on ice above 0:00. Game logs live in `public/data/players.json`, which the hourly job publishes with the board. It still does not touch `koat_picks.json`.
 
-A search box at the top filters every prop by player, team, or stat. Tapping a player name or a prop card opens a sheet with last-5, last-10, and head-to-head bars. The dashed line is today's posted prop line. Bars are marked hit or miss only when that line exists.
+A search box at the top filters every prop and milestone by player, team, or stat. Tapping a player name or a prop card opens a sheet with last-5, last-10, and head-to-head bars, plus that stat's milestone ladder when a rung is close to the projection. The dashed line is today's posted prop line. Bars are marked hit or miss only when that line exists.
+
+The Milestones tab lists Top Milestones, at most 10 a sport, and the ladders for a selected game. A rung such as 20+ uses the same projection as the props. The page shows the model hit chance, last 5, last 10, head-to-head, and season rates, and Model Odds after about 4.5% vig. Game pages have a Milestones chip. Receipts track Top Milestones on their own and do not mix them into the board, Bot, or Koat records.
+
+The News tab shows ESPN injury reports and headlines. Each headline links to the original story. The page stores the headline and a short blurb, not the article. If a feed fails, the last saved report stays up with its time. A pick or milestone shows a small injury badge when that player is listed or a high-usage teammate is out. Injuries and headlines live in `public/data/news.json`. Milestones live in `public/data/milestones.json`. The hourly job commits both and still does not touch `koat_picks.json`.
 
 When `ODDS_API_KEY` is set, one request per game asks FanDuel, DraftKings, BetMGM, Caesars, Fanatics, bet365, and ESPN BET together. The pipeline makes at most two live pulls per Central day and reuses the saved response for 20 hours. Each prop then shows the best line and the other books. Without a key, cards stay on model estimates. The slip remembers a preferred book. Copy slip copies the legs. Open in that book opens its site. A link cannot pre-fill the bet, and the slip says so.
 

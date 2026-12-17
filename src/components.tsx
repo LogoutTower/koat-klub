@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { BOOKS, bookById, bookHref } from "./books";
 import { formatAmerican, money, oddsLabel, parlayPrice, pct, recordLine, sameGame, signedPct, signedUnits } from "./format";
+import { InjuryBadge } from "./injury";
 import type { BacktestFile, BoardFile, Pick, ReceiptsFile } from "./types";
 
 export function Header({
@@ -58,12 +59,14 @@ export function SportTabs({
   onChange,
 }: {
   view: string;
-  onChange: (view: "NBA" | "NHL" | "NFL" | "top" | "receipts") => void;
+  onChange: (view: "NBA" | "NHL" | "NFL" | "milestones" | "news" | "top" | "receipts") => void;
 }) {
   const tabs = [
     ["NBA", "NBA"],
     ["NHL", "NHL"],
     ["NFL", "NFL"],
+    ["milestones", "Milestones"],
+    ["news", "News"],
     ["top", "Top 10"],
     ["receipts", "Receipts"],
   ] as const;
@@ -173,6 +176,7 @@ export function PropCard({
   pinned,
   onPin,
   onOpenPlayer,
+  onInjury,
 }: {
   pick: Pick;
   open: boolean;
@@ -185,6 +189,7 @@ export function PropCard({
   pinned?: boolean;
   onPin?: () => void;
   onOpenPlayer?: () => void;
+  onInjury?: (id: string | null) => void;
 }) {
   return (
     <article className={`card ${pick.direction}${onOpenPlayer ? " tappable" : ""}`} onClick={onOpenPlayer}>
@@ -230,6 +235,7 @@ export function PropCard({
         {pick.h2hDisplay ? <span className="pill h2h">{pick.h2hDisplay}</span> : null}
         <span className="pill edge">Edge {pick.edgeScore}</span>
         {(pick.oddsSource === "model" || !pick.oddsSource) && <span className="pill model">Model Odds</span>}
+        {pick.injury && onInjury && <InjuryBadge injury={pick.injury} onOpen={onInjury} />}
       </div>
       {pick.bookQuotes && pick.bookQuotes.length > 0 && (
         <p className="books">
@@ -343,7 +349,7 @@ export function SlipBody({
         <div className="leg" key={leg.id}>
           <div>
             <h4>{index + 1}. {leg.player}</h4>
-            <p>{leg.direction} {leg.lineDisplay} {leg.statLabel} · {oddsLabel(leg)}</p>
+            <p>{leg.kind === "milestone" ? `${leg.anytime ? "Anytime goal" : `${leg.lineDisplay} ${leg.statLabel}`}` : `${leg.direction} ${leg.lineDisplay} ${leg.statLabel}`} · {oddsLabel(leg)}</p>
             <p>{leg.matchup} · {leg.startTimeCt}</p>
           </div>
           <button type="button" className="icon-x" aria-label={`Remove ${leg.player}`} onClick={() => onRemove(leg.id)}>
@@ -438,6 +444,12 @@ export function ReceiptsView({
             {recordLine(receipts.byList?.koatTop10 ?? emptyRecord())} · {pct(receipts.byList?.koatTop10?.hitRate)}
           </b>
         </article>
+        <article>
+          <span>Top Milestones</span>
+          <b>
+            {recordLine(receipts.byList?.topMilestones ?? emptyRecord())} · {pct(receipts.byList?.topMilestones?.hitRate)}
+          </b>
+        </article>
       </div>
       {backtest && (
         <aside className="check">
@@ -477,6 +489,24 @@ export function ReceiptsView({
           </li>
         ))}
       </ul>
+      {(receipts.milestonePicks ?? []).length > 0 && (
+        <>
+          <h3 className="section-label">Top Milestones</h3>
+          <ul className="history">
+            {(receipts.milestonePicks ?? []).map((pick) => (
+              <li key={`${pick.id}-${pick.status}`}>
+                <span className={`badge ${pick.status ?? "PENDING"}`}>{pick.status ?? "PENDING"}</span>
+                <div>
+                  <strong>{pick.player}</strong>
+                  <p>{pick.anytime ? "Anytime goal" : `${pick.lineDisplay} ${pick.statLabel}`} · {pick.matchup}</p>
+                  <p>{pick.slateDate} · {pick.sport}</p>
+                </div>
+                <b>{pick.actual == null ? "—" : pick.actual}</b>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
       <p className="fine">{receipts.staking}</p>
     </section>
   );
