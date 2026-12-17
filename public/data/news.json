@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T07:00:48Z",
-  "updatedAtCt": "Dec 17, 1:00 AM CT",
+  "updatedAt": "2026-12-17T11:26:12Z",
+  "updatedAtCt": "Dec 17, 5:26 AM CT",
   "source": "ESPN public injury and news feeds",
   "sports": {
     "NBA": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-17T07:00:48Z",
-      "updatedAtCt": "Dec 17, 1:00 AM CT",
+      "updatedAt": "2026-12-17T11:26:12Z",
+      "updatedAtCt": "Dec 17, 5:26 AM CT",
       "note": null,
       "injuries": [
         {
@@ -807,8 +807,8 @@
           "player": "Luke Kennard",
           "status": "Out",
           "injury": "Back Sprain",
-          "updated": "2026-12-17T06:01Z",
-          "updatedCt": "Thu 12:01 AM CT"
+          "updated": "2026-12-17T11:01Z",
+          "updatedCt": "Thu 5:01 AM CT"
         },
         {
           "id": "injury-nba-phx-markwilliams",
@@ -1023,120 +1023,120 @@
       ],
       "headlines": [
         {
-          "id": "headline-50806895",
-          "headline": "Shams breaks down details of Aaron Gordon's trade from Nuggets to Clippers",
-          "blurb": null,
+          "id": "headline-50807955",
+          "headline": "Portland takes on Indiana on 4-game losing streak",
+          "blurb": "Portland Trail Blazers (15-11, eighth in the Western Conference) vs. Indiana Pacers (11-15, ninth in the Eastern Conference)",
           "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50806895/shams-breaks-details-aaron-gordon-trade-nuggets-clippers",
-          "published": "2026-12-17T06:11:44Z",
-          "timeCt": "Thu 12:11 AM CT"
+          "url": "https://www.espn.com/nba/preview?gameId=401910130",
+          "published": "2026-12-17T10:05:33Z",
+          "timeCt": "Thu 4:05 AM CT"
         },
         {
-          "id": "headline-50806765",
-          "headline": "Luka: I have good memories of playing in Minnesota",
-          "blurb": null,
+          "id": "headline-50807952",
+          "headline": "Phoenix visits Milwaukee following Booker's 40-point showing",
+          "blurb": "Phoenix Suns (12-14, 11th in the Western Conference) vs. Milwaukee Bucks (5-23, 15th in the Eastern Conference)",
           "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50806765/good-memories-playing-minnesota",
-          "published": "2026-12-17T05:56:04Z",
-          "timeCt": "Wed 11:56 PM CT"
+          "url": "https://www.espn.com/nba/preview?gameId=401910141",
+          "published": "2026-12-17T10:04:32Z",
+          "timeCt": "Thu 4:04 AM CT"
         },
         {
-          "id": "headline-50806641",
-          "headline": "Lakers hold off Timberwolves 121-118 with Luka Doncic's 42 points and tough late defense",
-          "blurb": "Luka Doncic returned from injury with a 31-point first quarter, the most in team history, and led the",
+          "id": "headline-50807885",
+          "headline": "Wizards take on the Knicks on 3-game losing streak",
+          "blurb": "New York Knicks (15-12, sixth in the Eastern Conference) vs. Washington Wizards (9-18, 13th in the Eastern Conference)",
           "source": "ESPN",
-          "url": "https://www.espn.com/nba/recap?gameId=401910129",
-          "published": "2026-12-17T05:33:32Z",
-          "timeCt": "Wed 11:33 PM CT"
+          "url": "https://www.espn.com/nba/preview?gameId=401910135",
+          "published": "2026-12-17T09:54:34Z",
+          "timeCt": "Thu 3:54 AM CT"
         },
         {
-          "id": "headline-50806591",
-          "headline": "Los Angeles Lakers vs. Minnesota Timberwolves: Game Highlights",
-          "blurb": null,
+          "id": "headline-50807884",
+          "headline": "Utah takes on Boston, seeks to end 3-game slide",
+          "blurb": "Utah Jazz (7-21, 13th in the Western Conference) vs. Boston Celtics (19-8, first in the Eastern Conference)",
           "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50806591/game-highlights",
-          "published": "2026-12-17T05:22:40Z",
-          "timeCt": "Wed 11:22 PM CT"
+          "url": "https://www.espn.com/nba/preview?gameId=401910136",
+          "published": "2026-12-17T09:54:33Z",
+          "timeCt": "Thu 3:54 AM CT"
         },
         {
-          "id": "headline-50423627",
-          "headline": "2026-27 NBA trade grades: Aaron Gordon, Michael Porter Jr. and more deals",
-          "blurb": "We're grading the biggest NBA trades of the season, including the deal that sent Gordon, Nnaji and picks to the Clippers for Hachimura, Jones Jr. and Dunn.",
+          "id": "headline-50807883",
+          "headline": "Oklahoma City faces Charlotte on 3-game win streak",
+          "blurb": "Oklahoma City Thunder (14-12, ninth in the Western Conference) vs. Charlotte Hornets (8-17, 14th in the Eastern Conference)",
           "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams",
-          "published": "2026-12-17T05:32:09Z",
-          "timeCt": "Wed 11:32 PM CT"
+          "url": "https://www.espn.com/nba/preview?gameId=401910133",
+          "published": "2026-12-17T09:54:32Z",
+          "timeCt": "Thu 3:54 AM CT"
         },
         {
-          "id": "headline-50806066",
-          "headline": "Milwaukee Bucks vs. Houston Rockets: Game Highlights",
-          "blurb": null,
+          "id": "headline-50807882",
+          "headline": "Sacramento faces New Orleans on 5-game road slide",
+          "blurb": "Sacramento Kings (3-22, 15th in the Western Conference) vs. New Orleans Pelicans (8-20, 12th in the Western Conference)",
           "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50806066/game-highlights",
-          "published": "2026-12-17T04:22:35Z",
-          "timeCt": "Wed 10:22 PM CT"
+          "url": "https://www.espn.com/nba/preview?gameId=401910143",
+          "published": "2026-12-17T09:53:34Z",
+          "timeCt": "Thu 3:53 AM CT"
         },
         {
-          "id": "headline-50806064",
-          "headline": "Rockets beat Bucks 122-111 to bounce back after losing 2 straight games",
-          "blurb": "Kevin Durant scored 21 points in 29 minutes, and the Houston Rockets easily avoided a third straight loss by beating the Milwaukee Bucks 122-111 on Wednesday night.",
+          "id": "headline-50807881",
+          "headline": "Minnesota hosts Los Angeles after Doncic's 42-point showing",
+          "blurb": "Los Angeles Lakers (20-6, second in the Western Conference) vs. Minnesota Timberwolves (20-8, fourth in the Western Conference)",
           "source": "ESPN",
-          "url": "https://www.espn.com/nba/recap?gameId=401910128",
-          "published": "2026-12-17T04:31:32Z",
-          "timeCt": "Wed 10:31 PM CT"
+          "url": "https://www.espn.com/nba/preview?gameId=401910142",
+          "published": "2026-12-17T09:53:33Z",
+          "timeCt": "Thu 3:53 AM CT"
         },
         {
-          "id": "headline-50806057",
-          "headline": "Jalen Brunson's 25 points and clutch play lift the Knicks over the Pelicans 114-113",
-          "blurb": "Jalen Brunson scored five of his 25 points in the final 1:08, and the New York Knicks outlasted the New Orleans Pelicans 114-113 on Wednesday night.",
+          "id": "headline-50807880",
+          "headline": "Pistons take on the Cavaliers on 3-game losing streak",
+          "blurb": "Cleveland Cavaliers (11-16, 10th in the Eastern Conference) vs. Detroit Pistons (15-11, fifth in the Eastern Conference)",
           "source": "ESPN",
-          "url": "https://www.espn.com/nba/recap?gameId=401910126",
-          "published": "2026-12-17T05:01:44Z",
-          "timeCt": "Wed 11:01 PM CT"
+          "url": "https://www.espn.com/nba/preview?gameId=401910138",
+          "published": "2026-12-17T09:53:32Z",
+          "timeCt": "Thu 3:53 AM CT"
         },
         {
-          "id": "headline-50806042",
-          "headline": "New York Knicks vs. New Orleans Pelicans: Game Highlights",
-          "blurb": null,
+          "id": "headline-50807876",
+          "headline": "Philadelphia takes on Dallas, looks to stop 4-game slide",
+          "blurb": "Dallas Mavericks (15-10, sixth in the Western Conference) vs. Philadelphia 76ers (18-9, second in the Eastern Conference)",
           "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50806042/game-highlights",
-          "published": "2026-12-17T04:10:01Z",
-          "timeCt": "Wed 10:10 PM CT"
+          "url": "https://www.espn.com/nba/preview?gameId=401910131",
+          "published": "2026-12-17T09:52:33Z",
+          "timeCt": "Thu 3:52 AM CT"
         },
         {
-          "id": "headline-50805945",
-          "headline": "Matas Buzelis scores 19 and reserves help Bulls to biggest win since 2023, 131-96 over Jazz",
-          "blurb": "Matas Buzelis scored 19 points and reserve Buddy Hield added 16 as the Chicago Bulls got 62 points from their bench and routed the Utah Jazz 131-96 on Wednesday night for their…",
+          "id": "headline-50807875",
+          "headline": "Memphis plays Houston, aims for 4th straight win",
+          "blurb": "Houston Rockets (20-7, third in the Western Conference) vs. Memphis Grizzlies (19-9, fifth in the Western Conference)",
           "source": "ESPN",
-          "url": "https://www.espn.com/nba/recap?gameId=401910124",
-          "published": "2026-12-17T03:51:33Z",
-          "timeCt": "Wed 9:51 PM CT"
+          "url": "https://www.espn.com/nba/preview?gameId=401910140",
+          "published": "2026-12-17T09:52:32Z",
+          "timeCt": "Thu 3:52 AM CT"
         },
         {
-          "id": "headline-50805911",
-          "headline": "Coward scores 27 points to help the Grizzlies beat the Heat 113-106",
-          "blurb": "Cedric Coward scored 17 of his 27 points in the fourth quarter and the Memphis Grizzlies beat the Miami Heat 113-106 on Wednesday night for their fourth victory in five games.",
+          "id": "headline-50807872",
+          "headline": "San Antonio plays Chicago, looks for 7th straight home win",
+          "blurb": "Chicago Bulls (11-15, eighth in the Eastern Conference) vs. San Antonio Spurs (23-5, first in the Western Conference)",
           "source": "ESPN",
-          "url": "https://www.espn.com/nba/recap?gameId=401910125",
-          "published": "2026-12-17T03:48:33Z",
-          "timeCt": "Wed 9:48 PM CT"
+          "url": "https://www.espn.com/nba/preview?gameId=401910144",
+          "published": "2026-12-17T09:49:33Z",
+          "timeCt": "Thu 3:49 AM CT"
         },
         {
-          "id": "headline-50028196",
-          "headline": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-          "blurb": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
+          "id": "headline-50807869",
+          "headline": "Orlando takes road win streak into matchup with Brooklyn",
+          "blurb": "Orlando Magic (13-12, seventh in the Eastern Conference) vs. Brooklyn Nets (9-17, 12th in the Eastern Conference)",
           "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-          "published": "2026-12-17T04:33:11Z",
-          "timeCt": "Wed 10:33 PM CT"
+          "url": "https://www.espn.com/nba/preview?gameId=401910137",
+          "published": "2026-12-17T09:48:42Z",
+          "timeCt": "Thu 3:48 AM CT"
         }
       ]
     },
     "NHL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-17T07:00:48Z",
-      "updatedAtCt": "Dec 17, 1:00 AM CT",
+      "updatedAt": "2026-12-17T11:26:12Z",
+      "updatedAtCt": "Dec 17, 5:26 AM CT",
       "note": null,
       "injuries": [
         {
@@ -2192,6 +2192,51 @@
       ],
       "headlines": [
         {
+          "id": "headline-50808011",
+          "headline": "Golden Knights take losing streak into home matchup against the Islanders",
+          "blurb": "New York Islanders (15-12-7, in the Metropolitan Division) vs. Vegas Golden Knights (19-8-8, in the Pacific Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401892960",
+          "published": "2026-12-17T10:11:32Z",
+          "timeCt": "Thu 4:11 AM CT"
+        },
+        {
+          "id": "headline-50808005",
+          "headline": "Rangers host the Predators after Lafreniere's 2-goal game",
+          "blurb": "Nashville Predators (17-10-7, in the Central Division) vs. New York Rangers (18-15-2, in the Metropolitan Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401892955",
+          "published": "2026-12-17T10:09:37Z",
+          "timeCt": "Thu 4:09 AM CT"
+        },
+        {
+          "id": "headline-50808004",
+          "headline": "Ottawa hosts Chicago following Stutzle's 2-goal game",
+          "blurb": "Chicago Blackhawks (12-20-2, in the Central Division) vs. Ottawa Senators (22-9-5, in the Atlantic Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401891810",
+          "published": "2026-12-17T10:09:35Z",
+          "timeCt": "Thu 4:09 AM CT"
+        },
+        {
+          "id": "headline-50808001",
+          "headline": "Wild take on the Ducks following overtime victory",
+          "blurb": "Anaheim Ducks (17-16-3, in the Pacific Division) vs. Minnesota Wild (23-7-6, in the Central Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401892958",
+          "published": "2026-12-17T10:08:32Z",
+          "timeCt": "Thu 4:08 AM CT"
+        },
+        {
+          "id": "headline-50807942",
+          "headline": "Sabres play the Canadiens following Zucker's 2-goal game",
+          "blurb": "Montreal Canadiens (17-12-6, in the Atlantic Division) vs. Buffalo Sabres (16-13-5, in the Atlantic Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401892954",
+          "published": "2026-12-17T10:01:33Z",
+          "timeCt": "Thu 4:01 AM CT"
+        },
+        {
           "id": "headline-50806919",
           "headline": "San Jose Sharks vs. Vegas Golden Knights: Game Highlights",
           "blurb": null,
@@ -2215,8 +2260,8 @@
           "blurb": "Macklin Celebrini and Ivar Stenberg of the Sharks surpassed a mark set by Wayne Gretzky and Jari Kurri in 1981 with simultaneous 11-game point streaks.",
           "source": "ESPN",
           "url": "https://www.espn.com/nhl/story/_/id/50806851/sharks-macklin-celebrini-ivar-stenberg-set-nhl-points-streak-mark",
-          "published": "2026-12-17T06:12:50Z",
-          "timeCt": "Thu 12:12 AM CT"
+          "published": "2026-12-17T07:28:27Z",
+          "timeCt": "Thu 1:28 AM CT"
         },
         {
           "id": "headline-48431082",
@@ -2253,51 +2298,6 @@
           "url": "https://www.espn.com/video/clip/_/id/50806537/game-highlights",
           "published": "2026-12-17T05:13:21Z",
           "timeCt": "Wed 11:13 PM CT"
-        },
-        {
-          "id": "headline-50806519",
-          "headline": "Nicolas Roy has 1st NHL hat trick as Avalanche beat the Islanders 5-3",
-          "blurb": "Nicolas Roy had his first NHL hat trick, Cale Makar added three assists in his 500th game and the Colorado Avalanche beat the New York Islanders 5-3 on Wednesday night.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/recap?gameId=401892943",
-          "published": "2026-12-17T05:06:32Z",
-          "timeCt": "Wed 11:06 PM CT"
-        },
-        {
-          "id": "headline-50806398",
-          "headline": "Cutter Gauthier breaks a tie with his 29th goal, leads surging Ducks past Canucks 4-2",
-          "blurb": "Cutter Gauthier broke a tie with his NHL-leading 29th goal early in the third period, and Beckett Sennecke had a goal and an assist in the Anaheim Ducks' 4-2 victory over the…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/recap?gameId=401892944",
-          "published": "2026-12-17T04:54:34Z",
-          "timeCt": "Wed 10:54 PM CT"
-        },
-        {
-          "id": "headline-50805638",
-          "headline": "New York Rangers vs. Philadelphia Flyers: Game Highlights",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50805638/game-highlights",
-          "published": "2026-12-17T03:30:14Z",
-          "timeCt": "Wed 9:30 PM CT"
-        },
-        {
-          "id": "headline-50805498",
-          "headline": "Flyers hold off the Rangers 4-2 for their 3rd straight victory to open 4-game homestand",
-          "blurb": "Matvei Michkov scored early, Joseph Woll made 24 saves and the Philadelphia Flyers beat the New York Rangers 4-2 on Wednesday night for their third straight victory to open a…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/recap?gameId=401892942",
-          "published": "2026-12-17T03:18:45Z",
-          "timeCt": "Wed 9:18 PM CT"
-        },
-        {
-          "id": "headline-50802572",
-          "headline": "The New Jersey Devils have run out of L's -- in the team store",
-          "blurb": "Star goaltender Connor Hellebuyck's jersey has been so popular since his trade that the team store has run out of one of the letters needed to custom-make the sweater.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/story/_/id/50802572/new-jersey-devils-team-store-letter-l",
-          "published": "2026-12-17T00:32:43Z",
-          "timeCt": "Wed 6:32 PM CT"
         }
       ]
     }

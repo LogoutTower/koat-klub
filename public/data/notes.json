@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T07:00:48Z",
-  "updatedAtCt": "Dec 17, 1:00 AM CT",
+  "updatedAt": "2026-12-17T11:26:12Z",
+  "updatedAtCt": "Dec 17, 5:26 AM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -528,7 +528,7 @@
             },
             {
               "id": "story-story-nba-6583-career-double_double-500",
-              "text": "Anthony Davis has 499 career double-doubles and averages 0.7 per game. Needs 1 more for 500. That is inside 1.5× the average (1.05).",
+              "text": "Anthony Davis has 499 career double-doubles and averages 0.71 per game. Needs 1 more for 500. That is inside 1.5× the average (1.06).",
               "facts": [
                 "ESPN career totals"
               ],
@@ -541,7 +541,7 @@
             },
             {
               "id": "story-story-nba-5174563-career-assists-500",
-              "text": "Kyshawn George has 499 career assists and averages 4.46 per game. Needs 1 more for 500. That is inside 1.5× the average (6.69).",
+              "text": "Kyshawn George has 499 career assists and averages 4.33 per game. Needs 1 more for 500. That is inside 1.5× the average (6.5).",
               "facts": [
                 "ESPN career totals"
               ],
