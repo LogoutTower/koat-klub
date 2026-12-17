@@ -1055,6 +1055,20 @@
       "target": 13
     },
     {
+      "id": "story-nfl-4259545-return",
+      "kind": "return",
+      "sport": "NFL",
+      "slateDate": "2026-12-17",
+      "playerId": "4259545",
+      "player": "D'Andre Swift",
+      "team": "CHI",
+      "opponent": "BUF",
+      "gameId": "401873126",
+      "url": "https://www.espn.com/nfl/story/_/id/50811854/bears-rb-dandre-swift-return-lineup-vs-bills",
+      "source": "ESPN",
+      "text": "ESPN headline: Bears RB D'Andre Swift to return to lineup vs. Bills"
+    },
+    {
       "id": "story-nfl-4374302-season-receptions-100",
       "kind": "season",
       "sport": "NFL",
@@ -5568,6 +5582,6 @@
       "text": "Cutter Gauthier has a goal in 4 straight counted games and averages 0.83 per game. One more makes it 5."
     }
   ],
-  "updatedAt": "2026-12-17T20:42:31Z",
-  "updatedAtCt": "Dec 17, 2:42 PM CT"
+  "updatedAt": "2026-12-17T20:52:56Z",
+  "updatedAtCt": "Dec 17, 2:52 PM CT"
 }
