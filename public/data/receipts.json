@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T00:15:30Z",
-  "updatedAtCt": "Dec 16, 6:15 PM CT",
+  "updatedAt": "2026-12-17T00:22:17Z",
+  "updatedAtCt": "Dec 16, 6:22 PM CT",
   "timezone": "America/Chicago",
   "staking": "Flat 1 unit on main plays and 0.5 units on longshots. Hit rate is wins divided by wins plus losses. Pushes, voids, and pending picks are not wins. ROI is profit divided by units risked on settled picks that have a price: a stored book price, or -110 on a model-line main play. That -110 is an assumption for the ledger, not a quoted line. Longshots without a book price stay in the hit rate and out of ROI.",
   "notes": [],
@@ -901,7 +901,7 @@
       "sampleGames": 36,
       "rationale": [
         "Projects 2.7 shots on goal against a 1.5 model line (L5 3.2, L10 2.3, season 1.6).",
-        "Cleared 1.5 in 5/5 and 7/10, away at ANA (8th of 32 in fewest shots against, 25.5 vs 27.1 league)."
+        "Cleared 1.5 in 5/5 and 7/10, away at ANA (8th of 32 in fewest shots against, 25.5 vs 27.2 league)."
       ],
       "tags": [
         "Away"
@@ -969,7 +969,7 @@
       "sampleGames": 34,
       "rationale": [
         "Projects 1.7 shots on goal against a 2.5 model line (L5 1.2, L10 1.6, season 1.9).",
-        "Stayed under 2.5 in 5/5 and 8/10, home vs VAN (27th of 32 in fewest shots against, 29.6 vs 27.1 league), with 2 days of rest."
+        "Stayed under 2.5 in 5/5 and 8/10, home vs VAN (27th of 32 in fewest shots against, 29.6 vs 27.2 league), with 2 days of rest."
       ],
       "tags": [
         "Home",
@@ -1006,7 +1006,7 @@
       "direction": "UNDER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 3.4255,
+      "projection": 3.4254,
       "projectionDisplay": "3.4",
       "line": 4.5,
       "lineDisplay": "4.5",
@@ -1038,7 +1038,7 @@
       "sampleGames": 34,
       "rationale": [
         "Projects 3.4 shots on goal against a 4.5 model line (L5 2.6, L10 3.4, season 4.0).",
-        "Stayed under 4.5 in 5/5 and 8/10, home vs VAN (27th of 32 in fewest shots against, 29.6 vs 27.1 league), with 2 days of rest."
+        "Stayed under 4.5 in 5/5 and 8/10, home vs VAN (27th of 32 in fewest shots against, 29.6 vs 27.2 league), with 2 days of rest."
       ],
       "tags": [
         "Home",
@@ -1075,7 +1075,7 @@
       "direction": "OVER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 3.222,
+      "projection": 3.2219,
       "projectionDisplay": "3.2",
       "line": 2.5,
       "lineDisplay": "2.5",
@@ -1107,7 +1107,7 @@
       "sampleGames": 29,
       "rationale": [
         "Projects 3.2 shots on goal against a 2.5 model line (L5 3.0, L10 2.9, season 2.4).",
-        "Cleared 2.5 in 3/5 and 6/10, home vs NYI (23rd of 32 in fewest shots against, 28.8 vs 27.1 league), with Nathan MacKinnon out."
+        "Cleared 2.5 in 3/5 and 6/10, home vs NYI (23rd of 32 in fewest shots against, 28.8 vs 27.2 league), with Nathan MacKinnon out."
       ],
       "tags": [
         "Home",

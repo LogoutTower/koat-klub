@@ -4,8 +4,8 @@
     "tagline": "Daily Prop Edge",
     "modelVersion": "1.0.0",
     "slateDate": "2026-12-16",
-    "updatedAt": "2026-12-17T00:15:30Z",
-    "updatedAtCt": "Dec 16, 6:15 PM CT",
+    "updatedAt": "2026-12-17T00:22:17Z",
+    "updatedAtCt": "Dec 16, 6:22 PM CT",
     "timezone": "America/Chicago",
     "odds": {
       "enabled": false,
@@ -3930,7 +3930,7 @@
       "sampleGames": 36,
       "rationale": [
         "Projects 2.7 shots on goal against a 1.5 model line (L5 3.2, L10 2.3, season 1.6).",
-        "Cleared 1.5 in 5/5 and 7/10, away at ANA (8th of 32 in fewest shots against, 25.5 vs 27.1 league)."
+        "Cleared 1.5 in 5/5 and 7/10, away at ANA (8th of 32 in fewest shots against, 25.5 vs 27.2 league)."
       ],
       "tags": [
         "Away"
@@ -3992,7 +3992,7 @@
       "sampleGames": 34,
       "rationale": [
         "Projects 1.7 shots on goal against a 2.5 model line (L5 1.2, L10 1.6, season 1.9).",
-        "Stayed under 2.5 in 5/5 and 8/10, home vs VAN (27th of 32 in fewest shots against, 29.6 vs 27.1 league), with 2 days of rest."
+        "Stayed under 2.5 in 5/5 and 8/10, home vs VAN (27th of 32 in fewest shots against, 29.6 vs 27.2 league), with 2 days of rest."
       ],
       "tags": [
         "Home",
@@ -4023,7 +4023,7 @@
       "direction": "UNDER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 3.4255,
+      "projection": 3.4254,
       "projectionDisplay": "3.4",
       "line": 4.5,
       "lineDisplay": "4.5",
@@ -4055,7 +4055,7 @@
       "sampleGames": 34,
       "rationale": [
         "Projects 3.4 shots on goal against a 4.5 model line (L5 2.6, L10 3.4, season 4.0).",
-        "Stayed under 4.5 in 5/5 and 8/10, home vs VAN (27th of 32 in fewest shots against, 29.6 vs 27.1 league), with 2 days of rest."
+        "Stayed under 4.5 in 5/5 and 8/10, home vs VAN (27th of 32 in fewest shots against, 29.6 vs 27.2 league), with 2 days of rest."
       ],
       "tags": [
         "Home",
@@ -4086,7 +4086,7 @@
       "direction": "OVER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 3.222,
+      "projection": 3.2219,
       "projectionDisplay": "3.2",
       "line": 2.5,
       "lineDisplay": "2.5",
@@ -4118,7 +4118,7 @@
       "sampleGames": 29,
       "rationale": [
         "Projects 3.2 shots on goal against a 2.5 model line (L5 3.0, L10 2.9, season 2.4).",
-        "Cleared 2.5 in 3/5 and 6/10, home vs NYI (23rd of 32 in fewest shots against, 28.8 vs 27.1 league), with Nathan MacKinnon out."
+        "Cleared 2.5 in 3/5 and 6/10, home vs NYI (23rd of 32 in fewest shots against, 28.8 vs 27.2 league), with Nathan MacKinnon out."
       ],
       "tags": [
         "Home",
@@ -16695,7 +16695,7 @@
       "sampleGames": 36,
       "rationale": [
         "Projects 2.7 shots on goal against a 1.5 model line (L5 3.2, L10 2.3, season 1.6).",
-        "Cleared 1.5 in 5/5 and 7/10, away at ANA (8th of 32 in fewest shots against, 25.5 vs 27.1 league)."
+        "Cleared 1.5 in 5/5 and 7/10, away at ANA (8th of 32 in fewest shots against, 25.5 vs 27.2 league)."
       ],
       "tags": [
         "Away"
@@ -16758,7 +16758,7 @@
       "sampleGames": 34,
       "rationale": [
         "Projects 1.7 shots on goal against a 2.5 model line (L5 1.2, L10 1.6, season 1.9).",
-        "Stayed under 2.5 in 5/5 and 8/10, home vs VAN (27th of 32 in fewest shots against, 29.6 vs 27.1 league), with 2 days of rest."
+        "Stayed under 2.5 in 5/5 and 8/10, home vs VAN (27th of 32 in fewest shots against, 29.6 vs 27.2 league), with 2 days of rest."
       ],
       "tags": [
         "Home",
@@ -16854,7 +16854,7 @@
       "direction": "UNDER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 3.4255,
+      "projection": 3.4254,
       "projectionDisplay": "3.4",
       "line": 4.5,
       "lineDisplay": "4.5",
@@ -16886,7 +16886,7 @@
       "sampleGames": 34,
       "rationale": [
         "Projects 3.4 shots on goal against a 4.5 model line (L5 2.6, L10 3.4, season 4.0).",
-        "Stayed under 4.5 in 5/5 and 8/10, home vs VAN (27th of 32 in fewest shots against, 29.6 vs 27.1 league), with 2 days of rest."
+        "Stayed under 4.5 in 5/5 and 8/10, home vs VAN (27th of 32 in fewest shots against, 29.6 vs 27.2 league), with 2 days of rest."
       ],
       "tags": [
         "Home",
@@ -16981,7 +16981,7 @@
       "direction": "OVER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 2.6431,
+      "projection": 2.643,
       "projectionDisplay": "2.6",
       "line": 1.5,
       "lineDisplay": "1.5",
@@ -17013,7 +17013,7 @@
       "sampleGames": 37,
       "rationale": [
         "Projects 2.6 shots on goal against a 1.5 model line (L5 3.6, L10 2.3, season 1.8).",
-        "Cleared 1.5 in 5/5 and 7/10, away at VGK (9th of 32 in fewest shots against, 25.6 vs 27.1 league)."
+        "Cleared 1.5 in 5/5 and 7/10, away at VGK (9th of 32 in fewest shots against, 25.6 vs 27.2 league)."
       ],
       "tags": [
         "Away"
@@ -17044,7 +17044,7 @@
       "direction": "OVER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 3.2098,
+      "projection": 3.2097,
       "projectionDisplay": "3.2",
       "line": 2.5,
       "lineDisplay": "2.5",
@@ -17076,7 +17076,7 @@
       "sampleGames": 34,
       "rationale": [
         "Projects 3.2 shots on goal against a 2.5 model line (L5 3.0, L10 3.4, season 2.9).",
-        "Cleared 2.5 in 3/5 and 8/10, home vs SJS (31st of 32 in fewest shots against, 30.0 vs 27.1 league), with 3 days of rest."
+        "Cleared 2.5 in 3/5 and 8/10, home vs SJS (31st of 32 in fewest shots against, 30.0 vs 27.2 league), with 3 days of rest."
       ],
       "tags": [
         "Home",
@@ -18002,7 +18002,7 @@
       "direction": "OVER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 3.222,
+      "projection": 3.2219,
       "projectionDisplay": "3.2",
       "line": 2.5,
       "lineDisplay": "2.5",
@@ -18034,7 +18034,7 @@
       "sampleGames": 29,
       "rationale": [
         "Projects 3.2 shots on goal against a 2.5 model line (L5 3.0, L10 2.9, season 2.4).",
-        "Cleared 2.5 in 3/5 and 6/10, home vs NYI (23rd of 32 in fewest shots against, 28.8 vs 27.1 league), with Nathan MacKinnon out."
+        "Cleared 2.5 in 3/5 and 6/10, home vs NYI (23rd of 32 in fewest shots against, 28.8 vs 27.2 league), with Nathan MacKinnon out."
       ],
       "tags": [
         "Home",
@@ -18258,7 +18258,7 @@
       "direction": "OVER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 4.0818,
+      "projection": 4.0817,
       "projectionDisplay": "4.1",
       "line": 3.5,
       "lineDisplay": "3.5",
@@ -18271,7 +18271,7 @@
       "book": null,
       "bookLabel": null,
       "bookQuotes": [],
-      "prob": 0.656,
+      "prob": 0.6559,
       "edgeScore": 62,
       "l5": "4/5",
       "l10": "7/10",
@@ -18290,7 +18290,7 @@
       "sampleGames": 29,
       "rationale": [
         "Projects 4.1 shots on goal against a 3.5 model line (L5 4.4, L10 3.9, season 3.0).",
-        "Cleared 3.5 in 4/5 and 7/10, home vs NYI (23rd of 32 in fewest shots against, 28.8 vs 27.1 league), with Nathan MacKinnon out."
+        "Cleared 3.5 in 4/5 and 7/10, home vs NYI (23rd of 32 in fewest shots against, 28.8 vs 27.2 league), with Nathan MacKinnon out."
       ],
       "tags": [
         "Home",
@@ -18398,7 +18398,7 @@
       "book": null,
       "bookLabel": null,
       "bookQuotes": [],
-      "prob": 0.7104,
+      "prob": 0.7103,
       "edgeScore": 60,
       "l5": "4/5",
       "l10": "5/10",
@@ -18417,7 +18417,7 @@
       "sampleGames": 33,
       "rationale": [
         "Projects 2.3 shots on goal against a 1.5 model line (L5 2.6, L10 1.8, season 1.6).",
-        "Cleared 1.5 in 4/5 and 5/10, home vs NYR (19th of 32 in fewest shots against, 27.6 vs 27.1 league)."
+        "Cleared 1.5 in 4/5 and 5/10, home vs NYR (19th of 32 in fewest shots against, 27.6 vs 27.2 league)."
       ],
       "tags": [
         "Home"
@@ -18448,7 +18448,7 @@
       "direction": "UNDER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 2.6952,
+      "projection": 2.6951,
       "projectionDisplay": "2.7",
       "line": 3.5,
       "lineDisplay": "3.5",
@@ -18480,7 +18480,7 @@
       "sampleGames": 35,
       "rationale": [
         "Projects 2.7 shots on goal against a 3.5 model line (L5 2.4, L10 3.2, season 3.7).",
-        "Stayed under 3.5 in 4/5 and 6/10, away at VGK (9th of 32 in fewest shots against, 25.6 vs 27.1 league)."
+        "Stayed under 3.5 in 4/5 and 6/10, away at VGK (9th of 32 in fewest shots against, 25.6 vs 27.2 league)."
       ],
       "tags": [
         "Away"
@@ -18703,7 +18703,7 @@
       "direction": "OVER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 2.4245,
+      "projection": 2.4244,
       "projectionDisplay": "2.4",
       "line": 1.5,
       "lineDisplay": "1.5",
@@ -18735,7 +18735,7 @@
       "sampleGames": 32,
       "rationale": [
         "Projects 2.4 shots on goal against a 1.5 model line (L5 2.6, L10 2.0, season 1.8).",
-        "Cleared 1.5 in 3/5 and 5/10, home vs NYI (23rd of 32 in fewest shots against, 28.8 vs 27.1 league), with Nathan MacKinnon out."
+        "Cleared 1.5 in 3/5 and 5/10, home vs NYI (23rd of 32 in fewest shots against, 28.8 vs 27.2 league), with Nathan MacKinnon out."
       ],
       "tags": [
         "Home",
@@ -18862,7 +18862,7 @@
       "sampleGames": 33,
       "rationale": [
         "Projects 1.8 shots on goal against a 2.5 model line (L5 1.2, L10 1.9, season 2.2).",
-        "Stayed under 2.5 in 4/5 and 6/10, home vs NYI (23rd of 32 in fewest shots against, 28.8 vs 27.1 league), with Nathan MacKinnon out."
+        "Stayed under 2.5 in 4/5 and 6/10, home vs NYI (23rd of 32 in fewest shots against, 28.8 vs 27.2 league), with Nathan MacKinnon out."
       ],
       "tags": [
         "Home",
@@ -19054,7 +19054,7 @@
       "sampleGames": 35,
       "rationale": [
         "Projects 2.1 shots on goal against a 1.5 model line (L5 2.0, L10 1.4, season 1.9).",
-        "Cleared 1.5 in 4/5 and 5/10, home vs NYR (19th of 32 in fewest shots against, 27.6 vs 27.1 league)."
+        "Cleared 1.5 in 4/5 and 5/10, home vs NYR (19th of 32 in fewest shots against, 27.6 vs 27.2 league)."
       ],
       "tags": [
         "Home"
@@ -19085,7 +19085,7 @@
       "direction": "OVER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 2.3368,
+      "projection": 2.3367,
       "projectionDisplay": "2.3",
       "line": 1.5,
       "lineDisplay": "1.5",
@@ -19117,7 +19117,7 @@
       "sampleGames": 34,
       "rationale": [
         "Projects 2.3 shots on goal against a 1.5 model line (L5 2.4, L10 1.4, season 1.6).",
-        "Cleared 1.5 in 4/5 and 5/10, home vs SJS (31st of 32 in fewest shots against, 30.0 vs 27.1 league), with 3 days of rest."
+        "Cleared 1.5 in 4/5 and 5/10, home vs SJS (31st of 32 in fewest shots against, 30.0 vs 27.2 league), with 3 days of rest."
       ],
       "tags": [
         "Home",
@@ -19181,7 +19181,7 @@
       "sampleGames": 36,
       "rationale": [
         "Projects 2.0 shots on goal against a 1.5 model line (L5 2.0, L10 2.0, season 1.8).",
-        "Cleared 1.5 in 3/5 and 6/10, away at ANA (8th of 32 in fewest shots against, 25.5 vs 27.1 league)."
+        "Cleared 1.5 in 3/5 and 6/10, away at ANA (8th of 32 in fewest shots against, 25.5 vs 27.2 league)."
       ],
       "tags": [
         "Away"
@@ -19212,7 +19212,7 @@
       "direction": "OVER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 2.051,
+      "projection": 2.0509,
       "projectionDisplay": "2.1",
       "line": 1.5,
       "lineDisplay": "1.5",
@@ -19244,7 +19244,7 @@
       "sampleGames": 33,
       "rationale": [
         "Projects 2.1 shots on goal against a 1.5 model line (L5 2.2, L10 2.3, season 1.9).",
-        "Cleared 1.5 in 3/5 and 6/10, home vs NYI (23rd of 32 in fewest shots against, 28.8 vs 27.1 league), with Nathan MacKinnon out."
+        "Cleared 1.5 in 3/5 and 6/10, home vs NYI (23rd of 32 in fewest shots against, 28.8 vs 27.2 league), with Nathan MacKinnon out."
       ],
       "tags": [
         "Home",
@@ -19627,7 +19627,7 @@
       "sampleGames": 21,
       "rationale": [
         "Projects 2.0 shots on goal against a 2.5 model line (L5 1.6, L10 2.0, season 2.2).",
-        "Stayed under 2.5 in 4/5 and 7/10, home vs SJS (31st of 32 in fewest shots against, 30.0 vs 27.1 league), with 3 days of rest."
+        "Stayed under 2.5 in 4/5 and 7/10, home vs SJS (31st of 32 in fewest shots against, 30.0 vs 27.2 league), with 3 days of rest."
       ],
       "tags": [
         "Home",
@@ -19659,7 +19659,7 @@
       "direction": "OVER",
       "tier": "read",
       "projectionKind": "mean",
-      "projection": 2.7777,
+      "projection": 2.7776,
       "projectionDisplay": "2.8",
       "line": 1.5,
       "lineDisplay": "1.5",
@@ -19691,7 +19691,7 @@
       "sampleGames": 30,
       "rationale": [
         "Projects 2.8 shots on goal against a 1.5 model line (L5 2.8, L10 2.1, season 1.8).",
-        "Cleared 1.5 in 3/5 and 5/10, home vs VAN (27th of 32 in fewest shots against, 29.6 vs 27.1 league), with 2 days of rest."
+        "Cleared 1.5 in 3/5 and 5/10, home vs VAN (27th of 32 in fewest shots against, 29.6 vs 27.2 league), with 2 days of rest."
       ],
       "tags": [
         "Home",
@@ -20203,7 +20203,7 @@
       "sampleGames": 34,
       "rationale": [
         "Projects 2.0 shots on goal against a 2.5 model line (L5 2.4, L10 2.6, season 2.3).",
-        "Stayed under 2.5 in 3/5 and 5/10, away at PHI (17th of 32 in fewest shots against, 27.2 vs 27.1 league), on a back-to-back."
+        "Stayed under 2.5 in 3/5 and 5/10, away at PHI (17th of 32 in fewest shots against, 27.2 vs 27.2 league), on a back-to-back."
       ],
       "tags": [
         "Away",
@@ -20235,7 +20235,7 @@
       "direction": "UNDER",
       "tier": "read",
       "projectionKind": "mean",
-      "projection": 2.0275,
+      "projection": 2.0274,
       "projectionDisplay": "2.0",
       "line": 2.5,
       "lineDisplay": "2.5",
@@ -20267,7 +20267,7 @@
       "sampleGames": 34,
       "rationale": [
         "Projects 2.0 shots on goal against a 2.5 model line (L5 1.4, L10 2.1, season 2.4).",
-        "Stayed under 2.5 in 4/5 and 6/10, home vs SJS (31st of 32 in fewest shots against, 30.0 vs 27.1 league), with 3 days of rest."
+        "Stayed under 2.5 in 4/5 and 6/10, home vs SJS (31st of 32 in fewest shots against, 30.0 vs 27.2 league), with 3 days of rest."
       ],
       "tags": [
         "Home",
@@ -21254,7 +21254,7 @@
       "direction": "OVER",
       "tier": "read",
       "projectionKind": "mean",
-      "projection": 3.1297,
+      "projection": 3.1296,
       "projectionDisplay": "3.1",
       "line": 2.5,
       "lineDisplay": "2.5",
@@ -21286,7 +21286,7 @@
       "sampleGames": 34,
       "rationale": [
         "Projects 3.1 shots on goal against a 2.5 model line (L5 3.4, L10 2.7, season 2.2).",
-        "Cleared 2.5 in 3/5 and 4/10, home vs NYR (19th of 32 in fewest shots against, 27.6 vs 27.1 league)."
+        "Cleared 2.5 in 3/5 and 4/10, home vs NYR (19th of 32 in fewest shots against, 27.6 vs 27.2 league)."
       ],
       "tags": [
         "Home"
