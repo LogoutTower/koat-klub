@@ -125,13 +125,24 @@ class HttpClient:
         self.cache_dir.mkdir(parents=True, exist_ok=True)
         self._lock = threading.Lock()
 
+    def peek(self, url: str, ttl: int) -> dict | list | None:
+        return self._read(url, ttl)
+
     def get_json(self, url: str, *, ttl: int = 3600) -> dict | list:
+        payload, _meta = self.get_observed(url, ttl=ttl)
+        return payload
+
+    def get_observed(self, url: str, *, ttl: int = 3600) -> tuple[dict | list, dict]:
         cached = self._read(url, ttl)
         if cached is not None:
-            return cached
-        payload = self._fetch(url)
+            return cached, {"cached": True, "remaining": None, "cost": 0}
+        payload, headers = self._fetch(url)
         self._write(url, payload)
-        return payload
+        return payload, {
+            "cached": False,
+            "remaining": _header_int(headers, "x-requests-remaining"),
+            "cost": _header_int(headers, "x-requests-last") or 0,
+        }
 
     def _path(self, url: str) -> Path:
         digest = hashlib.sha256(url.encode("utf-8")).hexdigest()
@@ -157,7 +168,7 @@ class HttpClient:
             path.write_text(text)
             path.with_suffix(".stamp").write_text(str(time.time()))
 
-    def _fetch(self, url: str) -> dict | list:
+    def _fetch(self, url: str) -> tuple[dict | list, dict]:
         last_error: Exception | None = None
         for attempt in range(3):
             request = urllib.request.Request(
@@ -167,7 +178,8 @@ class HttpClient:
             try:
                 with urllib.request.urlopen(request, timeout=25) as response:
                     raw = response.read()
-                return json.loads(raw.decode("utf-8"))
+                    headers = {key.lower(): value for key, value in response.headers.items()}
+                return json.loads(raw.decode("utf-8")), headers
             except urllib.error.HTTPError as error:
                 last_error = error
                 if error.code in {429, 500, 502, 503, 504}:
@@ -178,3 +190,13 @@ class HttpClient:
                 last_error = error
                 time.sleep(0.4 * (2**attempt))
         raise RuntimeError(f"GET failed for {url}: {last_error}")
+
+
+def _header_int(headers: dict, name: str) -> int | None:
+    raw = headers.get(name)
+    if raw is None:
+        return None
+    try:
+        return int(str(raw).split(",")[0].strip())
+    except ValueError:
+        return None

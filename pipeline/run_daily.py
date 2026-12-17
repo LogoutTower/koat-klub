@@ -16,7 +16,8 @@ from datetime import date, datetime
 from pathlib import Path
 
 from pipeline.backtest import walk_forward
-from pipeline.board import annotate_bot_top10, build_picks, public_game
+from pipeline.board import annotate_bot_top10, build_catalog, build_picks, public_game
+from pipeline.team_model import project_game
 from pipeline.grader import bucket, grade_koat_file, grade_picks, parser_check, summarize_receipts
 from pipeline.nba import fetch_nba
 from pipeline.nhl import fetch_nhl
@@ -67,22 +68,29 @@ def main(argv: list[str] | None = None) -> int:
     offers: list[dict] = []
     odds_enabled = bool(odds_key())
     odds_errors: list[str] = []
+    odds_note = "ODDS_API_KEY is not set. Lines are model benchmarks, not a sportsbook quote."
+    odds_books: list[str] = []
     if odds_enabled:
         try:
             payload = fetch_odds(client, slate)
             offers = payload.get("offers") or []
             odds_errors = [redact(item) for item in payload.get("errors") or []]
             warnings.extend(odds_errors)
-            print(f"[odds] {len(offers)} FanDuel offers", flush=True)
+            odds_note = payload.get("note") or odds_note
+            odds_books = payload.get("books") or []
+            odds_enabled = bool(offers)
+            print(f"[odds] {len(offers)} offers across {len(odds_books)} books", flush=True)
         except Exception as error:  # noqa: BLE001
             warnings.append(f"Odds API failed, using model lines. {redact(error)}")
             odds_enabled = False
+            odds_note = "Odds API failed. Lines are model benchmarks."
     else:
-        warnings.append("ODDS_API_KEY is not set. Lines are model benchmarks, not FanDuel.")
+        warnings.append(odds_note)
 
     previous = _read_json(data_dir / "picks.json")
     picks: list[dict] = []
     games: list[dict] = []
+    catalog: list[dict] = []
     sports_meta: dict[str, dict] = {}
     live_spots = []
     for sport, slate_obj in (("NBA", nba), ("NHL", nhl)):
@@ -90,6 +98,7 @@ def main(argv: list[str] | None = None) -> int:
             kept = _preserve(previous, sport, slate)
             picks.extend(kept["picks"])
             games.extend(kept["games"])
+            catalog.extend(_preserve_catalog(previous, sport, slate))
             sports_meta[sport] = {
                 "games": len(kept["games"]),
                 "main": sum(1 for pick in kept["picks"] if pick.get("tier") == "main"),
@@ -101,7 +110,8 @@ def main(argv: list[str] | None = None) -> int:
         assert slate_obj is not None
         built = build_picks(slate_obj, offers)
         picks.extend(built)
-        games.extend(public_game(game) for game in slate_obj.games)
+        catalog.extend(build_catalog(slate_obj, offers))
+        games.extend(public_game(game, project_game(slate_obj, game)) for game in slate_obj.games)
         live_spots.extend(slate_obj.spots)
         warnings.extend(redact(item) for item in slate_obj.warnings if not item.startswith("__"))
         sports_meta[sport] = {
@@ -118,7 +128,11 @@ def main(argv: list[str] | None = None) -> int:
         )
 
     annotate_bot_top10(picks, live_spots)
+    chosen_ids = {pick["id"] for pick in picks}
+    for row in catalog:
+        row["onBoard"] = row["id"] in chosen_ids
     _validate_picks(picks)
+    _validate_picks(catalog)
     verification = None
     if not args.no_verify:
         try:
@@ -157,11 +171,13 @@ def main(argv: list[str] | None = None) -> int:
             "updatedAtCt": format_ct_stamp(moment),
             "timezone": "America/Chicago",
             "odds": {
-                "enabled": odds_enabled and not odds_errors,
+                "enabled": odds_enabled,
                 "attempted": bool(odds_key()),
-                "book": "fanduel",
+                "book": "multi" if odds_enabled else "model",
+                "books": odds_books,
                 "provider": "the-odds-api",
                 "offers": len(offers),
+                "note": odds_note,
             },
             "sports": sports_meta,
             "warnings": [_clean_warning(item) for item in warnings if _clean_warning(item)],
@@ -169,7 +185,7 @@ def main(argv: list[str] | None = None) -> int:
             "sources": {
                 "nba": "ESPN public scoreboard, standings, injuries, rosters, and player game logs",
                 "nhl": "NHL public schedule, standings, club stats, and player game logs; ESPN injury report",
-                "odds": "The Odds API FanDuel player props, only when ODDS_API_KEY is set",
+                "odds": "The Odds API US books (FanDuel, DraftKings, BetMGM, Caesars, Fanatics, bet365, ESPN BET), only when ODDS_API_KEY is set. At most two live pulls per day.",
             },
             "model": {
                 "summary": (
@@ -180,12 +196,14 @@ def main(argv: list[str] | None = None) -> int:
                     "set at the half point above its floor (23.8 becomes 23.5). "
                     "Play up to is the last half point, or the shortest price, where that edge remains. "
                     "Hit rates count real games that would have won at the posted line. "
-                    "Without a sportsbook key, the American number is an estimate: the model's win chance after about 4.5% vig."
+                    "Without a sportsbook key, or when a book has no line, the American number is an estimate: the model's win chance after about 4.5% vig. "
+                    "Team moneylines, spreads, totals, and the NHL puck line use the same estimate."
                 )
             },
         },
         "games": games,
         "picks": picks,
+        "catalog": catalog,
     }
     receipts = _receipts(data_dir / "receipts.json", picks, client, moment)
     _write_checked(data_dir / "picks.json", board)
@@ -222,6 +240,16 @@ def _preserve(previous: dict | None, sport: str, slate: date) -> dict:
     ]
     games = [game for game in previous.get("games") or [] if game.get("sport") == sport]
     return {"picks": picks, "games": games}
+
+
+def _preserve_catalog(previous: dict | None, sport: str, slate: date) -> list[dict]:
+    if not previous:
+        return []
+    return [
+        row
+        for row in previous.get("catalog") or []
+        if row.get("sport") == sport and row.get("slateDate") == slate.isoformat()
+    ]
 
 
 def _receipts(path: Path, fresh: list[dict], client: HttpClient, moment: datetime) -> dict:

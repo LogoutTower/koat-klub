@@ -338,6 +338,7 @@ img { max-width: 100%; display: block; }
 .nudge { display: grid; gap: 6px; }
 .nudge button { width: 40px; text-align: center; padding: 8px; }
 .token { display: grid; gap: 6px; color: var(--muted); font-size: 13px; }
+.token select,
 .token input {
   height: 44px;
   border-radius: 12px;
@@ -346,6 +347,26 @@ img { max-width: 100%; display: block; }
   padding: 0 12px;
 }
 .back-edit { margin-bottom: 10px; height: 40px; border-radius: 12px; border: 1px solid var(--line); background: transparent; }
+.books { margin: 8px 0 0; color: var(--muted); font-size: 12px; line-height: 1.45; }
+.scroller.games { margin-top: 12px; flex-wrap: nowrap; overflow-x: auto; }
+.game-head h2 { margin: 0; font-family: Syne, Outfit, sans-serif; letter-spacing: -0.04em; }
+.game-head p { margin: 4px 0 12px; color: var(--muted); }
+.section-label { margin: 16px 0 8px; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--gold-2); }
+.team-card {
+  margin-top: 8px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+}
+.team-card h3 { margin: 0 0 8px; font-size: 16px; }
+.market-block { display: grid; gap: 4px; margin-top: 10px; }
+.market-block span { color: var(--faint); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; }
+.market-block p { display: flex; justify-content: space-between; gap: 12px; margin: 0; }
+.book-link { display: grid; place-items: center; text-decoration: none; text-align: center; }
+.slip-photo input[type="file"] { padding: 8px 0; }
+.confirm h3 { margin: 8px 0; font-size: 16px; }
+.confirm select { width: 100%; margin-top: 6px; height: 40px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); }
 .card-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .card-actions button {
   height: 44px;
@@ -355,8 +376,10 @@ img { max-width: 100%; display: block; }
   font-weight: 600;
 }
 .ghost { flex: 1; min-width: 108px; color: var(--muted); }
-.slip-btn { flex: 1; min-width: 108px; background: transparent; }
+.slip-btn { flex: 1; min-width: 108px; background: transparent; border: 1px solid var(--line); }
 .slip-btn.on { background: var(--lime); color: var(--ink); border-color: transparent; }
+.card-actions .copy-btn { background: var(--lime); color: var(--ink); border-color: transparent; }
+.book-link[aria-disabled="true"] { opacity: 0.45; pointer-events: none; }
 .why {
   margin: 12px 0 0;
   color: var(--text);

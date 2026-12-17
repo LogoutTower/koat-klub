@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { PropCard } from "./components";
 import { copyText, oddsLabel } from "./format";
+import { SlipPhoto } from "./slipPhoto";
 import { forgetToken, publishKoatFile, readToken, saveToken } from "./publish";
 import type { KoatEntry, KoatFile, Pick } from "./types";
 
@@ -34,6 +35,7 @@ export function TopTen({
   onToggleOpen,
   onToggleSlip,
   onPublished,
+  pool,
 }: {
   slateDate: string;
   picks: Pick[];
@@ -46,6 +48,7 @@ export function TopTen({
   onToggleOpen: (id: string) => void;
   onToggleSlip: (pick: Pick) => void;
   onPublished: (file: KoatFile) => void;
+  pool?: Pick[];
 }) {
   const [side, setSide] = useState<"bot" | "koat">("bot");
   const [preview, setPreview] = useState(false);
@@ -175,6 +178,38 @@ export function TopTen({
       {side === "koat" && editing && (
         <div className="koat-editor">
           <p className="note">Choose the sports and pin up to 10 plays. Notes on the first five publish with the card.</p>
+          <button
+            type="button"
+            className="slip-btn on"
+            onClick={() => {
+              const chosen = bot.filter((pick) => draft.sports.includes(pick.sport)).slice(0, 10);
+              onDraft({
+                ...draft,
+                date: slateDate,
+                picks: chosen.map((pick, index) => ({ rank: index + 1, id: pick.id, note: "", pick })),
+              });
+              setStatus(chosen.length ? `Loaded ${chosen.length} from Bot's Top 10. Edit, then publish.` : "Bot's Top 10 is empty.");
+            }}
+          >
+            Fill from Bot's Top 10
+          </button>
+          <SlipPhoto
+            picks={pool ?? picks}
+            onUse={(selected) => {
+              const room = selected.filter((pick) => !draft.picks.some((entry) => entry.id === pick.id));
+              const next = [...draft.picks];
+              for (const pick of room) {
+                if (next.length >= 10) break;
+                next.push({ rank: next.length + 1, id: pick.id, note: "", pick });
+              }
+              onDraft({
+                ...draft,
+                date: slateDate,
+                picks: next.map((entry, index) => ({ ...entry, rank: index + 1 })),
+              });
+              setStatus(next.length ? "Slip legs are in Koat's list. Remove any you do not want, then publish." : "No matched legs to add.");
+            }}
+          />
           <div className="presets">
             {(["NBA", "NHL"] as const).map((sport) => (
               <button key={sport} type="button" aria-pressed={draft.sports.includes(sport)} onClick={() => toggleSport(sport)}>

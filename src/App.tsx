@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
+import { bookById, readBook, saveBook } from "./books";
 import { ComingSoon, Filters, Header, PropCard, ReceiptsView, SlipBody, SportTabs } from "./components";
 import { copyText, formatAmerican, money, parlayPrice, sameGame, slipText } from "./format";
+import { GameView } from "./game";
 import { DRAFT_KEY, TopTen, readDraft, togglePin } from "./top10";
 import type { BacktestFile, BoardFile, KoatFile, Pick, ReceiptsFile } from "./types";
 
@@ -28,6 +30,8 @@ export function App() {
   const [koatFile, setKoatFile] = useState<KoatFile | null>(null);
   const [draft, setDraft] = useState<KoatFile>(() => readDraft(""));
   const [extras, setExtras] = useState<Record<string, Pick>>({});
+  const [gameId, setGameId] = useState<string | null>(null);
+  const [bookId, setBookId] = useState(readBook);
 
   useEffect(() => {
     const base = import.meta.env.BASE_URL;
@@ -79,6 +83,7 @@ export function App() {
     if (!board) return;
     const live = new Set(board.picks.map((pick) => pick.id));
     for (const entry of koatFile?.picks ?? []) live.add(entry.pick?.id ?? entry.id);
+    for (const row of board.catalog ?? []) live.add(row.id);
     setSlipIds((current) => current.filter((id) => live.has(id)));
   }, [board, koatFile]);
 
@@ -132,7 +137,7 @@ export function App() {
 
   async function onCopy() {
     if (!legs.length || !board) return;
-    const ok = await copyText(slipText(legs, board.meta.slateDate, stake > 0 ? stake : 10));
+    const ok = await copyText(slipText(legs, board.meta.slateDate, stake > 0 ? stake : 10, bookById(bookId).name));
     setCopied(ok);
     window.setTimeout(() => setCopied(false), 1600);
   }
@@ -154,6 +159,7 @@ export function App() {
           setQuery("");
           setDrawer(false);
           setNotice(null);
+          setGameId(null);
         }}
       />
       {error && (
@@ -186,6 +192,7 @@ export function App() {
               onToggleOpen={(id) => setOpenId((current) => (current === id ? null : id))}
               onToggleSlip={toggleSlip}
               onPublished={setKoatFile}
+              pool={board.catalog?.length ? board.catalog : picks}
             />
             <p className="fine">Research only. Not a sportsbook. Bot ranks and Koat's list are tracked separately on Receipts.</p>
           </main>
@@ -198,6 +205,8 @@ export function App() {
               onRemove={toggleSlip}
               onCopy={() => void onCopy()}
               copied={copied}
+              bookId={bookId}
+              onBook={(id) => { setBookId(id); saveBook(id); }}
             />
           </aside>
         </div>
@@ -205,6 +214,28 @@ export function App() {
       {board && (view === "NBA" || view === "NHL") && (
         <div className="shell">
           <main>
+            <div className="scroller games" role="group" aria-label="Games">
+              <button type="button" className="chip" aria-pressed={!gameId} onClick={() => setGameId(null)}>All</button>
+              {games.map((game) => (
+                <button key={game.id} type="button" className="chip" aria-pressed={gameId === game.id} onClick={() => setGameId(game.id)}>
+                  {game.label}
+                </button>
+              ))}
+            </div>
+            {gameId && games.some((game) => game.id === gameId) ? (
+              <GameView
+                game={games.find((game) => game.id === gameId) ?? games[0]}
+                props={(board.catalog ?? picks).filter((pick) => pick.gameId === gameId)}
+                openId={openId}
+                slipIds={slipIds}
+                onBack={() => setGameId(null)}
+                onToggleOpen={(id) => setOpenId((current) => (current === id ? null : id))}
+                onToggleSlip={toggleSlip}
+                pinned={(id) => draft.picks.some((entry) => entry.id === id)}
+                onPin={koatMode ? pinPick : undefined}
+              />
+            ) : (
+            <>
             <Filters
               sport={view}
               tier={tier}
@@ -258,11 +289,13 @@ export function App() {
                 {board.meta.model?.summary} Hit rate is how often the last 5 and last 10 games would have won at the posted line.
                 Play up to is the last line, or the shortest price, where that edge remains.
                 {board.meta.odds.enabled
-                  ? " American odds on these cards are FanDuel."
+                  ? " American odds on these cards are the best line among the books that posted one."
                   : " American odds marked Est. apply about 4.5% vig to the model’s win chance. They are not a live quote."}
               </p>
             </details>
             <p className="fine">Research only. Not a sportsbook. Every play on the board is visible.</p>
+            </>
+            )}
           </main>
           <aside className="slip-dock">
             <h2 style={{ margin: "0 0 4px", fontFamily: "Syne, Outfit, sans-serif", letterSpacing: "-0.04em" }}>Slip</h2>
@@ -273,6 +306,8 @@ export function App() {
               onRemove={toggleSlip}
               onCopy={() => void onCopy()}
               copied={copied}
+              bookId={bookId}
+              onBook={(id) => { setBookId(id); saveBook(id); }}
             />
           </aside>
         </div>
@@ -306,6 +341,8 @@ export function App() {
               onRemove={toggleSlip}
               onCopy={() => void onCopy()}
               copied={copied}
+              bookId={bookId}
+              onBook={(id) => { setBookId(id); saveBook(id); }}
             />
           </div>
         </>

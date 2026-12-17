@@ -61,11 +61,11 @@ export function sameGame(legs: Pick[]): boolean {
   return legs.length > 1 && new Set(legs.map((leg) => leg.gameId)).size < legs.length;
 }
 
-export function slipText(legs: Pick[], slateDate: string, stake = 10): string {
+export function slipText(legs: Pick[], slateDate: string, stake = 10, bookName = ""): string {
   const price = parlayPrice(legs);
   const payout = stake * price.decimal;
   const correlated = sameGame(legs);
-  const estimated = legs.some((leg) => leg.oddsSource !== "fanduel");
+  const estimated = legs.some((leg) => !leg.oddsSource || leg.oddsSource === "model");
   const lines = ["KOAT KLUB · Join The Winners Circle", slateDate, ""];
   legs.forEach((leg, index) => {
     lines.push(`${index + 1}) ${leg.player} ${leg.direction} ${leg.lineDisplay} ${leg.statLabel} · ${oddsLabel(leg)}`);
@@ -78,7 +78,8 @@ export function slipText(legs: Pick[], slateDate: string, stake = 10): string {
   lines.push(`Parlay ${formatAmerican(price.american)}`);
   lines.push(`Stake ${money(stake)} · payout ${money(payout)} · profit ${money(payout - stake)}`);
   if (correlated) lines.push("Same-game legs. The parlay multiplies prices as if they were independent.");
-  lines.push(estimated ? "Odds marked Est. are model prices, not a sportsbook quote." : "FanDuel prices.");
+  lines.push(estimated ? "Odds marked Est. are model prices, not a sportsbook quote." : "Prices are the best listed book line.");
+  if (bookName) lines.push(`Open ${bookName} and add these legs yourself. A link cannot pre-fill the slip.`);
   lines.push("Research only. Not a sportsbook.");
   return lines.join("\n");
 }

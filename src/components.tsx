@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { BOOKS, bookById, bookHref } from "./books";
 import { formatAmerican, money, oddsLabel, parlayPrice, pct, recordLine, sameGame, signedPct, signedUnits } from "./format";
 import type { BacktestFile, BoardFile, Pick, ReceiptsFile } from "./types";
 
@@ -191,7 +192,7 @@ export function PropCard({
           <h3>{pick.player}</h3>
           <p>
             {pick.team}
-            {pick.position ? ` · ${pick.position}` : ""} · {pick.tier === "main" ? "Main" : "Longshot"}
+            {pick.position ? ` · ${pick.position}` : ""} · {pick.tier === "main" ? "Main" : pick.tier === "longshot" ? "Longshot" : "Read"}
             {pick.tags.includes("B2B") ? " · B2B" : ""}
           </p>
         </div>
@@ -211,7 +212,7 @@ export function PropCard({
         </div>
         <div className="metric">
           <b>{oddsLabel(pick)}</b>
-          <span>{pick.oddsSource === "fanduel" ? "FanDuel" : "Model odds"}</span>
+          <span>{pick.oddsSource === "model" || !pick.oddsSource ? "Model odds" : pick.bookLabel || "Best line"}</span>
         </div>
       </div>
       <p className="line-note">{lineNote(pick)}</p>
@@ -220,8 +221,13 @@ export function PropCard({
         <span className="pill">L10 {pick.l10}</span>
         {pick.h2hDisplay ? <span className="pill h2h">{pick.h2hDisplay}</span> : null}
         <span className="pill edge">Edge {pick.edgeScore}</span>
-        {pick.oddsSource !== "fanduel" && <span className="pill model">Model Odds</span>}
+        {(pick.oddsSource === "model" || !pick.oddsSource) && <span className="pill model">Model Odds</span>}
       </div>
+      {pick.bookQuotes && pick.bookQuotes.length > 0 && (
+        <p className="books">
+          {pick.bookQuotes.map((quote) => `${quote.label} ${quote.lineDisplay ?? ""} ${formatAmerican(quote.price)}`).join(" · ")}
+        </p>
+      )}
       <div className="card-actions">
         <button type="button" className="ghost" aria-expanded={open} onClick={onToggleOpen}>
           {open ? "Hide numbers" : "Why this number"}
@@ -231,7 +237,7 @@ export function PropCard({
         </button>
         {onPin && (
           <button type="button" className={`slip-btn${pinned ? " on" : ""}`} aria-pressed={pinned} onClick={onPin}>
-            {pinned ? "Pinned" : "+ My Top 10"}
+            {pinned ? "Unpin" : "Pin"}
           </button>
         )}
       </div>
@@ -267,6 +273,8 @@ export function SlipBody({
   onRemove,
   onCopy,
   copied,
+  bookId,
+  onBook,
 }: {
   legs: Pick[];
   stake: number;
@@ -274,11 +282,15 @@ export function SlipBody({
   onRemove: (id: string) => void;
   onCopy: () => void;
   copied: boolean;
+  bookId: string;
+  onBook: (id: string) => void;
 }) {
   const price = legs.length ? parlayPrice(legs) : null;
   const payout = price ? stake * price.decimal : 0;
   const correlated = sameGame(legs);
-  const estimated = legs.some((leg) => leg.oddsSource !== "fanduel");
+  const estimated = legs.some((leg) => !leg.oddsSource || leg.oddsSource === "model");
+  const book = bookById(bookId);
+  const href = bookHref(bookId, [...new Set(legs.map((leg) => leg.sport))]);
   return (
     <div>
       <div className="prob-row">
@@ -331,9 +343,23 @@ export function SlipBody({
           </button>
         </div>
       ))}
-      <button type="button" className="copy-btn full-copy" disabled={legs.length === 0} onClick={onCopy}>
-        {copied ? "Copied" : "Copy slip"}
-      </button>
+      <label className="token">
+        Preferred book
+        <select value={bookId} aria-label="Preferred book" onChange={(event) => onBook(event.target.value)}>
+          {BOOKS.map((item) => (
+            <option key={item.id} value={item.id}>{item.name}</option>
+          ))}
+        </select>
+      </label>
+      <p className="note">Books do not let a link pre-fill a slip. Copy the legs, then add them in {book.name} yourself.</p>
+      <div className="card-actions">
+        <button type="button" className="copy-btn full-copy" disabled={legs.length === 0} onClick={onCopy}>
+          {copied ? "Copied" : "Copy slip"}
+        </button>
+        <a className={`slip-btn book-link${legs.length ? " on" : ""}`} href={legs.length ? href : undefined} target="_blank" rel="noreferrer" aria-disabled={legs.length === 0}>
+          Open in {book.name}
+        </a>
+      </div>
     </div>
   );
 }

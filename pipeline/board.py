@@ -16,6 +16,7 @@ from pipeline.model import (
     implied_to_american,
     injury_factor,
     longshot_score,
+    market_relevant,
     opp_factor,
     passes_main_gates,
     poisson_at_least,
@@ -25,7 +26,8 @@ from pipeline.model import (
     rate,
     rest_days,
 )
-from pipeline.odds import book_side_price, implied_edge, match_offer
+from pipeline.odds import best_number, best_price, book_label, book_rows, book_side_price, implied_edge, related_offers
+from pipeline.team_model import project_game
 from pipeline.types import Eval, PlayerSpot, SportSlate
 from pipeline.util import clamp, fold_name, format_ct, iso_z, ordinal
 
@@ -48,35 +50,13 @@ def build_picks(slate: SportSlate, offers: list[dict] | None = None) -> list[dic
             evaluation = finish_eval(spot.logs, stat, slate.sport, ctx)
             if evaluation is None:
                 continue
-            line_source = "model"
-            price = None
-            book = None
-            if offers:
-                offer = match_offer(
-                    offers,
-                    sport=slate.sport,
-                    stat=stat,
-                    player=spot.player,
-                    team_name=spot.team_name,
-                    mean=evaluation.mean,
-                )
-                point = offer.get("point") if offer else None
-                if offer and point is not None and _line_is_close(slate.sport, stat, float(point), evaluation):
-                    refreshed = finish_eval(spot.logs, stat, slate.sport, ctx, line=float(point))
-                    if refreshed is not None and refreshed.direction is not None:
-                        evaluation = refreshed
-                        line_source = "fanduel"
-                        price = book_side_price(offer, refreshed.direction)
-                        book = "fanduel"
+            line_source, price, book, quotes, evaluation = _adopt_line(
+                slate, spot, stat, ctx, evaluation, offers
+            )
             if not passes_main_gates(evaluation, slate.sport, stat):
                 continue
-            if line_source == "fanduel":
-                if evaluation.direction == "OVER" and evaluation.line > evaluation.play_up_to + 1e-9:
-                    continue
-                if evaluation.direction == "UNDER" and evaluation.line < evaluation.play_up_to - 1e-9:
-                    continue
             pick = _from_eval(
-                slate, spot, stat, STAT_LABELS[stat], "main", "mean", evaluation, rest, line_source, price, book
+                slate, spot, stat, STAT_LABELS[stat], "main", "mean", evaluation, rest, line_source, price, book, quotes
             )
             mains.append(pick)
         if slate.sport == "NBA":
@@ -134,6 +114,88 @@ def build_picks(slate: SportSlate, offers: list[dict] | None = None) -> list[dic
         per_stat=limits["long_stat"],
     )
     return chosen_mains + chosen_long
+
+
+def build_catalog(slate: SportSlate, offers: list[dict] | None = None) -> list[dict]:
+    """Every prop with a real side, including reads that missed the main board."""
+    offers = offers or []
+    rows: list[dict] = []
+    for spot in slate.spots:
+        if spot.out or not spot.player:
+            continue
+        rest = rest_days(spot.logs, slate.slate_date)
+        for stat in NBA_STATS if slate.sport == "NBA" else NHL_STATS:
+            ctx = _context(slate, spot, stat, rest)
+            evaluation = finish_eval(spot.logs, stat, slate.sport, ctx)
+            if evaluation is None or evaluation.direction is None:
+                continue
+            if not market_relevant(evaluation, slate.sport, stat):
+                continue
+            line_source, price, book, quotes, evaluation = _adopt_line(
+                slate, spot, stat, ctx, evaluation, offers
+            )
+            if evaluation.direction is None:
+                continue
+            tier = "main" if passes_main_gates(evaluation, slate.sport, stat) else "read"
+            rows.append(
+                _from_eval(
+                    slate, spot, stat, STAT_LABELS[stat], tier, "mean", evaluation, rest, line_source, price, book, quotes
+                )
+            )
+        if slate.sport == "NBA":
+            double_double = _double_double(slate, spot, rest, offers)
+            if double_double:
+                rows.append(double_double)
+        if slate.sport == "NHL":
+            anytime = _anytime_goal(slate, spot, rest, offers)
+            two_points = _two_points(slate, spot, rest, offers)
+            if anytime:
+                rows.append(anytime)
+            if two_points:
+                rows.append(two_points)
+    rows.sort(key=lambda pick: (pick.get("edgeScore") or 0, pick.get("prob") or 0), reverse=True)
+    return [{key: value for key, value in pick.items() if not str(key).startswith("_")} for pick in rows]
+
+
+def _adopt_line(slate, spot, stat, ctx, evaluation: Eval, offers: list[dict]):
+    """Use the best close book line when it still clears the gates. Otherwise keep the model line."""
+    line_source = "model"
+    price = None
+    book = None
+    quotes: list[dict] = []
+    if not offers or evaluation.direction is None:
+        return line_source, price, book, quotes, evaluation
+    related = related_offers(
+        offers, sport=slate.sport, stat=stat, player=spot.player, team_name=spot.team_name
+    )
+    quotes = book_rows(related, evaluation.direction)
+    close = [
+        offer
+        for offer in related
+        if offer.get("point") is not None and _line_is_close(slate.sport, stat, float(offer["point"]), evaluation)
+    ]
+    chosen = best_number(close, evaluation.direction)
+    if chosen is None or chosen.get("point") is None:
+        return line_source, price, book, quotes, evaluation
+    refreshed = finish_eval(spot.logs, stat, slate.sport, ctx, line=float(chosen["point"]))
+    if refreshed is None or refreshed.direction is None:
+        return line_source, price, book, quotes, evaluation
+    past = (
+        refreshed.direction == "OVER" and refreshed.line > refreshed.play_up_to + 1e-9
+    ) or (
+        refreshed.direction == "UNDER" and refreshed.line < refreshed.play_up_to - 1e-9
+    )
+    if past or not market_relevant(refreshed, slate.sport, stat):
+        return line_source, price, book, quotes, evaluation
+    if passes_main_gates(evaluation, slate.sport, stat) and not passes_main_gates(refreshed, slate.sport, stat):
+        return line_source, price, book, quotes, evaluation
+    return (
+        chosen.get("book") or "book",
+        book_side_price(chosen, refreshed.direction),
+        chosen.get("book"),
+        book_rows(related, refreshed.direction),
+        refreshed,
+    )
 
 
 def _context(slate: SportSlate, spot: PlayerSpot, stat: str, rest: int | None) -> SpotContext:
@@ -198,6 +260,7 @@ def _from_eval(
     line_source: str = "model",
     price: int | None = None,
     book: str | None = None,
+    book_quotes: list | None = None,
 ) -> dict:
     direction = evaluation.direction or "OVER"
     line = evaluation.line
@@ -233,6 +296,7 @@ def _from_eval(
         mean=mean,
         min_edge=evaluation.min_edge,
         book=book,
+        book_quotes=book_quotes,
     )
 
 
@@ -268,6 +332,7 @@ def _pack(
     min_edge,
     book,
     rationale=None,
+    book_quotes=None,
 ) -> dict:
     outs = [name for name in slate.out_names.get(spot.team, []) if fold_name(name) != fold_name(spot.player)]
     tags = ["Home" if spot.home else "Away"]
@@ -277,7 +342,7 @@ def _pack(
         tags.append(f"{rest} days rest")
     if outs:
         tags.append(f"{len(outs)} out")
-    source_word = "FanDuel" if line_source == "fanduel" else "model"
+    source_word = "model" if line_source == "model" else book_label(line_source)
     if rationale is None:
         if kind == "mean":
             verb = "Cleared" if direction == "OVER" else "Stayed under"
@@ -325,8 +390,10 @@ def _pack(
         "lineSource": line_source,
         "playUpToDisplay": play_display,
         "playUpToKind": play_kind,
-        **_quote(price, prob),
+        **_quote(price, prob, book),
         "book": book if price is not None else None,
+        "bookLabel": book_label(book) if book and price is not None else None,
+        "bookQuotes": book_quotes or [],
         "prob": round(clamp(float(prob), 0.01, 0.99), 4),
         "edgeScore": int(score),
         "l5": f"{l5_hits}/{l5_n}",
@@ -443,10 +510,10 @@ def _avg_text(pick: dict, key: str) -> str:
     return f"{value:.1f}"
 
 
-def _quote(price: int | None, prob: float) -> dict:
+def _quote(price: int | None, prob: float, book: str | None = None) -> dict:
     if price is not None:
         number = int(price)
-        return {"priceAmerican": number, "oddsSource": "fanduel", "oddsDisplay": f"{number:+d}"}
+        return {"priceAmerican": number, "oddsSource": "book", "oddsDisplay": f"{number:+d}"}
     number = estimated_american(prob)
     return {"priceAmerican": number, "oddsSource": "model", "oddsDisplay": f"Est. {number:+d}"}
 
@@ -534,15 +601,15 @@ def _double_double(slate, spot, rest, offers) -> dict | None:
     price = None
     line_source = "model"
     book = None
-    if offers:
-        offer = match_offer(offers, sport="NBA", stat="double_double", player=spot.player, team_name=spot.team_name, mean=None)
-        book_price = book_side_price(offer, "OVER") if offer else None
-        if book_price is not None:
-            if not (implied_edge(probability, book_price) and price_is_playable(book_price, play)):
-                return None
+    related = related_offers(offers or [], sport="NBA", stat="double_double", player=spot.player, team_name=spot.team_name)
+    quotes = book_rows(related, "OVER")
+    chosen = best_price(related, "OVER")
+    if chosen is not None:
+        book_price = book_side_price(chosen, "OVER")
+        if book_price is not None and implied_edge(probability, book_price) and price_is_playable(book_price, play):
             price = book_price
-            line_source = "fanduel"
-            book = "fanduel"
+            line_source = chosen.get("book") or "book"
+            book = chosen.get("book")
     outs = [name for name in slate.out_names.get(spot.team, []) if fold_name(name) != fold_name(spot.player)]
     rationale = [
         (
@@ -583,6 +650,7 @@ def _double_double(slate, spot, rest, offers) -> dict | None:
         min_edge=0.06,
         book=book,
         rationale=rationale,
+        book_quotes=quotes,
     )
 
 
@@ -607,24 +675,20 @@ def _counting_longshot(slate, spot, rest, *, stat, label, line, threshold, low, 
     price = None
     line_source = "model"
     book = None
-    if offers:
-        offer = match_offer(
-            offers,
-            sport="NHL",
-            stat=market_stat,
-            player=spot.player,
-            team_name=spot.team_name,
-            mean=point,
-        )
-        if offer and offer.get("point") is not None and abs(float(offer["point"]) - point) > 0.01:
-            offer = None
-        book_price = book_side_price(offer, "OVER") if offer else None
-        if book_price is not None:
-            if not (implied_edge(probability, book_price) and price_is_playable(book_price, play)):
-                return None
+    related = related_offers(offers or [], sport="NHL", stat=market_stat, player=spot.player, team_name=spot.team_name)
+    related = [
+        offer
+        for offer in related
+        if offer.get("point") is None or abs(float(offer["point"]) - point) <= 0.01
+    ]
+    quotes = book_rows(related, "OVER")
+    chosen = best_price(related, "OVER")
+    if chosen is not None:
+        book_price = book_side_price(chosen, "OVER")
+        if book_price is not None and implied_edge(probability, book_price) and price_is_playable(book_price, play):
             price = book_price
-            line_source = "fanduel"
-            book = "fanduel"
+            line_source = chosen.get("book") or "book"
+            book = chosen.get("book")
     outs = [name for name in slate.out_names.get(spot.team, []) if fold_name(name) != fold_name(spot.player)]
     detail = "to score" if stat == "goals" else "of 2 or more points"
     expected = f"{mean:.2f} expected {stat}"
@@ -666,6 +730,7 @@ def _counting_longshot(slate, spot, rest, *, stat, label, line, threshold, low, 
         min_edge=0.06,
         book=book,
         rationale=rationale,
+        book_quotes=quotes,
     )
 
 
@@ -760,8 +825,8 @@ def _select(
     return [{key: value for key, value in pick.items() if not key.startswith("_")} for pick in chosen]
 
 
-def public_game(game) -> dict:
-    return {
+def public_game(game, markets: dict | None = None) -> dict:
+    row = {
         "id": str(game.id),
         "sport": game.sport,
         "away": game.away,
@@ -773,3 +838,6 @@ def public_game(game) -> dict:
         "startTimeCt": format_ct(game.start),
         "status": game.status,
     }
+    if markets is not None:
+        row["teamMarkets"] = markets
+    return row

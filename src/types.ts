@@ -1,5 +1,5 @@
 export type Direction = "OVER" | "UNDER";
-export type Tier = "main" | "longshot";
+export type Tier = "main" | "longshot" | "read";
 export type Grade = "PENDING" | "WIN" | "LOSS" | "PUSH" | "VOID";
 
 export interface Pick {
@@ -31,9 +31,12 @@ export interface Pick {
   playUpToDisplay: string;
   playUpToKind: "line" | "odds";
   priceAmerican: number | null;
-  oddsSource?: "fanduel" | "model";
+  oddsSource?: "fanduel" | "model" | "book";
   oddsDisplay?: string;
   book: string | null;
+  bookLabel?: string | null;
+  bookQuotes?: BookQuote[];
+  onBoard?: boolean;
   prob: number;
   edgeScore: number;
   l5: string;
@@ -62,15 +65,52 @@ export interface Pick {
   assumedPrice?: number | null;
 }
 
+export interface BookQuote {
+  book: string;
+  label: string;
+  line: number | null;
+  lineDisplay: string | null;
+  price: number;
+}
+
+export interface TeamMarket {
+  kind: string;
+  label: string;
+  team: string | null;
+  side: string;
+  line: number | null;
+  lineDisplay: string | null;
+  projection: number;
+  prob: number;
+  priceAmerican: number;
+  oddsDisplay: string;
+  oddsSource: "model";
+}
+
+export interface TeamBoard {
+  available: boolean;
+  method: string;
+  note: string;
+  notes: string[];
+  markets: TeamMarket[];
+  margin?: number;
+  total?: number;
+  home: { abbrev: string; name: string; projected: number | null; restDays: number | null };
+  away: { abbrev: string; name: string; projected: number | null; restDays: number | null };
+}
+
 export interface Game {
   id: string;
   sport: string;
   away: string;
   home: string;
+  awayName?: string;
+  homeName?: string;
   label: string;
   startTimeUtc: string;
   startTimeCt: string;
   status: string;
+  teamMarkets?: TeamBoard;
 }
 
 export interface RecordBucket {
@@ -98,8 +138,10 @@ export interface BoardFile {
       enabled: boolean;
       attempted: boolean;
       book: string;
+      books?: string[];
       provider: string;
       offers: number;
+      note?: string;
     };
     sports: Record<string, { games: number; main?: number; longshot?: number; status: string; note?: string }>;
     warnings: string[];
@@ -107,6 +149,7 @@ export interface BoardFile {
   };
   games: Game[];
   picks: Pick[];
+  catalog?: Pick[];
 }
 
 export interface ReceiptsFile {

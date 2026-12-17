@@ -24,9 +24,10 @@ from pipeline.model import (
     profit_units,
     project_mean,
 )
-from pipeline.odds import book_side_price, implied_edge, match_offer
+from pipeline.odds import best_number, book_rows, book_side_price, implied_edge, match_offer
+from pipeline.team_model import project_match
 from pipeline.run_daily import merge_picks
-from pipeline.types import LogGame, PlayerSpot
+from pipeline.types import LogGame, PlayerSpot, TeamDefense
 from pipeline.util import fold_name, made_of, parse_minutes
 
 
@@ -269,6 +270,97 @@ class LedgerTests(unittest.TestCase):
         assert offer is not None
         self.assertEqual(offer["point"], 24.5)
         self.assertEqual(book_side_price(offer, "OVER"), 130)
+
+    def test_best_over_takes_the_lower_number_then_the_better_price(self):
+        offers = [
+            {"point": 24.5, "overPrice": -110, "underPrice": -110, "book": "fanduel", "bookLabel": "FanDuel"},
+            {"point": 23.5, "overPrice": -115, "underPrice": -105, "book": "draftkings", "bookLabel": "DraftKings"},
+            {"point": 23.5, "overPrice": -105, "underPrice": -115, "book": "betmgm", "bookLabel": "BetMGM"},
+        ]
+        best = best_number(offers, "OVER")
+        self.assertIsNotNone(best)
+        assert best is not None
+        self.assertEqual(best["book"], "betmgm")
+        self.assertEqual(best["point"], 23.5)
+        under = best_number(offers, "UNDER")
+        self.assertIsNotNone(under)
+        assert under is not None
+        self.assertEqual(under["point"], 24.5)
+        self.assertEqual(len(book_rows(offers, "OVER")), 3)
+
+    def test_team_model_favors_the_better_offense_and_names_missing_data(self):
+        home = TeamDefense("BOS", "Boston", 118, 108, 226, games_played=30)
+        away = TeamDefense("NYK", "New York", 110, 114, 224, games_played=30)
+        rested = project_match(
+            sport="NBA",
+            home=home,
+            away=away,
+            home_abbrev="BOS",
+            away_abbrev="NYK",
+            home_name="Boston",
+            away_name="New York",
+            home_rest=1,
+            away_rest=1,
+            league_pace=225,
+        )
+        tired = project_match(
+            sport="NBA",
+            home=home,
+            away=away,
+            home_abbrev="BOS",
+            away_abbrev="NYK",
+            home_name="Boston",
+            away_name="New York",
+            home_rest=0,
+            away_rest=1,
+            league_pace=225,
+        )
+        self.assertTrue(rested["available"])
+        self.assertGreater(rested["home"]["projected"], rested["away"]["projected"])
+        self.assertGreater(rested["home"]["projected"], tired["home"]["projected"])
+        kinds = {market["kind"] for market in rested["markets"]}
+        self.assertEqual(kinds, {"moneyline", "spread", "total"})
+        prices = [market["oddsDisplay"] for market in rested["markets"]]
+        self.assertTrue(all(text.startswith("Est. ") for text in prices))
+        home_ml, away_ml = [market for market in rested["markets"] if market["kind"] == "moneyline"]
+        self.assertAlmostEqual(home_ml["prob"] + away_ml["prob"], 1.0, places=2)
+        self.assertLess(home_ml["priceAmerican"], 0)
+        missing = project_match(
+            sport="NBA",
+            home=home,
+            away=TeamDefense("NOP", "New Orleans", 0, 0, 0),
+            home_abbrev="BOS",
+            away_abbrev="NOP",
+            home_name="Boston",
+            away_name="New Orleans",
+            home_rest=1,
+            away_rest=None,
+            league_pace=225,
+        )
+        self.assertFalse(missing["available"])
+        self.assertEqual(missing["markets"], [])
+        self.assertIn("missing", missing["note"])
+
+    def test_nhl_team_model_includes_the_puck_line(self):
+        home = TeamDefense("BOS", "Boston", 3.4, 2.6, 6.0, games_played=30)
+        away = TeamDefense("SJS", "San Jose", 2.7, 3.5, 6.2, games_played=30)
+        game = project_match(
+            sport="NHL",
+            home=home,
+            away=away,
+            home_abbrev="BOS",
+            away_abbrev="SJS",
+            home_name="Boston",
+            away_name="San Jose",
+            home_rest=1,
+            away_rest=2,
+            league_pace=6.1,
+        )
+        kinds = {market["kind"] for market in game["markets"]}
+        self.assertIn("puckline", kinds)
+        puck = [market for market in game["markets"] if market["kind"] == "puckline"]
+        self.assertEqual(sorted(market["line"] for market in puck), [-1.5, 1.5])
+        self.assertTrue(any("days of rest" in note for note in game["notes"]))
 
 
 if __name__ == "__main__":

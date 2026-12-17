@@ -168,7 +168,7 @@ def _settle(pick: dict, player: dict | None, graded_at: str) -> None:
     pick["status"] = status
     pick["actual"] = actual
     pick["note"] = None
-    price = pick.get("priceAmerican") if pick.get("oddsSource") == "fanduel" else None
+    price = pick.get("priceAmerican") if pick.get("oddsSource") in {"fanduel", "book"} else None
     if price is None and pick.get("roiBasis") == "assumed-minus-110":
         price = -110
         pick["assumedPrice"] = -110
