@@ -1125,6 +1125,22 @@
       "target": 22
     },
     {
+      "id": "story-nba-5164559-debut",
+      "kind": "debut",
+      "sport": "NBA",
+      "slateDate": "2026-12-18",
+      "playerId": "5164559",
+      "player": "Nate Ament",
+      "team": "MIL",
+      "opponent": "PHX",
+      "gameId": "401910141",
+      "source": "ESPN bio",
+      "text": "Nate Ament is in a first season. ESPN lists 25 games played.",
+      "have": 25,
+      "need": 0,
+      "target": 25
+    },
+    {
       "id": "story-nba-5107157-debut",
       "kind": "debut",
       "sport": "NBA",
@@ -1402,6 +1418,25 @@
       "average": 1.0,
       "source": "ESPN season totals",
       "text": "Charles Bassey has 24 season assists and averages 1.0 per game. Needs 1 more for 25. That is inside 1.5× the average (1.5)."
+    },
+    {
+      "id": "story-nba-4278585-season-assists-100",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-18",
+      "playerId": "4278585",
+      "player": "Collin Gillespie",
+      "team": "PHX",
+      "opponent": "MIL",
+      "gameId": "401910141",
+      "stat": "assists",
+      "statLabel": "assists",
+      "have": 98,
+      "need": 2,
+      "target": 100,
+      "average": 3.92,
+      "source": "ESPN season totals",
+      "text": "Collin Gillespie has 98 season assists and averages 3.92 per game. Needs 2 more for 100. That is inside 1.5× the average (5.88)."
     },
     {
       "id": "story-nba-4065732-season-assists-50",
@@ -1974,6 +2009,25 @@
       "text": "Royce O'Neale has 24 season threes and averages 1.33 per game. Needs 1 more for 25. That is inside 1.5× the average (2.0)."
     },
     {
+      "id": "story-nba-3975-season-rebounds-50",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-18",
+      "playerId": "3975",
+      "player": "Stephen Curry",
+      "team": "GS",
+      "opponent": "TOR",
+      "gameId": "401910139",
+      "stat": "rebounds",
+      "statLabel": "rebounds",
+      "have": 48,
+      "need": 2,
+      "target": 50,
+      "average": 3.43,
+      "source": "ESPN season totals",
+      "text": "Stephen Curry has 48 season rebounds and averages 3.43 per game. Needs 2 more for 50. That is inside 1.5× the average (5.15)."
+    },
+    {
       "id": "story-nba-5104157-season-blocks-100",
       "kind": "season",
       "sport": "NBA",
@@ -2230,6 +2284,24 @@
       "text": "De'Andre Hunter has 10 points in 4 straight counted games and averages 14.91 per game. One more makes it 5."
     },
     {
+      "id": "story-nba-3078576-streak-points-10",
+      "kind": "streak",
+      "sport": "NBA",
+      "slateDate": "2026-12-18",
+      "playerId": "3078576",
+      "player": "Derrick White",
+      "team": "BOS",
+      "opponent": "UTAH",
+      "gameId": "401910136",
+      "stat": "points",
+      "source": "player game log",
+      "have": 9,
+      "need": 1,
+      "target": 10,
+      "average": 13.81,
+      "text": "Derrick White has 10 points in 9 straight counted games and averages 13.81 per game. One more makes it 10."
+    },
+    {
       "id": "story-nba-4781746-streak-threes-5",
       "kind": "streak",
       "sport": "NBA",
@@ -2408,6 +2480,24 @@
       "target": 5,
       "average": 1.59,
       "text": "RJ Barrett has a three in 4 straight counted games and averages 1.59 per game. One more makes it 5."
+    },
+    {
+      "id": "story-nba-3975-streak-points-5",
+      "kind": "streak",
+      "sport": "NBA",
+      "slateDate": "2026-12-18",
+      "playerId": "3975",
+      "player": "Stephen Curry",
+      "team": "GS",
+      "opponent": "TOR",
+      "gameId": "401910139",
+      "stat": "points",
+      "source": "player game log",
+      "have": 4,
+      "need": 1,
+      "target": 5,
+      "average": 29.43,
+      "text": "Stephen Curry has 10 points in 4 straight counted games and averages 29.43 per game. One more makes it 5."
     },
     {
       "id": "story-nba-4433192-streak-points-5",
@@ -2920,6 +3010,6 @@
       "text": "Cutter Gauthier has a goal in 4 straight counted games and averages 0.83 per game. One more makes it 5."
     }
   ],
-  "updatedAt": "2026-12-17T14:50:41Z",
-  "updatedAtCt": "Dec 17, 8:50 AM CT"
+  "updatedAt": "2026-12-17T17:35:18Z",
+  "updatedAtCt": "Dec 17, 11:35 AM CT"
 }
