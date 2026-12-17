@@ -31,15 +31,15 @@ export function MilestonesView({
   const gameRows = gameId ? ladders.filter((row) => row.gameId === gameId) : [];
   return (
     <section>
-      <div className="scroller" role="group" aria-label="Milestone sport">
+      <div className="scroller" role="group" aria-label="Alt line sport">
         {(["NBA", "NHL"] as const).map((name) => (
           <button key={name} type="button" className="chip" aria-pressed={sport === name} onClick={() => onSport(name)}>
             {name}
           </button>
         ))}
       </div>
-      <p className="note">{file?.method ?? "Milestone ladders were not published."}</p>
-      <h3 className="section-label">Top Milestones · {sport}</h3>
+      <p className="note">{file?.method ?? "Alt lines were not published."}</p>
+      <h3 className="section-label">Top Alt Lines · {sport}</h3>
       {top.length === 0 ? (
         <div className="empty">
           <strong>No top rungs</strong>
@@ -103,7 +103,7 @@ export function RungList({
           <span className="rung-track" aria-hidden="true">
             <span style={{ width: `${Math.max(4, Math.round(rung.prob * 100))}%` }} />
           </span>
-          <span className="rung-prob">{pct(rung.prob)}</span>
+          <span className="rung-prob">Bot {pct(rung.prob)}</span>
           <span className="rung-meta">L10 {rung.l10} · L5 {rung.l5}</span>
           <span className="rung-meta">{rung.h2hDisplay ?? "H2H —"} · Season {rate(rung.seasonHits, rung.seasonN)}</span>
           <span className="rung-odds">{rung.oddsDisplay}</span>
@@ -148,7 +148,7 @@ export function MilestoneCard({
       <div className="metrics">
         <div className="metric">
           <b>{pct(rung.prob)}</b>
-          <span>Hit chance</span>
+          <span>Bot %</span>
         </div>
         <div className="metric">
           <b>{rung.playUpToDisplay}</b>

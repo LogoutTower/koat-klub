@@ -299,6 +299,7 @@ def _from_eval(
         sample=evaluation.sample,
         rest=rest,
         mean=mean,
+        std=evaluation.std,
         min_edge=evaluation.min_edge,
         book=book,
         book_quotes=book_quotes,
@@ -334,6 +335,7 @@ def _pack(
     sample,
     rest,
     mean,
+    std,
     min_edge,
     book,
     rationale=None,
@@ -400,6 +402,7 @@ def _pack(
         "bookLabel": book_label(book) if book and price is not None else None,
         "bookQuotes": book_quotes or [],
         "prob": round(clamp(float(prob), 0.01, 0.99), 4),
+        "std": round(float(std), 4) if isinstance(std, (int, float)) else None,
         "edgeScore": int(score),
         "l5": f"{l5_hits}/{l5_n}",
         "l10": f"{l10_hits}/{l10_n}",
@@ -519,9 +522,14 @@ def _avg_text(pick: dict, key: str) -> str:
 def _quote(price: int | None, prob: float, book: str | None = None) -> dict:
     if price is not None:
         number = int(price)
-        return {"priceAmerican": number, "oddsSource": "book", "oddsDisplay": f"{number:+d}"}
+        return {
+            "priceAmerican": number,
+            "oddsSource": "book",
+            "oddsDisplay": f"{number:+d}",
+            "lineLabel": f"Real line · {book_label(book)}",
+        }
     number = estimated_american(prob)
-    return {"priceAmerican": number, "oddsSource": "model", "oddsDisplay": f"Est. {number:+d}"}
+    return {"priceAmerican": number, "oddsSource": "model", "oddsDisplay": f"Est. {number:+d}", "lineLabel": "Model Odds"}
 
 
 def _context_clause(slate: SportSlate, spot: PlayerSpot, stat: str, rest: int | None, outs: list[str]) -> str:
@@ -653,6 +661,7 @@ def _double_double(slate, spot, rest, offers) -> dict | None:
         sample=len(logs),
         rest=rest,
         mean=probability,
+        std=None,
         min_edge=0.06,
         book=book,
         rationale=rationale,
@@ -733,6 +742,7 @@ def _counting_longshot(slate, spot, rest, *, stat, label, line, threshold, low, 
         sample=len(logs),
         rest=rest,
         mean=mean,
+        std=None,
         min_edge=0.06,
         book=book,
         rationale=rationale,

@@ -1,25 +1,27 @@
-"""Optional multi-book props via The Odds API.
+"""Book lines for the lists that are allowed to spend Odds API credits.
 
 When ODDS_API_KEY is unset this module returns no offers and the board keeps
-model estimates. A set key asks for several US books in one request per game.
-Live calls are capped at two refreshes per Central day, responses are reused
-for 20 hours, and a low remaining-credit header stops further calls. A failed
-request falls back to model lines instead of crashing the board.
+model estimates. A set key pulls once per Central day, after 2:00 PM CT, and
+only for Bot's Top 10, then Koat's Top 10, then Top Alt Lines. The request is
+the us region with includeLinks and includeSids. Those flags do not add a
+region or a market, so they do not change the published credit cost. The
+budget math lives in pipeline/odds_budget.py.
 """
 
 from __future__ import annotations
 
+import calendar
 import json
 import os
 from datetime import date, datetime
 from urllib.error import HTTPError
 
-from pipeline.model import american_to_implied
+from pipeline.model import american_to_implied, counting_logs
+from pipeline.odds_budget import CREDIT_FLOOR, select_calls
+from pipeline.player_file import stat_value
 from pipeline.util import CT, HttpClient, fold_name, now_ct, parse_dt
 
 ODDS_TTL = 20 * 3600
-DAILY_REFRESHES = 2
-CREDIT_FLOOR = 40
 
 # Caesars is still williamhill_us. espnbet is the former ESPN BET key.
 BOOKS = {
@@ -59,85 +61,104 @@ def book_label(key: str | None) -> str:
     return BOOKS.get(key, key)
 
 
-def fetch_odds(client: HttpClient, slate: date) -> dict:
+def fetch_targeted_odds(client: HttpClient, slate: date, wants: list[dict], state_path, *, now: datetime | None = None) -> dict:
+    """One afternoon pull for the wanted props, or the saved pull from earlier today."""
+    moment = now or now_ct()
+    state = _read_state(state_path)
+    _roll_state(state, moment)
+    if not odds_key():
+        return _result([], [], "No odds key. Cards use Model Odds.", False, state)
+    if state.get("pulled") and state.get("slateDate") == slate.isoformat() and state.get("day") == moment.date().isoformat():
+        return _result(
+            state.get("offers") or [],
+            state.get("queried") or [],
+            state.get("note") or "Using this afternoon's saved book lines.",
+            True,
+            state,
+        )
+    if moment.hour < 14:
+        payload = _result([], [], "Book lines are pulled once, after 2:00 PM CT. Until then every card is Model Odds.", False, state)
+        return payload
     key = odds_key()
-    if not key:
-        return {
-            "enabled": False,
-            "offers": [],
-            "books": [],
-            "note": "No odds key. Cards use model estimates.",
-        }
+    events, errors = _list_events(client, key, slate)
+    grouped, unmatched = group_wants(wants, events)
+    days = calendar.monthrange(moment.year, moment.month)[1]
+    plan = select_calls(
+        grouped,
+        remaining=state.get("remaining"),
+        local_used=int(state.get("used") or 0),
+        day=moment.day,
+        days_in_month=days,
+        hour=moment.hour,
+        already_pulled=False,
+    )
     offers: list[dict] = []
-    errors: list[str] = []
+    queried = list(plan["queried"])
+    remaining = state.get("remaining")
+    spent = 0
     networked = False
-    remaining: int | None = None
-    allow_network = _allow_refresh(client)
-    for sport_key, markets, sport in (
-        ("basketball_nba", NBA_MARKETS, "NBA"),
-        ("icehockey_nhl", NHL_MARKETS, "NHL"),
-    ):
-        events_url = f"{ODDS_HOST}/{sport_key}/events?apiKey={key}&dateFormat=iso"
+    for call in plan["calls"]:
+        markets = ",".join(call["markets"])
         try:
-            events, meta = _get(client, events_url, allow_network)
+            detail, meta = _event_odds(client, call["sport_key"], call["event_id"], markets, key, True)
         except Exception as error:  # noqa: BLE001
-            errors.append(f"{sport} events: {_public_error(error)}")
+            errors.append(_public_error(error))
             continue
-        networked = networked or not meta.get("cached")
-        remaining = meta.get("remaining") if meta.get("remaining") is not None else remaining
-        for event in events if isinstance(events, list) else []:
+        networked = True
+        cost = meta.get("cost")
+        if not isinstance(cost, int) or cost <= 0:
+            cost = len(call["markets"])
+        spent += cost
+        if meta.get("remaining") is not None:
+            remaining = meta["remaining"]
+        elif remaining is not None:
+            remaining = max(0, int(remaining) - cost)
+        sport = "NBA" if call["sport_key"] == "basketball_nba" else "NHL"
+        if isinstance(detail, dict):
             try:
-                start = parse_dt(event["commence_time"])
-            except (KeyError, ValueError):
-                continue
-            if start.astimezone(CT).date() != slate:
-                continue
-            event_id = event.get("id")
-            if not event_id:
-                continue
-            try:
-                detail, meta = _event_odds(client, sport_key, event_id, markets, key, allow_network)
-            except Exception as error:  # noqa: BLE001
-                errors.append(f"{sport} {event_id}: {_public_error(error)}")
-                continue
-            networked = networked or not meta.get("cached")
-            remaining = meta.get("remaining") if meta.get("remaining") is not None else remaining
-            if isinstance(detail, dict):
-                offers.extend(_offers_from_event(detail, sport, start))
-            if remaining is not None and remaining < CREDIT_FLOOR:
-                errors.append("Stopped the odds pull early so the free monthly plan is not exhausted.")
-                allow_network = False
+                start = parse_dt(detail.get("commence_time") or "")
+            except ValueError:
+                start = moment
+            offers.extend(_offers_from_event(detail, sport, start))
+        if remaining is not None and remaining < CREDIT_FLOOR:
+            errors.append("Stopped the odds pull so at least 40 credits stay on the free plan.")
+            break
     if networked:
-        _mark_refresh(client, remaining)
-    note = _note(allow_network, networked, remaining, errors)
-    return {
-        "enabled": bool(offers),
-        "offers": offers,
-        "errors": errors,
-        "count": len(offers),
-        "books": sorted({offer.get("book") for offer in offers if offer.get("book")}),
-        "note": note,
-        "remaining": remaining,
-    }
+        state["pulled"] = True
+        state["slateDate"] = slate.isoformat()
+        state["creditsToday"] = spent
+        state["used"] = int(state.get("used") or 0) + spent
+        state["remaining"] = remaining if remaining is not None else state.get("remaining")
+        state["offers"] = offers
+        state["queried"] = queried
+        state["note"] = plan["note"]
+        _write_state(state_path, state)
+    elif not errors:
+        state["note"] = plan["note"]
+    note = state.get("note") or plan["note"]
+    if unmatched:
+        errors.append(f"{len(unmatched)} props had no matching event on the slate.")
+        return _result(offers, queried, note, bool(offers), state, errors)
 
 
 def _event_odds(client: HttpClient, sport_key: str, event_id: str, markets: str, key: str, allow_network: bool):
-    full = _odds_url(sport_key, event_id, markets, key, list(BOOKS))
+    full = event_odds_url(sport_key, event_id, markets, key)
     try:
         return _get(client, full, allow_network)
     except HTTPError as error:
         if error.code not in {400, 401, 403, 422}:
             raise
-        fallback = _odds_url(sport_key, event_id, markets, key, list(FREE_BOOKS))
+        fallback = event_odds_url(sport_key, event_id, markets, key, bookmakers=list(FREE_BOOKS))
         return _get(client, fallback, allow_network)
 
 
-def _odds_url(sport_key: str, event_id: str, markets: str, key: str, books: list[str]) -> str:
-    listed = ",".join(books)
+def event_odds_url(sport_key: str, event_id: str, markets: str, key: str, bookmakers: list[str] | None = None) -> str:
+    """us is one region. Links and sids are flags on this request, not extra markets."""
+    scope = f"bookmakers={','.join(bookmakers)}" if bookmakers else "regions=us"
     return (
         f"{ODDS_HOST}/{sport_key}/events/{event_id}/odds"
-        f"?apiKey={key}&bookmakers={listed}"
-        f"&markets={markets}&oddsFormat=american&dateFormat=iso"
+        f"?apiKey={key}&{scope}&markets={markets}&oddsFormat=american&dateFormat=iso"
+        f"&includeLinks=true&includeSids=true"
     )
 
 
@@ -148,56 +169,6 @@ def _get(client: HttpClient, url: str, allow_network: bool):
             raise RuntimeError("odds refresh already used today's two live pulls")
         return cached, {"cached": True, "remaining": None, "cost": 0}
     return client.get_observed(url, ttl=ODDS_TTL)
-
-
-def _budget_path(client: HttpClient):
-    return client.cache_dir / "odds-budget.json"
-
-
-def _allow_refresh(client: HttpClient) -> bool:
-    path = _budget_path(client)
-    today = now_ct().date().isoformat()
-    month = today[:7]
-    data = _read_budget(path)
-    if data.get("haltMonth") == month:
-        return False
-    if data.get("day") == today and int(data.get("fetches") or 0) >= DAILY_REFRESHES:
-        return False
-    return True
-
-
-def _mark_refresh(client: HttpClient, remaining: int | None) -> None:
-    path = _budget_path(client)
-    today = now_ct().date().isoformat()
-    data = _read_budget(path)
-    if data.get("day") != today:
-        data = {"day": today, "fetches": 0}
-    data["day"] = today
-    data["fetches"] = int(data.get("fetches") or 0) + 1
-    data["remaining"] = remaining
-    if remaining is not None and remaining < CREDIT_FLOOR:
-        data["haltMonth"] = today[:7]
-    path.write_text(json.dumps(data))
-
-
-def _read_budget(path) -> dict:
-    if not path.exists():
-        return {}
-    try:
-        loaded = json.loads(path.read_text())
-    except json.JSONDecodeError:
-        return {}
-    return loaded if isinstance(loaded, dict) else {}
-
-
-def _note(allow_network: bool, networked: bool, remaining: int | None, errors: list[str]) -> str:
-    if not allow_network and not networked:
-        return "Odds already refreshed twice today. Cards keep the saved book lines, or model estimates when a line was not saved."
-    if remaining is not None and remaining < CREDIT_FLOOR:
-        return f"Odds credits are down to {remaining}. Further live pulls are paused so the free monthly plan is not exhausted."
-    if errors and not networked:
-        return "Some book lines could not be read. Missing props stay on model estimates."
-    return "Book lines come from one multi-book request per game, at most twice per day."
 
 
 def _public_error(error: Exception) -> str:
@@ -248,14 +219,28 @@ def _offers_from_event(event: dict, sport: str, start: datetime) -> list[dict]:
                         "bookLabel": BOOKS.get(book_key, book_key),
                     },
                 )
+                slot["eventSid"] = _text_id(book.get("sid"))
+                slot["eventLink"] = book.get("link")
+                link = outcome.get("link")
+                sid = _text_id(outcome.get("sid"))
+                market_sid = _text_id(market.get("sid"))
                 if side == "over":
                     slot["overPrice"] = int(price)
                     slot["point"] = point
+                    slot["overLink"] = link
+                    slot["overSid"] = sid
+                    slot["overMarketSid"] = market_sid
                 elif side == "under":
                     slot["underPrice"] = int(price)
                     slot["point"] = point
+                    slot["underLink"] = link
+                    slot["underSid"] = sid
+                    slot["underMarketSid"] = market_sid
                 elif side in {"yes", "over"} or stat == "anytime_goal":
                     slot["yesPrice"] = int(price)
+                    slot["yesLink"] = link
+                    slot["yesSid"] = sid
+                    slot["yesMarketSid"] = market_sid
             rows.extend(grouped.values())
     return rows
 
@@ -365,6 +350,7 @@ def book_rows(offers: list[dict], direction: str) -> list[dict]:
         if key in seen:
             continue
         seen.add(key)
+        link, sid, market_sid = _side_ids(offer, direction)
         rows.append(
             {
                 "book": book,
@@ -372,7 +358,282 @@ def book_rows(offers: list[dict], direction: str) -> list[dict]:
                 "line": point,
                 "lineDisplay": f"{float(point):.1f}" if isinstance(point, (int, float)) else None,
                 "price": int(price),
+                "link": link,
+                "sid": sid,
+                "marketSid": market_sid,
+                "eventSid": offer.get("eventSid"),
+                "eventLink": offer.get("eventLink"),
             }
         )
     rows.sort(key=lambda row: (row["line"] is None, row["line"] or 0, row["label"]))
     return rows
+
+
+STAT_MARKET = {stat: market for market, stat in MARKET_STAT.items()}
+SPORT_KEY = {"NBA": "basketball_nba", "NHL": "icehockey_nhl"}
+
+
+def lookup_stat(pick: dict) -> str:
+    label = str(pick.get("statLabel") or "").lower()
+    if pick.get("stat") == "goals" and "anytime" in label:
+        return "anytime_goal"
+    return str(pick.get("stat") or "")
+
+
+def collect_wants(picks: list[dict], koat_file: dict | None, ladders: list[dict], slate_date: str) -> list[dict]:
+    """Bot's Top 10, then today's Koat list, then today's Top Alt Lines."""
+    ranked: list[tuple[int, dict]] = []
+    for pick in picks:
+        if pick.get("botRank") and pick.get("slateDate") == slate_date:
+            ranked.append((0, pick))
+    koat_date = (koat_file or {}).get("date")
+    if koat_date in {None, slate_date}:
+        for entry in (koat_file or {}).get("picks") or []:
+            pick = entry.get("pick") if isinstance(entry, dict) else None
+            if isinstance(pick, dict):
+                ranked.append((1, pick))
+    for row in ladders:
+        if row.get("topRank") and row.get("slateDate") == slate_date:
+            ranked.append((2, row))
+    wants = []
+    seen: set[tuple] = set()
+    for priority, pick in ranked:
+        market = STAT_MARKET.get(lookup_stat(pick))
+        pick_id = pick.get("id")
+        if not market or not pick_id or (priority, pick_id) in seen:
+            continue
+        seen.add((priority, pick_id))
+        home, away = _matchup_names(pick)
+        if not home or not away:
+            continue
+        wants.append(
+            {
+                "priority": priority,
+                "sport": pick.get("sport"),
+                "sport_key": SPORT_KEY.get(pick.get("sport") or "", ""),
+                "home": home,
+                "away": away,
+                "market": market,
+                "pick_id": pick_id,
+            }
+        )
+    return wants
+
+
+def group_wants(wants: list[dict], events: list[dict]) -> tuple[list[dict], list[str]]:
+    index = {
+        (event.get("sport_key"), tuple(sorted((fold_name(event.get("home") or ""), fold_name(event.get("away") or ""))))): event
+        for event in events
+        if event.get("id")
+    }
+    grouped: dict[str, dict] = {}
+    unmatched: list[str] = []
+    for want in wants:
+        names = tuple(sorted((fold_name(want.get("home") or ""), fold_name(want.get("away") or ""))))
+        event = index.get((want.get("sport_key"), names))
+        if not event:
+            unmatched.append(want["pick_id"])
+            continue
+        bucket = grouped.setdefault(
+            event["id"],
+            {"event_id": event["id"], "sport_key": event["sport_key"], "markets": {}},
+        )
+        slot = bucket["markets"].setdefault(
+            want["market"],
+            {"market": want["market"], "priority": want["priority"], "pick_ids": []},
+        )
+        slot["priority"] = min(slot["priority"], want["priority"])
+        if want["pick_id"] not in slot["pick_ids"]:
+            slot["pick_ids"].append(want["pick_id"])
+    rows = []
+    for bucket in grouped.values():
+        rows.append({**bucket, "markets": list(bucket["markets"].values())})
+    rows.sort(key=lambda item: min(market["priority"] for market in item["markets"]))
+    return rows, unmatched
+
+
+def stamp_rows(rows: list[dict], offers: list[dict], queried: list[str], spots: list) -> dict:
+    """Put a real book line on rows we actually requested. Everyone else stays Model Odds."""
+    asked = set(queried)
+    spots_by = {(spot.sport, str(spot.player_id)): spot for spot in spots}
+    overlay: dict[str, dict] = {}
+    for row in rows:
+        if row.get("id") not in asked:
+            row.setdefault("lineLabel", "Model Odds")
+            continue
+        related = related_offers(
+            offers,
+            sport=row.get("sport") or "",
+            stat=lookup_stat(row),
+            player=row.get("player") or "",
+            team_name=row.get("teamName") or row.get("team") or "",
+        )
+        direction = row.get("direction") or "OVER"
+        chosen = best_number(related, direction) or best_price(related, direction)
+        price = book_side_price(chosen, direction) if chosen else None
+        if chosen is None or price is None:
+            row["lineLabel"] = "No book line yet"
+            row["oddsSource"] = "model"
+            row["oddsDisplay"] = "No book line yet"
+            row["book"] = None
+            row["bookLabel"] = None
+            overlay[row["id"]] = _overlay(row)
+            continue
+        point = chosen.get("point")
+        old_display = str(row.get("lineDisplay") or "")
+        if isinstance(point, (int, float)):
+            row["line"] = round(float(point), 2)
+            row["lineDisplay"] = f"{float(point):.1f}"
+            spot = spots_by.get((row.get("sport"), str(row.get("playerId"))))
+            if spot is not None and old_display != row["lineDisplay"]:
+                _recount(row, spot)
+        label = chosen.get("bookLabel") or book_label(chosen.get("book"))
+        row["priceAmerican"] = int(price)
+        row["oddsSource"] = "book"
+        row["oddsDisplay"] = f"{int(price):+d}"
+        row["book"] = chosen.get("book")
+        row["bookLabel"] = label
+        row["lineSource"] = chosen.get("book") or "book"
+        row["lineLabel"] = f"Real line · {label}"
+        row["bookQuotes"] = book_rows(related, direction)
+        if isinstance(row.get("rationale"), list) and old_display and old_display != row.get("lineDisplay"):
+            row["rationale"] = [
+                text.replace(old_display, str(row["lineDisplay"])).replace("Model line", f"{label} line").replace("model line", f"{label} line")
+                for text in row["rationale"]
+            ]
+        overlay[row["id"]] = _overlay(row)
+    return overlay
+
+
+def _overlay(row: dict) -> dict:
+    keys = (
+        "line", "lineDisplay", "priceAmerican", "oddsSource", "oddsDisplay", "book", "bookLabel",
+        "lineSource", "lineLabel", "bookQuotes", "l5", "l10", "l5Hits", "l5Games", "l10Hits", "l10Games",
+    )
+    return {key: row.get(key) for key in keys if key in row}
+
+
+def _recount(row: dict, spot) -> None:
+    logs = counting_logs(spot.logs, spot.sport)
+    line = float(row["line"])
+    direction = row.get("direction") or "OVER"
+    stat = row.get("stat") or ""
+
+    def hits(window: list) -> tuple[int, int]:
+        found = 0
+        for game in window:
+            value = stat_value(game.values, stat)
+            if value is None:
+                continue
+            if direction == "OVER" and value > line:
+                found += 1
+            elif direction == "UNDER" and value < line:
+                found += 1
+        return found, len(window)
+
+    l5_hits, l5_n = hits(logs[-5:])
+    l10_hits, l10_n = hits(logs[-10:])
+    row["l5"] = f"{l5_hits}/{l5_n}"
+    row["l10"] = f"{l10_hits}/{l10_n}"
+    row["l5Hits"] = l5_hits
+    row["l5Games"] = l5_n
+    row["l10Hits"] = l10_hits
+    row["l10Games"] = l10_n
+
+
+def _matchup_names(pick: dict) -> tuple[str, str]:
+    team = pick.get("teamName") or ""
+    opponent = pick.get("opponentName") or ""
+    if pick.get("home"):
+        return team, opponent
+    return opponent, team
+
+
+def _side_ids(offer: dict, direction: str) -> tuple[str | None, str | None, str | None]:
+    if offer.get("stat") in {"anytime_goal", "double_double"} or offer.get("yesLink") or offer.get("yesSid"):
+        if direction == "OVER" or offer.get("stat") in {"anytime_goal", "double_double"}:
+            return offer.get("yesLink") or offer.get("overLink"), offer.get("yesSid") or offer.get("overSid"), offer.get("yesMarketSid") or offer.get("overMarketSid")
+    if direction == "OVER":
+        return offer.get("overLink"), offer.get("overSid"), offer.get("overMarketSid")
+    return offer.get("underLink"), offer.get("underSid"), offer.get("underMarketSid")
+
+
+def _text_id(value) -> str | None:
+    if value is None or value == "":
+        return None
+    return str(value)
+
+
+def _list_events(client: HttpClient, key: str, slate: date) -> tuple[list[dict], list[str]]:
+    found = []
+    errors = []
+    for sport_key, sport in (("basketball_nba", "NBA"), ("icehockey_nhl", "NHL")):
+        url = f"{ODDS_HOST}/{sport_key}/events?apiKey={key}&dateFormat=iso"
+        try:
+            payload, _meta = _get(client, url, True)
+        except Exception as error:  # noqa: BLE001
+            errors.append(f"{sport} events: {_public_error(error)}")
+            continue
+        for event in payload if isinstance(payload, list) else []:
+            try:
+                start = parse_dt(event["commence_time"])
+            except (KeyError, ValueError):
+                continue
+            if start.astimezone(CT).date() != slate:
+                continue
+            if not event.get("id"):
+                continue
+            found.append(
+                {
+                    "id": event["id"],
+                    "sport_key": sport_key,
+                    "home": event.get("home_team") or "",
+                    "away": event.get("away_team") or "",
+                }
+            )
+    return found, errors
+
+
+def _result(offers: list[dict], queried: list[str], note: str, enabled: bool, state: dict, errors: list[str] | None = None) -> dict:
+    return {
+        "enabled": enabled,
+        "offers": offers,
+        "queried": queried,
+        "errors": errors or [],
+        "count": len(offers),
+        "books": sorted({offer.get("book") for offer in offers if offer.get("book")}),
+        "note": note,
+        "remaining": state.get("remaining"),
+        "creditsToday": state.get("creditsToday") or 0,
+        "used": state.get("used") or 0,
+    }
+
+
+def _roll_state(state: dict, moment: datetime) -> None:
+    month = moment.strftime("%Y-%m")
+    if state.get("month") != month:
+        state["month"] = month
+        state["used"] = 0
+        state["remaining"] = state.get("remaining") if state.get("remaining") is not None else None
+    today = moment.date().isoformat()
+    if state.get("day") != today:
+        state["day"] = today
+        state["pulled"] = False
+        state["creditsToday"] = 0
+        state["offers"] = []
+        state["queried"] = []
+
+
+def _read_state(path) -> dict:
+    if not path.exists():
+        return {"month": "", "used": 0, "remaining": None, "day": "", "pulled": False, "offers": [], "queried": []}
+    try:
+        loaded = json.loads(path.read_text())
+    except json.JSONDecodeError:
+        return {"month": "", "used": 0, "remaining": None, "day": "", "pulled": False, "offers": [], "queried": []}
+    return loaded if isinstance(loaded, dict) else {"month": "", "used": 0, "remaining": None, "day": "", "pulled": False, "offers": [], "queried": []}
+
+
+def _write_state(path, state: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(state, indent=2) + "\n")

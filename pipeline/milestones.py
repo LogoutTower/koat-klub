@@ -55,7 +55,7 @@ METHOD = (
     "A rung hits when the stat reaches that number. The chance uses the same projection as the props. "
     "Model Odds are that chance after about 4.5% vig. "
     "Last 5, last 10, head-to-head, and season rates skip games with no minutes, and NBA games under 3 minutes. "
-    "Top Milestones keeps the tightest rung each player still clears, one per player and at most 10 a sport, "
+    "Top Alt Lines keeps the tightest rung each player still clears, one per player and at most 10 a sport, "
     "then ranks those by hit chance and the last-10 rate. A short last 10 stays off that list."
 )
 
@@ -91,21 +91,22 @@ def hit_counts(logs, stat: str, rung: int) -> tuple[int, int]:
 
 def build_milestone_file(slates: list[SportSlate], previous: dict | None, failed_sports: list[str] | tuple[str, ...]) -> dict:
     ladders: list[dict] = []
-    slate_date = None
+    rebuilt: set[tuple] = set()
     for slate in slates:
-        slate_date = slate.slate_date
         if slate.sport in failed_sports:
             continue
+        rebuilt.add((slate.slate_date.isoformat(), slate.sport))
         for spot in slate.spots:
             ladders.extend(_spot_rungs(slate, spot))
-    if slate_date is not None and previous and previous.get("slateDate") == slate_date.isoformat():
-        for sport in failed_sports:
-            ladders.extend(row for row in previous.get("ladders") or [] if row.get("sport") == sport)
+    if previous:
+        for row in previous.get("ladders") or []:
+            if row.get("sport") in failed_sports and (row.get("slateDate"), row.get("sport")) not in rebuilt:
+                ladders.append(row)
     rank_top(ladders)
-    ladders.sort(key=lambda row: (row["sport"], row["gameId"], row["team"], row["player"], _stat_order(row), row["rung"]))
-    moment_sport = slates[0].slate_date if slates else None
+    ladders.sort(key=lambda row: (row.get("slateDate") or "", row["sport"], row["gameId"], row["team"], row["player"], _stat_order(row), row["rung"]))
+    dates = sorted({slate.slate_date for slate in slates if slate.sport not in failed_sports})
     return {
-        "slateDate": moment_sport.isoformat() if moment_sport else None,
+        "slateDate": dates[0].isoformat() if dates else (previous or {}).get("slateDate"),
         "method": METHOD,
         "ladders": ladders,
     }
@@ -126,18 +127,18 @@ def rank_top(rows: list[dict], cap: int = TOP_CAP) -> list[dict]:
         prob = float(row.get("prob") or 0)
         if prob < TOP_MIN_PROB or rate < TOP_MIN_L10:
             continue
-        key = (row["sport"], str(row["playerId"]))
+        key = (row.get("slateDate"), row["sport"], str(row["playerId"]))
         # Lower chance means the higher bar. A 96% lock loses to the player's own 70% rung.
         tight = (prob, -int(row.get("rung") or 0))
         current = best.get(key)
         if current is None or tight < current[:2]:
             best[key] = (prob, -int(row.get("rung") or 0), row)
-    chosen: dict[str, list[dict]] = {"NBA": [], "NHL": []}
-    for (sport, _player), (_prob, _rung, row) in best.items():
+    chosen: dict[tuple, list[dict]] = {}
+    for (slate_date, sport, _player), (_prob, _rung, row) in best.items():
         played = int(row.get("l10N") or 0)
         hits = int(row.get("l10Hits") or 0)
         row["valueScore"] = round(0.55 * float(row["prob"]) + 0.45 * (hits / played), 4)
-        chosen.setdefault(sport, []).append(row)
+        chosen.setdefault((slate_date, sport), []).append(row)
     top: list[dict] = []
     for sport, sport_rows in chosen.items():
         sport_rows.sort(key=lambda row: (-float(row["valueScore"]), -float(row["prob"]), int(row["rung"])))
@@ -230,6 +231,7 @@ def _row(slate: SportSlate, spot: PlayerSpot, logs, h2h, stat: str, rung: int, m
         "tier": "milestone",
         "projectionKind": "mean",
         "projection": round(mean, 4),
+        "std": round(std, 4),
         "projectionDisplay": f"{mean:.{places}f}",
         "line": rung - 0.5,
         "lineDisplay": f"{rung}+",
@@ -270,10 +272,10 @@ def _row(slate: SportSlate, spot: PlayerSpot, logs, h2h, stat: str, rung: int, m
 _PUBLIC_KEYS = (
     "id", "kind", "sport", "slateDate", "playerId", "player", "position", "team", "teamName",
     "opponent", "opponentName", "matchup", "gameId", "startTimeCt", "stat", "statLabel",
-    "rung", "anytime", "direction", "tier", "projectionDisplay", "line", "lineDisplay",
-    "playUpToDisplay", "priceAmerican", "oddsSource", "oddsDisplay", "prob", "l5", "l10",
+    "rung", "anytime", "direction", "tier", "projection", "std", "projectionDisplay", "line", "lineDisplay",
+    "playUpToDisplay", "priceAmerican", "oddsSource", "oddsDisplay", "lineLabel", "book", "bookLabel", "bookQuotes", "prob", "l5", "l10",
     "l10Hits", "l10N",
-    "h2hDisplay", "seasonHits", "seasonN", "topRank", "injury", "units", "roiBasis",
+    "h2hDisplay", "seasonHits", "seasonN", "topRank", "injury", "streak", "units", "roiBasis",
 )
 
 

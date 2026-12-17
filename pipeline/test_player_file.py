@@ -100,8 +100,8 @@ class PlayerFileTest(unittest.TestCase):
         prior.ct_date = date(2025, 12, 1)
         player = spot(logs, history=[prior, *logs])
         catalog = [
-            {"sport": "NBA", "playerId": "1", "stat": "points", "line": 19.5, "direction": "OVER", "tier": "read", "edgeScore": 10, "onBoard": False},
-            {"sport": "NBA", "playerId": "1", "stat": "points", "line": 22.5, "direction": "OVER", "tier": "main", "edgeScore": 40, "onBoard": True},
+            {"sport": "NBA", "playerId": "1", "slateDate": "2026-12-16", "stat": "points", "line": 19.5, "direction": "OVER", "tier": "read", "edgeScore": 10, "onBoard": False},
+            {"sport": "NBA", "playerId": "1", "slateDate": "2026-12-16", "stat": "points", "line": 22.5, "direction": "OVER", "tier": "main", "edgeScore": 40, "onBoard": True},
         ]
         payload = build_player_file(date(2026, 12, 16), [slate_with([player])], catalog)
         record = payload["players"]["NBA:1"]

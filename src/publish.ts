@@ -1,8 +1,9 @@
-import type { KoatFile } from "./types";
+import type { KoatFile, KoatNotesFile } from "./types";
 
 const TOKEN_KEY = "koat-klub-github-token";
 const REPO = "LogoutTower/koat-klub";
 const FILE_PATH = "public/data/koat_picks.json";
+const NOTES_PATH = "public/data/koat_notes.json";
 
 export function readToken(): string {
   try {
@@ -31,7 +32,15 @@ function encodeJson(value: unknown): string {
   return btoa(binary);
 }
 
+export async function publishKoatNotes(payload: KoatNotesFile, token: string): Promise<void> {
+  await publishJson(NOTES_PATH, payload, token, "Publish Koat's Notes");
+}
+
 export async function publishKoatFile(payload: KoatFile, token: string): Promise<void> {
+  await publishJson(FILE_PATH, payload, token, "Publish Koat's Top 10");
+}
+
+async function publishJson(path: string, payload: unknown, token: string, message: string): Promise<void> {
   const trimmed = token.trim();
   if (!trimmed) throw new Error("Add a GitHub token on this phone before publishing.");
   const headers = {
@@ -39,7 +48,7 @@ export async function publishKoatFile(payload: KoatFile, token: string): Promise
     Accept: "application/vnd.github+json",
     "X-GitHub-Api-Version": "2022-11-28",
   };
-  const url = `https://api.github.com/repos/${REPO}/contents/${FILE_PATH}`;
+  const url = `https://api.github.com/repos/${REPO}/contents/${path}`;
   const existing = await fetch(`${url}?ref=main`, { headers });
   let sha: string | undefined;
   if (existing.ok) {
@@ -52,7 +61,7 @@ export async function publishKoatFile(payload: KoatFile, token: string): Promise
     method: "PUT",
     headers: { ...headers, "Content-Type": "application/json" },
     body: JSON.stringify({
-      message: "Publish Koat's Top 10",
+      message,
       content: encodeJson(payload),
       branch: "main",
       sha,

@@ -12,19 +12,24 @@ import json
 import math
 import re
 import sys
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from pipeline.backtest import walk_forward
 from pipeline.board import annotate_bot_top10, build_catalog, build_picks, public_game
+from pipeline.dvp import build_dvp
 from pipeline.team_model import project_game
 from pipeline.grader import bucket, grade_koat_file, grade_picks, parser_check, summarize_receipts
-from pipeline.milestones import build_milestone_file, public_ladder
+from pipeline.milestones import build_milestone_file, public_ladder, rank_top
 from pipeline.news import apply_injury_flags, build_news
+from pipeline.notes import build_notes
 from pipeline.nba import fetch_nba
 from pipeline.nhl import fetch_nhl
-from pipeline.odds import fetch_odds, odds_key
+from pipeline.odds import collect_wants, fetch_targeted_odds, odds_key, stamp_rows
 from pipeline.player_file import build_player_file
+from pipeline.roll import decide_slate, fetch_statuses
+from pipeline.storylines import build_storylines
+from pipeline.streaks import apply_streaks
 from pipeline.types import SportSlate
 from pipeline.util import CT, HttpClient, format_ct_stamp, iso_z, now_ct
 
@@ -37,7 +42,7 @@ STAKING = (
     "a stored book price, or -110 on a model-line main play. "
     "That -110 is an assumption for the ledger, not a quoted line. "
     "Longshots without a book price stay in the hit rate and out of ROI. "
-    "Top Milestones are a separate record. A settled rung uses its posted model price, not the board record."
+    "Top Alt Lines are a separate record. A settled rung uses its posted model price, not the board record."
 )
 
 
@@ -54,14 +59,23 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     root = Path(args.root).resolve()
-    slate = date.fromisoformat(args.date) if args.date else now_ct().date()
     data_dir = root / "public" / "data"
     data_dir.mkdir(parents=True, exist_ok=True)
     client = HttpClient(root / "pipeline" / ".cache")
     moment = datetime.now(CT)
     warnings: list[str] = []
 
-    print(f"[koat] slate {slate.isoformat()} CT", flush=True)
+    previous = _read_json(data_dir / "picks.json")
+    if args.date:
+        slate = date.fromisoformat(args.date)
+        decision = {"date": slate, "rolled": False, "reason": "This run used the date that was passed in."}
+    else:
+        moment_ct = now_ct()
+        base = moment_ct.date() if moment_ct.hour >= 3 else moment_ct.date() - timedelta(days=1)
+        decision = decide_slate(moment_ct, fetch_statuses(client, base), checked=base)
+        slate = decision["date"]
+    tomorrow_date = slate + timedelta(days=1)
+    print(f"[koat] slate {slate.isoformat()} CT · {decision['reason']}", flush=True)
     nba = _load_sport("NBA", lambda: fetch_nba(client, slate), warnings)
     nhl = _load_sport("NHL", lambda: fetch_nhl(client, slate), warnings)
 
@@ -70,28 +84,13 @@ def main(argv: list[str] | None = None) -> int:
         return 1
 
     offers: list[dict] = []
-    odds_enabled = bool(odds_key())
-    odds_errors: list[str] = []
-    odds_note = "ODDS_API_KEY is not set. Lines are model benchmarks, not a sportsbook quote."
+    odds_enabled = False
+    odds_note = "ODDS_API_KEY is not set. Lines are Model Odds, not a sportsbook quote."
     odds_books: list[str] = []
-    if odds_enabled:
-        try:
-            payload = fetch_odds(client, slate)
-            offers = payload.get("offers") or []
-            odds_errors = [redact(item) for item in payload.get("errors") or []]
-            warnings.extend(odds_errors)
-            odds_note = payload.get("note") or odds_note
-            odds_books = payload.get("books") or []
-            odds_enabled = bool(offers)
-            print(f"[odds] {len(offers)} offers across {len(odds_books)} books", flush=True)
-        except Exception as error:  # noqa: BLE001
-            warnings.append(f"Odds API failed, using model lines. {redact(error)}")
-            odds_enabled = False
-            odds_note = "Odds API failed. Lines are model benchmarks."
-    else:
+    book_lines: dict = {}
+    if not odds_key():
         warnings.append(odds_note)
 
-    previous = _read_json(data_dir / "picks.json")
     picks: list[dict] = []
     games: list[dict] = []
     catalog: list[dict] = []
@@ -135,7 +134,17 @@ def main(argv: list[str] | None = None) -> int:
             flush=True,
         )
 
-    annotate_bot_top10(picks, live_spots)
+    print(f"[koat] early slate {tomorrow_date.isoformat()}", flush=True)
+    early = _build_slate_day(client, tomorrow_date, [], warnings, (previous or {}).get("tomorrow"))
+    for row in picks + catalog:
+        row["freshness"] = "today"
+    for row in early["picks"] + early["catalog"]:
+        row["freshness"] = "early"
+    today_spots = list(live_spots)
+    built_slates.extend(early["slates"])
+    live_spots.extend(early["spots"])
+
+    annotate_bot_top10(picks, today_spots)
     chosen_ids = {pick["id"] for pick in picks}
     for row in catalog:
         row["onBoard"] = row["id"] in chosen_ids
@@ -144,10 +153,17 @@ def main(argv: list[str] | None = None) -> int:
     player_file = build_player_file(
         slate,
         built_slates,
-        catalog,
+        catalog + early["catalog"],
         _read_json(data_dir / "players.json"),
         failed_sports,
     )
+    for sport in early["failed"]:
+        if sport in failed_sports:
+            continue
+        prior_players = (_read_json(data_dir / "players.json") or {}).get("players") or {}
+        for key, record in prior_players.items():
+            if record.get("sport") == sport and record.get("slateDate") == tomorrow_date.isoformat():
+                player_file["players"][key] = record
     verification = None
     if not args.no_verify:
         try:
@@ -182,6 +198,9 @@ def main(argv: list[str] | None = None) -> int:
             "tagline": "Daily Prop Edge",
             "modelVersion": MODEL_VERSION,
             "slateDate": slate.isoformat(),
+            "tomorrowDate": tomorrow_date.isoformat(),
+            "rolled": decision["rolled"],
+            "rollReason": decision["reason"],
             "updatedAt": iso_z(moment),
             "updatedAtCt": format_ct_stamp(moment),
             "timezone": "America/Chicago",
@@ -200,7 +219,7 @@ def main(argv: list[str] | None = None) -> int:
             "sources": {
                 "nba": "ESPN public scoreboard, standings, injuries, rosters, and player game logs",
                 "nhl": "NHL public schedule, standings, club stats, and player game logs; ESPN injury report",
-                "odds": "The Odds API US books (FanDuel, DraftKings, BetMGM, Caesars, Fanatics, bet365, ESPN BET), only when ODDS_API_KEY is set. At most two live pulls per day.",
+                "odds": "The Odds API us region, one afternoon pull per Central day, only for Bot's Top 10, then Koat's Top 10, then Top Alt Lines. includeLinks and includeSids ride on that request.",
             },
             "model": {
                 "summary": (
@@ -219,20 +238,107 @@ def main(argv: list[str] | None = None) -> int:
         "games": games,
         "picks": picks,
         "catalog": catalog,
+        "tomorrow": {
+            "slateDate": tomorrow_date.isoformat(),
+            "label": "early",
+            "note": "Early read. Lines and rates refresh every hour. These picks are not graded until this date is the board.",
+            "games": early["games"],
+            "picks": early["picks"],
+            "catalog": early["catalog"],
+            "sports": early["sports"],
+        },
     }
+    prior_milestones = _read_json(data_dir / "milestones.json") or {}
     milestone_file = build_milestone_file(
         built_slates,
-        _read_json(data_dir / "milestones.json"),
+        prior_milestones,
         failed_sports,
     )
+    for sport in early["failed"]:
+        if sport in failed_sports:
+            continue
+        milestone_file["ladders"].extend(
+            row
+            for row in prior_milestones.get("ladders") or []
+            if row.get("sport") == sport and row.get("slateDate") == tomorrow_date.isoformat()
+        )
+    if early["failed"]:
+        rank_top(milestone_file["ladders"])
     milestone_file["updatedAt"] = iso_z(moment)
     milestone_file["updatedAtCt"] = format_ct_stamp(moment)
+    if odds_key():
+        try:
+            wants = collect_wants(
+                picks,
+                _read_json(data_dir / "koat_picks.json"),
+                milestone_file["ladders"],
+                slate.isoformat(),
+            )
+            payload = fetch_targeted_odds(client, slate, wants, data_dir / "odds_state.json", now=moment)
+            offers = payload.get("offers") or []
+            odds_note = payload.get("note") or odds_note
+            odds_books = payload.get("books") or []
+            book_lines = stamp_rows(
+                picks + catalog + milestone_file["ladders"],
+                offers,
+                payload.get("queried") or [],
+                live_spots,
+            )
+            odds_enabled = bool(offers)
+            warnings.extend(redact(item) for item in payload.get("errors") or [])
+            print(
+                f"[odds] {len(payload.get('queried') or [])} props queried, {len(offers)} offers",
+                flush=True,
+            )
+        except Exception as error:  # noqa: BLE001
+            warnings.append(f"Odds API failed, using Model Odds. {redact(error)}")
+            odds_note = "Odds API failed. Lines are Model Odds."
+    else:
+        idle = data_dir / "odds_state.json"
+        if not idle.exists():
+            idle.write_text(json.dumps({"month": moment.strftime("%Y-%m"), "used": 0, "remaining": None, "day": moment.date().isoformat(), "pulled": False, "creditsToday": 0, "offers": [], "queried": [], "note": odds_note}, indent=2) + "\n")
+    board["meta"]["odds"] = {
+        "enabled": odds_enabled,
+        "attempted": bool(odds_key()),
+        "book": "multi" if odds_enabled else "model",
+        "books": odds_books,
+        "provider": "the-odds-api",
+        "offers": len(offers),
+        "note": odds_note,
+    }
+    board["meta"]["bookLines"] = book_lines
+    board["meta"]["warnings"] = [_clean_warning(item) for item in warnings if _clean_warning(item)]
     news = build_news(client, built_slates, _read_json(data_dir / "news.json"), moment, failed_sports)
-    out_names = {slate.sport: slate.out_names for slate in built_slates}
-    fresh_rows = [row for row in picks + catalog + milestone_file["ladders"] if row.get("sport") not in failed_sports]
+    out_names = {sport_slate.sport: sport_slate.out_names for sport_slate in built_slates}
+    spot_index = {(sport_slate.sport, sport_slate.slate_date.isoformat(), str(spot.player_id)): spot for sport_slate in built_slates for spot in sport_slate.spots}
+    fresh_rows = [
+        row
+        for row in picks + catalog + early["picks"] + early["catalog"] + milestone_file["ladders"]
+        if row.get("sport") not in failed_sports or row.get("freshness") == "early"
+    ]
     apply_injury_flags(fresh_rows, news, out_names)
-    top_milestones = [row for row in milestone_file["ladders"] if row.get("topRank")]
-    receipts = _receipts(data_dir / "receipts.json", picks, client, moment, top_milestones)
+    apply_streaks(fresh_rows, spot_index)
+    dvp = build_dvp(built_slates)
+    dvp["updatedAt"] = iso_z(moment)
+    dvp["updatedAtCt"] = format_ct_stamp(moment)
+    storylines = build_storylines(client, built_slates, news)
+    storylines["updatedAt"] = iso_z(moment)
+    storylines["updatedAtCt"] = format_ct_stamp(moment)
+    notes = {
+        "updatedAt": iso_z(moment),
+        "updatedAtCt": format_ct_stamp(moment),
+        "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
+        "days": [
+            build_notes(sport_slate, picks if sport_slate.slate_date == slate else early["picks"], dvp, storylines["items"])
+            for sport_slate in built_slates
+        ],
+    }
+    active_alt = [
+        row
+        for row in milestone_file["ladders"]
+        if row.get("topRank") and row.get("slateDate") == slate.isoformat()
+    ]
+    receipts = _receipts(data_dir / "receipts.json", picks, client, moment, active_alt)
     _write_checked(data_dir / "picks.json", board)
     _write_checked(data_dir / "players.json", player_file, compact=True)
     public_milestones = dict(milestone_file)
@@ -240,13 +346,65 @@ def main(argv: list[str] | None = None) -> int:
     _write_checked(data_dir / "milestones.json", public_milestones, compact=True)
     _write_checked(data_dir / "news.json", news)
     _write_checked(data_dir / "receipts.json", receipts)
+    _write_checked(data_dir / "dvp.json", dvp, compact=True)
+    _write_checked(data_dir / "storylines.json", storylines)
+    _write_checked(data_dir / "notes.json", notes)
     if backtest is not None:
         _write_checked(data_dir / "backtest.json", backtest)
     print(
-        f"[koat] wrote {len(picks)} picks, {len(milestone_file['ladders'])} milestones, {len(top_milestones)} top milestones, and {len(player_file['players'])} player logs",
+        f"[koat] wrote {len(picks)} picks, {len(early['picks'])} early, {len(milestone_file['ladders'])} alt lines, {len(active_alt)} top alt lines, {len(storylines['items'])} storylines",
         flush=True,
     )
     return 0
+
+
+def _build_slate_day(client, day: date, offers: dict, warnings: list[str], previous: dict | None) -> dict:
+    """Tomorrow's board. Books are not pulled a second time, so these lines stay model."""
+    day_failed: set[str] = set()
+    slates = []
+    games = []
+    picks = []
+    catalog = []
+    spots = []
+    sports = {}
+    for sport, loader in (
+        ("NBA", lambda: fetch_nba(client, day)),
+        ("NHL", lambda: fetch_nhl(client, day)),
+    ):
+        slate_obj = _load_sport(sport, loader, warnings)
+        if slate_obj is None:
+            day_failed.add(sport)
+            kept = _preserve(previous, sport, day) if previous else []
+            picks.extend(kept)
+            catalog.extend(_preserve_catalog(previous, sport, day) if previous else [])
+            games.extend(game for game in (previous or {}).get("games", []) if game.get("sport") == sport and game.get("slateDate") == day.isoformat())
+            sports[sport] = {"games": 0, "players": 0, "main": 0, "longshot": 0, "status": "stale", "note": f"{sport} early fetch failed. Last file kept."}
+            continue
+        slates.append(slate_obj)
+        spots.extend(slate_obj.spots)
+        games.extend(public_game(game, project_game(slate_obj, game)) for game in slate_obj.games)
+        built = build_picks(slate_obj, {})
+        picks.extend(built)
+        catalog.extend(build_catalog(slate_obj, {}))
+        sports[sport] = {
+            "games": len(slate_obj.games),
+            "players": len(slate_obj.spots),
+            "main": sum(1 for pick in built if pick["tier"] == "main"),
+            "longshot": sum(1 for pick in built if pick["tier"] == "longshot"),
+            "status": "early" if slate_obj.games else "off-day",
+            "note": "Early read from the public logs. Refreshed hourly." if slate_obj.games else f"No {sport} games on {day.isoformat()}.",
+        }
+        print(f"[early {sport.lower()}] {sports[sport]['main']} main", flush=True)
+    if picks:
+        annotate_bot_top10(picks, spots)
+    chosen = {pick["id"] for pick in picks}
+    for row in catalog:
+        row["onBoard"] = row["id"] in chosen
+    if picks:
+        _validate_picks(picks)
+    if catalog:
+        _validate_picks(catalog)
+    return {"slates": slates, "games": games, "picks": picks, "catalog": catalog, "spots": spots, "sports": sports, "failed": day_failed}
 
 
 def _load_sport(name: str, loader, warnings: list[str]) -> SportSlate | None:
@@ -291,18 +449,29 @@ def _receipts(path: Path, fresh: list[dict], client: HttpClient, moment: datetim
     existing = _read_json(path) or {}
     picks = merge_picks(existing.get("picks") or [], fresh)
     notes = grade_picks(client, picks, now=moment)
-    milestone_rows = merge_milestones(existing.get("milestonePicks") or [], milestones or [])
+    prior_alt = existing.get("altLinePicks") or existing.get("milestonePicks") or []
+    milestone_rows = merge_milestones(prior_alt, milestones or [])
     notes.extend(grade_picks(client, milestone_rows, now=moment))
     koat = grade_koat_file(client, path.parent / "koat_picks.json", now=moment)
     notes.extend(koat["notes"])
     picks.sort(key=lambda pick: (pick.get("slateDate") or "", pick.get("startTimeUtc") or ""), reverse=True)
     milestone_rows.sort(key=lambda pick: (pick.get("slateDate") or "", pick.get("sport") or "", pick.get("topRank") or 99))
     summary = summarize_receipts(picks)
+    alt_record = bucket(milestone_rows)
+    by_date = {}
+    dates = sorted({row.get("slateDate") for row in picks + milestone_rows if row.get("slateDate")}, reverse=True)
+    for day in dates:
+        by_date[day] = {
+            "props": bucket([row for row in picks if row.get("slateDate") == day]),
+            "topAltLines": bucket([row for row in milestone_rows if row.get("slateDate") == day]),
+        }
     summary["byList"] = {
         "botTop10": bucket([pick for pick in picks if isinstance(pick.get("botRank"), int)]),
         "koatTop10": koat["record"],
-        "topMilestones": bucket(milestone_rows),
+        "topAltLines": alt_record,
+        "topMilestones": alt_record,
     }
+    summary["byDate"] = by_date
     return {
         "updatedAt": iso_z(moment),
         "updatedAtCt": format_ct_stamp(moment),
@@ -311,6 +480,7 @@ def _receipts(path: Path, fresh: list[dict], client: HttpClient, moment: datetim
         "notes": [redact(note) for note in notes],
         **summary,
         "picks": picks,
+        "altLinePicks": milestone_rows,
         "milestonePicks": milestone_rows,
         "koatPicks": koat["picks"],
     }

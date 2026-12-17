@@ -32,10 +32,15 @@ export function formatAmerican(odds: number): string {
 }
 
 export function oddsLabel(pick: Pick): string {
-  if (pick.oddsDisplay) return pick.oddsDisplay;
-  if (pick.priceAmerican == null) return "—";
-  const text = formatAmerican(pick.priceAmerican);
-  return pick.oddsSource === "model" ? `Est. ${text}` : text;
+  if (pick.lineLabel === "No book line yet") return "No book line yet";
+  const price = pick.oddsDisplay
+    ?? (pick.priceAmerican == null
+      ? "—"
+      : pick.oddsSource === "model"
+        ? `Est. ${formatAmerican(pick.priceAmerican)}`
+        : formatAmerican(pick.priceAmerican));
+  if (pick.lineLabel && pick.lineLabel !== price) return `${pick.lineLabel} · ${price}`;
+  return price;
 }
 
 export function americanToDecimal(american: number): number {
@@ -44,13 +49,17 @@ export function americanToDecimal(american: number): number {
 }
 
 export function parlayPrice(legs: Pick[]): { decimal: number; american: number } {
-  const decimal = legs.reduce((product, leg) => {
-    const american = leg.priceAmerican ?? -110;
-    return product * americanToDecimal(american);
-  }, 1);
+  let decimal = 1;
+  for (const leg of legs) {
+    decimal *= americanToDecimal(leg.priceAmerican ?? -110);
+    if (!Number.isFinite(decimal) || decimal > 1e12) {
+      decimal = 1e12;
+      break;
+    }
+  }
   if (decimal <= 1.0001) return { decimal, american: -10000 };
   const american = decimal >= 2 ? Math.round((decimal - 1) * 100) : Math.round(-100 / (decimal - 1));
-  return { decimal, american };
+  return { decimal, american: Number.isFinite(american) ? american : 100000000000 };
 }
 
 export function money(value: number): string {
@@ -82,7 +91,7 @@ export function slipText(legs: Pick[], slateDate: string, stake = 10, bookName =
   lines.push(`Stake ${money(stake)} · payout ${money(payout)} · profit ${money(payout - stake)}`);
   if (correlated) lines.push("Same-game legs. The parlay multiplies prices as if they were independent.");
   lines.push(estimated ? "Odds marked Est. are model prices, not a sportsbook quote." : "Prices are the best listed book line.");
-  if (bookName) lines.push(`Open ${bookName} and add these legs yourself. A link cannot pre-fill the slip.`);
+  if (bookName) lines.push(`Open ${bookName}. Legs with a saved selection id can load into the slip. The rest have to be added there.`);
   lines.push("Research only. Not a sportsbook.");
   return lines.join("\n");
 }

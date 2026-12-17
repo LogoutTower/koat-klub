@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { PropCard } from "./components";
 import { copyText, oddsLabel } from "./format";
+import { applyBookLine } from "./slip";
 import { SlipPhoto } from "./slipPhoto";
 import { forgetToken, publishKoatFile, readToken, saveToken } from "./publish";
 import type { KoatEntry, KoatFile, Pick } from "./types";
@@ -37,6 +38,7 @@ export function TopTen({
   onPublished,
   pool,
   onOpenPlayer,
+  bookLines,
 }: {
   slateDate: string;
   picks: Pick[];
@@ -51,6 +53,7 @@ export function TopTen({
   onPublished: (file: KoatFile) => void;
   pool?: Pick[];
   onOpenPlayer?: (pick: Pick) => void;
+  bookLines?: Record<string, Partial<Pick>>;
 }) {
   const [side, setSide] = useState<"bot" | "koat">("bot");
   const [preview, setPreview] = useState(false);
@@ -170,7 +173,7 @@ export function TopTen({
               open={openId === pick.id}
               inSlip={slipIds.includes(pick.id)}
               onToggleOpen={() => onToggleOpen(pick.id)}
-              onToggleSlip={() => onToggleSlip(pick)}
+              onToggleSlip={onToggleSlip}
               pinned={draft.picks.some((entry) => entry.id === pick.id)}
               onPin={editing ? () => pin(pick) : undefined}
               onOpenPlayer={onOpenPlayer ? () => onOpenPlayer(pick) : undefined}
@@ -310,6 +313,7 @@ export function TopTen({
           ) : (
             <KoatPublic
               file={publicFile}
+              bookLines={bookLines}
               openId={openId}
               slipIds={slipIds}
               onToggleOpen={onToggleOpen}
@@ -325,6 +329,7 @@ export function TopTen({
 
 function KoatPublic({
   file,
+  bookLines,
   openId,
   slipIds,
   onToggleOpen,
@@ -332,6 +337,7 @@ function KoatPublic({
   onOpenPlayer,
 }: {
   file: KoatFile;
+  bookLines?: Record<string, Partial<Pick>>;
   openId: string | null;
   slipIds: string[];
   onToggleOpen: (id: string) => void;
@@ -344,19 +350,22 @@ function KoatPublic({
         {file.sports.join(" + ")}
         {file.updatedAtCt ? ` · ${file.updatedAtCt}` : ""}
       </p>
-      {file.picks.map((entry) => (
+      {file.picks.map((entry) => {
+        const pick = applyBookLine(entry.pick, bookLines?.[entry.pick?.id ?? entry.id]);
+        return (
         <PropCard
           key={entry.id}
-          pick={entry.pick}
+          pick={pick}
           rank={entry.rank}
           note={entry.rank <= 5 ? entry.note : ""}
           open={openId === entry.id}
           inSlip={slipIds.includes(entry.id)}
           onToggleOpen={() => onToggleOpen(entry.id)}
-          onToggleSlip={() => onToggleSlip(entry.pick)}
-          onOpenPlayer={onOpenPlayer ? () => onOpenPlayer(entry.pick) : undefined}
+          onToggleSlip={onToggleSlip}
+          onOpenPlayer={onOpenPlayer ? () => onOpenPlayer(pick) : undefined}
         />
-      ))}
+        );
+      })}
     </div>
   );
 }

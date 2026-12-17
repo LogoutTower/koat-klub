@@ -1,0 +1,11 @@
+{
+  "month": "2026-12",
+  "used": 0,
+  "remaining": null,
+  "day": "2026-12-17",
+  "pulled": false,
+  "creditsToday": 0,
+  "offers": [],
+  "queried": [],
+  "note": "ODDS_API_KEY is not set. Lines are Model Odds, not a sportsbook quote."
+}

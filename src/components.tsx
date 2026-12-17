@@ -1,8 +1,12 @@
 import { useEffect, useState } from "react";
-import { BOOKS, bookById, bookHref } from "./books";
+import { AltControl } from "./alt";
+import { buildAlt, rateTone } from "./altLine";
+import { BOOKS, bookById } from "./books";
 import { formatAmerican, money, oddsLabel, parlayPrice, pct, recordLine, sameGame, signedPct, signedUnits } from "./format";
+import { betslipPlan, SLIP_CAP } from "./slip";
 import { InjuryBadge } from "./injury";
-import type { BacktestFile, BoardFile, Pick, ReceiptsFile } from "./types";
+import { StoryBadge } from "./story";
+import type { BacktestFile, BoardFile, Pick, PlayerRecord, ReceiptsFile, StoryItem } from "./types";
 
 export function Header({
   meta,
@@ -47,56 +51,72 @@ export function Header({
       </div>
       <p className="stamp">
         Updated <b>{meta?.updatedAtCt ?? "—"}</b>
-        {meta ? ` · ${meta.odds.enabled ? "FanDuel lines" : "Model benchmarks"}` : ""}
+        {meta ? ` · ${meta.odds.enabled ? "Real book lines" : "Model Odds"}` : ""}
       </p>
       {socialNote ? <p className="social-note" role="status">{socialNote.text}</p> : null}
     </header>
   );
 }
 
-export function SportTabs({
+export function BottomNav({
   view,
+  boardSport,
   onChange,
 }: {
   view: string;
-  onChange: (view: "NBA" | "NHL" | "NFL" | "milestones" | "news" | "top" | "receipts") => void;
+  boardSport: "NBA" | "NHL";
+  onChange: (view: "NBA" | "NHL" | "NFL" | "milestones" | "notes" | "news" | "top" | "receipts") => void;
 }) {
+  const board = view === "NBA" || view === "NHL";
   const tabs = [
-    ["NBA", "NBA"],
-    ["NHL", "NHL"],
-    ["NFL", "NFL"],
-    ["milestones", "Milestones"],
-    ["news", "News"],
+    ["board", "Board"],
     ["top", "Top 10"],
+    ["milestones", "Alt Lines"],
+    ["notes", "Notes"],
+    ["news", "News"],
     ["receipts", "Receipts"],
+    ["NFL", "NFL"],
   ] as const;
   return (
-    <div className="tabs" role="tablist">
-      {tabs.map(([id, label]) => (
-        <button key={id} type="button" role="tab" aria-selected={view === id} onClick={() => onChange(id)}>
-          {label}
-        </button>
-      ))}
-    </div>
+    <nav className="bottom-nav" aria-label="Sections">
+      {tabs.map(([id, label]) => {
+        const selected = id === "board" ? board : view === id;
+        return (
+          <button key={id} type="button" aria-current={selected ? "page" : undefined} onClick={() => onChange(id === "board" ? boardSport : id)}>
+            {label}
+          </button>
+        );
+      })}
+    </nav>
   );
 }
 
 export function Filters({
   sport,
+  day,
+  sort,
   tier,
   side,
   stat,
   query,
+  onSport,
+  onDay,
+  onSort,
   onTier,
   onSide,
   onStat,
   onQuery,
 }: {
   sport: "NBA" | "NHL";
+  day: "today" | "tomorrow";
+  sort: "edge" | "l10" | "bot";
   tier: string;
   side: string;
   stat: string;
   query: string;
+  onSport: (value: "NBA" | "NHL") => void;
+  onDay: (value: "today" | "tomorrow") => void;
+  onSort: (value: "edge" | "l10" | "bot") => void;
   onTier: (value: string) => void;
   onSide: (value: string) => void;
   onStat: (value: string) => void;
@@ -106,7 +126,23 @@ export function Filters({
     ? [["", "All stats"], ["points", "PTS"], ["rebounds", "REB"], ["assists", "AST"], ["threes", "3PM"], ["double_double", "DD"]]
     : [["", "All stats"], ["points", "PTS"], ["goals", "G"], ["assists", "AST"], ["sog", "SOG"]];
   return (
-    <div className="tools">
+    <div className="tools sticky-tools">
+      <div className="scroller" aria-label="Sport and day">
+        {(["NBA", "NHL"] as const).map((name) => (
+          <button key={name} type="button" className="chip" aria-pressed={sport === name} onClick={() => onSport(name)}>{name}</button>
+        ))}
+        <button type="button" className="chip" aria-pressed={day === "today"} onClick={() => onDay("today")}>Today</button>
+        <button type="button" className="chip" aria-pressed={day === "tomorrow"} onClick={() => onDay("tomorrow")}>Tomorrow</button>
+      </div>
+      <div className="scroller" aria-label="Sort">
+        {([
+          ["edge", "Edge"],
+          ["l10", "L10 %"],
+          ["bot", "Bot %"],
+        ] as const).map(([id, label]) => (
+          <button key={id} type="button" className="chip" aria-pressed={sort === id} onClick={() => onSort(id)}>{label}</button>
+        ))}
+      </div>
       <div className="scroller" aria-label="Tier and side">
         {[
           ["all", "All"],
@@ -168,8 +204,12 @@ export function PropCard({
   pick,
   open,
   inSlip,
+  slipIds,
+  record,
+  story,
   onToggleOpen,
   onToggleSlip,
+  onNeedLogs,
   rank,
   why,
   note,
@@ -181,8 +221,12 @@ export function PropCard({
   pick: Pick;
   open: boolean;
   inSlip: boolean;
+  slipIds?: string[];
+  record?: PlayerRecord;
+  story?: StoryItem;
   onToggleOpen: () => void;
-  onToggleSlip: () => void;
+  onToggleSlip: (pick: Pick) => void;
+  onNeedLogs?: () => void;
   rank?: number;
   why?: string[];
   note?: string;
@@ -191,82 +235,90 @@ export function PropCard({
   onOpenPlayer?: () => void;
   onInjury?: (id: string | null) => void;
 }) {
+  const [line, setLine] = useState(pick.line);
+  const [expanded, setExpanded] = useState(false);
+  useEffect(() => setLine(pick.line), [pick.id, pick.line]);
+  const samples = record?.samples?.[pick.stat];
+  const shown = buildAlt(pick, line, samples, record?.h2hSamples?.[pick.stat]);
+  const selectedIn = slipIds ? slipIds.includes(shown.id) : inSlip && shown.id === pick.id;
   return (
-    <article className={`card ${pick.direction}${onOpenPlayer ? " tappable" : ""}`} onClick={onOpenPlayer}>
-      <div className="card-top">
+    <article className={`prop-row ${pick.direction}`}>
+      <button type="button" className="row-main" onClick={onOpenPlayer}>
         <Avatar pick={pick} />
-        <div className="who">
-          {onOpenPlayer ? (
-            <button type="button" className="player-link" onClick={(event) => { event.stopPropagation(); onOpenPlayer(); }}>
-              {pick.player}
-            </button>
-          ) : (
-            <h3>{pick.player}</h3>
-          )}
-          <p>
-            {pick.team}
-            {pick.position ? ` · ${pick.position}` : ""} · {pick.tier === "main" ? "Main" : pick.tier === "longshot" ? "Longshot" : "Read"}
+        <span className="row-who">
+          <strong>{pick.player}</strong>
+          <small>
+            {pick.team} {pick.home ? "vs" : "@"} {pick.opponent} · {pick.startTimeCt}
+            {pick.streak ? ` · ${pick.streak.label}` : ""}
             {pick.tags.includes("B2B") ? " · B2B" : ""}
-          </p>
-        </div>
-        {rank ? <span className="rank">#{rank}</span> : null}
-        <span className={`side ${pick.direction}`}>{pick.direction}</span>
-      </div>
-      <p className="matchup">{pick.matchup} · {pick.startTimeCt}</p>
-      <p className="prop-name">{pick.statLabel}</p>
-      <div className="metrics">
-        <div className="metric">
-          <b>{pick.projectionDisplay}</b>
-          <span>{pick.projectionKind === "probability" ? "Hit chance" : "Projection"}</span>
-        </div>
-        <div className="metric">
-          <b>{pick.playUpToDisplay}</b>
-          <span>{pick.playUpToKind === "odds" ? "Shortest price" : "Play up to"}</span>
-        </div>
-        <div className="metric">
-          <b>{oddsLabel(pick)}</b>
-          <span>{pick.oddsSource === "model" || !pick.oddsSource ? "Model odds" : pick.bookLabel || "Best line"}</span>
-        </div>
-      </div>
-      <p className="line-note">{lineNote(pick)}</p>
-      <div className="pills">
-        <span className="pill">L5 {pick.l5}</span>
-        <span className="pill">L10 {pick.l10}</span>
-        {pick.h2hDisplay ? <span className="pill h2h">{pick.h2hDisplay}</span> : null}
-        <span className="pill edge">Edge {pick.edgeScore}</span>
-        {(pick.oddsSource === "model" || !pick.oddsSource) && <span className="pill model">Model Odds</span>}
+          </small>
+        </span>
+        <span className="row-prop">
+          <b>{shown.statLabel} {shown.lineDisplay}</b>
+          <small className={`side ${pick.direction}`}>{pick.direction === "OVER" ? "O" : "U"}</small>
+        </span>
+        <span className="bot-pct">
+          <b>{pct(shown.prob)}</b>
+          <small>Bot %</small>
+        </span>
+      </button>
+      <div className="row-pills">
+        {rank ? <span className="pill">#{rank}</span> : null}
+        <span className={`pill ${rateTone(shown.l5)}`}>L5 {shown.l5}</span>
+        <span className={`pill ${rateTone(shown.l10)}`}>L10 {shown.l10}</span>
+        <span className={`pill ${rateTone(shown.h2hDisplay)}`}>{shown.h2hDisplay ?? "H2H —"}</span>
+        <span className="pill">Proj {pick.projectionDisplay}</span>
+        <span className="pill">{oddsLabel(shown)}</span>
+        {pick.streak ? <span className={`pill ${pick.streak.kind}`}>{pick.streak.label}</span> : null}
+        <StoryBadge item={story} />
         {pick.injury && onInjury && <InjuryBadge injury={pick.injury} onOpen={onInjury} />}
       </div>
-      {pick.bookQuotes && pick.bookQuotes.length > 0 && (
-        <p className="books">
-          {pick.bookQuotes.map((quote) => `${quote.label} ${quote.lineDisplay ?? ""} ${formatAmerican(quote.price)}`).join(" · ")}
-        </p>
-      )}
       <div className="card-actions">
-        <button type="button" className="ghost" aria-expanded={open} onClick={(event) => { event.stopPropagation(); onToggleOpen(); }}>
-          {open ? "Hide numbers" : "Why this number"}
+        <button
+          type="button"
+          className="ghost"
+          aria-expanded={expanded}
+          onClick={() => {
+            setExpanded((value) => !value);
+            onNeedLogs?.();
+          }}
+        >
+          {expanded ? "Hide alt line" : "Alt line"}
         </button>
-        <button type="button" className={`slip-btn${inSlip ? " on" : ""}`} aria-pressed={inSlip} onClick={(event) => { event.stopPropagation(); onToggleSlip(); }}>
-          {inSlip ? "In slip" : "+ Slip"}
+        <button type="button" className="ghost" aria-expanded={open} onClick={onToggleOpen}>
+          {open ? "Hide numbers" : "Why"}
+        </button>
+        <button type="button" className={`slip-btn${selectedIn ? " on" : ""}`} aria-pressed={selectedIn} onClick={() => onToggleSlip(shown)}>
+          {selectedIn ? "In slip" : "+ Slip"}
         </button>
         {onPin && (
-          <button type="button" className={`slip-btn${pinned ? " on" : ""}`} aria-pressed={pinned} onClick={(event) => { event.stopPropagation(); onPin(); }}>
+          <button type="button" className={`slip-btn${pinned ? " on" : ""}`} aria-pressed={pinned} onClick={onPin}>
             {pinned ? "Unpin" : "Pin"}
           </button>
         )}
       </div>
+      {expanded && (
+        <AltControl
+          pick={pick}
+          record={record}
+          line={line}
+          onLine={setLine}
+          inSlip={selectedIn}
+          onSlip={onToggleSlip}
+        />
+      )}
       {note ? <p className="why">{note}</p> : null}
       {why && why.length > 0 && (
         <div className="why-box">
           <h3>Why it's top 5</h3>
           <ul>
-            {why.map((line) => (
-              <li key={line}>{line}</li>
+            {why.map((lineText) => (
+              <li key={lineText}>{lineText}</li>
             ))}
           </ul>
         </div>
       )}
-      {open && pick.rationale.map((line) => <p className="why" key={line}>{line}</p>)}
+      {open && pick.rationale.map((lineText) => <p className="why" key={lineText}>{lineText}</p>)}
     </article>
   );
 }
@@ -304,7 +356,8 @@ export function SlipBody({
   const correlated = sameGame(legs);
   const estimated = legs.some((leg) => !leg.oddsSource || leg.oddsSource === "model");
   const book = bookById(bookId);
-  const href = bookHref(bookId, [...new Set(legs.map((leg) => leg.sport))]);
+  const plan = betslipPlan(bookId, legs);
+  const href = plan.href;
   return (
     <div>
       <div className="prob-row">
@@ -337,19 +390,19 @@ export function SlipBody({
           ))}
         </div>
       </div>
-      <p className="profit">Est. profit {price && stake > 0 ? money(payout - stake) : "—"} · {legs.length}/6 legs</p>
+      <p className="profit">Est. profit {price && stake > 0 ? money(payout - stake) : "—"} · {legs.length}/{SLIP_CAP} legs</p>
       {estimated && legs.length > 0 && (
         <p className="note">Prices marked Est. include about 4.5% vig. They are model odds, not a live book.</p>
       )}
       {correlated && (
         <p className="warn">Same-game legs move together. This parlay multiplies the prices as if they were independent, so a book may post a different number.</p>
       )}
-      {legs.length === 0 && <p className="note">Add up to 6 legs with + Slip. Nothing here is locked.</p>}
+      {legs.length === 0 && <p className="note">Add up to 20 legs with + Slip. Nothing here is locked.</p>}
       {legs.map((leg, index) => (
         <div className="leg" key={leg.id}>
           <div>
             <h4>{index + 1}. {leg.player}</h4>
-            <p>{leg.kind === "milestone" ? `${leg.anytime ? "Anytime goal" : `${leg.lineDisplay} ${leg.statLabel}`}` : `${leg.direction} ${leg.lineDisplay} ${leg.statLabel}`} · {oddsLabel(leg)}</p>
+            <p>{leg.kind === "milestone" ? `${leg.anytime ? "Anytime goal" : `${leg.lineDisplay} ${leg.statLabel}`}` : `${leg.direction} ${leg.lineDisplay} ${leg.statLabel}`} · Bot {pct(leg.prob)} · {oddsLabel(leg)}</p>
             <p>{leg.matchup} · {leg.startTimeCt}</p>
           </div>
           <button type="button" className="icon-x" aria-label={`Remove ${leg.player}`} onClick={() => onRemove(leg.id)}>
@@ -365,7 +418,14 @@ export function SlipBody({
           ))}
         </select>
       </label>
-      <p className="note">Books do not let a link pre-fill a slip. Copy the legs, then add them in {book.name} yourself.</p>
+      {legs.length > 0 && plan.prefilled && <p className="note">Open in {book.name} loads these legs into the slip.</p>}
+      {legs.length > 0 && plan.missing.length > 0 && (
+        <p className="note">
+          {plan.missing.length === legs.length
+            ? `No ${book.name} selection ids on these legs. The link opens ${book.name}. Add them there: ${plan.missing.join(", ")}.`
+            : `These legs have no ${book.name} id, so they stay off the pre-filled slip: ${plan.missing.join(", ")}.`}
+        </p>
+      )}
       <div className="card-actions">
         <button type="button" className="copy-btn full-copy" disabled={legs.length === 0} onClick={onCopy}>
           {copied ? "Copied" : "Copy slip"}
@@ -445,9 +505,9 @@ export function ReceiptsView({
           </b>
         </article>
         <article>
-          <span>Top Milestones</span>
+          <span>Top Alt Lines</span>
           <b>
-            {recordLine(receipts.byList?.topMilestones ?? emptyRecord())} · {pct(receipts.byList?.topMilestones?.hitRate)}
+            {recordLine(receipts.byList?.topAltLines ?? receipts.byList?.topMilestones ?? emptyRecord())} · {pct((receipts.byList?.topAltLines ?? receipts.byList?.topMilestones)?.hitRate)}
           </b>
         </article>
       </div>
@@ -489,11 +549,18 @@ export function ReceiptsView({
           </li>
         ))}
       </ul>
-      {(receipts.milestonePicks ?? []).length > 0 && (
+      {(receipts.altLinePicks ?? receipts.milestonePicks ?? []).length > 0 && (
         <>
-          <h3 className="section-label">Top Milestones</h3>
+          <h3 className="section-label">Top Alt Lines</h3>
+          {receipts.byDate && (
+            <div className="scroller" aria-label="Receipt dates">
+              {Object.keys(receipts.byDate).map((day) => (
+                <span key={day} className="pill">{day} {recordLine(receipts.byDate?.[day].props ?? emptyRecord())}</span>
+              ))}
+            </div>
+          )}
           <ul className="history">
-            {(receipts.milestonePicks ?? []).map((pick) => (
+            {(receipts.altLinePicks ?? receipts.milestonePicks ?? []).map((pick) => (
               <li key={`${pick.id}-${pick.status}`}>
                 <span className={`badge ${pick.status ?? "PENDING"}`}>{pick.status ?? "PENDING"}</span>
                 <div>
@@ -510,13 +577,6 @@ export function ReceiptsView({
       <p className="fine">{receipts.staking}</p>
     </section>
   );
-}
-
-function lineNote(pick: Pick): string {
-  const source = pick.lineSource === "fanduel" ? "FanDuel" : "Model line";
-  if (pick.stat === "double_double") return `${source}: double-double`;
-  if (pick.lineDisplay === "1+") return `${source}: anytime goal`;
-  return `${source} ${pick.lineDisplay}`;
 }
 
 function emptyRecord() {

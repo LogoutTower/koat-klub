@@ -1,4 +1,6 @@
 import { PropCard } from "./components";
+import { DvpTable } from "./dvpView";
+import type { DvpFile } from "./dvp";
 import { GameStats } from "./gameStats";
 import { groupPlayers, RungList } from "./milestones";
 import { activePropFilter, PROP_FILTERS, propInFilter, visiblePropFilters } from "./playerMath";
@@ -23,6 +25,7 @@ export function GameView({
   onPropFilter,
   milestones,
   onInjury,
+  dvp,
 }: {
   game: Game;
   props: Pick[];
@@ -42,6 +45,7 @@ export function GameView({
   onPropFilter: (id: string) => void;
   milestones?: Milestone[];
   onInjury?: (id: string | null) => void;
+  dvp?: DvpFile | null;
 }) {
   const categoryIds = (stats?.categories ?? [])
     .filter((category) => category.players.length > 0)
@@ -64,6 +68,7 @@ export function GameView({
         <h2>{game.away} @ {game.home}</h2>
         <p>{game.startTimeCt}</p>
       </header>
+      <DvpTable file={dvp ?? null} sport={game.sport} home={game.home} away={game.away} />
       <article className="team-card">
         <h3>Team lines · Model Odds</h3>
         {!markets && <p className="note">Team scoring was not in this file, so there is no moneyline, spread, or total.</p>}
@@ -95,7 +100,7 @@ export function GameView({
         <div className="prop-filters" role="group" aria-label="Prop filters">
           {gameRungs.length > 0 && (
             <button type="button" className="chip" aria-pressed={active === "milestones"} onClick={() => onPropFilter("milestones")}>
-              Milestones
+              Alt Lines
             </button>
           )}
           {chips.map((chip) => (
@@ -113,7 +118,7 @@ export function GameView({
       )}
       {active === "milestones" ? (
         <div className="game-ladders">
-          <h3 className="section-label">Milestones</h3>
+          <h3 className="section-label">Alt Lines</h3>
           <p className="note">Rungs close to each projection. The chance is the same model the props use.</p>
           {groupPlayers(gameRungs).map((group) => (
             <article key={group.playerId} className="ladder-card">
@@ -143,7 +148,7 @@ export function GameView({
             open={openId === awayBest.id}
             inSlip={slipIds.includes(awayBest.id)}
             onToggleOpen={() => onToggleOpen(awayBest.id)}
-            onToggleSlip={() => onToggleSlip(awayBest)}
+            onToggleSlip={onToggleSlip}
             pinned={pinned(awayBest.id)}
             onPin={onPin ? () => onPin(awayBest) : undefined}
             onOpenPlayer={onOpenPlayer ? () => onOpenPlayer(awayBest) : undefined}
@@ -158,7 +163,7 @@ export function GameView({
             open={openId === homeBest.id}
             inSlip={slipIds.includes(homeBest.id)}
             onToggleOpen={() => onToggleOpen(homeBest.id)}
-            onToggleSlip={() => onToggleSlip(homeBest)}
+            onToggleSlip={onToggleSlip}
             pinned={pinned(homeBest.id)}
             onPin={onPin ? () => onPin(homeBest) : undefined}
             onOpenPlayer={onOpenPlayer ? () => onOpenPlayer(homeBest) : undefined}
@@ -183,7 +188,7 @@ export function GameView({
               open={openId === pick.id}
               inSlip={slipIds.includes(pick.id)}
               onToggleOpen={() => onToggleOpen(pick.id)}
-              onToggleSlip={() => onToggleSlip(pick)}
+              onToggleSlip={onToggleSlip}
               pinned={pinned(pick.id)}
               onPin={onPin ? () => onPin(pick) : undefined}
               onOpenPlayer={onOpenPlayer ? () => onOpenPlayer(pick) : undefined}

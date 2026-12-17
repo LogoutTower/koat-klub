@@ -27,7 +27,8 @@ export interface Pick {
   projectionDisplay: string;
   line: number;
   lineDisplay: string;
-  lineSource: "model" | "fanduel";
+  lineSource: "model" | "fanduel" | "book" | string;
+  lineLabel?: string;
   playUpToDisplay: string;
   playUpToKind: "line" | "odds";
   priceAmerican: number | null;
@@ -38,6 +39,9 @@ export interface Pick {
   bookQuotes?: BookQuote[];
   onBoard?: boolean;
   prob: number;
+  std?: number | null;
+  streak?: { count: number; kind: "hot" | "cold"; label: string } | null;
+  freshness?: "today" | "early";
   edgeScore: number;
   l5: string;
   l10: string;
@@ -82,6 +86,10 @@ export interface BookQuote {
   line: number | null;
   lineDisplay: string | null;
   price: number;
+  link?: string | null;
+  sid?: string | null;
+  marketSid?: string | null;
+  eventSid?: string | null;
 }
 
 export interface TeamMarket {
@@ -142,6 +150,9 @@ export interface BoardFile {
     tagline: string;
     modelVersion: string;
     slateDate: string;
+    tomorrowDate?: string;
+    rolled?: boolean;
+    rollReason?: string;
     updatedAt: string;
     updatedAtCt: string;
     timezone: string;
@@ -154,6 +165,7 @@ export interface BoardFile {
       offers: number;
       note?: string;
     };
+    bookLines?: Record<string, Partial<Pick>>;
     sports: Record<string, { games: number; main?: number; longshot?: number; status: string; note?: string }>;
     warnings: string[];
     model?: { summary?: string };
@@ -161,6 +173,14 @@ export interface BoardFile {
   games: Game[];
   picks: Pick[];
   catalog?: Pick[];
+  tomorrow?: {
+    slateDate: string;
+    label: "early";
+    note: string;
+    games: Game[];
+    picks: Pick[];
+    catalog?: Pick[];
+  };
 }
 
 export interface ReceiptsFile {
@@ -173,9 +193,12 @@ export interface ReceiptsFile {
     botTop10?: RecordBucket;
     koatTop10?: RecordBucket;
     topMilestones?: RecordBucket;
+    topAltLines?: RecordBucket;
   };
+  byDate?: Record<string, { props: RecordBucket; topAltLines: RecordBucket }>;
   picks: Pick[];
   milestonePicks?: Pick[];
+  altLinePicks?: Pick[];
   koatPicks?: Pick[];
 }
 
@@ -334,6 +357,9 @@ export interface PlayerRecord {
   summary: Record<string, StatSummary>;
   recent: PlayerGame[];
   h2h: PlayerGame[];
+  slateDate?: string;
+  samples?: Record<string, number[]>;
+  h2hSamples?: Record<string, number[]>;
 }
 
 export interface PlayersFile {
@@ -352,6 +378,11 @@ export interface SheetRequest {
   team: string;
   opponent: string;
   position?: string;
+  projection?: number | null;
+  std?: number | null;
+  projectionKind?: "mean" | "probability";
+  slateDate?: string;
+  source?: Pick;
 }
 
 export interface BacktestFile {
@@ -367,4 +398,60 @@ export interface BacktestFile {
     roi: number | null;
   };
   bySport: Record<string, BacktestFile["overall"]>;
+}
+
+export interface StoryItem {
+  id: string;
+  kind: string;
+  sport: string;
+  slateDate: string;
+  playerId: string;
+  player: string;
+  team: string;
+  opponent?: string;
+  gameId?: string;
+  stat?: string;
+  text: string;
+  have?: number;
+  need?: number;
+  target?: number;
+  source?: string;
+}
+
+export interface StoryFile {
+  method: string;
+  items: StoryItem[];
+}
+
+export interface NoteItem {
+  id: string;
+  text: string;
+  facts: string[];
+  pickId: string | null;
+  playerId: string | null;
+  gameId: string | null;
+  sport: string | null;
+  stat: string | null;
+  storyId?: string;
+  target?: string;
+  slateDate?: string;
+  visibility?: "public" | "private";
+}
+
+export interface NoteDay {
+  slateDate: string;
+  sport: string;
+  sections: { id: string; title: string; notes: NoteItem[] }[];
+}
+
+export interface NotesFile {
+  updatedAt?: string;
+  updatedAtCt?: string;
+  method?: string;
+  days: NoteDay[];
+}
+
+export interface KoatNotesFile {
+  updatedAt: string | null;
+  notes: NoteItem[];
 }

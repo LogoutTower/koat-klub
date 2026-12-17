@@ -1,3 +1,4 @@
+import { pct } from "./format";
 import { filterProps } from "./playerMath";
 import type { Pick } from "./types";
 
@@ -16,12 +17,12 @@ export function GlobalSearch({
   return (
     <div className="global-search">
       <label className="search-label">
-        Search props and milestones
+        Search props and alt lines
         <span className="search-field">
           <input
             value={query}
             placeholder="Player, team, or stat"
-            aria-label="Search props and milestones"
+            aria-label="Search props and alt lines"
             onChange={(event) => onQuery(event.target.value)}
           />
           {query && (
@@ -40,7 +41,7 @@ export function GlobalSearch({
               <button key={pick.id} type="button" className="result" role="option" onClick={() => { onOpen(pick); onQuery(""); }}>
                 <strong>{pick.player}</strong>
                 <span>
-                  {pick.sport} · {pick.team} · {pick.kind === "milestone" ? `${pick.anytime ? "Anytime goal" : `${pick.lineDisplay} ${pick.statLabel}`}` : `${pick.statLabel} ${pick.direction} ${pick.lineDisplay}`}
+                  {pick.sport} · {pick.team} · Bot {pct(pick.prob)} · {pick.kind === "milestone" ? `${pick.anytime ? "Anytime goal" : `${pick.lineDisplay} ${pick.statLabel}`}` : `${pick.statLabel} ${pick.direction} ${pick.lineDisplay}`}
                 </span>
               </button>
             ))

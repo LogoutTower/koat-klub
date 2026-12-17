@@ -1,18 +1,26 @@
 import { useEffect, useMemo, useState } from "react";
 import { bookById, readBook, saveBook } from "./books";
-import { ComingSoon, Filters, Header, PropCard, ReceiptsView, SlipBody, SportTabs } from "./components";
+import { BottomNav, ComingSoon, Filters, Header, PropCard, ReceiptsView, SlipBody } from "./components";
+import { SoftestList } from "./dvpView";
+import type { DvpFile } from "./dvp";
 import { copyText, formatAmerican, money, parlayPrice, sameGame, slipText } from "./format";
 import { GameView } from "./game";
 import { MilestonesView } from "./milestones";
 import { NewsView } from "./news";
+import { NotesView } from "./notes";
+import { InstallHint } from "./pwa";
 import { GlobalSearch } from "./search";
+import { ShareCard } from "./share";
 import { PlayerSheet } from "./sheet";
+import { StoryList } from "./story";
+import { applyBookLine, canAddLeg, SLIP_CAP } from "./slip";
 import { DRAFT_KEY, TopTen, readDraft, togglePin } from "./top10";
-import type { BacktestFile, BoardFile, KoatFile, MilestonesFile, NewsFile, Pick, PlayersFile, ReceiptsFile, SheetRequest, StatRow } from "./types";
+import type { BacktestFile, BoardFile, KoatFile, KoatNotesFile, MilestonesFile, NewsFile, NotesFile, Pick, PlayerRecord, PlayersFile, ReceiptsFile, SheetRequest, StatRow, StoryFile, StoryItem } from "./types";
 
 const SLIP_KEY = "koat-klub-slip-v1";
+const EXTRA_KEY = "koat-klub-slip-extras-v1";
 
-type View = "NBA" | "NHL" | "NFL" | "milestones" | "news" | "top" | "receipts";
+type View = "NBA" | "NHL" | "NFL" | "milestones" | "notes" | "news" | "top" | "receipts";
 
 export function App() {
   const [board, setBoard] = useState<BoardFile | null>(null);
@@ -33,7 +41,14 @@ export function App() {
   const [koatMode, setKoatMode] = useState(false);
   const [koatFile, setKoatFile] = useState<KoatFile | null>(null);
   const [draft, setDraft] = useState<KoatFile>(() => readDraft(""));
-  const [extras, setExtras] = useState<Record<string, Pick>>({});
+  const [extras, setExtras] = useState<Record<string, Pick>>(() => readExtras());
+  const [day, setDay] = useState<"today" | "tomorrow">("today");
+  const [sort, setSort] = useState<"edge" | "l10" | "bot">("edge");
+  const [needLogs, setNeedLogs] = useState(false);
+  const [dvp, setDvp] = useState<DvpFile | null>(null);
+  const [notesFile, setNotesFile] = useState<NotesFile | null>(null);
+  const [stories, setStories] = useState<StoryFile | null>(null);
+  const [koatNotes, setKoatNotes] = useState<KoatNotesFile | null>(null);
   const [gameId, setGameId] = useState<string | null>(null);
   const [bookId, setBookId] = useState(readBook);
   const [find, setFind] = useState("");
@@ -82,6 +97,22 @@ export function App() {
       .then((response) => (response.ok ? (response.json() as Promise<NewsFile>) : null))
       .then((file) => setNews(file))
       .catch(() => setNews(null));
+    fetch(`${base}data/dvp.json`)
+      .then((response) => (response.ok ? (response.json() as Promise<DvpFile>) : null))
+      .then((file) => setDvp(file))
+      .catch(() => setDvp(null));
+    fetch(`${base}data/notes.json`)
+      .then((response) => (response.ok ? (response.json() as Promise<NotesFile>) : null))
+      .then((file) => setNotesFile(file))
+      .catch(() => setNotesFile(null));
+    fetch(`${base}data/storylines.json`)
+      .then((response) => (response.ok ? (response.json() as Promise<StoryFile>) : null))
+      .then((file) => setStories(file))
+      .catch(() => setStories(null));
+    fetch(`${base}data/koat_notes.json`)
+      .then((response) => (response.ok ? (response.json() as Promise<KoatNotesFile>) : null))
+      .then((file) => setKoatNotes(file))
+      .catch(() => setKoatNotes(null));
   }, []);
 
   useEffect(() => {
@@ -92,23 +123,40 @@ export function App() {
     localStorage.setItem(DRAFT_KEY, JSON.stringify(draft));
   }, [draft]);
 
-  const picks = board?.picks ?? [];
+  useEffect(() => {
+    localStorage.setItem(EXTRA_KEY, JSON.stringify(extras));
+  }, [extras]);
+
+  const early = day === "tomorrow" ? board?.tomorrow : null;
+  const picks = early?.picks ?? board?.picks ?? [];
+  const catalog = early?.catalog ?? board?.catalog ?? [];
+  const allGames = early?.games ?? board?.games ?? [];
+  const slateDate = early?.slateDate ?? board?.meta.slateDate ?? "";
+  const pool = useMemo(() => {
+    const map = new Map<string, Pick>();
+    const add = (pick?: Pick | null) => {
+      if (!pick?.id) return;
+      map.set(pick.id, applyBookLine(pick, board?.meta.bookLines?.[pick.id]));
+    };
+    for (const pick of picks) add(pick);
+    for (const pick of board?.catalog ?? []) add(pick);
+    for (const pick of board?.tomorrow?.picks ?? []) add(pick);
+    for (const pick of board?.tomorrow?.catalog ?? []) add(pick);
+    for (const row of milestones?.ladders ?? []) add(row as unknown as Pick);
+    for (const entry of koatFile?.picks ?? []) add(entry.pick);
+    for (const pick of Object.values(extras)) add(pick);
+    return map;
+  }, [board, extras, koatFile, milestones, picks]);
+
   const legs = useMemo(
-    () =>
-      slipIds
-        .map((id) => picks.find((pick) => pick.id === id) ?? extras[id])
-        .filter((pick): pick is Pick => Boolean(pick)),
-    [extras, picks, slipIds],
+    () => slipIds.map((id) => pool.get(id)).filter((pick): pick is Pick => Boolean(pick)),
+    [pool, slipIds],
   );
 
   useEffect(() => {
     if (!board) return;
-    const live = new Set(board.picks.map((pick) => pick.id));
-    for (const entry of koatFile?.picks ?? []) live.add(entry.pick?.id ?? entry.id);
-    for (const row of board.catalog ?? []) live.add(row.id);
-    for (const row of milestones?.ladders ?? []) live.add(row.id);
-    setSlipIds((current) => current.filter((id) => live.has(id)));
-  }, [board, koatFile, milestones]);
+    setSlipIds((current) => current.filter((id) => pool.has(id)).slice(0, SLIP_CAP));
+  }, [board, pool]);
 
   const visible = useMemo(() => {
     if (view !== "NBA" && view !== "NHL") return [];
@@ -122,11 +170,15 @@ export function App() {
       if (!needle) return true;
       const blob = `${pick.player} ${pick.team} ${pick.opponent} ${pick.teamName} ${pick.opponentName}`.toLowerCase();
       return blob.includes(needle);
+    }).sort((a, b) => {
+      if (sort === "bot") return (b.prob ?? 0) - (a.prob ?? 0);
+      if (sort === "l10") return rateOf(b.l10) - rateOf(a.l10);
+      return (b.edgeScore ?? 0) - (a.edgeScore ?? 0);
     });
-  }, [picks, query, side, stat, tier, view]);
+  }, [picks, query, side, sort, stat, tier, view]);
 
   useEffect(() => {
-    if (!gameId && !sheet) return;
+    if (!gameId && !sheet && !needLogs) return;
     if (logs || logsState === "loading" || logsState === "error") return;
     const base = import.meta.env.BASE_URL;
     setLogsState("loading");
@@ -140,7 +192,7 @@ export function App() {
         setLogsState("ready");
       })
       .catch(() => setLogsState("error"));
-  }, [gameId, sheet, logs, logsState]);
+  }, [gameId, sheet, needLogs, logs, logsState]);
 
   useEffect(() => {
     if (!notice) return;
@@ -160,8 +212,8 @@ export function App() {
       setSlipIds(slipIds.filter((item) => item !== pick.id));
       return;
     }
-    if (slipIds.length >= 6) {
-      setNotice({ text: "Slip holds 6 legs.", at: Date.now() });
+    if (!canAddLeg(slipIds.length)) {
+      setNotice({ text: "Slip holds 20 legs.", at: Date.now() });
       return;
     }
     setNotice(null);
@@ -180,6 +232,11 @@ export function App() {
       team: pick.team,
       opponent: pick.opponent,
       position: pick.position,
+      projection: pick.projection,
+      std: pick.std,
+      projectionKind: pick.projectionKind,
+      slateDate: pick.slateDate,
+      source: pick,
     });
   }
 
@@ -196,6 +253,23 @@ export function App() {
       team: row.team,
       opponent: game ? (row.team === game.home ? game.away : game.home) : "",
       position: row.position,
+    });
+  }
+
+  function openStory(item: StoryItem) {
+    if (item.sport !== "NBA" && item.sport !== "NHL") return;
+    setView(item.sport);
+    setNeedLogs(true);
+    setSheet({
+      sport: item.sport,
+      playerId: item.playerId,
+      stat: item.stat || "points",
+      line: null,
+      direction: null,
+      player: item.player,
+      team: item.team,
+      opponent: item.opponent ?? "",
+      slateDate: item.slateDate,
     });
   }
 
@@ -227,14 +301,18 @@ export function App() {
   }
 
   const sportPicks = view === "NBA" || view === "NHL" ? picks.filter((pick) => pick.sport === view) : [];
-  const games = view === "NBA" || view === "NHL" ? (board?.games.filter((game) => game.sport === view) ?? []) : [];
+  const games = view === "NBA" || view === "NHL" ? allGames.filter((game) => game.sport === view) : [];
+  const dayStories = (stories?.items ?? []).filter((item) => item.sport === view && item.slateDate === slateDate);
+  const streaks = sportPicks.filter((pick) => pick.streak);
   const firstTip = games[0]?.startTimeCt;
 
   return (
     <div className="page">
       <Header meta={board?.meta ?? null} koatMode={koatMode} onKoatMode={() => { setKoatMode((on) => !on); setView("top"); }} />
-      <SportTabs
+      <InstallHint />
+      <BottomNav
         view={view}
+        boardSport={view === "NHL" ? "NHL" : "NBA"}
         onChange={(next) => {
           setView(next);
           setStat("");
@@ -250,7 +328,7 @@ export function App() {
       {board && (
         <GlobalSearch
           query={find}
-          picks={[...(board.catalog?.length ? board.catalog : picks), ...(milestones?.ladders ?? [])]}
+          picks={[...(catalog.length ? catalog : picks), ...(milestones?.ladders ?? []).filter((row) => row.slateDate === slateDate)]}
           onQuery={setFind}
           onOpen={openPlayer}
         />
@@ -271,8 +349,8 @@ export function App() {
       {board && view === "NFL" && <ComingSoon />}
       {board && view === "milestones" && (
         <MilestonesView
-          file={milestones}
-          games={board.games}
+          file={milestones ? { ...milestones, ladders: milestones.ladders.filter((row) => row.slateDate === slateDate) } : null}
+          games={allGames.filter((game) => game.sport === milestoneSport)}
           sport={milestoneSport}
           gameId={milestoneGame}
           slipIds={slipIds}
@@ -283,11 +361,54 @@ export function App() {
           onInjury={openInjury}
         />
       )}
+      {board && view === "notes" && (
+        <NotesView
+          days={notesFile?.days ?? []}
+          slateDate={board.meta.slateDate}
+          koatMode={koatMode}
+          publicNotes={koatNotes}
+          onPublished={setKoatNotes}
+          onOpenPick={(id) => {
+            const pick = (board.catalog ?? board.picks).find((row) => row.id === id) ?? board.picks.find((row) => row.id === id);
+            if (pick) openPlayer(pick);
+          }}
+          onOpenGame={(id) => {
+            const game = board.games.find((row) => row.id === id);
+            if (game && (game.sport === "NBA" || game.sport === "NHL")) {
+              setView(game.sport);
+              setGameId(id);
+            }
+          }}
+          onOpenPlayer={(note) => {
+            if (!note.playerId || (note.sport !== "NBA" && note.sport !== "NHL")) return;
+            setSheet({
+              sport: note.sport,
+              playerId: note.playerId,
+              stat: note.stat || "points",
+              line: null,
+              direction: null,
+              player: "player" in note ? note.player : "",
+              team: "",
+              opponent: "",
+            });
+          }}
+        />
+      )}
       {board && view === "news" && <NewsView file={news} games={board.games} focusId={newsFocus} />}
-      {board && receipts && view === "receipts" && <ReceiptsView receipts={receipts} backtest={backtest} />}
+      {board && receipts && view === "receipts" && (
+        <>
+          <ShareCard title="Daily record" date={board.meta.slateDate} record={receipts.record} />
+          <ReceiptsView receipts={receipts} backtest={backtest} />
+        </>
+      )}
       {board && view === "top" && (
         <div className="shell">
           <main>
+            <ShareCard
+              title="Bot's Top 10"
+              date={board.meta.slateDate}
+              rows={picks.filter((pick) => typeof pick.botRank === "number").sort((a, b) => (a.botRank ?? 99) - (b.botRank ?? 99))}
+            />
             <TopTen
               slateDate={board.meta.slateDate}
               picks={picks}
@@ -302,6 +423,7 @@ export function App() {
               onPublished={setKoatFile}
               pool={board.catalog?.length ? board.catalog : picks}
               onOpenPlayer={openPlayer}
+              bookLines={board.meta.bookLines}
             />
             <p className="fine">Research only. Not a sportsbook. Bot ranks and Koat's list are tracked separately on Receipts.</p>
           </main>
@@ -334,7 +456,7 @@ export function App() {
             {gameId && games.some((game) => game.id === gameId) ? (
               <GameView
                 game={games.find((game) => game.id === gameId) ?? games[0]}
-                props={(board.catalog ?? picks).filter((pick) => pick.gameId === gameId)}
+                props={catalog.filter((pick) => pick.gameId === gameId)}
                 openId={openId}
                 slipIds={slipIds}
                 onBack={() => setGameId(null)}
@@ -349,29 +471,36 @@ export function App() {
                 onOpenStat={openStat}
                 propFilter={propFilter[view]}
                 onPropFilter={(id) => setPropFilter((current) => ({ ...current, [view]: id }))}
-                milestones={milestones?.ladders}
+                milestones={(milestones?.ladders ?? []).filter((row) => row.slateDate === slateDate)}
+                dvp={dvp}
                 onInjury={openInjury}
               />
             ) : (
             <>
             <Filters
               sport={view}
+              day={day}
+              sort={sort}
               tier={tier}
               side={side}
               stat={stat}
               query={query}
+              onSport={setView}
+              onDay={setDay}
+              onSort={setSort}
               onTier={setTier}
               onSide={setSide}
               onStat={setStat}
               onQuery={setQuery}
             />
+            {day === "tomorrow" && <p className="note">{board.tomorrow?.note ?? "Early read. These picks are not graded until this date is the board."}</p>}
             <div className="board-meta">
               <span>{visible.length} {visible.length === 1 ? "play" : "plays"}</span>
               <span>{games.length} games{firstTip ? ` · first ${firstTip}` : ""}</span>
             </div>
             {!board.meta.odds.enabled && (
               <p className="note">
-                Odds marked Est. are model prices with about 4.5% vig, not a FanDuel quote. Lines are model benchmarks until a book feed is connected.
+                Prices marked Est. are Model Odds: the model's win chance after about 4.5% vig. A requested line with no posted number says No book line yet.
               </p>
             )}
             {notice && <p className="alert" role="status">{notice.text}</p>}
@@ -393,8 +522,12 @@ export function App() {
                     pick={pick}
                     open={openId === pick.id}
                     inSlip={slipIds.includes(pick.id)}
+                    slipIds={slipIds}
+                    record={playerRecord(logs, pick)}
+                    story={dayStories.find((item) => item.playerId === pick.playerId)}
+                    onNeedLogs={() => setNeedLogs(true)}
                     onToggleOpen={() => setOpenId((current) => (current === pick.id ? null : pick.id))}
-                    onToggleSlip={() => toggleSlip(pick)}
+                    onToggleSlip={toggleSlip}
                     pinned={draft.picks.some((entry) => entry.id === pick.id)}
                     onPin={koatMode ? () => pinPick(pick) : undefined}
                     onOpenPlayer={() => openPlayer(pick)}
@@ -402,6 +535,22 @@ export function App() {
                   />
                 ))}
               </div>
+            )}
+            <StoryList items={dayStories} onOpen={(item) => openStory(item)} />
+            <SoftestList file={dvp} date={slateDate} sport={view} />
+            {streaks.length > 0 && (
+              <section className="softest">
+                <h3 className="section-label">Streaks</h3>
+                <ul>
+                  {streaks.slice(0, 8).map((pick) => (
+                    <li key={pick.id}>
+                      <button type="button" onClick={() => openPlayer(pick)}>
+                        {pick.player} {pick.streak?.label} at {pick.lineDisplay} {pick.statLabel}
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </section>
             )}
             <details className="how">
               <summary>How a number is built</summary>
@@ -439,7 +588,7 @@ export function App() {
           <span className={sameGame(legs) ? "flag" : undefined}>
             {legs.length
               ? `${formatAmerican(parlayPrice(legs).american)} · ${money(stake * parlayPrice(legs).decimal)}${sameGame(legs) ? " · same game" : ""}`
-              : "Add up to 6 legs"}
+              : "Add up to 20 legs"}
           </span>
         </div>
         <button type="button" className="bar-btn" disabled={!legs.length} onClick={() => setDrawer(true)}>
@@ -454,6 +603,7 @@ export function App() {
           <button type="button" className="scrim" aria-label="Close slip" onClick={() => setDrawer(false)} />
           <div className="drawer" role="dialog" aria-label="Slip">
             <div className="handle" />
+            <div className="slip-scroll">
             <SlipBody
               legs={legs}
               stake={stake}
@@ -464,6 +614,7 @@ export function App() {
               bookId={bookId}
               onBook={(id) => { setBookId(id); saveBook(id); }}
             />
+            </div>
           </div>
         </>
       )}
@@ -471,11 +622,13 @@ export function App() {
         <PlayerSheet
           key={`${sheet.sport}:${sheet.playerId}:${sheet.stat}`}
           request={sheet}
-          record={logs?.players[`${sheet.sport}:${sheet.playerId}`]}
+          record={logs?.players[`${sheet.sport}:${sheet.playerId}:${sheet.slateDate ?? slateDate}`] ?? logs?.players[`${sheet.sport}:${sheet.playerId}`]}
           loading={logsState === "idle" || logsState === "loading"}
           error={logsState === "error"}
           onClose={() => setSheet(null)}
-          rungs={(milestones?.ladders ?? []).filter((rung) => rung.sport === sheet.sport && rung.playerId === sheet.playerId)}
+          rungs={(milestones?.ladders ?? []).filter((rung) => rung.sport === sheet.sport && rung.playerId === sheet.playerId && rung.slateDate === (sheet.slateDate ?? slateDate))}
+          dvp={dvp}
+          story={stories?.items.find((item) => item.playerId === sheet.playerId && item.slateDate === (sheet.slateDate ?? slateDate))}
           slipIds={slipIds}
           onSlip={toggleSlip}
           onInjury={openInjury}
@@ -485,11 +638,33 @@ export function App() {
   );
 }
 
+function playerRecord(logs: PlayersFile | null, pick: Pick): PlayerRecord | undefined {
+  if (!logs) return undefined;
+  return logs.players[`${pick.sport}:${pick.playerId}:${pick.slateDate}`] ?? logs.players[`${pick.sport}:${pick.playerId}`];
+}
+
+function rateOf(text: string): number {
+  const [hits, games] = text.split("/").map(Number);
+  if (!games || Number.isNaN(hits)) return -1;
+  return hits / games;
+}
+
+function readExtras(): Record<string, Pick> {
+  try {
+    const raw = localStorage.getItem(EXTRA_KEY);
+    const parsed = raw ? (JSON.parse(raw) as unknown) : {};
+    if (!parsed || typeof parsed !== "object") return {};
+    return parsed as Record<string, Pick>;
+  } catch {
+    return {};
+  }
+}
+
 function readSlip(): string[] {
   try {
     const raw = localStorage.getItem(SLIP_KEY);
     const parsed = raw ? (JSON.parse(raw) as unknown) : [];
-    return Array.isArray(parsed) ? parsed.filter((item): item is string => typeof item === "string").slice(0, 6) : [];
+    return Array.isArray(parsed) ? parsed.filter((item): item is string => typeof item === "string").slice(0, SLIP_CAP) : [];
   } catch {
     return [];
   }

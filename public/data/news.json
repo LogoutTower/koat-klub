@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T06:00:09Z",
-  "updatedAtCt": "Dec 17, 12:00 AM CT",
+  "updatedAt": "2026-12-17T06:48:04Z",
+  "updatedAtCt": "Dec 17, 12:48 AM CT",
   "source": "ESPN public injury and news feeds",
   "sports": {
     "NBA": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-17T06:00:09Z",
-      "updatedAtCt": "Dec 17, 12:00 AM CT",
+      "updatedAt": "2026-12-17T06:48:04Z",
+      "updatedAtCt": "Dec 17, 12:48 AM CT",
       "note": null,
       "injuries": [
         {
@@ -807,8 +807,8 @@
           "player": "Luke Kennard",
           "status": "Out",
           "injury": "Back Sprain",
-          "updated": "2026-12-17T05:01Z",
-          "updatedCt": "Wed 11:01 PM CT"
+          "updated": "2026-12-17T06:01Z",
+          "updatedCt": "Thu 12:01 AM CT"
         },
         {
           "id": "injury-nba-phx-markwilliams",
@@ -1023,6 +1023,15 @@
       ],
       "headlines": [
         {
+          "id": "headline-50806895",
+          "headline": "Shams breaks down details of Aaron Gordon's trade from Nuggets to Clippers",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50806895/shams-breaks-details-aaron-gordon-trade-nuggets-clippers",
+          "published": "2026-12-17T06:11:44Z",
+          "timeCt": "Thu 12:11 AM CT"
+        },
+        {
           "id": "headline-50806765",
           "headline": "Luka: I have good memories of playing in Minnesota",
           "blurb": null,
@@ -1120,23 +1129,14 @@
           "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
           "published": "2026-12-17T04:33:11Z",
           "timeCt": "Wed 10:33 PM CT"
-        },
-        {
-          "id": "headline-50805886",
-          "headline": "Miami Heat vs. Memphis Grizzlies: Game Highlights",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50805886/game-highlights",
-          "published": "2026-12-17T03:49:53Z",
-          "timeCt": "Wed 9:49 PM CT"
         }
       ]
     },
     "NHL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-17T06:00:09Z",
-      "updatedAtCt": "Dec 17, 12:00 AM CT",
+      "updatedAt": "2026-12-17T06:48:04Z",
+      "updatedAtCt": "Dec 17, 12:48 AM CT",
       "note": null,
       "injuries": [
         {
@@ -1580,8 +1580,8 @@
           "updatedCt": "Fri 11:06 AM CT"
         },
         {
-          "id": "injury-nhl-newyorkislanders-alexanderromanov",
-          "team": "",
+          "id": "injury-nhl-nyi-alexanderromanov",
+          "team": "NYI",
           "teamName": "New York Islanders",
           "player": "Alexander Romanov",
           "status": "IR",
@@ -1590,8 +1590,8 @@
           "updatedCt": "Mon 8:56 AM CT"
         },
         {
-          "id": "injury-nhl-newyorkislanders-anthonyduclair",
-          "team": "",
+          "id": "injury-nhl-nyi-anthonyduclair",
+          "team": "NYI",
           "teamName": "New York Islanders",
           "player": "Anthony Duclair",
           "status": "IR",
@@ -1600,8 +1600,8 @@
           "updatedCt": "Sun 6:38 PM CT"
         },
         {
-          "id": "injury-nhl-newyorkislanders-kylepalmieri",
-          "team": "",
+          "id": "injury-nhl-nyi-kylepalmieri",
+          "team": "NYI",
           "teamName": "New York Islanders",
           "player": "Kyle Palmieri",
           "status": "IR",
@@ -1610,8 +1610,8 @@
           "updatedCt": "Fri 9:49 AM CT"
         },
         {
-          "id": "injury-nhl-newyorkislanders-ryanpulock",
-          "team": "",
+          "id": "injury-nhl-nyi-ryanpulock",
+          "team": "NYI",
           "teamName": "New York Islanders",
           "player": "Ryan Pulock",
           "status": "Out",
@@ -1620,8 +1620,8 @@
           "updatedCt": "Sun 11:45 AM CT"
         },
         {
-          "id": "injury-nhl-newyorkrangers-adamsykora",
-          "team": "",
+          "id": "injury-nhl-nyr-adamsykora",
+          "team": "NYR",
           "teamName": "New York Rangers",
           "player": "Adam Sykora",
           "status": "IR",
@@ -1630,8 +1630,8 @@
           "updatedCt": "Mon 8:35 PM CT"
         },
         {
-          "id": "injury-nhl-newyorkrangers-aidanthompson",
-          "team": "",
+          "id": "injury-nhl-nyr-aidanthompson",
+          "team": "NYR",
           "teamName": "New York Rangers",
           "player": "Aidan Thompson",
           "status": "IR",
@@ -1640,8 +1640,8 @@
           "updatedCt": "Tue 11:39 AM CT"
         },
         {
-          "id": "injury-nhl-newyorkrangers-albertssmits",
-          "team": "",
+          "id": "injury-nhl-nyr-albertssmits",
+          "team": "NYR",
           "teamName": "New York Rangers",
           "player": "Alberts Smits",
           "status": "IR",
@@ -1650,8 +1650,8 @@
           "updatedCt": "Sat 10:18 AM CT"
         },
         {
-          "id": "injury-nhl-newyorkrangers-eelitolvanen",
-          "team": "",
+          "id": "injury-nhl-nyr-eelitolvanen",
+          "team": "NYR",
           "teamName": "New York Rangers",
           "player": "Eeli Tolvanen",
           "status": "IR",
@@ -1660,8 +1660,8 @@
           "updatedCt": "Thu 12:18 PM CT"
         },
         {
-          "id": "injury-nhl-newyorkrangers-gabeperreault",
-          "team": "",
+          "id": "injury-nhl-nyr-gabeperreault",
+          "team": "NYR",
           "teamName": "New York Rangers",
           "player": "Gabe Perreault",
           "status": "IR",
@@ -1670,8 +1670,8 @@
           "updatedCt": "Thu 1:38 PM CT"
         },
         {
-          "id": "injury-nhl-newyorkrangers-igorshesterkin",
-          "team": "",
+          "id": "injury-nhl-nyr-igorshesterkin",
+          "team": "NYR",
           "teamName": "New York Rangers",
           "player": "Igor Shesterkin",
           "status": "IR",
@@ -1680,8 +1680,8 @@
           "updatedCt": "Sun 4:06 PM CT"
         },
         {
-          "id": "injury-nhl-newyorkrangers-joeveleno",
-          "team": "",
+          "id": "injury-nhl-nyr-joeveleno",
+          "team": "NYR",
           "teamName": "New York Rangers",
           "player": "Joe Veleno",
           "status": "IR",
@@ -1690,8 +1690,8 @@
           "updatedCt": "Fri 10:23 AM CT"
         },
         {
-          "id": "injury-nhl-newyorkrangers-oliverbjorkstrand",
-          "team": "",
+          "id": "injury-nhl-nyr-oliverbjorkstrand",
+          "team": "NYR",
           "teamName": "New York Rangers",
           "player": "Oliver Bjorkstrand",
           "status": "IR",
@@ -1700,8 +1700,8 @@
           "updatedCt": "Sat 10:33 AM CT"
         },
         {
-          "id": "injury-nhl-newyorkrangers-paveldorofeyev",
-          "team": "",
+          "id": "injury-nhl-nyr-paveldorofeyev",
+          "team": "NYR",
           "teamName": "New York Rangers",
           "player": "Pavel Dorofeyev",
           "status": "IR",
@@ -2115,9 +2115,9 @@
           "teamName": "Vancouver Canucks",
           "player": "Tom Willander",
           "status": "Out",
-          "injury": "Undisclosed",
-          "updated": "2026-12-17T02:03Z",
-          "updatedCt": "Wed 8:03 PM CT"
+          "injury": "Lower Body",
+          "updated": "2026-12-17T06:00Z",
+          "updatedCt": "Thu 12:00 AM CT"
         },
         {
           "id": "injury-nhl-van-zeevbuium",
@@ -2192,6 +2192,42 @@
       ],
       "headlines": [
         {
+          "id": "headline-50806919",
+          "headline": "San Jose Sharks vs. Vegas Golden Knights: Game Highlights",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50806919/game-highlights",
+          "published": "2026-12-17T06:12:31Z",
+          "timeCt": "Thu 12:12 AM CT"
+        },
+        {
+          "id": "headline-50806856",
+          "headline": "Celebrini, Stenberg cap big night with shootout goals to lift the Sharks past the Golden Knights",
+          "blurb": "Macklin Celebrini and Ivar Stenberg scored in a shootout after extending their points streak to 11 games in the San Jose Sharks' 4-3 victory over the Vegas Golden Knights on…",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/recap?gameId=401892945",
+          "published": "2026-12-17T06:30:35Z",
+          "timeCt": "Thu 12:30 AM CT"
+        },
+        {
+          "id": "headline-50806851",
+          "headline": "Sharks' Celebrini, Stenberg make NHL history with matching 11-game point streaks",
+          "blurb": "Macklin Celebrini and Ivar Stenberg of the Sharks surpassed a mark set by Wayne Gretzky and Jari Kurri in 1981 with simultaneous 11-game point streaks.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50806851/sharks-macklin-celebrini-ivar-stenberg-set-nhl-points-streak-mark",
+          "published": "2026-12-17T06:12:50Z",
+          "timeCt": "Thu 12:12 AM CT"
+        },
+        {
+          "id": "headline-48431082",
+          "headline": "Which NHL coaches have the most wins in history?",
+          "blurb": "Scotty Bowman leads all NHL coaches in wins all-time. Find out who else makes the list.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history",
+          "published": "2026-12-17T05:59:05Z",
+          "timeCt": "Wed 11:59 PM CT"
+        },
+        {
           "id": "headline-47539505",
           "headline": "Most consecutive games played in MLB, NFL, NBA, NHL",
           "blurb": "Brent Burns has 1,000+ consecutive games played. Find out who else has played the most games in a row across other major leagues.",
@@ -2262,42 +2298,6 @@
           "url": "https://www.espn.com/nhl/story/_/id/50802572/new-jersey-devils-team-store-letter-l",
           "published": "2026-12-17T00:32:43Z",
           "timeCt": "Wed 6:32 PM CT"
-        },
-        {
-          "id": "headline-50803060",
-          "headline": "Rangers acquire Victor Mancini, trade Vincent Iorio, pick to Canucks",
-          "blurb": "Victor Mancini is headed back to the Rangers after New York traded defenseman Vincent Iorio and a conditional pick to the Canucks on Wednesday.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/story/_/id/50803060/rangers-add-victor-mancini-trade-vincent-iorio-canucks",
-          "published": "2026-12-16T23:14:11Z",
-          "timeCt": "Wed 5:14 PM CT"
-        },
-        {
-          "id": "headline-50801201",
-          "headline": "Kings enter matchup against the Penguins on losing streak",
-          "blurb": "Los Angeles Kings (13-16-2, in the Pacific Division) vs. Pittsburgh Penguins (14-18-2, in the Metropolitan Division)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/preview?gameId=401892949",
-          "published": "2026-12-16T19:30:32Z",
-          "timeCt": "Wed 1:30 PM CT"
-        },
-        {
-          "id": "headline-50801179",
-          "headline": "Maple Leafs visit the Devils, try to stop road losing streak",
-          "blurb": "Toronto Maple Leafs (12-17-6, in the Atlantic Division) vs. New Jersey Devils (25-9, in the Metropolitan Division)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/preview?gameId=401892948",
-          "published": "2026-12-16T19:28:38Z",
-          "timeCt": "Wed 1:28 PM CT"
-        },
-        {
-          "id": "headline-50801175",
-          "headline": "Flyers in action against the Rangers following shootout win",
-          "blurb": "New York Rangers (18-14-2, in the Metropolitan Division) vs. Philadelphia Flyers (12-17-6, in the Metropolitan Division)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/preview?gameId=401892942",
-          "published": "2026-12-16T19:28:34Z",
-          "timeCt": "Wed 1:28 PM CT"
         }
       ]
     }

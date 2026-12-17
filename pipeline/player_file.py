@@ -61,7 +61,10 @@ def build_player_file(
         by_game: dict[str, list[PlayerSpot]] = {}
         for spot in spots:
             by_game.setdefault(spot.game_id, []).append(spot)
-            players[_key(spot)] = _player_record(spot, lines)
+            record = _player_record(spot, lines, slate.slate_date)
+            players[f"{spot.sport}:{spot.player_id}:{slate.slate_date.isoformat()}"] = record
+            if slate.slate_date == slate_date:
+                players[_key(spot)] = record
         for game in slate.games:
             games[str(game.id)] = _game_block(slate, game, by_game.get(game.id, []), lines)
     payload = {"slateDate": slate_date.isoformat(), "games": games, "players": players}
@@ -93,7 +96,7 @@ def _index_lines(catalog: list[dict]) -> dict[tuple, dict]:
             continue
         if row.get("direction") not in {"OVER", "UNDER"}:
             continue
-        key = (row.get("sport"), str(row.get("playerId")), stat)
+        key = (row.get("sport"), str(row.get("playerId")), row.get("slateDate"), stat)
         current = best.get(key)
         if current is None or _prefer_line(row, current):
             best[key] = row
@@ -120,14 +123,14 @@ def _played(spot: PlayerSpot) -> tuple[list[LogGame], list[LogGame]]:
     return logs, h2h
 
 
-def _player_record(spot: PlayerSpot, lines: dict[tuple, dict]) -> dict:
+def _player_record(spot: PlayerSpot, lines: dict[tuple, dict], slate_date: date) -> dict:
     logs, h2h = _played(spot)
     current_ids = {game.game_id for game in logs}
     summary = {}
     line_map = {}
     directions = {}
     for stat, _label, _group in CATEGORIES[spot.sport]:
-        posted = lines.get((spot.sport, spot.player_id, stat))
+        posted = lines.get((spot.sport, str(spot.player_id), slate_date.isoformat(), stat))
         line = float(posted["line"]) if posted else None
         direction = posted["direction"] if posted else None
         if line is not None and direction:
@@ -136,6 +139,7 @@ def _player_record(spot: PlayerSpot, lines: dict[tuple, dict]) -> dict:
         summary[stat] = _summary(logs, h2h, stat, line, direction)
     return {
         "sport": spot.sport,
+        "slateDate": slate_date.isoformat(),
         "playerId": spot.player_id,
         "player": spot.player,
         "position": spot.position,
@@ -149,6 +153,14 @@ def _player_record(spot: PlayerSpot, lines: dict[tuple, dict]) -> dict:
         "summary": summary,
         "recent": [_game_row(game, prior=False) for game in logs[-10:]],
         "h2h": [_game_row(game, prior=game.game_id not in current_ids) for game in h2h],
+        "samples": {
+            stat: [round(value, 2) for value in _recorded(logs, stat)]
+            for stat, _label, _group in CATEGORIES[spot.sport]
+        },
+        "h2hSamples": {
+            stat: [round(value, 2) for value in _recorded(h2h, stat)]
+            for stat, _label, _group in CATEGORIES[spot.sport]
+        },
     }
 
 
@@ -252,7 +264,7 @@ def _category(slate, game, stat: str, label: str, group: str, spots: list[Player
             continue
         if stat != "saves" and goalie:
             continue
-        posted = lines.get((spot.sport, spot.player_id, stat))
+        posted = lines.get((spot.sport, str(spot.player_id), slate.slate_date.isoformat(), stat))
         line = float(posted["line"]) if posted else None
         direction = posted["direction"] if posted else None
         logs, h2h = _played(spot)
