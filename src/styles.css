@@ -721,6 +721,8 @@ details.how p { color: var(--muted); font-size: 13px; line-height: 1.5; }
   font-size: 13px;
   font-variant-numeric: tabular-nums;
 }
+.stat-row.no-minutes { grid-template-columns: 112px repeat(6, 58px); }
+.stat-table.no-minutes { min-width: 490px; }
 .stat-row.head { color: var(--faint); font-size: 10px; letter-spacing: 0.05em; text-transform: uppercase; }
 .stat-row .player-link { font-size: 13px; }
 .summary-line { margin: 12px 0 4px; font-weight: 650; }
@@ -959,6 +961,69 @@ details.how p { color: var(--muted); font-size: 13px; line-height: 1.5; }
   .bottom-nav { position: static; margin: 8px 0 0; border: 1px solid var(--line); border-radius: 8px; }
   .page { padding-bottom: 48px; }
 }
+
+.segment.three { grid-template-columns: 1fr 1fr 1fr; }
+.segment.three button { font-size: 13px; padding: 0 4px; }
+.leader-grid { display: grid; gap: 10px; }
+.leader-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px 4px;
+}
+.leader-line { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4px; }
+.leader-card h3 {
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--gold-2);
+}
+.leader-row {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr) auto;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+  padding: 8px 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  background: transparent;
+  color: inherit;
+  text-align: left;
+}
+.leader-row .who { min-width: 0; }
+.leader-row .who strong, .leader-row .who small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.leader-row .who small { color: var(--muted); font-size: 11px; }
+.leader-metrics { display: flex; flex-wrap: wrap; gap: 4px; justify-content: flex-end; max-width: 168px; }
+.leader-metrics span, .leader-add {
+  border-radius: 8px;
+  background: var(--card-2);
+  color: var(--muted);
+  font-size: 11px;
+  padding: 3px 6px;
+}
+.leader-metrics b { color: var(--text); font-variant-numeric: tabular-nums; }
+.leader-add {
+  min-width: 32px;
+  min-height: 32px;
+  border: 1px solid var(--line);
+  color: var(--lime);
+  font-weight: 700;
+}
+.week-head { display: grid; gap: 4px; margin: 8px 0 12px; }
+.week-head h2 { margin: 0; font-size: 22px; }
+.featured {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  padding: 12px;
+  text-align: left;
+  color: inherit;
+  width: 100%;
+}
+.featured small { color: var(--gold-2); letter-spacing: 0.04em; text-transform: uppercase; font-size: 11px; }
+.featured strong { display: block; margin-top: 4px; font-size: 18px; }
 
 /* Desktop keeps the original stacked filters: the wrapper is invisible to layout. */
 .filter-row { display: contents; }

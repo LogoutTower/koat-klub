@@ -4,7 +4,14 @@ import { activePropFilter, filterProps, hitMark, propInFilter, statValue, visibl
 
 test("PRA adds the three stats and stays blank when one is missing", () => {
   assert.equal(statValue({ points: 10, rebounds: 5, assists: 4 }, "pra"), 19);
+  assert.equal(statValue({ points: 10, rebounds: 5, assists: 4 }, "pr"), 15);
+  assert.equal(statValue({ points: 10, rebounds: 5, assists: 4 }, "pa"), 14);
+  assert.equal(statValue({ points: 10, rebounds: 5, assists: 4 }, "ra"), 9);
+  assert.equal(statValue({ td_total: 1 }, "anytime_td"), 1);
+  assert.equal(statValue({ rush_tds: 1, rec_tds: 1 }, "two_td"), 2);
+  assert.equal(statValue({ pass_tds: 3 }, "anytime_td"), null);
   assert.equal(statValue({ points: 10, assists: 4 }, "pra"), null);
+  assert.equal(statValue({ points: 10, assists: 4 }, "pr"), null);
   assert.equal(statValue({ points: 10 }, "steals"), null);
 });
 

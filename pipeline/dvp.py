@@ -13,14 +13,27 @@ from pipeline.types import SportSlate
 MIN_GAMES = 5
 NBA_POS = ("G", "F", "C")
 NHL_POS = ("F", "D")
+NFL_POS = ("QB", "RB", "WR", "TE")
 NBA_STATS = ("points", "rebounds", "assists", "threes")
 NHL_STATS = ("sog", "points")
+NFL_STATS = {
+    "QB": ("pass_yds", "pass_tds", "completions", "rush_yds"),
+    "RB": ("rush_yds", "receptions", "rec_yds"),
+    "WR": ("rec_yds", "receptions"),
+    "TE": ("rec_yds", "receptions"),
+}
 LABELS = {
     "points": "Points",
     "rebounds": "Rebounds",
     "assists": "Assists",
     "threes": "3PM",
     "sog": "Shots",
+    "pass_yds": "Pass Yds",
+    "pass_tds": "Pass TD",
+    "completions": "Comp",
+    "rush_yds": "Rush Yds",
+    "rec_yds": "Rec Yds",
+    "receptions": "Rec",
 }
 
 
@@ -29,6 +42,8 @@ def position_bucket(sport: str, position: str) -> str | None:
     if not text:
         return None
     primary = text.split("-")[0].split("/")[0]
+    if sport == "NFL":
+        return primary if primary in NFL_POS else None
     if sport == "NBA":
         if primary in {"G", "PG", "SG"}:
             return "G"
@@ -46,19 +61,26 @@ def position_bucket(sport: str, position: str) -> str | None:
     return None
 
 
+def _plan(sport: str) -> tuple[tuple[str, ...], dict[str, tuple[str, ...]]]:
+    if sport == "NBA":
+        return NBA_POS, {pos: NBA_STATS for pos in NBA_POS}
+    if sport == "NFL":
+        return NFL_POS, NFL_STATS
+    return NHL_POS, {pos: NHL_STATS for pos in NHL_POS}
+
+
 def build_dvp(slates: list[SportSlate]) -> dict:
     games: dict[tuple, dict] = {}
     names: dict[tuple, str] = {}
     seen: set[tuple] = set()
     for slate in slates:
-        stats = NBA_STATS if slate.sport == "NBA" else NHL_STATS
-        positions = NBA_POS if slate.sport == "NBA" else NHL_POS
+        positions, stats_for = _plan(slate.sport)
         for defense in slate.defense.values():
             names[(slate.sport, defense.abbrev)] = defense.name
         for game in slate.games:
             names[(slate.sport, game.home)] = game.home_name
             names[(slate.sport, game.away)] = game.away_name
-        for spot in list(slate.spots) + list(slate.goalies):
+        for spot in list(slate.spots) + list(slate.goalies) + list(getattr(slate, "dvp_spots", []) or []):
             ident = (slate.sport, str(spot.player_id))
             if ident in seen:
                 continue
@@ -66,12 +88,13 @@ def build_dvp(slates: list[SportSlate]) -> dict:
             bucket = position_bucket(slate.sport, spot.position)
             if bucket not in positions:
                 continue
+            group_stats = stats_for.get(bucket) or ()
             for log in counting_logs(spot.logs, slate.sport):
                 if not log.opponent:
                     continue
                 key = (slate.sport, log.opponent, bucket, log.game_id)
-                cell = games.setdefault(key, {"missing": set(), "values": {stat: 0.0 for stat in stats}})
-                for stat in stats:
+                cell = games.setdefault(key, {"missing": set(), "values": {stat: 0.0 for stat in group_stats}})
+                for stat in group_stats:
                     if stat not in log.values:
                         cell["missing"].add(stat)
                     elif stat not in cell["missing"]:
@@ -80,7 +103,9 @@ def build_dvp(slates: list[SportSlate]) -> dict:
     for (sport, team, bucket, _game_id), cell in games.items():
         by_team.setdefault((sport, team, bucket), []).append(cell)
     sports = {}
-    for sport, positions, stats in (("NBA", NBA_POS, NBA_STATS), ("NHL", NHL_POS, NHL_STATS)):
+    plans = (("NBA", *_plan("NBA")), ("NHL", *_plan("NHL")), ("NFL", *_plan("NFL")))
+    for sport, positions, stats_for in plans:
+        stats = tuple(dict.fromkeys(stat for group in stats_for.values() for stat in group))
         teams: dict[str, dict] = {}
         league = {pos: {} for pos in positions}
         qualifying: dict[tuple, dict] = {}
@@ -94,8 +119,8 @@ def build_dvp(slates: list[SportSlate]) -> dict:
                 {"name": names.get((sport, team), team), **{pos: {} for pos in positions}},
             )
             row[bucket] = block
-            for stat in stats:
-                usable = [cell["values"][stat] for cell in cells if stat not in cell["missing"]]
+            for stat in stats_for.get(bucket) or ():
+                usable = [cell["values"][stat] for cell in cells if stat in cell["values"] and stat not in cell["missing"]]
                 if len(usable) < MIN_GAMES:
                     block[stat] = None
                     continue
@@ -120,7 +145,13 @@ def build_dvp(slates: list[SportSlate]) -> dict:
                 cell["league"] = average
                 cell["diff"] = round(cell["allowed"] - average, 2 if sport == "NHL" and stat == "points" else 1)
             league[bucket][stat] = average
-        sports[sport] = {"positions": list(positions), "stats": list(stats), "league": league, "teams": teams}
+        sports[sport] = {
+            "positions": list(positions),
+            "stats": list(stats),
+            "statsByPosition": {pos: list(group) for pos, group in stats_for.items()},
+            "league": league,
+            "teams": teams,
+        }
     softest = {}
     for slate in slates:
         rows = []
@@ -128,9 +159,10 @@ def build_dvp(slates: list[SportSlate]) -> dict:
         for game in slate.games:
             for defense, facing in ((game.home, game.away), (game.away, game.home)):
                 team = (table.get("teams") or {}).get(defense) or {}
-                for pos in NBA_POS if slate.sport == "NBA" else NHL_POS:
+                plan_positions, plan_stats = _plan(slate.sport)
+                for pos in plan_positions:
                     block = team.get(pos) or {}
-                    for stat in NBA_STATS if slate.sport == "NBA" else NHL_STATS:
+                    for stat in plan_stats.get(pos) or ():
                         cell = block.get(stat)
                         if not isinstance(cell, dict) or cell.get("rank") is None or cell.get("allowed") is None:
                             continue
@@ -157,7 +189,9 @@ def build_dvp(slates: list[SportSlate]) -> dict:
             if current is None or (row["diff"], -row["rank"]) > (current["diff"], -current["rank"]):
                 best[row["team"]] = row
         ordered = sorted(best.values(), key=lambda row: (-float(row["diff"]), int(row["rank"])))
-        softest[slate.slate_date.isoformat()] = ordered[:8]
+        day = slate.slate_date.isoformat()
+        kept = [row for row in softest.get(day, []) if row.get("sport") != slate.sport]
+        softest[day] = kept + ordered[:8]
     return {
         "minGames": MIN_GAMES,
         "method": (

@@ -49,3 +49,26 @@ test("an alt slip keeps the posted id on the posted line and a new id off it", (
   assert.equal(alt.h2hDisplay, "H2H 0/1");
   assert.equal(alt.oddsDisplay, "Est. -304");
 });
+
+test("an NFL yardage slider recalculates the over, the price, and the hit rate", () => {
+  const pick = {
+    id: "2026-12-20|NFL|4038941|pass_yds|OVER|264.5|main",
+    slateDate: "2026-12-20",
+    sport: "NFL",
+    playerId: "4038941",
+    stat: "pass_yds",
+    direction: "OVER",
+    line: 264.5,
+    projection: 275,
+    std: 40,
+    projectionKind: "mean",
+    prob: 0.6,
+  } as Pick;
+  const samples = [280, 260, 300, 240, 290, 310, 255, 270, 265, 275];
+  const lower = buildAlt(pick, 249.5, samples);
+  const higher = buildAlt(pick, 289.5, samples);
+  assert.ok(lower.prob > higher.prob);
+  assert.notEqual(lower.oddsDisplay, higher.oddsDisplay);
+  assert.notEqual(lower.l5, higher.l5);
+  assert.ok(lower.l10 && higher.l10);
+});

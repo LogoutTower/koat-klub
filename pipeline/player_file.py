@@ -10,7 +10,7 @@ from datetime import date
 
 from pipeline.model import counting_logs
 from pipeline.types import GameInfo, LogGame, PlayerSpot, SportSlate
-from pipeline.util import ordinal
+from pipeline.util import CT, ordinal
 
 NBA_CATEGORIES = (
     ("points", "Points", "points"),
@@ -18,6 +18,9 @@ NBA_CATEGORIES = (
     ("assists", "Assists", "assists"),
     ("threes", "3PM", "threes"),
     ("pra", "PRA", "pra"),
+    ("pr", "PR", "pr"),
+    ("pa", "PA", "pa"),
+    ("ra", "RA", "ra"),
     ("steals", "Steals", "steals_blocks"),
     ("blocks", "Blocks", "steals_blocks"),
 )
@@ -28,7 +31,16 @@ NHL_CATEGORIES = (
     ("assists", "Assists", "assists"),
     ("saves", "Saves", "saves"),
 )
-CATEGORIES = {"NBA": NBA_CATEGORIES, "NHL": NHL_CATEGORIES}
+NFL_CATEGORIES = (
+    ("pass_yds", "Passing Yards", "pass_yds"),
+    ("pass_tds", "Passing TDs", "pass_tds"),
+    ("completions", "Completions", "completions"),
+    ("rush_yds", "Rushing Yards", "rush_yds"),
+    ("rec_yds", "Receiving Yards", "rec_yds"),
+    ("receptions", "Receptions", "receptions"),
+    ("anytime_td", "Anytime TD", "anytime_td"),
+)
+CATEGORIES = {"NBA": NBA_CATEGORIES, "NHL": NHL_CATEGORIES, "NFL": NFL_CATEGORIES}
 
 SPLIT_NOTE = (
     "Home and away columns are each player's own games at that stat. "
@@ -36,11 +48,26 @@ SPLIT_NOTE = (
 )
 
 
+COMBO_PARTS = {
+    "pra": ("points", "rebounds", "assists"),
+    "pr": ("points", "rebounds"),
+    "pa": ("points", "assists"),
+    "ra": ("rebounds", "assists"),
+}
+
+
 def stat_value(values: dict, stat: str) -> float | None:
-    if stat == "pra":
-        if any(key not in values for key in ("points", "rebounds", "assists")):
+    parts = COMBO_PARTS.get(stat)
+    if parts:
+        if any(key not in values for key in parts):
             return None
-        return float(values["points"]) + float(values["rebounds"]) + float(values["assists"])
+        return sum(float(values[key]) for key in parts)
+    if stat in {"anytime_td", "two_td"}:
+        if "td_total" in values:
+            return float(values["td_total"])
+        if "rush_tds" in values or "rec_tds" in values:
+            return float(values.get("rush_tds") or 0) + float(values.get("rec_tds") or 0)
+        return None
     if stat not in values:
         return None
     return float(values[stat])
@@ -63,6 +90,8 @@ def build_player_file(
             by_game.setdefault(spot.game_id, []).append(spot)
             record = _player_record(spot, lines, slate.slate_date)
             players[f"{spot.sport}:{spot.player_id}:{slate.slate_date.isoformat()}"] = record
+            if spot.sport == "NFL":
+                players[f"{spot.sport}:{spot.player_id}:{spot.start.astimezone(CT).date().isoformat()}"] = record
             if slate.slate_date == slate_date:
                 players[_key(spot)] = record
         for game in slate.games:
@@ -100,6 +129,10 @@ def _index_lines(catalog: list[dict]) -> dict[tuple, dict]:
         current = best.get(key)
         if current is None or _prefer_line(row, current):
             best[key] = row
+        loose = (row.get("sport"), str(row.get("playerId")), "", stat)
+        current = best.get(loose)
+        if current is None or _prefer_line(row, current):
+            best[loose] = row
     return best
 
 
@@ -129,8 +162,8 @@ def _player_record(spot: PlayerSpot, lines: dict[tuple, dict], slate_date: date)
     summary = {}
     line_map = {}
     directions = {}
-    for stat, _label, _group in CATEGORIES[spot.sport]:
-        posted = lines.get((spot.sport, str(spot.player_id), slate_date.isoformat(), stat))
+    for stat, _label, _group in _categories(spot):
+        posted = lines.get((spot.sport, str(spot.player_id), slate_date.isoformat(), stat)) or lines.get((spot.sport, str(spot.player_id), "", stat))
         line = float(posted["line"]) if posted else None
         direction = posted["direction"] if posted else None
         if line is not None and direction:
@@ -155,13 +188,29 @@ def _player_record(spot: PlayerSpot, lines: dict[tuple, dict], slate_date: date)
         "h2h": [_game_row(game, prior=game.game_id not in current_ids) for game in h2h],
         "samples": {
             stat: [round(value, 2) for value in _recorded(logs, stat)]
-            for stat, _label, _group in CATEGORIES[spot.sport]
+            for stat, _label, _group in _categories(spot)
         },
         "h2hSamples": {
             stat: [round(value, 2) for value in _recorded(h2h, stat)]
-            for stat, _label, _group in CATEGORIES[spot.sport]
+            for stat, _label, _group in _categories(spot)
         },
     }
+
+
+def _categories(spot: PlayerSpot) -> tuple:
+    rows = CATEGORIES[spot.sport]
+    if spot.sport != "NFL":
+        return rows
+    pos = (spot.position or "").upper()
+    if pos == "QB":
+        keep = {"pass_yds", "pass_tds", "completions", "rush_yds"}
+    elif pos == "RB":
+        keep = {"rush_yds", "receptions", "rec_yds", "anytime_td"}
+    elif pos in {"WR", "TE"}:
+        keep = {"rec_yds", "receptions", "anytime_td"}
+    else:
+        keep = set()
+    return tuple(row for row in rows if row[0] in keep)
 
 
 def _summary(logs: list[LogGame], h2h: list[LogGame], stat: str, line: float | None, direction: str | None) -> dict:
@@ -240,19 +289,24 @@ def _game_block(slate: SportSlate, game: GameInfo, spots: list[PlayerSpot], line
     for abbrev in (game.away, game.home):
         defense = slate.defense.get(abbrev)
         pace.append({"team": abbrev, "value": round(defense.pace, 1) if defense and defense.pace > 0 else None})
-    if slate.sport == "NBA":
+    if slate.sport == "NHL":
+        pace_note = "Pace is goals scored plus goals allowed per game."
+    elif slate.sport == "NFL":
         pace_note = "Pace is points scored plus points allowed per game."
     else:
-        pace_note = "Pace is goals scored plus goals allowed per game."
+        pace_note = "Pace is points scored plus points allowed per game."
+    categories = [
+        _category(slate, game, stat, label, group, spots, lines)
+        for stat, label, group in CATEGORIES[slate.sport]
+    ]
+    if slate.sport == "NFL":
+        categories = [row for row in categories if row.get("players")]
     return {
         "sport": slate.sport,
         "pace": pace,
         "paceNote": pace_note,
         "splitNote": SPLIT_NOTE,
-        "categories": [
-            _category(slate, game, stat, label, group, spots, lines)
-            for stat, label, group in CATEGORIES[slate.sport]
-        ],
+        "categories": categories,
     }
 
 
@@ -264,7 +318,7 @@ def _category(slate, game, stat: str, label: str, group: str, spots: list[Player
             continue
         if stat != "saves" and goalie:
             continue
-        posted = lines.get((spot.sport, str(spot.player_id), slate.slate_date.isoformat(), stat))
+        posted = lines.get((spot.sport, str(spot.player_id), slate.slate_date.isoformat(), stat)) or lines.get((spot.sport, str(spot.player_id), "", stat))
         line = float(posted["line"]) if posted else None
         direction = posted["direction"] if posted else None
         logs, h2h = _played(spot)
@@ -357,6 +411,9 @@ def _missing_note(sport: str, stat: str) -> str | None:
         "assists": "Opponent assists allowed are not in this feed.",
         "threes": "Opponent threes allowed are not in this feed.",
         "pra": "Opponent PRA allowed is not in this feed.",
+        "pr": "Opponent points-plus-rebounds allowed are not in this feed.",
+        "pa": "Opponent points-plus-assists allowed are not in this feed.",
+        "ra": "Opponent rebounds-plus-assists allowed are not in this feed.",
         "steals": "Opponent steals allowed are not in this feed.",
         "blocks": "Opponent blocks allowed are not in this feed.",
         "points": "Opponent player-points allowed are not in this feed.",

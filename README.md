@@ -1,6 +1,6 @@
 # Koat Klub
 
-Daily prop research for the NBA and the NHL. The board projects real public stats, ranks a short list of main plays and longshots, and grades those plays after the games end. V1 runs with no API key and no recurring cost. The NFL tab is a coming-soon state until that slate is modeled.
+Daily prop research for the NBA, the NHL, and the NFL. The board projects real public stats, ranks a short list of main plays and longshots, and grades those plays after the games end. Search, game pages, and the stat catalog list every qualified player in every stat the app carries. V1 runs with no API key and no recurring cost.
 
 Every play on the board is visible. There is no paywall.
 
@@ -21,7 +21,7 @@ python3 -m pipeline.run_daily --date 2026-12-16   # US Central slate date
 python3 -m unittest pipeline.test_model
 ```
 
-An off-day writes an empty board for that sport and exits 0. If both sports fail to fetch, the published JSON is left unchanged and the process exits 1.
+An off-day writes an empty board for that sport and exits 0. If NBA, NHL, and NFL all fail to fetch, the published JSON is left unchanged and the process exits 1. A sport that fails on its own keeps its last published block.
 
 ## What a card means
 
@@ -37,7 +37,7 @@ The Milestones tab lists Top Milestones, at most 10 a sport, and the ladders for
 
 The News tab shows ESPN injury reports and headlines. Each headline links to the original story. The page stores the headline and a short blurb, not the article. If a feed fails, the last saved report stays up with its time. A pick or milestone shows a small injury badge when that player is listed or a high-usage teammate is out. Injuries and headlines live in `public/data/news.json`. Milestones live in `public/data/milestones.json`. The hourly job commits both and still does not touch `koat_picks.json`.
 
-When `ODDS_API_KEY` is set, the pipeline pulls book lines once per Central day, at or after 2:00 PM CT. The request uses the us region and asks only for the markets behind Bot's Top 10, then Koat's Top 10, then Top Alt Lines. `includeLinks` and `includeSids` ride on that same request. The published credit cost is markets times regions, so those flags do not add a credit. One region and a 15-credit daily cap keep a 500-credit month inside the plan: 30 days at that cap is 450, and the hard floor stops a 31-day month before it would fall under 40 credits left. Bot's Top 10 is not skipped by the monthly pace check. Only the floor (stop under 40 remaining) can block it. Later days keep about 9 credits a day for that list. A card that was requested and is not offered says `No book line yet`. A card that was not requested stays on `Model Odds`. A posted line says `Real line · FanDuel` (or whichever book had the best number). The saved pull lives in `public/data/odds_state.json` so the next hourly run does not call the API again. That file has no key. The slip holds 20 legs. Open in FanDuel or DraftKings builds a pre-filled slip when those legs have selection ids. Legs without an id are named, and the link opens the book instead.
+When `ODDS_API_KEY` is set, the pipeline pulls book lines once per Central day, at or after 2:00 PM CT, for NBA, NHL, and NFL together. The request uses the us region and asks only for the markets behind Bot's Top 10, then Koat's Top 10, then Top Alt Lines. `americanfootball_nfl` is included only when an NFL pick is in one of those lists, so an off day spends no NFL credits. `includeLinks` and `includeSids` ride on that same request. The published credit cost is markets times regions, so those flags do not add a credit. One region and a 15-credit daily cap keep a 500-credit month inside the plan: 30 days at that cap is 450, and the hard floor stops a 31-day month before it would fall under 40 credits left. Bot's Top 10 is not skipped by the monthly pace check. Only the floor (stop under 40 remaining) can block it. Later days keep about 9 credits a day for that list. A card that was requested and is not offered says `No book line yet`. A card that was not requested stays on `Model Odds`. A posted line says `Real line · FanDuel` (or whichever book had the best number). The saved pull lives in `public/data/odds_state.json` so the next hourly run does not call the API again. That file has no key. The slip holds 20 legs. Open in FanDuel or DraftKings builds a pre-filled slip when those legs have selection ids. Legs without an id are named, and the link opens the book instead.
 
 ## The model
 
@@ -49,7 +49,7 @@ When `ODDS_API_KEY` is set, the pipeline pulls book lines once per Central day, 
 - A play is OVER or UNDER only when the gap clears a minimum edge. Tiny unders (for example under 1.5 threes) are dropped. NHL unders at 0.5 goals, points, or assists are dropped.
 - Main plays also need a real sample, a last-10 hit rate of at least 50%, and a model win probability of at least 56%.
 - Longshots are double-doubles, anytime goals, and 2+ point props that are live but not strong enough to be a main play. A double-double at 62% or better can be a main play.
-- The board caps the list (NBA 12 main / 8 longshot, NHL 10 main / 6 longshot) so one game or one stat cannot fill it.
+- The board caps the list (NBA 12 main / 8 longshot, NHL 10 main / 6 longshot, NFL 12 main / 8 longshot) so one game or one stat cannot fill it. The searchable catalog is separate: every qualified player on the slate, for every carried stat, including props that miss the board's win-probability gate. Those rows stay Model Odds unless the same pick is already in Bot's Top 10, Koat's Top 10, or Top Alt Lines.
 
 Opponent factors and the exact gates live next to the code in `pipeline/model.py` and `pipeline/board.py`.
 

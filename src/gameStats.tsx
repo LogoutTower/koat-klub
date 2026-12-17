@@ -63,10 +63,10 @@ function CategoryTable({
         <p className="note">No published logs for this stat.</p>
       ) : (
         <div className="stat-scroll">
-          <div className="stat-table" role="table">
-            <div className="stat-row head" role="row">
+          <div className={sport === "NFL" ? "stat-table no-minutes" : "stat-table"} role="table">
+            <div className={sport === "NFL" ? "stat-row head no-minutes" : "stat-row head"} role="row">
               <span>Player</span>
-              <span>{sport === "NHL" ? "TOI" : "MIN"}</span>
+              {sport !== "NFL" && <span>{sport === "NHL" ? "TOI" : "MIN"}</span>}
               <span>Season</span>
               <span>L5</span>
               <span>L10</span>
@@ -80,11 +80,11 @@ function CategoryTable({
               return (
                 <div key={row.playerId}>
                   {showTeam && <div className="stat-team">{row.team}</div>}
-                  <div className="stat-row" role="row">
+                  <div className={sport === "NFL" ? "stat-row no-minutes" : "stat-row"} role="row">
                     <button type="button" className="player-link" onClick={() => onPlayer(row, category.id)}>
                       {row.player}
                     </button>
-                    <span>{showNum(row.minutes, 1)}</span>
+                    {sport !== "NFL" && <span>{showNum(row.minutes, 1)}</span>}
                     <span>{showNum(row.season, digits)}</span>
                     <span>{showNum(row.l5, digits)}</span>
                     <span>{showNum(row.l10, digits)}</span>

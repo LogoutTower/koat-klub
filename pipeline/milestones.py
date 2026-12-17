@@ -9,7 +9,7 @@ the hit rates.
 
 from __future__ import annotations
 
-from pipeline.board import spot_context
+from pipeline.board import _as_of, spot_context
 from pipeline.model import (
     _STD_FLOOR,
     _stdev,
@@ -37,6 +37,14 @@ LADDERS = {
         "goals": (1, 2),
         "assists": (1, 2),
     },
+    "NFL": {
+        "pass_yds": (200, 225, 250, 275, 300, 325),
+        "pass_tds": (1, 2, 3),
+        "completions": (18, 20, 22, 24, 26, 28),
+        "rush_yds": (40, 50, 60, 70, 80, 100),
+        "rec_yds": (40, 50, 60, 70, 80, 100),
+        "receptions": (3, 4, 5, 6, 7, 8),
+    },
 }
 LABELS = {
     "points": "Points",
@@ -46,6 +54,12 @@ LABELS = {
     "pra": "PRA",
     "sog": "Shots",
     "goals": "Goals",
+    "pass_yds": "Passing Yards",
+    "pass_tds": "Passing TDs",
+    "completions": "Completions",
+    "rush_yds": "Rushing Yards",
+    "rec_yds": "Receiving Yards",
+    "receptions": "Receptions",
 }
 MIN_GAMES = 8
 TOP_CAP = 10
@@ -152,12 +166,13 @@ def _spot_rungs(slate: SportSlate, spot: PlayerSpot) -> list[dict]:
     if spot.out or not spot.player or slate.sport not in LADDERS:
         return []
     logs = counting_logs(spot.logs, slate.sport)
-    if len(logs) < MIN_GAMES:
+    needed = 6 if slate.sport == "NFL" else MIN_GAMES
+    if len(logs) < needed:
         return []
     history = counting_logs(spot.history or spot.logs, slate.sport)
     target = (spot.opponent or "").upper()
     h2h = [game for game in history if (game.opponent or "").upper() == target]
-    rest = rest_days(spot.logs, slate.slate_date)
+    rest = rest_days(spot.logs, _as_of(slate, spot))
     rows = []
     for stat, rungs in LADDERS[slate.sport].items():
         mean = _mean(slate, spot, logs, stat, rest)

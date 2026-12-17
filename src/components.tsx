@@ -107,14 +107,14 @@ export function Filters({
   onStat,
   onQuery,
 }: {
-  sport: "NBA" | "NHL";
+  sport: "ALL" | "NBA" | "NHL" | "NFL";
   day: "today" | "tomorrow";
   sort: "edge" | "l10" | "bot";
   tier: string;
   side: string;
   stat: string;
   query: string;
-  onSport: (value: "NBA" | "NHL") => void;
+  onSport: (value: "ALL" | "NBA" | "NHL" | "NFL") => void;
   onDay: (value: "today" | "tomorrow") => void;
   onSort: (value: "edge" | "l10" | "bot") => void;
   onTier: (value: string) => void;
@@ -124,13 +124,17 @@ export function Filters({
 }) {
   const stats = sport === "NBA"
     ? [["", "All stats"], ["points", "PTS"], ["rebounds", "REB"], ["assists", "AST"], ["threes", "3PM"], ["double_double", "DD"]]
-    : [["", "All stats"], ["points", "PTS"], ["goals", "G"], ["assists", "AST"], ["sog", "SOG"]];
+    : sport === "NHL"
+      ? [["", "All stats"], ["points", "PTS"], ["goals", "G"], ["assists", "AST"], ["sog", "SOG"]]
+      : sport === "NFL"
+        ? [["", "All stats"], ["pass_yds", "Pass Yds"], ["rush_yds", "Rush"], ["rec_yds", "Rec Yds"], ["receptions", "Rec"], ["completions", "Comp"], ["pass_tds", "Pass TD"], ["anytime_td", "Anytime TD"]]
+        : [["", "All stats"]];
   return (
     <div className="tools sticky-tools">
       <div className="filter-row">
       <div className="scroller" aria-label="Sport and day">
-        {(["NBA", "NHL"] as const).map((name) => (
-          <button key={name} type="button" className="chip" aria-pressed={sport === name} onClick={() => onSport(name)}>{name}</button>
+        {(["ALL", "NBA", "NHL", "NFL"] as const).map((name) => (
+          <button key={name} type="button" className="chip" aria-pressed={sport === name} onClick={() => onSport(name)}>{name === "ALL" ? "All" : name}</button>
         ))}
         <button type="button" className="chip" aria-pressed={day === "today"} onClick={() => onDay("today")}>Today</button>
         <button type="button" className="chip" aria-pressed={day === "tomorrow"} onClick={() => onDay("tomorrow")}>Tomorrow</button>
@@ -478,7 +482,7 @@ export function ReceiptsView({
         </article>
       </div>
       <div className="split">
-        {(["NBA", "NHL"] as const).map((name) => (
+        {(["NBA", "NHL", "NFL"] as const).map((name) => (
           <article key={name}>
             <span>{name}</span>
             <b>
@@ -529,6 +533,7 @@ export function ReceiptsView({
             ["all", "All"],
             ["NBA", "NBA"],
             ["NHL", "NHL"],
+            ["NFL", "NFL"],
           ].map(([id, label]) => (
             <button key={id} type="button" className="chip" aria-pressed={sport === id} onClick={() => setSport(id)}>
               {label}

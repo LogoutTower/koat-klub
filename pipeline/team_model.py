@@ -16,15 +16,19 @@ from pipeline.types import GameInfo, SportSlate, TeamDefense
 
 NBA_HOME_BUMP = 1.5
 NHL_HOME_BUMP = 0.15
+NFL_HOME_BUMP = 2.0
 NBA_MARGIN_SD = 12.0
 NBA_TOTAL_SD = 15.0
 NHL_MARGIN_SD = 1.8
 NHL_TOTAL_SD = 1.7
+NFL_MARGIN_SD = 13.0
+NFL_TOTAL_SD = 10.5
 
 METHOD = (
     "Each team's score is the average of its own points (or goals) per game and what the opponent allows. "
     "Pace scales that number when both teams have one. "
     "Home teams get a fixed margin of 3.0 NBA points or 0.30 NHL goals. "
+    "NFL home teams get 2.0 points, and the NFL margin and total use a points scale. "
     "A back-to-back trims the tired team when rest is known. "
     "Prices are the model's win chance after about 4.5% vig."
 )
@@ -97,16 +101,18 @@ def project_match(
     away_score = ((away.scored_per_game + home.allowed_per_game) / 2.0) * pace
     home_score *= _rest_factor(sport, home_rest, home_abbrev, notes)
     away_score *= _rest_factor(sport, away_rest, away_abbrev, notes)
-    bump = NBA_HOME_BUMP if sport == "NBA" else NHL_HOME_BUMP
+    if sport == "NFL":
+        bump, margin_sd, total_sd, unit = NFL_HOME_BUMP, NFL_MARGIN_SD, NFL_TOTAL_SD, "points"
+    elif sport == "NBA":
+        bump, margin_sd, total_sd, unit = NBA_HOME_BUMP, NBA_MARGIN_SD, NBA_TOTAL_SD, "points"
+    else:
+        bump, margin_sd, total_sd, unit = NHL_HOME_BUMP, NHL_MARGIN_SD, NHL_TOTAL_SD, "goals"
     home_score += bump
     away_score -= bump
     if away_score < 0.2:
         away_score = 0.2
     margin = home_score - away_score
     total = home_score + away_score
-    margin_sd = NBA_MARGIN_SD if sport == "NBA" else NHL_MARGIN_SD
-    total_sd = NBA_TOTAL_SD if sport == "NBA" else NHL_TOTAL_SD
-    unit = "points" if sport == "NBA" else "goals"
     markets = _moneyline(home_abbrev, away_abbrev, margin, margin_sd)
     markets.extend(_spread(home_abbrev, away_abbrev, margin, margin_sd, unit))
     markets.extend(_total(total, total_sd, unit))
@@ -131,6 +137,14 @@ def project_match(
 def _rest_factor(sport: str, rest: int | None, abbrev: str, notes: list[str]) -> float:
     if rest is None:
         notes.append(f"Rest was unknown for {abbrev}, so no rest adjustment was applied.")
+        return 1.0
+    if sport == "NFL":
+        if rest <= 3:
+            notes.append(f"{abbrev} is on a short week ({rest} days), so its score is trimmed.")
+            return 0.985
+        if rest >= 6:
+            notes.append(f"{abbrev} has {rest} days of rest, so its score gets a small bump.")
+            return 1.01
         return 1.0
     if rest <= 0:
         notes.append(f"{abbrev} is on a back-to-back, so its score is trimmed.")

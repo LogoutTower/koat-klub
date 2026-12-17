@@ -48,6 +48,13 @@ MARKET_STAT = {
     "player_goals": "goals",
     "player_shots_on_goal": "sog",
     "player_goal_scorer_anytime": "anytime_goal",
+    "player_pass_yds": "pass_yds",
+    "player_pass_tds": "pass_tds",
+    "player_pass_completions": "completions",
+    "player_rush_yds": "rush_yds",
+    "player_reception_yds": "rec_yds",
+    "player_receptions": "receptions",
+    "player_anytime_td": "anytime_td",
 }
 
 
@@ -80,7 +87,7 @@ def fetch_targeted_odds(client: HttpClient, slate: date, wants: list[dict], stat
         payload = _result([], [], "Book lines are pulled once, after 2:00 PM CT. Until then every card is Model Odds.", False, state)
         return payload
     key = odds_key()
-    events, errors = _list_events(client, key, slate)
+    events, errors = _list_events(client, key, slate, wants)
     grouped, unmatched = group_wants(wants, events)
     days = calendar.monthrange(moment.year, moment.month)[1]
     plan = select_calls(
@@ -236,7 +243,7 @@ def _offers_from_event(event: dict, sport: str, start: datetime) -> list[dict]:
                     slot["underLink"] = link
                     slot["underSid"] = sid
                     slot["underMarketSid"] = market_sid
-                elif side in {"yes", "over"} or stat == "anytime_goal":
+                elif side in {"yes", "over"} or stat in {"anytime_goal", "anytime_td"}:
                     slot["yesPrice"] = int(price)
                     slot["yesLink"] = link
                     slot["yesSid"] = sid
@@ -272,7 +279,7 @@ def match_offer(offers: list[dict], *, sport: str, stat: str, player: str, team_
 
 
 def book_side_price(offer: dict, direction: str) -> int | None:
-    if offer.get("stat") in {"anytime_goal", "double_double"} and offer.get("yesPrice") is not None:
+    if offer.get("stat") in {"anytime_goal", "anytime_td", "double_double"} and offer.get("yesPrice") is not None:
         return int(offer["yesPrice"])
     if direction == "OVER":
         price = offer.get("overPrice")
@@ -370,21 +377,45 @@ def book_rows(offers: list[dict], direction: str) -> list[dict]:
 
 
 STAT_MARKET = {stat: market for market, stat in MARKET_STAT.items()}
-SPORT_KEY = {"NBA": "basketball_nba", "NHL": "icehockey_nhl"}
+SPORT_KEY = {"NBA": "basketball_nba", "NHL": "icehockey_nhl", "NFL": "americanfootball_nfl"}
 
 
 def lookup_stat(pick: dict) -> str:
     label = str(pick.get("statLabel") or "").lower()
     if pick.get("stat") == "goals" and "anytime" in label:
         return "anytime_goal"
+    if pick.get("stat") == "anytime_td" or (pick.get("stat") == "td_total" and "anytime" in label):
+        return "anytime_td"
     return str(pick.get("stat") or "")
+
+
+def on_listed_slate(pick: dict, slate_date: str) -> bool:
+    """NFL props stay on the weekly board, so a Sunday game still counts on Thursday."""
+    text = pick.get("slateDate")
+    if text == slate_date:
+        return True
+    if pick.get("sport") != "NFL" or not text:
+        return False
+    try:
+        gap = abs((date.fromisoformat(str(text)) - date.fromisoformat(slate_date)).days)
+    except ValueError:
+        return False
+    return gap <= 6
+
+
+def event_sports(wants: list[dict]) -> list[tuple[str, str]]:
+    """NBA and NHL event lists stay. NFL is listed only when a wanted pick is NFL."""
+    rows = [("basketball_nba", "NBA"), ("icehockey_nhl", "NHL")]
+    if any(want.get("sport") == "NFL" for want in wants):
+        rows.append(("americanfootball_nfl", "NFL"))
+    return rows
 
 
 def collect_wants(picks: list[dict], koat_file: dict | None, ladders: list[dict], slate_date: str) -> list[dict]:
     """Bot's Top 10, then today's Koat list, then today's Top Alt Lines."""
     ranked: list[tuple[int, dict]] = []
     for pick in picks:
-        if pick.get("botRank") and pick.get("slateDate") == slate_date:
+        if pick.get("botRank") and on_listed_slate(pick, slate_date):
             ranked.append((0, pick))
     koat_date = (koat_file or {}).get("date")
     if koat_date in {None, slate_date}:
@@ -393,7 +424,7 @@ def collect_wants(picks: list[dict], koat_file: dict | None, ladders: list[dict]
             if isinstance(pick, dict):
                 ranked.append((1, pick))
     for row in ladders:
-        if row.get("topRank") and row.get("slateDate") == slate_date:
+        if row.get("topRank") and on_listed_slate(row, slate_date):
             ranked.append((2, row))
     wants = []
     seen: set[tuple] = set()
@@ -550,8 +581,8 @@ def _matchup_names(pick: dict) -> tuple[str, str]:
 
 
 def _side_ids(offer: dict, direction: str) -> tuple[str | None, str | None, str | None]:
-    if offer.get("stat") in {"anytime_goal", "double_double"} or offer.get("yesLink") or offer.get("yesSid"):
-        if direction == "OVER" or offer.get("stat") in {"anytime_goal", "double_double"}:
+    if offer.get("stat") in {"anytime_goal", "anytime_td", "double_double"} or offer.get("yesLink") or offer.get("yesSid"):
+        if direction == "OVER" or offer.get("stat") in {"anytime_goal", "anytime_td", "double_double"}:
             return offer.get("yesLink") or offer.get("overLink"), offer.get("yesSid") or offer.get("overSid"), offer.get("yesMarketSid") or offer.get("overMarketSid")
     if direction == "OVER":
         return offer.get("overLink"), offer.get("overSid"), offer.get("overMarketSid")
@@ -564,10 +595,10 @@ def _text_id(value) -> str | None:
     return str(value)
 
 
-def _list_events(client: HttpClient, key: str, slate: date) -> tuple[list[dict], list[str]]:
+def _list_events(client: HttpClient, key: str, slate: date, wants: list[dict] | None = None) -> tuple[list[dict], list[str]]:
     found = []
     errors = []
-    for sport_key, sport in (("basketball_nba", "NBA"), ("icehockey_nhl", "NHL")):
+    for sport_key, sport in event_sports(wants or []):
         url = f"{ODDS_HOST}/{sport_key}/events?apiKey={key}&dateFormat=iso"
         try:
             payload, _meta = _get(client, url, True)
@@ -579,7 +610,11 @@ def _list_events(client: HttpClient, key: str, slate: date) -> tuple[list[dict],
                 start = parse_dt(event["commence_time"])
             except (KeyError, ValueError):
                 continue
-            if start.astimezone(CT).date() != slate:
+            gap = abs((start.astimezone(CT).date() - slate).days)
+            if sport == "NFL":
+                if gap > 6:
+                    continue
+            elif start.astimezone(CT).date() != slate:
                 continue
             if not event.get("id"):
                 continue

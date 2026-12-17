@@ -3,12 +3,12 @@
 from __future__ import annotations
 
 from collections import Counter
+from dataclasses import replace
 
 from pipeline.model import (
-    NBA_STATS,
-    NHL_STATS,
     STAT_LABELS,
     SpotContext,
+    _hits,
     counting_logs,
     double_double_probability,
     finish_eval,
@@ -18,23 +18,27 @@ from pipeline.model import (
     injury_factor,
     longshot_score,
     market_relevant,
+    min_sample,
     opp_factor,
     passes_main_gates,
     poisson_at_least,
     price_is_playable,
     prob_at_least,
     project_mean,
+    prop_stats,
     rate,
     rest_days,
+    side_probability,
 )
 from pipeline.odds import best_number, best_price, book_label, book_rows, book_side_price, implied_edge, related_offers
 from pipeline.team_model import project_game
-from pipeline.types import Eval, PlayerSpot, SportSlate
-from pipeline.util import clamp, fold_name, format_ct, iso_z, ordinal
+from pipeline.types import Eval, LogGame, PlayerSpot, SportSlate
+from pipeline.util import CT, clamp, fold_name, format_ct, iso_z, ordinal
 
 LIMITS = {
     "NBA": {"main": 12, "longshot": 8, "main_stat": 5, "long_stat": 4, "main_game": 4, "long_game": 3},
     "NHL": {"main": 10, "longshot": 6, "main_stat": 4, "long_stat": 3, "main_game": 4, "long_game": 2},
+    "NFL": {"main": 12, "longshot": 8, "main_stat": 4, "long_stat": 4, "main_game": 5, "long_game": 3},
 }
 
 
@@ -45,8 +49,8 @@ def build_picks(slate: SportSlate, offers: list[dict] | None = None) -> list[dic
     for spot in slate.spots:
         if spot.out or not spot.player:
             continue
-        rest = rest_days(spot.logs, slate.slate_date)
-        for stat in NBA_STATS if slate.sport == "NBA" else NHL_STATS:
+        rest = rest_days(spot.logs, _as_of(slate, spot))
+        for stat in prop_stats(slate.sport, spot.position):
             ctx = _context(slate, spot, stat, rest)
             evaluation = finish_eval(spot.logs, stat, slate.sport, ctx)
             if evaluation is None:
@@ -73,6 +77,13 @@ def build_picks(slate: SportSlate, offers: list[dict] | None = None) -> list[dic
                 longshots.append(anytime)
             if two_points:
                 longshots.append(two_points)
+        if slate.sport == "NFL" and (spot.position or "").upper() in {"RB", "WR", "TE"}:
+            anytime = _td_prop(slate, spot, rest, offers, two=False)
+            two_scores = _td_prop(slate, spot, rest, offers, two=True)
+            if anytime:
+                longshots.append(anytime)
+            if two_scores:
+                longshots.append(two_scores)
     limits = LIMITS[slate.sport]
     # A near-certain double-double is a main play. Keep at most two so they
     # don't crowd the counting-stat board.
@@ -117,45 +128,151 @@ def build_picks(slate: SportSlate, offers: list[dict] | None = None) -> list[dic
     return chosen_mains + chosen_long
 
 
+CATALOG_NBA = ("points", "rebounds", "assists", "threes", "pra", "pr", "pa", "ra", "steals", "blocks")
+CATALOG_NHL = ("points", "goals", "assists", "sog")
+COMBO_PARTS = {
+    "pra": ("points", "rebounds", "assists"),
+    "pr": ("points", "rebounds"),
+    "pa": ("points", "assists"),
+    "ra": ("rebounds", "assists"),
+}
+NFL_SKILL = {"QB", "RB", "WR", "TE"}
+
+
 def build_catalog(slate: SportSlate, offers: list[dict] | None = None) -> list[dict]:
-    """Every prop with a real side, including reads that missed the main board."""
+    """Every qualified player, every carried stat. The board caps stay in build_picks.
+
+    A row needs a real log sample. It does not need the main-board win-probability
+    gate, and a flat projection is still published on the closer side.
+    """
     offers = offers or []
     rows: list[dict] = []
-    for spot in slate.spots:
+    for spot in list(slate.spots) + list(slate.goalies):
         if spot.out or not spot.player:
             continue
-        rest = rest_days(spot.logs, slate.slate_date)
-        for stat in NBA_STATS if slate.sport == "NBA" else NHL_STATS:
-            ctx = _context(slate, spot, stat, rest)
-            evaluation = finish_eval(spot.logs, stat, slate.sport, ctx)
-            if evaluation is None or evaluation.direction is None:
-                continue
-            if not market_relevant(evaluation, slate.sport, stat):
-                continue
-            line_source, price, book, quotes, evaluation = _adopt_line(
-                slate, spot, stat, ctx, evaluation, offers
-            )
-            if evaluation.direction is None:
-                continue
-            tier = "main" if passes_main_gates(evaluation, slate.sport, stat) else "read"
-            rows.append(
-                _from_eval(
-                    slate, spot, stat, STAT_LABELS[stat], tier, "mean", evaluation, rest, line_source, price, book, quotes
-                )
-            )
+        rest = rest_days(spot.logs, _as_of(slate, spot))
+        for stat in _catalog_stats(slate.sport, spot.position):
+            row = _catalog_counting(slate, spot, stat, rest, offers)
+            if row:
+                rows.append(row)
         if slate.sport == "NBA":
-            double_double = _double_double(slate, spot, rest, offers)
+            double_double = _double_double(slate, spot, rest, offers) or _double_double(slate, spot, rest, offers, gated=False)
             if double_double:
                 rows.append(double_double)
-        if slate.sport == "NHL":
-            anytime = _anytime_goal(slate, spot, rest, offers)
-            two_points = _two_points(slate, spot, rest, offers)
+        if slate.sport == "NHL" and spot.position != "G":
+            anytime = _anytime_goal(slate, spot, rest, offers) or _anytime_goal(slate, spot, rest, offers, gated=False)
+            two_points = _two_points(slate, spot, rest, offers) or _two_points(slate, spot, rest, offers, gated=False)
             if anytime:
                 rows.append(anytime)
             if two_points:
                 rows.append(two_points)
+        if slate.sport == "NFL" and _position_token(spot.position) in NFL_SKILL:
+            anytime = _td_prop(slate, spot, rest, offers, two=False) or _td_prop(slate, spot, rest, offers, two=False, gated=False)
+            two_scores = _td_prop(slate, spot, rest, offers, two=True) or _td_prop(slate, spot, rest, offers, two=True, gated=False)
+            if anytime:
+                rows.append(anytime)
+            if two_scores:
+                rows.append(two_scores)
     rows.sort(key=lambda pick: (pick.get("edgeScore") or 0, pick.get("prob") or 0), reverse=True)
-    return [{key: value for key, value in pick.items() if not str(key).startswith("_")} for pick in rows]
+    published = []
+    for pick in rows:
+        clean = {key: value for key, value in pick.items() if not str(key).startswith("_")}
+        if not clean.get("bookQuotes"):
+            clean.pop("bookQuotes", None)
+        published.append(clean)
+    return published
+
+
+def _position_token(position: str) -> str:
+    return (position or "").upper().split("-")[0].split("/")[0]
+
+
+def _catalog_stats(sport: str, position: str) -> tuple[str, ...]:
+    # NBA guards are position G. Only an NHL goalie is limited to saves.
+    if sport == "NHL" and position == "G":
+        return ("saves",)
+    if sport == "NBA":
+        return CATALOG_NBA
+    if sport == "NHL":
+        return CATALOG_NHL
+    if sport == "NFL":
+        return prop_stats(sport, position)
+    return ()
+
+
+def _catalog_counting(slate: SportSlate, spot: PlayerSpot, stat: str, rest: int | None, offers: list[dict]) -> dict | None:
+    prepared = _prepare_spot(spot, stat)
+    if prepared is None:
+        return None
+    ctx = _context(slate, prepared, stat, rest)
+    evaluation = finish_eval(prepared.logs, stat, slate.sport, ctx)
+    if evaluation is None:
+        return None
+    evaluation = _closer_side(evaluation, prepared.logs, stat, slate.sport)
+    if evaluation.direction is None:
+        return None
+    line_source, price, book, quotes, evaluation = _adopt_line(
+        slate, prepared, stat, ctx, evaluation, offers
+    )
+    if evaluation.direction is None:
+        return None
+    tier = "main" if passes_main_gates(evaluation, slate.sport, stat) else "read"
+    return _from_eval(
+        slate,
+        prepared,
+        stat,
+        STAT_LABELS[stat],
+        tier,
+        "mean",
+        evaluation,
+        rest,
+        line_source,
+        price,
+        book,
+        quotes,
+    )
+
+
+def _prepare_spot(spot: PlayerSpot, stat: str) -> PlayerSpot | None:
+    """Logs that actually recorded this stat. A missing cell is left out, not treated as zero."""
+    if stat in COMBO_PARTS:
+        logs = _sum_logs(spot.logs, stat, COMBO_PARTS[stat])
+        history = _sum_logs(spot.history or spot.logs, stat, COMBO_PARTS[stat])
+    else:
+        logs = [game for game in spot.logs if stat in game.values]
+        history = [game for game in (spot.history or spot.logs) if stat in game.values]
+    if len(counting_logs(logs, spot.sport)) < min_sample(spot.sport):
+        return None
+    return replace(spot, logs=logs, history=history)
+
+
+def _sum_logs(logs: list[LogGame], stat: str, parts: tuple[str, ...]) -> list[LogGame]:
+    found = []
+    for game in logs:
+        if any(part not in game.values for part in parts):
+            continue
+        values = dict(game.values)
+        values[stat] = sum(float(values[part]) for part in parts)
+        found.append(LogGame(game.game_id, game.ct_date, game.home, game.opponent, game.minutes, values))
+    return found
+
+
+def _closer_side(evaluation: Eval, logs: list[LogGame], stat: str, sport: str) -> Eval:
+    if evaluation.direction:
+        return evaluation
+    direction = "OVER" if evaluation.edge >= 0 else "UNDER"
+    played = counting_logs(logs, sport)
+    l5_hits, l5_n = _hits(played[-5:], stat, evaluation.line, direction)
+    l10_hits, l10_n = _hits(played[-10:], stat, evaluation.line, direction)
+    return replace(
+        evaluation,
+        direction=direction,
+        prob=side_probability(evaluation.mean, evaluation.std, evaluation.line, direction),
+        l5_hits=l5_hits,
+        l5_n=l5_n,
+        l10_hits=l10_hits,
+        l10_n=l10_n,
+    )
 
 
 def _adopt_line(slate, spot, stat, ctx, evaluation: Eval, offers: list[dict]):
@@ -203,19 +320,36 @@ def spot_context(slate: SportSlate, spot: PlayerSpot, stat: str, rest: int | Non
     return _context(slate, spot, stat, rest)
 
 
+def _as_of(slate: SportSlate, spot: PlayerSpot):
+    if slate.sport == "NFL":
+        return spot.start.astimezone(CT).date()
+    return slate.slate_date
+
+
 def _context(slate: SportSlate, spot: PlayerSpot, stat: str, rest: int | None) -> SpotContext:
     defense = slate.defense.get(spot.opponent)
-    if defense is None:
+    allowed = defense.allowed_per_game if defense else 0.0
+    league_allowed = slate.league_allowed
+    pace = defense.pace if defense else 0.0
+    shots = defense.shots_against_per_game if defense else None
+    if slate.sport == "NFL":
+        pos = (spot.position or "").upper()
+        positioned = slate.position_allowed.get(f"{spot.opponent}|{pos}|{stat}")
+        league_pos = slate.league_position_allowed.get(f"{pos}|{stat}")
+        if positioned and league_pos:
+            allowed = positioned
+            league_allowed = league_pos
+    if allowed <= 0 or league_allowed <= 0:
         factor = 1.0
     else:
         factor = opp_factor(
             slate.sport,
             stat,
-            defense.allowed_per_game,
-            slate.league_allowed,
-            defense.pace,
+            allowed,
+            league_allowed,
+            pace,
             slate.league_pace,
-            defense.shots_against_per_game,
+            shots,
             slate.league_shots_against,
         )
     missing = _missing_for(slate, spot)
@@ -368,11 +502,12 @@ def _pack(
             ]
         else:
             rationale = ["", ""]
-    pick_id = f"{slate.slate_date.isoformat()}|{slate.sport}|{spot.player_id}|{stat}|{direction}|{line:.1f}|{tier}"
+    slate_day = _as_of(slate, spot)
+    pick_id = f"{slate_day.isoformat()}|{slate.sport}|{spot.player_id}|{stat}|{direction}|{line:.1f}|{tier}"
     return {
         "id": pick_id,
         "sport": slate.sport,
-        "slateDate": slate.slate_date.isoformat(),
+        "slateDate": slate_day.isoformat(),
         "playerId": str(spot.player_id),
         "player": spot.player,
         "position": spot.position,
@@ -485,8 +620,11 @@ def _why_top5(pick: dict, spot: PlayerSpot | None) -> list[str]:
         recent = played[-5:]
         recent_minutes = sum(game.minutes for game in recent) / len(recent)
         season_minutes = sum(game.minutes for game in played) / len(played)
-        unit = "TOI" if pick.get("sport") == "NHL" else "Minutes"
-        form += f". {unit} {recent_minutes:.0f} over the last 5 vs {season_minutes:.0f} on the season"
+        if pick.get("sport") == "NFL":
+            pass
+        else:
+            unit = "TOI" if pick.get("sport") == "NHL" else "Minutes"
+            form += f". {unit} {recent_minutes:.0f} over the last 5 vs {season_minutes:.0f} on the season"
     bullets.append(form + ".")
     games = int(pick.get("h2hGames") or 0)
     if games > 0 and pick.get("projectionKind") != "probability":
@@ -546,12 +684,17 @@ def _context_clause(slate: SportSlate, spot: PlayerSpot, stat: str, rest: int | 
             allowed = defense.allowed_per_game
             league = slate.league_allowed
             rank = defense.rank_against
-            noun = "points allowed" if slate.sport == "NBA" else "goals against"
+            noun = "points allowed" if slate.sport in {"NBA", "NFL"} else "goals against"
         field = len(slate.defense) or (30 if slate.sport == "NBA" else 32)
         rank_bit = f"{ordinal(rank)} of {field} in fewest {noun}, " if rank else ""
         clause = f"{place} {spot.opponent} ({rank_bit}{allowed:.1f} vs {league:.1f} league)"
     extras = []
-    if rest is not None and rest <= 0:
+    if slate.sport == "NFL":
+        if rest is not None and rest <= 3:
+            extras.append(f"on a short week ({rest} days)")
+        elif rest is not None and rest >= 6:
+            extras.append(f"with {rest} days of rest")
+    elif rest is not None and rest <= 0:
         extras.append("on a back-to-back")
     elif rest is not None and rest >= 2:
         extras.append(f"with {rest} days of rest")
@@ -579,9 +722,9 @@ def _window(logs, predicate):
     return hits, total
 
 
-def _double_double(slate, spot, rest, offers) -> dict | None:
+def _double_double(slate, spot, rest, offers, *, gated: bool = True) -> dict | None:
     logs = counting_logs(spot.logs, slate.sport)
-    if len(logs) < 10:
+    if len(logs) < (10 if gated else min_sample(slate.sport)):
         return None
     ctx = _context(slate, spot, "points", rest)
     points = project_mean(logs, "points", ctx)
@@ -605,12 +748,13 @@ def _double_double(slate, spot, rest, offers) -> dict | None:
     probability = clamp(0.60 * empirical + 0.40 * independent, 0.0, 0.99)
     l5_hits, l5_n = _window(logs[-5:], is_dd)
     l10_hits, l10_n = _window(logs[-10:], is_dd)
-    if probability < 0.30:
-        return None
-    if l10_n and (l10_hits / l10_n) < 0.40:
-        return None
-    if l5_n >= 4 and l5_hits == 0:
-        return None
+    if gated:
+        if probability < 0.30:
+            return None
+        if l10_n and (l10_hits / l10_n) < 0.40:
+            return None
+        if l5_n >= 4 and l5_hits == 0:
+            return None
     play = implied_to_american(probability - 0.06)
     price = None
     line_source = "model"
@@ -632,7 +776,7 @@ def _double_double(slate, spot, rest, offers) -> dict | None:
         ),
         f"Playable up to {play:+d} before the edge is gone, {_context_clause(slate, spot, 'points', rest, outs)}.",
     ]
-    tier = "main" if probability >= 0.62 else "longshot"
+    tier = "main" if probability >= 0.62 else "longshot" if gated and probability >= 0.30 else "read"
     return _pack(
         slate,
         spot,
@@ -669,9 +813,9 @@ def _double_double(slate, spot, rest, offers) -> dict | None:
     )
 
 
-def _counting_longshot(slate, spot, rest, *, stat, label, line, threshold, low, high, offers, market_stat, point):
+def _counting_longshot(slate, spot, rest, *, stat, label, line, threshold, low, high, offers, market_stat, point, gated: bool = True):
     logs = counting_logs(spot.logs, slate.sport)
-    if len(logs) < 10:
+    if len(logs) < (10 if gated else min_sample(slate.sport)):
         return None
     ctx = _context(slate, spot, stat, rest)
     mean = project_mean(logs, stat, ctx)
@@ -680,17 +824,18 @@ def _counting_longshot(slate, spot, rest, *, stat, label, line, threshold, low, 
     probability = clamp(0.5 * model_p + 0.5 * empirical, 0.0, 0.99)
     l5_hits, l5_n = _window(logs[-5:], lambda game: game.values.get(stat, 0.0) >= threshold)
     l10_hits, l10_n = _window(logs[-10:], lambda game: game.values.get(stat, 0.0) >= threshold)
-    if not (low <= probability <= high):
-        return None
-    if l10_n and (l10_hits / l10_n) < 0.30:
-        return None
-    if l5_n >= 4 and l5_hits == 0:
-        return None
+    if gated:
+        if not (low <= probability <= high):
+            return None
+        if l10_n and (l10_hits / l10_n) < 0.30:
+            return None
+        if l5_n >= 4 and l5_hits == 0:
+            return None
     play = implied_to_american(max(0.05, probability - 0.06))
     price = None
     line_source = "model"
     book = None
-    related = related_offers(offers or [], sport="NHL", stat=market_stat, player=spot.player, team_name=spot.team_name)
+    related = related_offers(offers or [], sport=slate.sport, stat=market_stat, player=spot.player, team_name=spot.team_name)
     related = [
         offer
         for offer in related
@@ -719,7 +864,7 @@ def _counting_longshot(slate, spot, rest, *, stat, label, line, threshold, low, 
         spot,
         stat=stat,
         label=label,
-        tier="longshot",
+        tier="longshot" if gated else "read",
         kind="probability",
         direction="OVER",
         projection=probability,
@@ -750,7 +895,92 @@ def _counting_longshot(slate, spot, rest, *, stat, label, line, threshold, low, 
     )
 
 
-def _anytime_goal(slate, spot, rest, offers):
+def _td_prop(slate, spot, rest, offers, *, two: bool, gated: bool = True):
+    """Anytime TD or 2+ TDs from rushing plus receiving scores. Passing TDs stay on the QB card."""
+    logs = counting_logs(spot.logs, slate.sport)
+    if len(logs) < min_sample(slate.sport):
+        return None
+    if not any("td_total" in game.values for game in logs):
+        return None
+    ctx = _context(slate, spot, "td_total", rest)
+    mean = project_mean(logs, "td_total", ctx)
+    threshold = 2 if two else 1
+    model_p = poisson_at_least(threshold, mean)
+    empirical = rate(logs, lambda game: game.values.get("td_total", 0.0) >= threshold)
+    probability = clamp(0.5 * model_p + 0.5 * empirical, 0.0, 0.99)
+    l5_hits, l5_n = _window(logs[-5:], lambda game: game.values.get("td_total", 0.0) >= threshold)
+    l10_hits, l10_n = _window(logs[-10:], lambda game: game.values.get("td_total", 0.0) >= threshold)
+    low, high = (0.12, 0.48) if two else (0.28, 0.72)
+    if gated:
+        if not (low <= probability <= high):
+            return None
+        if l10_n and (l10_hits / l10_n) < (0.15 if two else 0.25):
+            return None
+    play = implied_to_american(max(0.05, probability - 0.06))
+    stat = "two_td" if two else "anytime_td"
+    label = "2+ TDs" if two else "Anytime TD"
+    line = 1.5 if two else 0.5
+    market_stat = "anytime_td" if not two else "two_td"
+    price = None
+    line_source = "model"
+    book = None
+    related = related_offers(offers or [], sport="NFL", stat=market_stat, player=spot.player, team_name=spot.team_name)
+    point = line
+    related = [offer for offer in related if offer.get("point") is None or abs(float(offer["point"]) - point) <= 0.01]
+    quotes = book_rows(related, "OVER")
+    chosen = best_price(related, "OVER")
+    if chosen is not None:
+        book_price = book_side_price(chosen, "OVER")
+        if book_price is not None and implied_edge(probability, book_price) and price_is_playable(book_price, play):
+            price = book_price
+            line_source = chosen.get("book") or "book"
+            book = chosen.get("book")
+    outs = [name for name in slate.out_names.get(spot.team, []) if fold_name(name) != fold_name(spot.player)]
+    detail = "of 2 or more touchdowns" if two else "to score a touchdown"
+    rationale = [
+        (
+            f"Projects a {probability:.0%} chance {detail} "
+            f"({mean:.2f} expected scores; L5 {l5_hits}/{l5_n}, L10 {l10_hits}/{l10_n})."
+        ),
+        f"Playable up to {play:+d} before the edge is gone, {_context_clause(slate, spot, 'td_total', rest, outs)}.",
+    ]
+    return _pack(
+        slate,
+        spot,
+        stat=stat,
+        label=label,
+        tier="longshot" if gated else "read",
+        kind="probability",
+        direction="OVER",
+        projection=probability,
+        projection_display=f"{probability:.0%}",
+        line=line,
+        line_display="2+" if two else "Yes",
+        line_source=line_source,
+        play_display=f"{play:+d}",
+        play_kind="odds",
+        price=price,
+        prob=probability,
+        score=longshot_score(probability, l10_hits, l10_n),
+        season=empirical,
+        l5_avg=(l5_hits / l5_n) if l5_n else 0,
+        l10_avg=(l10_hits / l10_n) if l10_n else 0,
+        l5_hits=l5_hits,
+        l5_n=l5_n,
+        l10_hits=l10_hits,
+        l10_n=l10_n,
+        sample=len(logs),
+        rest=rest,
+        mean=mean,
+        std=None,
+        min_edge=0.06,
+        book=book,
+        rationale=rationale,
+        book_quotes=quotes,
+    )
+
+
+def _anytime_goal(slate, spot, rest, offers, *, gated: bool = True):
     return _counting_longshot(
         slate,
         spot,
@@ -764,10 +994,11 @@ def _anytime_goal(slate, spot, rest, offers):
         offers=offers,
         market_stat="anytime_goal",
         point=0.5,
+        gated=gated,
     )
 
 
-def _two_points(slate, spot, rest, offers):
+def _two_points(slate, spot, rest, offers, *, gated: bool = True):
     return _counting_longshot(
         slate,
         spot,
@@ -781,6 +1012,7 @@ def _two_points(slate, spot, rest, offers):
         offers=offers,
         market_stat="points",
         point=1.5,
+        gated=gated,
     )
 
 
@@ -854,6 +1086,11 @@ def public_game(game, markets: dict | None = None) -> dict:
         "startTimeCt": format_ct(game.start),
         "status": game.status,
     }
+    if getattr(game, "week", None):
+        row["week"] = game.week
+        row["weekLabel"] = game.week_label
+    if getattr(game, "featured", False):
+        row["featured"] = True
     if markets is not None:
         row["teamMarkets"] = markets
     return row

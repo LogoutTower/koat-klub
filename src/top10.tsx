@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useState } from "react";
 import { PropCard } from "./components";
+import { TopFive } from "./leaders";
 import { copyText, oddsLabel } from "./format";
 import { applyBookLine } from "./slip";
 import { SlipPhoto } from "./slipPhoto";
 import { forgetToken, publishKoatFile, readToken, saveToken } from "./publish";
-import type { KoatEntry, KoatFile, Pick } from "./types";
+import type { KoatEntry, KoatFile, LeaderGroup, Pick } from "./types";
 
 export const DRAFT_KEY = "koat-klub-koat-draft-v1";
 
@@ -39,6 +40,7 @@ export function TopTen({
   pool,
   onOpenPlayer,
   bookLines,
+  leaders,
 }: {
   slateDate: string;
   picks: Pick[];
@@ -54,8 +56,9 @@ export function TopTen({
   pool?: Pick[];
   onOpenPlayer?: (pick: Pick) => void;
   bookLines?: Record<string, Partial<Pick>>;
+  leaders?: LeaderGroup[];
 }) {
-  const [side, setSide] = useState<"bot" | "koat">("bot");
+  const [side, setSide] = useState<"bot" | "koat" | "leaders">("bot");
   const [preview, setPreview] = useState(false);
   const [token, setToken] = useState("");
   const [tokenSaved, setTokenSaved] = useState(false);
@@ -98,7 +101,7 @@ export function TopTen({
     });
   }
 
-  function toggleSport(sport: "NBA" | "NHL") {
+  function toggleSport(sport: "NBA" | "NHL" | "NFL") {
     const has = draft.sports.includes(sport);
     const sports = has ? draft.sports.filter((item) => item !== sport) : [...draft.sports, sport];
     const nextSports = sports.length ? sports : draft.sports;
@@ -148,14 +151,23 @@ export function TopTen({
 
   return (
     <section>
-      <div className="segment" role="tablist" aria-label="Top 10 lists">
+      <div className="segment three" role="tablist" aria-label="Top lists">
         <button type="button" role="tab" aria-selected={side === "bot"} onClick={() => setSide("bot")}>
-          Bot's Top 10
+          Bot's 10
         </button>
         <button type="button" role="tab" aria-selected={side === "koat"} onClick={() => setSide("koat")}>
-          Koat's Top 10
+          Koat's 10
+        </button>
+        <button type="button" role="tab" aria-selected={side === "leaders"} aria-label="Top 5 by stat" onClick={() => setSide("leaders")}>
+          Top 5
         </button>
       </div>
+      {side === "leaders" && onOpenPlayer && (
+        <>
+          <p className="note">Highest model projection in each category. Anytime TD is ranked by the model's score probability. No extra book request.</p>
+          <TopFive groups={leaders ?? []} slipIds={slipIds} onOpen={onOpenPlayer} onSlip={onToggleSlip} />
+        </>
+      )}
       {side === "bot" && (
         <div className="list">
           {bot.length === 0 && (
@@ -217,7 +229,7 @@ export function TopTen({
             }}
           />
           <div className="presets">
-            {(["NBA", "NHL"] as const).map((sport) => (
+            {(["NBA", "NHL", "NFL"] as const).map((sport) => (
               <button key={sport} type="button" aria-pressed={draft.sports.includes(sport)} onClick={() => toggleSport(sport)}>
                 {sport}
               </button>

@@ -4,7 +4,7 @@ export type Grade = "PENDING" | "WIN" | "LOSS" | "PUSH" | "VOID";
 
 export interface Pick {
   id: string;
-  sport: "NBA" | "NHL";
+  sport: "NBA" | "NHL" | "NFL";
   slateDate: string;
   playerId: string;
   player: string;
@@ -51,6 +51,7 @@ export interface Pick {
   h2hOpponent?: string;
   h2hDisplay?: string | null;
   botRank?: number;
+  leaderRank?: number;
   whyTop5?: string[];
   koatRank?: number;
   seasonAvg: number;
@@ -129,7 +130,18 @@ export interface Game {
   startTimeUtc: string;
   startTimeCt: string;
   status: string;
+  week?: number;
+  weekLabel?: string;
+  featured?: boolean;
   teamMarkets?: TeamBoard;
+}
+
+export interface LeaderGroup {
+  sport: string;
+  stat: string;
+  statLabel: string;
+  rankBy: "projection" | "probability";
+  rows: Pick[];
 }
 
 export interface RecordBucket {
@@ -168,11 +180,13 @@ export interface BoardFile {
     bookLines?: Record<string, Partial<Pick>>;
     sports: Record<string, { games: number; main?: number; longshot?: number; status: string; note?: string }>;
     warnings: string[];
+    nfl?: { week: number | null; seasonYear: number | null; label: string; games: number };
     model?: { summary?: string };
   };
   games: Game[];
   picks: Pick[];
   catalog?: Pick[];
+  leaders?: LeaderGroup[];
   tomorrow?: {
     slateDate: string;
     label: "early";
@@ -270,7 +284,7 @@ export interface KoatEntry {
 
 export interface KoatFile {
   date: string | null;
-  sports: Array<"NBA" | "NHL">;
+  sports: Array<"NBA" | "NHL" | "NFL">;
   updatedAt: string | null;
   updatedAtCt?: string | null;
   picks: KoatEntry[];
@@ -343,7 +357,7 @@ export interface StatSummary {
 }
 
 export interface PlayerRecord {
-  sport: "NBA" | "NHL";
+  sport: "NBA" | "NHL" | "NFL";
   playerId: string;
   player: string;
   position: string;
@@ -369,7 +383,7 @@ export interface PlayersFile {
 }
 
 export interface SheetRequest {
-  sport: "NBA" | "NHL";
+  sport: "NBA" | "NHL" | "NFL";
   playerId: string;
   stat: string;
   line: number | null;

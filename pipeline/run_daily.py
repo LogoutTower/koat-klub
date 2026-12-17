@@ -12,6 +12,7 @@ import json
 import math
 import re
 import sys
+from collections import Counter
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
@@ -23,9 +24,11 @@ from pipeline.grader import bucket, grade_koat_file, grade_picks, parser_check, 
 from pipeline.milestones import build_milestone_file, public_ladder, rank_top
 from pipeline.news import apply_injury_flags, build_news
 from pipeline.notes import build_notes
+from pipeline.leaders import apply_posted_lines, build_leaders
 from pipeline.nba import fetch_nba
+from pipeline.nfl import fetch_nfl
 from pipeline.nhl import fetch_nhl
-from pipeline.odds import collect_wants, fetch_targeted_odds, odds_key, stamp_rows
+from pipeline.odds import collect_wants, fetch_targeted_odds, odds_key, on_listed_slate, stamp_rows
 from pipeline.player_file import build_player_file
 from pipeline.roll import decide_slate, fetch_statuses
 from pipeline.storylines import build_storylines
@@ -78,9 +81,10 @@ def main(argv: list[str] | None = None) -> int:
     print(f"[koat] slate {slate.isoformat()} CT · {decision['reason']}", flush=True)
     nba = _load_sport("NBA", lambda: fetch_nba(client, slate), warnings)
     nhl = _load_sport("NHL", lambda: fetch_nhl(client, slate), warnings)
+    nfl = _load_sport("NFL", lambda: fetch_nfl(client, slate), warnings)
 
-    if _sport_failed(nba) and _sport_failed(nhl):
-        print("[koat] both sports failed; leaving published JSON unchanged", file=sys.stderr)
+    if _sport_failed(nba) and _sport_failed(nhl) and _sport_failed(nfl):
+        print("[koat] NBA, NHL, and NFL failed; leaving published JSON unchanged", file=sys.stderr)
         return 1
 
     offers: list[dict] = []
@@ -98,7 +102,7 @@ def main(argv: list[str] | None = None) -> int:
     live_spots = []
     built_slates = []
     failed_sports: list[str] = []
-    for sport, slate_obj in (("NBA", nba), ("NHL", nhl)):
+    for sport, slate_obj in (("NBA", nba), ("NHL", nhl), ("NFL", nfl)):
         if _sport_failed(slate_obj):
             kept = _preserve(previous, sport, slate)
             picks.extend(kept["picks"])
@@ -134,6 +138,7 @@ def main(argv: list[str] | None = None) -> int:
             flush=True,
         )
 
+    today_slates = list(built_slates)
     print(f"[koat] early slate {tomorrow_date.isoformat()}", flush=True)
     early = _build_slate_day(client, tomorrow_date, [], warnings, (previous or {}).get("tomorrow"))
     for row in picks + catalog:
@@ -192,6 +197,8 @@ def main(argv: list[str] | None = None) -> int:
         except Exception as error:  # noqa: BLE001
             warnings.append(f"Walk-forward check failed: {redact(error)}")
 
+    leaders = build_leaders(today_slates)
+    nfl_slate = next((item for item in today_slates if item.sport == "NFL"), None)
     board = {
         "meta": {
             "product": "Koat Klub",
@@ -213,19 +220,27 @@ def main(argv: list[str] | None = None) -> int:
                 "offers": len(offers),
                 "note": odds_note,
             },
+            "nfl": {
+                "week": getattr(nfl_slate, "week", None),
+                "seasonYear": getattr(nfl_slate, "season_year", None),
+                "label": getattr(nfl_slate, "week_label", "") if nfl_slate else "",
+                "games": len(nfl_slate.games) if nfl_slate else 0,
+            },
             "sports": sports_meta,
             "warnings": [_clean_warning(item) for item in warnings if _clean_warning(item)],
             "verification": verification,
             "sources": {
                 "nba": "ESPN public scoreboard, standings, injuries, rosters, and player game logs",
                 "nhl": "NHL public schedule, standings, club stats, and player game logs; ESPN injury report",
-                "odds": "The Odds API us region, one afternoon pull per Central day, only for Bot's Top 10, then Koat's Top 10, then Top Alt Lines. includeLinks and includeSids ride on that request.",
+                "nfl": "ESPN public NFL scoreboard, standings, injuries, rosters, and player game logs",
+                "odds": "The Odds API us region, one afternoon pull per Central day, only for Bot's Top 10, then Koat's Top 10, then Top Alt Lines. includeLinks and includeSids ride on that request. americanfootball_nfl is requested only when an NFL pick is in one of those lists.",
             },
             "model": {
                 "summary": (
                     "Recent per-minute production (62% last 5, 38% season) times expected minutes, "
                     "then venue, opponent, rest, teammate-absence, and a head-to-head adjustment of at most 4% "
                     "when the player has faced that opponent at least twice. "
+                    "NFL uses the same blend on counted games. A game with no pass attempt, rush, target, or reception is left out, and each counted game is one appearance. "
                     "The model line is the season pace with the same venue and opponent adjustments, "
                     "set at the half point above its floor (23.8 becomes 23.5). "
                     "Play up to is the last half point, or the shortest price, where that edge remains. "
@@ -238,6 +253,7 @@ def main(argv: list[str] | None = None) -> int:
         "games": games,
         "picks": picks,
         "catalog": catalog,
+        "leaders": leaders,
         "tomorrow": {
             "slateDate": tomorrow_date.isoformat(),
             "label": "early",
@@ -278,8 +294,9 @@ def main(argv: list[str] | None = None) -> int:
             offers = payload.get("offers") or []
             odds_note = payload.get("note") or odds_note
             odds_books = payload.get("books") or []
+            stamped = picks + catalog + milestone_file["ladders"]
             book_lines = stamp_rows(
-                picks + catalog + milestone_file["ladders"],
+                stamped,
                 offers,
                 payload.get("queried") or [],
                 live_spots,
@@ -306,6 +323,8 @@ def main(argv: list[str] | None = None) -> int:
         "offers": len(offers),
         "note": odds_note,
     }
+    apply_posted_lines(leaders, picks + catalog, today_spots)
+    board["leaders"] = leaders
     board["meta"]["bookLines"] = book_lines
     board["meta"]["warnings"] = [_clean_warning(item) for item in warnings if _clean_warning(item)]
     news = build_news(client, built_slates, _read_json(data_dir / "news.json"), moment, failed_sports)
@@ -336,10 +355,10 @@ def main(argv: list[str] | None = None) -> int:
     active_alt = [
         row
         for row in milestone_file["ladders"]
-        if row.get("topRank") and row.get("slateDate") == slate.isoformat()
+        if row.get("topRank") and on_listed_slate(row, slate.isoformat())
     ]
     receipts = _receipts(data_dir / "receipts.json", picks, client, moment, active_alt)
-    _write_checked(data_dir / "picks.json", board)
+    _write_checked(data_dir / "picks.json", board, compact=True)
     _write_checked(data_dir / "players.json", player_file, compact=True)
     public_milestones = dict(milestone_file)
     public_milestones["ladders"] = [public_ladder(row) for row in milestone_file["ladders"]]
@@ -352,7 +371,9 @@ def main(argv: list[str] | None = None) -> int:
     if backtest is not None:
         _write_checked(data_dir / "backtest.json", backtest)
     print(
-        f"[koat] wrote {len(picks)} picks, {len(early['picks'])} early, {len(milestone_file['ladders'])} alt lines, {len(active_alt)} top alt lines, {len(storylines['items'])} storylines",
+        f"[koat] wrote {len(picks)} picks, {len(early['picks'])} early, "
+        f"catalog {_catalog_counts(catalog)} / early {_catalog_counts(early['catalog'])}, "
+        f"{len(milestone_file['ladders'])} alt lines, {len(active_alt)} top alt lines, {len(storylines['items'])} storylines",
         flush=True,
     )
     return 0
@@ -429,7 +450,7 @@ def _preserve(previous: dict | None, sport: str, slate: date) -> dict:
     picks = [
         pick
         for pick in previous.get("picks") or []
-        if pick.get("sport") == sport and pick.get("slateDate") == slate.isoformat()
+        if pick.get("sport") == sport and (sport == "NFL" or pick.get("slateDate") == slate.isoformat())
     ]
     games = [game for game in previous.get("games") or [] if game.get("sport") == sport]
     return {"picks": picks, "games": games}
@@ -441,7 +462,7 @@ def _preserve_catalog(previous: dict | None, sport: str, slate: date) -> list[di
     return [
         row
         for row in previous.get("catalog") or []
-        if row.get("sport") == sport and row.get("slateDate") == slate.isoformat()
+        if row.get("sport") == sport and (sport == "NFL" or row.get("slateDate") == slate.isoformat())
     ]
 
 
@@ -592,6 +613,11 @@ def _clean_warning(text: str) -> str:
     if EMAIL_RE.search(cleaned):
         return ""
     return cleaned
+
+
+def _catalog_counts(rows: list[dict]) -> str:
+    counts = Counter(row.get("sport") for row in rows)
+    return " ".join(f"{sport} {counts[sport]}" for sport in ("NBA", "NHL", "NFL") if counts.get(sport)) or "0"
 
 
 def _read_json(path: Path) -> dict | None:

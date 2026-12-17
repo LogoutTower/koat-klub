@@ -10,6 +10,9 @@ const ALIASES: Record<string, string[]> = {
   double_double: ["dd", "double-double", "double double"],
   saves: ["saves", "save"],
   pra: ["pra"],
+  pr: ["pr", "points rebounds"],
+  pa: ["pa", "points assists"],
+  ra: ["ra", "rebounds assists"],
   steals: ["steals", "stl", "steal"],
   blocks: ["blocks", "blk", "block"],
 };
@@ -28,9 +31,15 @@ export interface Searchable {
 
 export function statValue(values: Record<string, number> | undefined, stat: string): number | null {
   if (!values) return null;
-  if (stat === "pra") {
-    if (!("points" in values) || !("rebounds" in values) || !("assists" in values)) return null;
-    return values.points + values.rebounds + values.assists;
+  if (stat === "anytime_td" || stat === "two_td") {
+    if ("td_total" in values) return values.td_total;
+    if ("rush_tds" in values || "rec_tds" in values) return (values.rush_tds ?? 0) + (values.rec_tds ?? 0);
+    return null;
+  }
+  if (stat === "pra" || stat === "pr" || stat === "pa" || stat === "ra") {
+    const parts = stat === "pr" ? ["points", "rebounds"] : stat === "pa" ? ["points", "assists"] : stat === "ra" ? ["rebounds", "assists"] : ["points", "rebounds", "assists"];
+    if (parts.some((key) => !(key in values))) return null;
+    return parts.reduce((sum, key) => sum + values[key], 0);
   }
   if (!(stat in values)) return null;
   return values[stat];
@@ -72,6 +81,9 @@ export const PROP_FILTERS: Record<string, PropFilter[]> = {
     { id: "assists", label: "Assists", stats: ["assists"] },
     { id: "threes", label: "3PM", stats: ["threes"] },
     { id: "pra", label: "PRA", stats: ["pra"] },
+    { id: "pr", label: "PR", stats: ["pr"] },
+    { id: "pa", label: "PA", stats: ["pa"] },
+    { id: "ra", label: "RA", stats: ["ra"] },
     { id: "steals_blocks", label: "Stl/Blk", stats: ["steals", "blocks"] },
   ],
   NHL: [
@@ -81,6 +93,16 @@ export const PROP_FILTERS: Record<string, PropFilter[]> = {
     { id: "goals", label: "Goals", stats: ["goals"] },
     { id: "assists", label: "Assists", stats: ["assists"] },
     { id: "saves", label: "Saves", stats: ["saves"] },
+  ],
+  NFL: [
+    { id: "all", label: "All", stats: [] },
+    { id: "pass_yds", label: "Pass Yds", stats: ["pass_yds"] },
+    { id: "rush_yds", label: "Rush", stats: ["rush_yds"] },
+    { id: "rec_yds", label: "Rec Yds", stats: ["rec_yds"] },
+    { id: "receptions", label: "Rec", stats: ["receptions"] },
+    { id: "completions", label: "Comp", stats: ["completions"] },
+    { id: "pass_tds", label: "Pass TD", stats: ["pass_tds"] },
+    { id: "anytime_td", label: "Anytime TD", stats: ["anytime_td", "two_td"] },
   ],
 };
 

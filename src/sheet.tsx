@@ -16,11 +16,22 @@ const LABELS: Record<string, string> = {
   assists: "Assists",
   threes: "3PM",
   pra: "PRA",
+  pr: "PR",
+  pa: "PA",
+  ra: "RA",
   steals: "Steals",
   blocks: "Blocks",
   goals: "Goals",
   sog: "Shots",
   saves: "Saves",
+  pass_yds: "Passing Yards",
+  pass_tds: "Passing TDs",
+  completions: "Completions",
+  rush_yds: "Rushing Yards",
+  rec_yds: "Receiving Yards",
+  receptions: "Receptions",
+  anytime_td: "Anytime TD",
+  two_td: "2+ TDs",
 };
 
 export function PlayerSheet({
@@ -79,7 +90,7 @@ export function PlayerSheet({
               {request.team}
               {request.position ? ` · ${request.position}` : ""}
               {request.opponent ? ` vs ${request.opponent}` : ""}
-              {record?.minutes != null ? ` · ${request.sport === "NHL" ? "TOI" : "MIN"} ${showNum(record.minutes, 1)}` : ""}
+              {record?.minutes != null && request.sport !== "NFL" ? ` · ${request.sport === "NHL" ? "TOI" : "MIN"} ${showNum(record.minutes, 1)}` : ""}
             </p>
           </div>
           <button type="button" className="icon-x" aria-label="Close" onClick={onClose}>×</button>

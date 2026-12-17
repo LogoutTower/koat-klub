@@ -17,6 +17,9 @@ from pipeline.util import clamp, minutes_count
 
 NBA_STATS = ("points", "rebounds", "assists", "threes")
 NHL_STATS = ("points", "goals", "assists", "sog")
+NFL_QB = ("pass_yds", "pass_tds", "completions", "rush_yds")
+NFL_RB = ("rush_yds", "receptions", "rec_yds")
+NFL_REC = ("rec_yds", "receptions")
 
 STAT_LABELS = {
     "points": "Points",
@@ -26,6 +29,22 @@ STAT_LABELS = {
     "goals": "Goals",
     "sog": "Shots on Goal",
     "double_double": "Double-Double",
+    "pra": "PRA",
+    "pr": "PR",
+    "pa": "PA",
+    "ra": "RA",
+    "steals": "Steals",
+    "blocks": "Blocks",
+    "saves": "Saves",
+    "pass_yds": "Passing Yards",
+    "pass_tds": "Passing TDs",
+    "completions": "Completions",
+    "rush_yds": "Rushing Yards",
+    "rec_yds": "Receiving Yards",
+    "receptions": "Receptions",
+    "anytime_td": "Anytime TD",
+    "two_td": "2+ TDs",
+    "td_total": "Touchdowns",
 }
 
 MIN_EDGE = {
@@ -37,6 +56,20 @@ MIN_EDGE = {
     ("NHL", "goals"): 0.08,
     ("NHL", "assists"): 0.10,
     ("NHL", "sog"): 0.45,
+    ("NBA", "pra"): 2.0,
+    ("NBA", "pr"): 1.6,
+    ("NBA", "pa"): 1.5,
+    ("NBA", "ra"): 1.0,
+    ("NBA", "steals"): 0.35,
+    ("NBA", "blocks"): 0.30,
+    ("NHL", "saves"): 2.0,
+    ("NFL", "pass_yds"): 12.0,
+    ("NFL", "pass_tds"): 0.25,
+    ("NFL", "completions"): 1.0,
+    ("NFL", "rush_yds"): 6.0,
+    ("NFL", "rec_yds"): 6.0,
+    ("NFL", "receptions"): 0.6,
+    ("NFL", "td_total"): 0.15,
 }
 
 _STD_FLOOR = {
@@ -45,12 +78,47 @@ _STD_FLOOR = {
     ("NBA", "assists"): 1.4,
     ("NBA", "threes"): 0.8,
     ("NBA", "pra"): 6.0,
+    ("NBA", "pr"): 5.0,
+    ("NBA", "pa"): 4.5,
+    ("NBA", "ra"): 2.2,
+    ("NBA", "steals"): 0.6,
+    ("NBA", "blocks"): 0.55,
+    ("NHL", "saves"): 3.0,
     ("NHL", "points"): 0.55,
     ("NHL", "goals"): 0.32,
     ("NHL", "assists"): 0.45,
     ("NHL", "sog"): 0.90,
     ("NBA", "double_double"): 0.35,
+    ("NFL", "pass_yds"): 35.0,
+    ("NFL", "pass_tds"): 0.7,
+    ("NFL", "completions"): 3.0,
+    ("NFL", "rush_yds"): 12.0,
+    ("NFL", "rec_yds"): 15.0,
+    ("NFL", "receptions"): 1.2,
+    ("NFL", "td_total"): 0.45,
+    ("NFL", "anytime_td"): 0.35,
+    ("NFL", "two_td"): 0.3,
 }
+
+
+def min_sample(sport: str) -> int:
+    """NFL weeks are shorter samples than an NBA or NHL month."""
+    return 6 if sport == "NFL" else 8
+
+
+def prop_stats(sport: str, position: str) -> tuple[str, ...]:
+    if sport == "NBA":
+        return NBA_STATS
+    if sport == "NHL":
+        return NHL_STATS
+    pos = (position or "").upper().split("-")[0].split("/")[0]
+    if pos == "QB":
+        return NFL_QB
+    if pos == "RB":
+        return NFL_RB
+    if pos in {"WR", "TE"}:
+        return NFL_REC
+    return ()
 
 
 @dataclass
@@ -174,6 +242,8 @@ def venue_factor(logs: list[LogGame], stat: str, home: bool, sport: str) -> floa
             return 1.0 + (ratio - 1.0) * 0.5
     if sport == "NBA":
         return 1.012 if home else 0.990
+    if sport == "NFL":
+        return 1.008 if home else 0.992
     return 1.020 if home else 0.985
 
 
@@ -189,7 +259,12 @@ def project_mean(logs: list[LogGame], stat: str, ctx: SpotContext) -> float:
     recent = logs[-5:]
     rate = 0.62 * _per_minute(recent, stat) + 0.38 * _per_minute(logs, stat)
     expected_minutes = 0.65 * _minutes(recent) + 0.35 * _minutes(logs)
-    if ctx.rest_days is not None and ctx.rest_days <= 0:
+    if ctx.sport == "NFL":
+        if ctx.rest_days is not None and ctx.rest_days <= 3:
+            expected_minutes *= 0.985
+        elif ctx.rest_days is not None and ctx.rest_days >= 6:
+            expected_minutes *= 1.01
+    elif ctx.rest_days is not None and ctx.rest_days <= 0:
         expected_minutes *= 0.96 if ctx.sport == "NBA" else 0.94
     elif ctx.rest_days is not None and ctx.rest_days >= 2:
         expected_minutes *= 1.012 if ctx.sport == "NBA" else 1.018
@@ -284,7 +359,7 @@ def finish_eval(
     line: float | None = None,
 ) -> Eval | None:
     logs = counting_logs(logs, sport)
-    if len(logs) < 8:
+    if len(logs) < min_sample(sport):
         return None
     mean = project_mean(logs, stat, ctx)
     slow = slow_mean(logs, stat, ctx)
@@ -385,6 +460,23 @@ def market_relevant(ev: Eval, sport: str, stat: str) -> bool:
             if ev.line < minimums.get(stat, 0.0):
                 return False
         return True
+    if sport == "NFL":
+        floors = {
+            "pass_yds": 150.0,
+            "pass_tds": 0.6,
+            "completions": 12.0,
+            "rush_yds": 25.0,
+            "rec_yds": 25.0,
+            "receptions": 2.0,
+        }
+        floor = floors.get(stat, 0.0)
+        if floor and ev.season_avg < floor and ev.mean < floor:
+            return False
+        if stat == "pass_tds" and ev.direction == "UNDER" and ev.line <= 0.5:
+            return False
+        if stat == "receptions" and ev.direction == "UNDER" and ev.line <= 1.5 and ev.season_avg < 3:
+            return False
+        return True
     if stat == "sog" and ev.season_avg < 1.8 and ev.mean < 2.0:
         return False
     if stat == "sog" and ev.direction == "UNDER" and ev.line <= 1.5:
@@ -399,7 +491,7 @@ def passes_main_gates(ev: Eval, sport: str, stat: str) -> bool:
         return False
     if not market_relevant(ev, sport, stat):
         return False
-    if ev.sample < 8 or ev.l10_n < 5 or ev.l5_n < 4:
+    if ev.sample < min_sample(sport) or ev.l10_n < 5 or ev.l5_n < 4:
         return False
     if abs(ev.edge) + 1e-9 < MIN_EDGE[(sport, stat)]:
         return False
@@ -465,6 +557,10 @@ def opp_factor(sport: str, stat: str, allowed: float, league_allowed: float, pac
         raw = defense_ratio if stat == "points" else (0.55 * defense_ratio + 0.45 * pace_ratio)
         factor = 1.0 + (raw - 1.0) * 0.70
         return clamp(factor, 0.92, 1.08)
+    if sport == "NFL":
+        raw = 0.75 * defense_ratio + 0.25 * pace_ratio
+        factor = 1.0 + (raw - 1.0) * 0.65
+        return clamp(factor, 0.90, 1.10)
     if stat == "sog" and shots_against and league_shots:
         raw = shots_against / league_shots
         factor = 1.0 + (raw - 1.0) * 0.75
@@ -478,6 +574,8 @@ def injury_factor(sport: str, stat: str, missing_usage: float) -> float:
     """missing_usage is the sum of out teammates' season scoring rates above a cutoff."""
     if missing_usage <= 0:
         return 1.0
+    if sport == "NFL":
+        return 1.0 + min(0.05, 0.0004 * missing_usage)
     if sport == "NBA":
         bump = min(0.06, 0.0022 * missing_usage)
         if stat == "rebounds":

@@ -11,8 +11,9 @@ export function DvpTable({
   home: string;
   away: string;
 }) {
-  const positions = file?.sports?.[sport]?.positions ?? (sport === "NBA" ? ["G", "F", "C"] : ["F", "D"]);
-  const stats = file?.sports?.[sport]?.stats ?? (sport === "NBA" ? ["points", "rebounds", "assists", "threes"] : ["sog", "points"]);
+  const byPosition = file?.sports?.[sport]?.statsByPosition;
+  const positions = file?.sports?.[sport]?.positions ?? (sport === "NFL" ? ["QB", "RB", "WR", "TE"] : sport === "NBA" ? ["G", "F", "C"] : ["F", "D"]);
+  const stats = file?.sports?.[sport]?.stats ?? (sport === "NFL" ? ["pass_yds", "rush_yds", "rec_yds"] : sport === "NBA" ? ["points", "rebounds", "assists", "threes"] : ["sog", "points"]);
   return (
     <article className="dvp">
       <h3>Defense vs position</h3>
@@ -22,7 +23,7 @@ export function DvpTable({
           <thead>
             <tr>
               <th>Team</th>
-              {positions.flatMap((pos) => stats.map((stat) => <th key={`${pos}-${stat}`}>{pos} {shortStat(stat)}</th>))}
+              {positions.flatMap((pos) => (byPosition?.[pos] ?? stats).map((stat) => <th key={`${pos}-${stat}`}>{pos} {shortStat(stat)}</th>))}
             </tr>
           </thead>
           <tbody>
@@ -30,7 +31,7 @@ export function DvpTable({
               <tr key={team}>
                 <th>{team}</th>
                 {positions.flatMap((pos) =>
-                  stats.map((stat) => {
+                  (byPosition?.[pos] ?? stats).map((stat) => {
                     const cell = lookupCell(file, sport, team, pos, stat);
                     return <td key={`${team}-${pos}-${stat}`}>{cellText(cell)}</td>;
                   }),
@@ -54,11 +55,11 @@ export function DvpBlurb({ file, sport, team, position, stat }: { file: DvpFile 
   );
 }
 
-export function SoftestList({ file, date, sport }: { file: DvpFile | null; date: string; sport: string }) {
+export function SoftestList({ file, date, sport, title }: { file: DvpFile | null; date: string; sport: string; title?: string }) {
   const rows = (file?.softest?.[date] ?? []).filter((row) => row.sport === sport);
   return (
     <section className="softest">
-      <h3 className="section-label">Softest matchups tonight</h3>
+      <h3 className="section-label">{title || "Softest matchups tonight"}</h3>
       {rows.length === 0 ? <p className="note">No defense cleared the sample rule for this slate.</p> : null}
       <ul>
         {rows.map((row) => (
@@ -82,5 +83,11 @@ function shortStat(stat: string): string {
   if (stat === "assists") return "AST";
   if (stat === "threes") return "3PM";
   if (stat === "sog") return "SOG";
+  if (stat === "pass_yds") return "Pass";
+  if (stat === "pass_tds") return "PTD";
+  if (stat === "completions") return "Cmp";
+  if (stat === "rush_yds") return "Rush";
+  if (stat === "rec_yds") return "RecY";
+  if (stat === "receptions") return "Rec";
   return stat;
 }

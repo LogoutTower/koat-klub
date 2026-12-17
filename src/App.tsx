@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useState } from "react";
 import { bookById, readBook, saveBook } from "./books";
-import { BottomNav, ComingSoon, Filters, Header, PropCard, ReceiptsView, SlipBody } from "./components";
+import { BottomNav, Filters, Header, PropCard, ReceiptsView, SlipBody } from "./components";
 import { SoftestList } from "./dvpView";
 import type { DvpFile } from "./dvp";
 import { copyText, formatAmerican, money, parlayPrice, sameGame, slipText } from "./format";
 import { GameView } from "./game";
+import { NflHub } from "./nfl";
 import { MilestonesView } from "./milestones";
 import { NewsView } from "./news";
 import { NotesView } from "./notes";
@@ -21,6 +22,7 @@ const SLIP_KEY = "koat-klub-slip-v1";
 const EXTRA_KEY = "koat-klub-slip-extras-v1";
 
 type View = "NBA" | "NHL" | "NFL" | "milestones" | "notes" | "news" | "top" | "receipts";
+type BoardSport = "ALL" | "NBA" | "NHL" | "NFL";
 
 export function App() {
   const [board, setBoard] = useState<BoardFile | null>(null);
@@ -28,6 +30,7 @@ export function App() {
   const [backtest, setBacktest] = useState<BacktestFile | null>(null);
   const [error, setError] = useState("");
   const [view, setView] = useState<View>("NBA");
+  const [boardSport, setBoardSport] = useState<BoardSport>("ALL");
   const [tier, setTier] = useState("all");
   const [side, setSide] = useState("all");
   const [stat, setStat] = useState("");
@@ -55,11 +58,11 @@ export function App() {
   const [logs, setLogs] = useState<PlayersFile | null>(null);
   const [logsState, setLogsState] = useState<"idle" | "loading" | "ready" | "error">("idle");
   const [sheet, setSheet] = useState<SheetRequest | null>(null);
-  const [propFilter, setPropFilter] = useState<{ NBA: string; NHL: string }>({ NBA: "all", NHL: "all" });
+  const [propFilter, setPropFilter] = useState<Record<string, string>>({ NBA: "all", NHL: "all", NFL: "all" });
   const [milestones, setMilestones] = useState<MilestonesFile | null>(null);
   const [news, setNews] = useState<NewsFile | null>(null);
   const [newsFocus, setNewsFocus] = useState<string | null>(null);
-  const [milestoneSport, setMilestoneSport] = useState<"NBA" | "NHL">("NBA");
+  const [milestoneSport, setMilestoneSport] = useState<"NBA" | "NHL" | "NFL">("NBA");
   const [milestoneGame, setMilestoneGame] = useState<string | null>(null);
 
   useEffect(() => {
@@ -160,9 +163,10 @@ export function App() {
 
   const visible = useMemo(() => {
     if (view !== "NBA" && view !== "NHL") return [];
+    const source = boardSport === "NFL" ? (board?.picks ?? []) : picks;
     const needle = query.trim().toLowerCase();
-    return picks.filter((pick) => {
-      if (pick.sport !== view) return false;
+    return source.filter((pick) => {
+      if (boardSport !== "ALL" && pick.sport !== boardSport) return false;
       if (tier === "main" && pick.tier !== "main") return false;
       if (tier === "longshot" && pick.tier !== "longshot") return false;
       if (side !== "all" && pick.direction !== side) return false;
@@ -175,7 +179,7 @@ export function App() {
       if (sort === "l10") return rateOf(b.l10) - rateOf(a.l10);
       return (b.edgeScore ?? 0) - (a.edgeScore ?? 0);
     });
-  }, [picks, query, side, sort, stat, tier, view]);
+  }, [board, boardSport, picks, query, side, sort, stat, tier, view]);
 
   useEffect(() => {
     if (!gameId && !sheet && !needLogs) return;
@@ -221,7 +225,7 @@ export function App() {
   }
 
   function openPlayer(pick: Pick) {
-    if (pick.sport !== "NBA" && pick.sport !== "NHL") return;
+    if (pick.sport !== "NBA" && pick.sport !== "NHL" && pick.sport !== "NFL") return;
     setSheet({
       sport: pick.sport,
       playerId: pick.playerId,
@@ -241,10 +245,11 @@ export function App() {
   }
 
   function openStat(row: StatRow, stat: string) {
-    if (view !== "NBA" && view !== "NHL") return;
-    const game = games.find((item) => item.id === gameId);
+    if (view !== "NBA" && view !== "NHL" && view !== "NFL") return;
+    const game = (board?.games ?? []).find((item) => item.id === gameId);
+    if (!game || (game.sport !== "NBA" && game.sport !== "NHL" && game.sport !== "NFL")) return;
     setSheet({
-      sport: view,
+      sport: game.sport,
       playerId: row.playerId,
       stat,
       line: row.line,
@@ -257,8 +262,8 @@ export function App() {
   }
 
   function openStory(item: StoryItem) {
-    if (item.sport !== "NBA" && item.sport !== "NHL") return;
-    setView(item.sport);
+    if (item.sport !== "NBA" && item.sport !== "NHL" && item.sport !== "NFL") return;
+    setView(item.sport === "NFL" ? "NFL" : item.sport);
     setNeedLogs(true);
     setSheet({
       sport: item.sport,
@@ -300,9 +305,12 @@ export function App() {
     window.setTimeout(() => setCopied(false), 1600);
   }
 
-  const sportPicks = view === "NBA" || view === "NHL" ? picks.filter((pick) => pick.sport === view) : [];
-  const games = view === "NBA" || view === "NHL" ? allGames.filter((game) => game.sport === view) : [];
-  const dayStories = (stories?.items ?? []).filter((item) => item.sport === view && item.slateDate === slateDate);
+  const onBoard = view === "NBA" || view === "NHL";
+  const boardPicks = boardSport === "NFL" ? (board?.picks ?? []) : picks;
+  const boardGames = boardSport === "NFL" ? (board?.games ?? []) : allGames;
+  const sportPicks = onBoard ? boardPicks.filter((pick) => boardSport === "ALL" || pick.sport === boardSport) : [];
+  const games = onBoard ? boardGames.filter((game) => boardSport === "ALL" || game.sport === boardSport) : [];
+  const dayStories = (stories?.items ?? []).filter((item) => (boardSport === "ALL" || item.sport === boardSport) && (item.slateDate === (board?.meta.slateDate ?? slateDate) || item.sport === "NFL"));
   const streaks = sportPicks.filter((pick) => pick.streak);
   const firstTip = games[0]?.startTimeCt;
 
@@ -328,7 +336,11 @@ export function App() {
       {board && (
         <GlobalSearch
           query={find}
-          picks={[...(catalog.length ? catalog : picks), ...(milestones?.ladders ?? []).filter((row) => row.slateDate === slateDate)]}
+          picks={[
+            ...(catalog.length ? catalog : picks),
+            ...(day === "tomorrow" ? (board.catalog ?? []).filter((row) => row.sport === "NFL") : []),
+            ...(milestones?.ladders ?? []).filter((row) => row.slateDate === slateDate || row.sport === "NFL"),
+          ]}
           onQuery={setFind}
           onOpen={openPlayer}
         />
@@ -346,10 +358,37 @@ export function App() {
           <div className="skeleton" />
         </div>
       )}
-      {board && view === "NFL" && <ComingSoon />}
+      {board && view === "NFL" && (
+        <NflHub
+          games={board.games.filter((game) => game.sport === "NFL")}
+          picks={board.picks.filter((pick) => pick.sport === "NFL")}
+          catalog={(board.catalog ?? []).filter((pick) => pick.sport === "NFL")}
+          leaders={board.leaders ?? []}
+          weekLabel={board.meta.nfl?.label ?? ""}
+          week={board.meta.nfl?.week ?? null}
+          slateDate={board.meta.slateDate}
+          openId={openId}
+          slipIds={slipIds}
+          gameId={gameId}
+          onGame={setGameId}
+          onToggleOpen={(id) => setOpenId((current) => (current === id ? null : id))}
+          onToggleSlip={toggleSlip}
+          onOpenPlayer={openPlayer}
+          pinned={(id) => draft.picks.some((entry) => entry.id === id)}
+          onPin={koatMode ? pinPick : undefined}
+          logs={logs}
+          logsState={logsState}
+          propFilter={propFilter.NFL ?? "all"}
+          onPropFilter={(id) => setPropFilter((current) => ({ ...current, NFL: id }))}
+          milestones={(milestones?.ladders ?? []).filter((row) => row.sport === "NFL")}
+          dvp={dvp}
+          notes={(notesFile?.days ?? []).find((day) => day.sport === "NFL" && day.slateDate === board.meta.slateDate) ?? null}
+          onInjury={openInjury}
+        />
+      )}
       {board && view === "milestones" && (
         <MilestonesView
-          file={milestones ? { ...milestones, ladders: milestones.ladders.filter((row) => row.slateDate === slateDate) } : null}
+          file={milestones ? { ...milestones, ladders: milestones.ladders.filter((row) => row.sport === "NFL" || row.slateDate === slateDate) } : null}
           games={allGames.filter((game) => game.sport === milestoneSport)}
           sport={milestoneSport}
           gameId={milestoneGame}
@@ -374,15 +413,16 @@ export function App() {
           }}
           onOpenGame={(id) => {
             const game = board.games.find((row) => row.id === id);
-            if (game && (game.sport === "NBA" || game.sport === "NHL")) {
-              setView(game.sport);
+            if (game && (game.sport === "NBA" || game.sport === "NHL" || game.sport === "NFL")) {
+              setView(game.sport === "NFL" ? "NFL" : game.sport);
               setGameId(id);
             }
           }}
           onOpenPlayer={(note) => {
-            if (!note.playerId || (note.sport !== "NBA" && note.sport !== "NHL")) return;
+            const sport = note.sport === "NBA" || note.sport === "NHL" || note.sport === "NFL" ? note.sport : null;
+            if (!note.playerId || !sport) return;
             setSheet({
-              sport: note.sport,
+              sport,
               playerId: note.playerId,
               stat: note.stat || "points",
               line: null,
@@ -424,6 +464,7 @@ export function App() {
               pool={board.catalog?.length ? board.catalog : picks}
               onOpenPlayer={openPlayer}
               bookLines={board.meta.bookLines}
+              leaders={board.leaders ?? []}
             />
             <p className="fine">Research only. Not a sportsbook. Bot ranks and Koat's list are tracked separately on Receipts.</p>
           </main>
@@ -469,23 +510,31 @@ export function App() {
                 statsLoading={logsState === "idle" || logsState === "loading"}
                 statsError={logsState === "error"}
                 onOpenStat={openStat}
-                propFilter={propFilter[view]}
-                onPropFilter={(id) => setPropFilter((current) => ({ ...current, [view]: id }))}
-                milestones={(milestones?.ladders ?? []).filter((row) => row.slateDate === slateDate)}
+                propFilter={propFilter[games.find((game) => game.id === gameId)?.sport ?? "NBA"] ?? "all"}
+                onPropFilter={(id) => {
+                  const sport = games.find((game) => game.id === gameId)?.sport ?? "NBA";
+                  setPropFilter((current) => ({ ...current, [sport]: id }));
+                }}
+                milestones={(milestones?.ladders ?? []).filter((row) => row.gameId === gameId && (row.sport === "NFL" || row.slateDate === slateDate))}
                 dvp={dvp}
                 onInjury={openInjury}
               />
             ) : (
             <>
             <Filters
-              sport={view}
+              sport={boardSport}
               day={day}
               sort={sort}
               tier={tier}
               side={side}
               stat={stat}
               query={query}
-              onSport={setView}
+              onSport={(next) => {
+                setBoardSport(next);
+                setView(next === "NHL" ? "NHL" : "NBA");
+                setGameId(null);
+                setStat("");
+              }}
               onDay={setDay}
               onSort={setSort}
               onTier={setTier}
@@ -537,7 +586,9 @@ export function App() {
               </div>
             )}
             <StoryList items={dayStories} onOpen={(item) => openStory(item)} />
-            <SoftestList file={dvp} date={slateDate} sport={view} />
+            {(boardSport === "ALL" ? (["NBA", "NHL", "NFL"] as const) : [boardSport]).map((sport) => (
+              <SoftestList key={sport} file={dvp} date={board?.meta.slateDate ?? slateDate} sport={sport} title={sport === "NFL" ? "Softest NFL matchups" : undefined} />
+            ))}
             {streaks.length > 0 && (
               <section className="softest">
                 <h3 className="section-label">Streaks</h3>

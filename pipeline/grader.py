@@ -13,6 +13,8 @@ NBA_SCOREBOARD = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/s
 NBA_SUMMARY = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event={game_id}"
 NHL_SCHEDULE = "https://api-web.nhle.com/v1/schedule/{day}"
 NHL_BOX = "https://api-web.nhle.com/v1/gamecenter/{game_id}/boxscore"
+NFL_SCOREBOARD = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates={ymd}"
+NFL_SUMMARY = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event={game_id}"
 
 
 def parse_nba_box(summary: dict) -> dict[str, dict]:
@@ -68,6 +70,57 @@ def parse_nhl_box(box: dict) -> dict[str, dict]:
     return found
 
 
+def parse_nfl_box(summary: dict) -> dict[str, dict]:
+    """Map an ESPN football box onto the prop stats. A missing player is left out."""
+    found: dict[str, dict] = {}
+    for team in (summary.get("boxscore") or {}).get("players") or []:
+        for group in team.get("statistics") or []:
+            labels = [str(label) for label in (group.get("labels") or [])]
+            kind = str(group.get("name") or group.get("text") or "").lower()
+            for athlete in group.get("athletes") or []:
+                person = athlete.get("athlete") or {}
+                player_id = str(person.get("id") or "")
+                if not player_id:
+                    continue
+                if athlete.get("didNotPlay"):
+                    found.setdefault(player_id, {"dnp": True, "values": {}})
+                    continue
+                cells = dict(zip(labels, athlete.get("stats") or []))
+                slot = found.setdefault(player_id, {"dnp": False, "values": {}})
+                slot["dnp"] = False
+                values = slot["values"]
+                if kind == "passing":
+                    split = str(cells.get("C/ATT") or "")
+                    if "/" in split:
+                        made, attempts = split.split("/", 1)
+                        values["completions"] = num(made)
+                        values["pass_att"] = num(attempts)
+                    values["pass_yds"] = num(cells.get("YDS"))
+                    values["pass_tds"] = num(cells.get("TD"))
+                elif kind == "rushing":
+                    values["rush_att"] = num(cells.get("CAR"))
+                    values["rush_yds"] = num(cells.get("YDS"))
+                    values["rush_tds"] = num(cells.get("TD"))
+                elif kind == "receiving":
+                    values["receptions"] = num(cells.get("REC"))
+                    values["rec_yds"] = num(cells.get("YDS"))
+                    values["rec_tds"] = num(cells.get("TD"))
+                    values["targets"] = num(cells.get("TGTS"))
+                if "rush_tds" in values or "rec_tds" in values:
+                    values["td_total"] = float(values.get("rush_tds") or 0) + float(values.get("rec_tds") or 0)
+    return found
+
+
+def _nfl_game_states(client: HttpClient, day: date) -> dict[str, str]:
+    payload = client.get_json(NFL_SCOREBOARD.format(ymd=day.strftime("%Y%m%d")), ttl=300)
+    states: dict[str, str] = {}
+    for event in payload.get("events") or []:
+        comp = (event.get("competitions") or [{}])[0]
+        state = ((comp.get("status") or {}).get("type") or {}).get("state")
+        states[str(event.get("id"))] = {"pre": "scheduled", "in": "in_progress", "post": "final"}.get(state, "scheduled")
+    return states
+
+
 def _nba_game_states(client: HttpClient, day: date) -> dict[str, str]:
     payload = client.get_json(NBA_SCOREBOARD.format(ymd=day.strftime("%Y%m%d")), ttl=300)
     states: dict[str, str] = {}
@@ -105,6 +158,7 @@ def grade_picks(client: HttpClient, picks: list[dict], *, now: datetime) -> list
     dates = sorted({pick["slateDate"] for pick in pending})
     nba_state: dict[str, str] = {}
     nhl_state: dict[str, str] = {}
+    nfl_state: dict[str, str] = {}
     for day_text in dates:
         day = date.fromisoformat(day_text)
         try:
@@ -115,9 +169,15 @@ def grade_picks(client: HttpClient, picks: list[dict], *, now: datetime) -> list
             nhl_state.update(_nhl_game_states(client, day))
         except Exception as error:  # noqa: BLE001
             notes.append(f"NHL schedule for {day_text} failed: {error}")
+        if any(pick.get("sport") == "NFL" and pick.get("slateDate") == day_text for pick in pending):
+            try:
+                nfl_state.update(_nfl_game_states(client, day))
+            except Exception as error:  # noqa: BLE001
+                notes.append(f"NFL scoreboard for {day_text} failed: {error}")
 
     nba_box: dict[str, dict[str, dict]] = {}
     nhl_box: dict[str, dict[str, dict]] = {}
+    nfl_box: dict[str, dict[str, dict]] = {}
     for pick in pending:
         game_id = str(pick["gameId"])
         if pick["sport"] == "NBA" and nba_state.get(game_id) == "final" and game_id not in nba_box:
@@ -134,14 +194,23 @@ def grade_picks(client: HttpClient, picks: list[dict], *, now: datetime) -> list
             except Exception as error:  # noqa: BLE001
                 notes.append(f"NHL box score {game_id} failed: {error}")
                 nhl_box[game_id] = {}
+        if pick["sport"] == "NFL" and nfl_state.get(game_id) == "final" and game_id not in nfl_box:
+            try:
+                summary = client.get_json(NFL_SUMMARY.format(game_id=game_id), ttl=300)
+                nfl_box[game_id] = parse_nfl_box(summary)
+            except Exception as error:  # noqa: BLE001
+                notes.append(f"NFL box score {game_id} failed: {error}")
+                nfl_box[game_id] = {}
 
     graded_at = iso_z(now)
+    states = {"NBA": nba_state, "NHL": nhl_state, "NFL": nfl_state}
+    boxes = {"NBA": nba_box, "NHL": nhl_box, "NFL": nfl_box}
     for pick in pending:
         game_id = str(pick["gameId"])
-        state = nba_state.get(game_id) if pick["sport"] == "NBA" else nhl_state.get(game_id)
+        state = states.get(pick["sport"], {}).get(game_id)
         if state != "final":
             continue
-        box = nba_box.get(game_id) if pick["sport"] == "NBA" else nhl_box.get(game_id)
+        box = boxes.get(pick["sport"], {}).get(game_id)
         if box is None:
             continue
         _settle(pick, box.get(str(pick["playerId"])), graded_at)
@@ -154,6 +223,22 @@ def _actual_value(pick: dict, values: dict) -> float | None:
         if any(key not in values for key in ("points", "rebounds", "assists")):
             return None
         return float(values["points"]) + float(values["rebounds"]) + float(values["assists"])
+    if stat == "pr":
+        if any(key not in values for key in ("points", "rebounds")):
+            return None
+        return float(values["points"]) + float(values["rebounds"])
+    if stat == "pa":
+        if any(key not in values for key in ("points", "assists")):
+            return None
+        return float(values["points"]) + float(values["assists"])
+    if stat == "ra":
+        if any(key not in values for key in ("rebounds", "assists")):
+            return None
+        return float(values["rebounds"]) + float(values["assists"])
+    if stat in {"anytime_td", "two_td"}:
+        if "td_total" not in values:
+            return None
+        return float(values["td_total"])
     return float(values.get(stat, 0.0))
 
 
@@ -259,6 +344,7 @@ def summarize_receipts(picks: list[dict]) -> dict:
         "bySport": {
             "NBA": bucket([pick for pick in picks if pick.get("sport") == "NBA"]),
             "NHL": bucket([pick for pick in picks if pick.get("sport") == "NHL"]),
+            "NFL": bucket([pick for pick in picks if pick.get("sport") == "NFL"]),
         },
         "byTier": {
             "main": bucket([pick for pick in picks if pick.get("tier") == "main"]),

@@ -25,7 +25,7 @@ export interface DvpSoft {
 export interface DvpFile {
   minGames: number;
   method: string;
-  sports: Record<string, { positions: string[]; stats: string[]; teams: Record<string, Record<string, Record<string, DvpCell>>> }>;
+  sports: Record<string, { positions: string[]; stats: string[]; statsByPosition?: Record<string, string[]>; teams: Record<string, Record<string, Record<string, DvpCell>>> }>;
   softest: Record<string, DvpSoft[]>;
 }
 
@@ -39,6 +39,7 @@ export function lookupCell(file: DvpFile | null, sport: string, team: string, po
 
 function bucketFor(sport: string, position: string): string | null {
   const token = (position || "").split(/[-/]/)[0].toUpperCase();
+  if (sport === "NFL") return ["QB", "RB", "WR", "TE"].includes(token) ? token : null;
   if (sport === "NBA") {
     if (token === "G" || token === "PG" || token === "SG") return "G";
     if (token === "F" || token === "SF" || token === "PF") return "F";

@@ -6,7 +6,7 @@ games already played. This is a model check, not the live receipt record.
 
 from __future__ import annotations
 
-from pipeline.model import SpotContext, finish_eval, passes_main_gates, profit_units
+from pipeline.model import SpotContext, finish_eval, passes_main_gates, profit_units, prop_stats
 from pipeline.types import PlayerSpot
 
 COUNTING = {
@@ -18,7 +18,7 @@ COUNTING = {
 def walk_forward(spots: list[PlayerSpot]) -> dict:
     rows: list[dict] = []
     for spot in spots:
-        for stat in COUNTING.get(spot.sport, ()):
+        for stat in prop_stats(spot.sport, spot.position) if spot.sport == "NFL" else COUNTING.get(spot.sport, ()):
             logs = spot.logs
             for index in range(10, len(logs)):
                 history = logs[:index]
@@ -87,6 +87,7 @@ def _summarize(rows: list[dict]) -> dict:
         "bySport": {
             "NBA": pack([row for row in rows if row["sport"] == "NBA"]),
             "NHL": pack([row for row in rows if row["sport"] == "NHL"]),
+            "NFL": pack([row for row in rows if row["sport"] == "NFL"]),
         },
         "byStat": {key: pack(subset) for key, subset in sorted(by_stat.items())},
     }

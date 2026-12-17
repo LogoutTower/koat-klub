@@ -17,9 +17,37 @@ from pipeline.util import HttpClient, fold_name, ordinal
 
 SEASON_MARKS = (10, 25, 50, 100)
 CAREER_MARKS = (100, 250, 500, 1000, 5000, 10000, 20000)
+NFL_SEASON = {
+    "pass_yds": (1000, 2000, 3000, 4000, 5000),
+    "rush_yds": (250, 500, 1000, 1500, 2000),
+    "rec_yds": (250, 500, 1000, 1500, 2000),
+    "pass_tds": (10, 15, 20, 25, 30, 40),
+    "receptions": (25, 50, 75, 100),
+    "completions": (100, 200, 300, 400),
+    "td_total": (5, 10, 15, 20),
+}
+NFL_CAREER = {
+    "pass_yds": (10000, 20000, 30000, 40000, 50000, 60000, 70000, 80000),
+    "rush_yds": (1000, 5000, 10000, 15000, 20000),
+    "rec_yds": (1000, 5000, 10000, 15000, 20000),
+    "pass_tds": (50, 100, 200, 300, 400),
+    "receptions": (100, 250, 500, 1000, 1500),
+    "completions": (1000, 2000, 3000, 5000),
+    "td_total": (25, 50, 100, 150),
+}
 REACH = 1.5
 NBA_STATS = "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/{player_id}/stats"
 NBA_BIO = "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/{player_id}"
+NFL_STATS = "https://site.web.api.espn.com/apis/common/v3/sports/football/nfl/athletes/{player_id}/stats"
+NFL_BIO = "https://site.web.api.espn.com/apis/common/v3/sports/football/nfl/athletes/{player_id}"
+NFL_STAT_FIELDS = {
+    "pass_yds": ("passing", "passingYards"),
+    "pass_tds": ("passing", "passingTouchdowns"),
+    "completions": ("passing", "completions"),
+    "rush_yds": ("rushing", "rushingYards"),
+    "rec_yds": ("receiving", "receivingYards"),
+    "receptions": ("receiving", "receptions"),
+}
 
 TOTAL_NAMES = {
     "points": "points",
@@ -39,6 +67,13 @@ STAT_LABELS = {
     "double_double": "double-doubles",
     "goals": "goals",
     "sog": "shots",
+    "pass_yds": "passing yards",
+    "pass_tds": "passing touchdowns",
+    "completions": "completions",
+    "rush_yds": "rushing yards",
+    "rec_yds": "receiving yards",
+    "receptions": "receptions",
+    "td_total": "touchdowns",
 }
 
 
@@ -220,7 +255,7 @@ def storylines_for_spot(spot, slate_date: date, totals: dict | None, bio: dict |
             continue
         average = have / games
         season_avg[stat] = average
-        reached = within_reach(int(have), average, SEASON_MARKS)
+        reached = within_reach(int(have), average, _marks(spot.sport, stat, season=True))
         if reached:
             row = _item(spot, "season", stat, reached, "ESPN season totals")
             row["slateDate"] = slate_date.isoformat()
@@ -230,17 +265,21 @@ def storylines_for_spot(spot, slate_date: date, totals: dict | None, bio: dict |
         if average is None:
             logged = log_total(spot.logs, spot.sport, stat)
             average = logged[1] if logged else None
-        reached = within_reach(int(have), average, CAREER_MARKS)
+        reached = within_reach(int(have), average, _marks(spot.sport, stat, season=False))
         if reached:
-            row = _item(spot, "career", stat, reached, "ESPN career totals")
+            source = "ESPN season rows summed" if spot.sport == "NFL" else "ESPN career totals"
+            row = _item(spot, "career", stat, reached, source)
             row["slateDate"] = slate_date.isoformat()
             items.append(row)
     if not totals.get("season"):
-        for stat in ("points", "rebounds", "assists", "threes", "goals", "sog"):
+        fallback = ("points", "rebounds", "assists", "threes", "goals", "sog")
+        if spot.sport == "NFL":
+            fallback = ("pass_yds", "rush_yds", "rec_yds", "pass_tds", "receptions", "completions", "td_total")
+        for stat in fallback:
             logged = log_total(spot.logs, spot.sport, stat)
             if not logged:
                 continue
-            reached = within_reach(logged[0], logged[1], SEASON_MARKS)
+            reached = within_reach(logged[0], logged[1], _marks(spot.sport, stat, season=True))
             if reached:
                 row = _item(spot, "season", stat, reached, "player game log")
                 row["slateDate"] = slate_date.isoformat()
@@ -312,7 +351,10 @@ def storylines_for_spot(spot, slate_date: date, totals: dict | None, bio: dict |
             }
         )
         break
-    for stat, minimum, noun in (("threes", 1, "a three"), ("points", 10, "10 points"), ("goals", 1, "a goal")):
+    streaks = [("threes", 1, "a three"), ("points", 10, "10 points"), ("goals", 1, "a goal")]
+    if getattr(spot, "sport", "") == "NFL":
+        streaks = [("pass_yds", 250, "250 passing yards"), ("rush_yds", 80, "80 rushing yards"), ("rec_yds", 80, "80 receiving yards"), ("receptions", 6, "6 receptions")]
+    for stat, minimum, noun in streaks:
         run = counting_streak(spot.logs, spot.sport, stat, minimum)
         if run not in {4, 9}:
             continue
@@ -354,7 +396,7 @@ def build_storylines(client: HttpClient, slates: list[SportSlate], news: dict) -
         sport_news = ((news.get("sports") or {}).get(slate.sport) or {})
         headlines = sport_news.get("headlines") or []
         injuries = sport_news.get("injuries") or []
-        bios = _bios(client, slate) if slate.sport == "NBA" else {}
+        bios = _bios(client, slate) if slate.sport == "NBA" else _nfl_bios(client, slate) if slate.sport == "NFL" else {}
         for spot in slate.spots:
             if spot.out:
                 continue
@@ -373,11 +415,89 @@ def build_storylines(client: HttpClient, slates: list[SportSlate], news: dict) -
     return {
         "method": (
             "Season marks are 10, 25, 50, and 100. Career marks are 100, 250, 500, 1,000, 5,000, 10,000, and 20,000. "
+            "NFL uses round yard and score marks from the ESPN season row, and a career total only as the sum of the season rows ESPN listed. "
             "A mark is listed only when the gap is at most 1.5 times the per-game average from the same source. "
             "Birthdays use an unambiguous ESPN date. Injury notes come from the saved news file."
         ),
         "items": items,
     }
+
+
+def _marks(sport: str, stat: str, *, season: bool) -> tuple[int, ...]:
+    if sport == "NFL":
+        table = NFL_SEASON if season else NFL_CAREER
+        return tuple(table.get(stat) or ())
+    return SEASON_MARKS if season else CAREER_MARKS
+
+
+def nfl_season_year(day: date) -> int:
+    return day.year if day.month >= 3 else day.year - 1
+
+
+def parse_nfl_totals(payload: dict, season_year: int) -> dict:
+    """Season row for that year, and a career sum of the season rows ESPN listed."""
+    found: dict[str, dict] = {}
+    categories = {str(row.get("name")): row for row in payload.get("categories") or []}
+    games = None
+    for stat, (category_name, field) in NFL_STAT_FIELDS.items():
+        category = categories.get(category_name) or {}
+        names = category.get("names") or []
+        if field not in names:
+            continue
+        index = names.index(field)
+        game_index = names.index("gamesPlayed") if "gamesPlayed" in names else None
+        season_values = []
+        for row in category.get("statistics") or []:
+            stats = row.get("stats") or []
+            if index >= len(stats):
+                continue
+            number = _made(stats[index])
+            if number is None:
+                continue
+            year = ((row.get("season") or {}).get("year"))
+            season_values.append(number)
+            if year == season_year:
+                found.setdefault("season", {})[stat] = number
+                if game_index is not None and game_index < len(stats):
+                    played = _made(stats[game_index])
+                    if played:
+                        games = played
+        if season_values:
+            found.setdefault("career", {})[stat] = sum(season_values)
+    if games:
+        found["games"] = games
+    return found
+
+
+def _nfl_bios(client: HttpClient, slate: SportSlate) -> dict[str, dict]:
+    season_year = getattr(slate, "season_year", None) or nfl_season_year(slate.slate_date)
+    found = {}
+
+    def one(player_id: str) -> tuple[str, dict]:
+        bio = {}
+        totals = {}
+        try:
+            athlete = client.get_json(NFL_BIO.format(player_id=player_id), ttl=86400)
+            bio = athlete.get("athlete") or {}
+        except Exception:
+            bio = {}
+        try:
+            stats = client.get_json(NFL_STATS.format(player_id=player_id), ttl=3600)
+            totals = parse_nfl_totals(stats, int(season_year))
+        except Exception:
+            totals = {}
+        return player_id, {"athlete": bio, "totals": totals}
+
+    ids = [str(spot.player_id) for spot in slate.spots if not spot.out]
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        futures = [pool.submit(one, player_id) for player_id in ids]
+        for future in as_completed(futures):
+            try:
+                player_id, payload = future.result()
+            except Exception:
+                continue
+            found[player_id] = payload
+    return found
 
 
 def _bios(client: HttpClient, slate: SportSlate) -> dict[str, dict]:

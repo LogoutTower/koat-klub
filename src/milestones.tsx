@@ -16,10 +16,10 @@ export function MilestonesView({
 }: {
   file: MilestonesFile | null;
   games: Game[];
-  sport: "NBA" | "NHL";
+  sport: "NBA" | "NHL" | "NFL";
   gameId: string | null;
   slipIds: string[];
-  onSport: (sport: "NBA" | "NHL") => void;
+  onSport: (sport: "NBA" | "NHL" | "NFL") => void;
   onGame: (id: string | null) => void;
   onSlip: (rung: Milestone) => void;
   onOpen: (rung: Milestone) => void;
@@ -32,7 +32,7 @@ export function MilestonesView({
   return (
     <section>
       <div className="scroller" role="group" aria-label="Alt line sport">
-        {(["NBA", "NHL"] as const).map((name) => (
+        {(["NBA", "NHL", "NFL"] as const).map((name) => (
           <button key={name} type="button" className="chip" aria-pressed={sport === name} onClick={() => onSport(name)}>
             {name}
           </button>

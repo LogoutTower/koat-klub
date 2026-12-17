@@ -26,6 +26,9 @@ class GameInfo:
     home_name: str
     start: datetime
     status: str  # scheduled | in_progress | final
+    week: int | None = None
+    week_label: str = ""
+    featured: bool = False
 
 
 @dataclass
@@ -76,6 +79,14 @@ class SportSlate:
     missing_usage: dict[str, float] = field(default_factory=dict)
     out_names: dict[str, list[str]] = field(default_factory=dict)
     warnings: list[str] = field(default_factory=list)
+    # Logged skill players who are not on the prop board. DvP uses them.
+    dvp_spots: list[PlayerSpot] = field(default_factory=list)
+    # Opponent|position|stat -> yards (or counts) allowed per game, when the sample is real.
+    position_allowed: dict[str, float] = field(default_factory=dict)
+    league_position_allowed: dict[str, float] = field(default_factory=dict)
+    week: int | None = None
+    season_year: int | None = None
+    week_label: str = ""
 
 
 @dataclass

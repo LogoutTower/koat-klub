@@ -10,7 +10,7 @@ export function NewsView({
   games: Game[];
   focusId: string | null;
 }) {
-  const [sport, setSport] = useState<"NBA" | "NHL">("NBA");
+  const [sport, setSport] = useState<"NBA" | "NHL" | "NFL">("NBA");
   const [tonight, setTonight] = useState(true);
   const block = file?.sports[sport];
   const playing = useMemo(() => new Set(games.filter((game) => game.sport === sport).flatMap((game) => [game.home, game.away])), [games, sport]);
@@ -19,7 +19,7 @@ export function NewsView({
   return (
     <section>
       <div className="scroller" role="group" aria-label="News sport">
-        {(["NBA", "NHL"] as const).map((name) => (
+        {(["NBA", "NHL", "NFL"] as const).map((name) => (
           <button key={name} type="button" className="chip" aria-pressed={sport === name} onClick={() => setSport(name)}>
             {name}
           </button>
