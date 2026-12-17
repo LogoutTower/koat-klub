@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T06:48:04Z",
-  "updatedAtCt": "Dec 17, 12:48 AM CT",
+  "updatedAt": "2026-12-17T07:00:48Z",
+  "updatedAtCt": "Dec 17, 1:00 AM CT",
   "source": "ESPN public injury and news feeds",
   "sports": {
     "NBA": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-17T06:48:04Z",
-      "updatedAtCt": "Dec 17, 12:48 AM CT",
+      "updatedAt": "2026-12-17T07:00:48Z",
+      "updatedAtCt": "Dec 17, 1:00 AM CT",
       "note": null,
       "injuries": [
         {
@@ -1135,8 +1135,8 @@
     "NHL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-17T06:48:04Z",
-      "updatedAtCt": "Dec 17, 12:48 AM CT",
+      "updatedAt": "2026-12-17T07:00:48Z",
+      "updatedAtCt": "Dec 17, 1:00 AM CT",
       "note": null,
       "injuries": [
         {

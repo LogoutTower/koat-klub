@@ -2745,25 +2745,6 @@
       "text": "Filip Forsberg has 99 season shots and averages 2.91 per game. Needs 1 more for 100. That is inside 1.5× the average (4.37)."
     },
     {
-      "id": "story-nhl-8478403-season-sog-100",
-      "kind": "season",
-      "sport": "NHL",
-      "slateDate": "2026-12-18",
-      "playerId": "8478403",
-      "player": "Jack Eichel",
-      "team": "VGK",
-      "opponent": "NYI",
-      "gameId": "2026020566",
-      "stat": "sog",
-      "statLabel": "shots",
-      "have": 98,
-      "need": 2,
-      "target": 100,
-      "average": 2.88,
-      "source": "player game log",
-      "text": "Jack Eichel has 98 season shots and averages 2.88 per game. Needs 2 more for 100. That is inside 1.5× the average (4.32)."
-    },
-    {
       "id": "story-nhl-8482142-season-sog-50",
       "kind": "season",
       "sport": "NHL",
@@ -2991,6 +2972,6 @@
       "text": "Cutter Gauthier has a goal in 4 straight counted games and averages 0.83 per game. One more makes it 5."
     }
   ],
-  "updatedAt": "2026-12-17T06:48:04Z",
-  "updatedAtCt": "Dec 17, 12:48 AM CT"
+  "updatedAt": "2026-12-17T07:00:48Z",
+  "updatedAtCt": "Dec 17, 1:00 AM CT"
 }

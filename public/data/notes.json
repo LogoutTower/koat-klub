@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T06:48:04Z",
-  "updatedAtCt": "Dec 17, 12:48 AM CT",
+  "updatedAt": "2026-12-17T07:00:48Z",
+  "updatedAtCt": "Dec 17, 1:00 AM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -738,19 +738,6 @@
               "stat": "points"
             },
             {
-              "id": "hot-2026-12-18|NHL|8476459|points|OVER|0.5|main",
-              "text": "Mika Zibanejad has cleared 0.5 Points in 7 straight counted games (W7). Bot 75% at that line.",
-              "facts": [
-                "W7",
-                "Bot 75%"
-              ],
-              "pickId": "2026-12-18|NHL|8476459|points|OVER|0.5|main",
-              "playerId": "8476459",
-              "gameId": "2026020561",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
               "id": "story-story-nhl-8479337-season-points-25",
               "text": "Alex DeBrincat has 24 season points and averages 0.73 per game. Needs 1 more for 25. That is inside 1.5× the average (1.09).",
               "facts": [
@@ -775,6 +762,19 @@
               "sport": "NHL",
               "stat": "sog",
               "storyId": "story-nhl-8473986-season-sog-50"
+            },
+            {
+              "id": "story-story-nhl-8478851-season-sog-25",
+              "text": "Alexandre Carrier has 24 season shots and averages 0.69 per game. Needs 1 more for 25. That is inside 1.5× the average (1.03).",
+              "facts": [
+                "player game log"
+              ],
+              "pickId": null,
+              "playerId": "8478851",
+              "gameId": "2026020559",
+              "sport": "NHL",
+              "stat": "sog",
+              "storyId": "story-nhl-8478851-season-sog-25"
             }
           ]
         },
