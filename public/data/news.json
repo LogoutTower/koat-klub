@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T05:53:29Z",
-  "updatedAtCt": "Dec 16, 11:53 PM CT",
+  "updatedAt": "2026-12-17T06:00:09Z",
+  "updatedAtCt": "Dec 17, 12:00 AM CT",
   "source": "ESPN public injury and news feeds",
   "sports": {
     "NBA": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-17T05:53:29Z",
-      "updatedAtCt": "Dec 16, 11:53 PM CT",
+      "updatedAt": "2026-12-17T06:00:09Z",
+      "updatedAtCt": "Dec 17, 12:00 AM CT",
       "note": null,
       "injuries": [
         {
@@ -1023,6 +1023,15 @@
       ],
       "headlines": [
         {
+          "id": "headline-50806765",
+          "headline": "Luka: I have good memories of playing in Minnesota",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50806765/good-memories-playing-minnesota",
+          "published": "2026-12-17T05:56:04Z",
+          "timeCt": "Wed 11:56 PM CT"
+        },
+        {
           "id": "headline-50806641",
           "headline": "Lakers hold off Timberwolves 121-118 with Luka Doncic's 42 points and tough late defense",
           "blurb": "Luka Doncic returned from injury with a 31-point first quarter, the most in team history, and led the",
@@ -1120,23 +1129,14 @@
           "url": "https://www.espn.com/video/clip/_/id/50805886/game-highlights",
           "published": "2026-12-17T03:49:53Z",
           "timeCt": "Wed 9:49 PM CT"
-        },
-        {
-          "id": "headline-50805857",
-          "headline": "Utah Jazz vs. Chicago Bulls: Game Highlights",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50805857/game-highlights",
-          "published": "2026-12-17T03:59:01Z",
-          "timeCt": "Wed 9:59 PM CT"
         }
       ]
     },
     "NHL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-17T05:53:29Z",
-      "updatedAtCt": "Dec 16, 11:53 PM CT",
+      "updatedAt": "2026-12-17T06:00:09Z",
+      "updatedAtCt": "Dec 17, 12:00 AM CT",
       "note": null,
       "injuries": [
         {
@@ -1580,8 +1580,8 @@
           "updatedCt": "Fri 11:06 AM CT"
         },
         {
-          "id": "injury-nhl-nyi-alexanderromanov",
-          "team": "NYI",
+          "id": "injury-nhl-newyorkislanders-alexanderromanov",
+          "team": "",
           "teamName": "New York Islanders",
           "player": "Alexander Romanov",
           "status": "IR",
@@ -1590,8 +1590,8 @@
           "updatedCt": "Mon 8:56 AM CT"
         },
         {
-          "id": "injury-nhl-nyi-anthonyduclair",
-          "team": "NYI",
+          "id": "injury-nhl-newyorkislanders-anthonyduclair",
+          "team": "",
           "teamName": "New York Islanders",
           "player": "Anthony Duclair",
           "status": "IR",
@@ -1600,8 +1600,8 @@
           "updatedCt": "Sun 6:38 PM CT"
         },
         {
-          "id": "injury-nhl-nyi-kylepalmieri",
-          "team": "NYI",
+          "id": "injury-nhl-newyorkislanders-kylepalmieri",
+          "team": "",
           "teamName": "New York Islanders",
           "player": "Kyle Palmieri",
           "status": "IR",
@@ -1610,8 +1610,8 @@
           "updatedCt": "Fri 9:49 AM CT"
         },
         {
-          "id": "injury-nhl-nyi-ryanpulock",
-          "team": "NYI",
+          "id": "injury-nhl-newyorkislanders-ryanpulock",
+          "team": "",
           "teamName": "New York Islanders",
           "player": "Ryan Pulock",
           "status": "Out",
@@ -1620,8 +1620,8 @@
           "updatedCt": "Sun 11:45 AM CT"
         },
         {
-          "id": "injury-nhl-nyr-adamsykora",
-          "team": "NYR",
+          "id": "injury-nhl-newyorkrangers-adamsykora",
+          "team": "",
           "teamName": "New York Rangers",
           "player": "Adam Sykora",
           "status": "IR",
@@ -1630,8 +1630,8 @@
           "updatedCt": "Mon 8:35 PM CT"
         },
         {
-          "id": "injury-nhl-nyr-aidanthompson",
-          "team": "NYR",
+          "id": "injury-nhl-newyorkrangers-aidanthompson",
+          "team": "",
           "teamName": "New York Rangers",
           "player": "Aidan Thompson",
           "status": "IR",
@@ -1640,8 +1640,8 @@
           "updatedCt": "Tue 11:39 AM CT"
         },
         {
-          "id": "injury-nhl-nyr-albertssmits",
-          "team": "NYR",
+          "id": "injury-nhl-newyorkrangers-albertssmits",
+          "team": "",
           "teamName": "New York Rangers",
           "player": "Alberts Smits",
           "status": "IR",
@@ -1650,8 +1650,8 @@
           "updatedCt": "Sat 10:18 AM CT"
         },
         {
-          "id": "injury-nhl-nyr-eelitolvanen",
-          "team": "NYR",
+          "id": "injury-nhl-newyorkrangers-eelitolvanen",
+          "team": "",
           "teamName": "New York Rangers",
           "player": "Eeli Tolvanen",
           "status": "IR",
@@ -1660,8 +1660,8 @@
           "updatedCt": "Thu 12:18 PM CT"
         },
         {
-          "id": "injury-nhl-nyr-gabeperreault",
-          "team": "NYR",
+          "id": "injury-nhl-newyorkrangers-gabeperreault",
+          "team": "",
           "teamName": "New York Rangers",
           "player": "Gabe Perreault",
           "status": "IR",
@@ -1670,8 +1670,8 @@
           "updatedCt": "Thu 1:38 PM CT"
         },
         {
-          "id": "injury-nhl-nyr-igorshesterkin",
-          "team": "NYR",
+          "id": "injury-nhl-newyorkrangers-igorshesterkin",
+          "team": "",
           "teamName": "New York Rangers",
           "player": "Igor Shesterkin",
           "status": "IR",
@@ -1680,8 +1680,8 @@
           "updatedCt": "Sun 4:06 PM CT"
         },
         {
-          "id": "injury-nhl-nyr-joeveleno",
-          "team": "NYR",
+          "id": "injury-nhl-newyorkrangers-joeveleno",
+          "team": "",
           "teamName": "New York Rangers",
           "player": "Joe Veleno",
           "status": "IR",
@@ -1690,8 +1690,8 @@
           "updatedCt": "Fri 10:23 AM CT"
         },
         {
-          "id": "injury-nhl-nyr-oliverbjorkstrand",
-          "team": "NYR",
+          "id": "injury-nhl-newyorkrangers-oliverbjorkstrand",
+          "team": "",
           "teamName": "New York Rangers",
           "player": "Oliver Bjorkstrand",
           "status": "IR",
@@ -1700,8 +1700,8 @@
           "updatedCt": "Sat 10:33 AM CT"
         },
         {
-          "id": "injury-nhl-nyr-paveldorofeyev",
-          "team": "NYR",
+          "id": "injury-nhl-newyorkrangers-paveldorofeyev",
+          "team": "",
           "teamName": "New York Rangers",
           "player": "Pavel Dorofeyev",
           "status": "IR",
@@ -2192,6 +2192,15 @@
       ],
       "headlines": [
         {
+          "id": "headline-47539505",
+          "headline": "Most consecutive games played in MLB, NFL, NBA, NHL",
+          "blurb": "Brent Burns has 1,000+ consecutive games played. Find out who else has played the most games in a row across other major leagues.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl",
+          "published": "2026-12-17T05:56:27Z",
+          "timeCt": "Wed 11:56 PM CT"
+        },
+        {
           "id": "headline-50806545",
           "headline": "New York Islanders vs. Colorado Avalanche: Game Highlights",
           "blurb": null,
@@ -2289,15 +2298,6 @@
           "url": "https://www.espn.com/nhl/preview?gameId=401892942",
           "published": "2026-12-16T19:28:34Z",
           "timeCt": "Wed 1:28 PM CT"
-        },
-        {
-          "id": "headline-50801157",
-          "headline": "Lightning host the Flames, look to end home losing streak",
-          "blurb": "Calgary Flames (14-18-3, in the Pacific Division) vs. Tampa Bay Lightning (18-11-4, in the Atlantic Division)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/preview?gameId=401892947",
-          "published": "2026-12-16T19:26:33Z",
-          "timeCt": "Wed 1:26 PM CT"
         }
       ]
     }
