@@ -127,6 +127,7 @@ export function Filters({
     : [["", "All stats"], ["points", "PTS"], ["goals", "G"], ["assists", "AST"], ["sog", "SOG"]];
   return (
     <div className="tools sticky-tools">
+      <div className="filter-row">
       <div className="scroller" aria-label="Sport and day">
         {(["NBA", "NHL"] as const).map((name) => (
           <button key={name} type="button" className="chip" aria-pressed={sport === name} onClick={() => onSport(name)}>{name}</button>
@@ -188,6 +189,7 @@ export function Filters({
             {label}
           </button>
         ))}
+      </div>
       </div>
       <input
         className="search"
