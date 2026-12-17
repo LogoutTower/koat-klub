@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T11:26:12Z",
-  "updatedAtCt": "Dec 17, 5:26 AM CT",
+  "updatedAt": "2026-12-17T14:50:41Z",
+  "updatedAtCt": "Dec 17, 8:50 AM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -93,6 +93,19 @@
               "stat": "assists"
             },
             {
+              "id": "story-story-nba-5041939-career-assists-500",
+              "text": "Cooper Flagg has 495 career assists and averages 7.46 per game. Needs 5 more for 500. That is inside 1.5× the average (11.19).",
+              "facts": [
+                "ESPN career totals"
+              ],
+              "pickId": null,
+              "playerId": "5041939",
+              "gameId": "401910131",
+              "sport": "NBA",
+              "stat": "assists",
+              "storyId": "story-nba-5041939-career-assists-500"
+            },
+            {
               "id": "story-story-nba-3936299-career-blocks-250",
               "text": "Jamal Murray has 249 career blocks and averages 1.0 per game. Needs 1 more for 250. That is inside 1.5× the average (1.5).",
               "facts": [
@@ -104,19 +117,6 @@
               "sport": "NBA",
               "stat": "blocks",
               "storyId": "story-nba-3936299-career-blocks-250"
-            },
-            {
-              "id": "story-story-nba-5081727-career-threes-100",
-              "text": "Sidy Cissoko has 98 career threes and averages 1.35 per game. Needs 2 more for 100. That is inside 1.5× the average (2.03).",
-              "facts": [
-                "ESPN career totals"
-              ],
-              "pickId": null,
-              "playerId": "5081727",
-              "gameId": "401910130",
-              "sport": "NBA",
-              "stat": "threes",
-              "storyId": "story-nba-5081727-career-threes-100"
             }
           ]
         },
@@ -527,8 +527,21 @@
               "stat": "points"
             },
             {
-              "id": "story-story-nba-6583-career-double_double-500",
-              "text": "Anthony Davis has 499 career double-doubles and averages 0.71 per game. Needs 1 more for 500. That is inside 1.5× the average (1.06).",
+              "id": "story-story-nba-5174983-career-points-250",
+              "text": "Aday Mara has 234 career points and averages 11.14 per game. Needs 16 more for 250. That is inside 1.5× the average (16.71).",
+              "facts": [
+                "ESPN career totals"
+              ],
+              "pickId": null,
+              "playerId": "5174983",
+              "gameId": "401910133",
+              "sport": "NBA",
+              "stat": "points",
+              "storyId": "story-nba-5174983-career-points-250"
+            },
+            {
+              "id": "story-story-nba-6583-career-points-20000",
+              "text": "Anthony Davis has 19,979 career points and averages 24.75 per game. Needs 21 more for 20,000. That is inside 1.5× the average (37.12).",
               "facts": [
                 "ESPN career totals"
               ],
@@ -536,21 +549,8 @@
               "playerId": "6583",
               "gameId": "401910135",
               "sport": "NBA",
-              "stat": "double_double",
-              "storyId": "story-nba-6583-career-double_double-500"
-            },
-            {
-              "id": "story-story-nba-5174563-career-assists-500",
-              "text": "Kyshawn George has 499 career assists and averages 4.33 per game. Needs 1 more for 500. That is inside 1.5× the average (6.5).",
-              "facts": [
-                "ESPN career totals"
-              ],
-              "pickId": null,
-              "playerId": "5174563",
-              "gameId": "401910135",
-              "sport": "NBA",
-              "stat": "assists",
-              "storyId": "story-nba-5174563-career-assists-500"
+              "stat": "points",
+              "storyId": "story-nba-6583-career-points-20000"
             }
           ]
         },
@@ -784,11 +784,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-18|NHL|8481557|points|UNDER|1.5|main",
-              "text": "ANA allows 4.9 points per game to Fs, +1.0 versus the 3.91 league average, rank 3 of the teams with 29 games. Matt Boldy is a L.",
+              "text": "ANA allows 4.93 points per game to Fs, +1.0 versus the 3.93 league average, rank 3 of the teams with 29 games. Matt Boldy is a L.",
               "facts": [
                 "rank 3",
-                "4.9 allowed",
-                "+0.99 vs avg"
+                "4.93 allowed",
+                "+1.0 vs avg"
               ],
               "pickId": "2026-12-18|NHL|8481557|points|UNDER|1.5|main",
               "playerId": "8481557",
@@ -798,11 +798,11 @@
             },
             {
               "id": "dvp-2026-12-18|NHL|8480208|sog|UNDER|2.5|main",
-              "text": "CHI allows 13.0 shots on goal per game to Fs, +1.9 versus the 11.1 league average, rank 2 of the teams with 27 games. Drake Batherson is a R.",
+              "text": "CHI allows 13.1 shots on goal per game to Fs, +2.0 versus the 11.1 league average, rank 1 of the teams with 27 games. Drake Batherson is a R.",
               "facts": [
-                "rank 2",
-                "13.0 allowed",
-                "+1.9 vs avg"
+                "rank 1",
+                "13.1 allowed",
+                "+2.0 vs avg"
               ],
               "pickId": "2026-12-18|NHL|8480208|sog|UNDER|2.5|main",
               "playerId": "8480208",

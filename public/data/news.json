@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T11:26:12Z",
-  "updatedAtCt": "Dec 17, 5:26 AM CT",
+  "updatedAt": "2026-12-17T14:50:41Z",
+  "updatedAtCt": "Dec 17, 8:50 AM CT",
   "source": "ESPN public injury and news feeds",
   "sports": {
     "NBA": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-17T11:26:12Z",
-      "updatedAtCt": "Dec 17, 5:26 AM CT",
+      "updatedAt": "2026-12-17T14:50:41Z",
+      "updatedAtCt": "Dec 17, 8:50 AM CT",
       "note": null,
       "injuries": [
         {
@@ -159,6 +159,16 @@
           "injury": "Knee",
           "updated": "2026-12-16T17:46Z",
           "updatedCt": "Wed 11:46 AM CT"
+        },
+        {
+          "id": "injury-nba-dal-kyrieirving",
+          "team": "DAL",
+          "teamName": "Dallas Mavericks",
+          "player": "Kyrie Irving",
+          "status": "Day-to-day",
+          "injury": "Knee Soreness",
+          "updated": "2026-12-17T11:54Z",
+          "updatedCt": "Thu 5:54 AM CT"
         },
         {
           "id": "injury-nba-dal-pjwashington",
@@ -807,8 +817,8 @@
           "player": "Luke Kennard",
           "status": "Out",
           "injury": "Back Sprain",
-          "updated": "2026-12-17T11:01Z",
-          "updatedCt": "Thu 5:01 AM CT"
+          "updated": "2026-12-17T14:43Z",
+          "updatedCt": "Thu 8:43 AM CT"
         },
         {
           "id": "injury-nba-phx-markwilliams",
@@ -1023,6 +1033,33 @@
       ],
       "headlines": [
         {
+          "id": "headline-50800936",
+          "headline": "The Jeff Teague experience: From NBA All-Star to podcast star to coach",
+          "blurb": "The former NBA All-Star has found a second act as a podcast star and high school basketball coach, but how much of his unfiltered on-air personality carries over to the court?",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50800936/jeff-teague-pike-high-school-coach-club-520-podcast",
+          "published": "2026-12-17T14:33:07Z",
+          "timeCt": "Thu 8:33 AM CT"
+        },
+        {
+          "id": "headline-50379717",
+          "headline": "2027 NBA draft rankings: Updated list of top 100 prospects, led by Tyran Stokes",
+          "blurb": "Jeremy Woo ranks the top 100 prospects in the 2027 draft class. Which players moved up or got bumped down?",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects",
+          "published": "2026-12-17T10:32:53Z",
+          "timeCt": "Thu 4:32 AM CT"
+        },
+        {
+          "id": "headline-50789886",
+          "headline": "How Kawhi Leonard and the NBA iced out Steve Ballmer and the Clippers",
+          "blurb": "The secretly negotiated agreement not only blindsided the Clippers but eliminated Steve Ballmer's best line of defense, effectively ending the NBA's yearlong investigation once…",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
+          "published": "2026-12-17T11:33:30Z",
+          "timeCt": "Thu 5:33 AM CT"
+        },
+        {
           "id": "headline-50807955",
           "headline": "Portland takes on Indiana on 4-game losing streak",
           "blurb": "Portland Trail Blazers (15-11, eighth in the Western Conference) vs. Indiana Pacers (11-15, ninth in the Eastern Conference)",
@@ -1102,41 +1139,14 @@
           "url": "https://www.espn.com/nba/preview?gameId=401910131",
           "published": "2026-12-17T09:52:33Z",
           "timeCt": "Thu 3:52 AM CT"
-        },
-        {
-          "id": "headline-50807875",
-          "headline": "Memphis plays Houston, aims for 4th straight win",
-          "blurb": "Houston Rockets (20-7, third in the Western Conference) vs. Memphis Grizzlies (19-9, fifth in the Western Conference)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/preview?gameId=401910140",
-          "published": "2026-12-17T09:52:32Z",
-          "timeCt": "Thu 3:52 AM CT"
-        },
-        {
-          "id": "headline-50807872",
-          "headline": "San Antonio plays Chicago, looks for 7th straight home win",
-          "blurb": "Chicago Bulls (11-15, eighth in the Eastern Conference) vs. San Antonio Spurs (23-5, first in the Western Conference)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/preview?gameId=401910144",
-          "published": "2026-12-17T09:49:33Z",
-          "timeCt": "Thu 3:49 AM CT"
-        },
-        {
-          "id": "headline-50807869",
-          "headline": "Orlando takes road win streak into matchup with Brooklyn",
-          "blurb": "Orlando Magic (13-12, seventh in the Eastern Conference) vs. Brooklyn Nets (9-17, 12th in the Eastern Conference)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/preview?gameId=401910137",
-          "published": "2026-12-17T09:48:42Z",
-          "timeCt": "Thu 3:48 AM CT"
         }
       ]
     },
     "NHL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-17T11:26:12Z",
-      "updatedAtCt": "Dec 17, 5:26 AM CT",
+      "updatedAt": "2026-12-17T14:50:41Z",
+      "updatedAtCt": "Dec 17, 8:50 AM CT",
       "note": null,
       "injuries": [
         {
@@ -1326,8 +1336,8 @@
           "player": "Mackenzie Blackwood",
           "status": "Out",
           "injury": "Ankle",
-          "updated": "2026-12-05T22:05Z",
-          "updatedCt": "Sat 4:05 PM CT"
+          "updated": "2026-12-17T14:35Z",
+          "updatedCt": "Thu 8:35 AM CT"
         },
         {
           "id": "injury-nhl-col-nathanmackinnon",
@@ -1414,10 +1424,10 @@
           "team": "DET",
           "teamName": "Detroit Red Wings",
           "player": "Michael Rasmussen",
-          "status": "Day-to-day",
+          "status": "Out",
           "injury": "Lower Body",
-          "updated": "2026-12-16T14:26Z",
-          "updatedCt": "Wed 8:26 AM CT"
+          "updated": "2026-12-17T13:57Z",
+          "updatedCt": "Thu 7:57 AM CT"
         },
         {
           "id": "injury-nhl-det-sammontembeault",
@@ -1426,8 +1436,8 @@
           "player": "Sam Montembeault",
           "status": "IR",
           "injury": "Lower Body",
-          "updated": "2026-11-23T02:02Z",
-          "updatedCt": "Sun 8:02 PM CT"
+          "updated": "2026-12-17T14:30Z",
+          "updatedCt": "Thu 8:30 AM CT"
         },
         {
           "id": "injury-nhl-edm-filiphallander",
@@ -1534,10 +1544,10 @@
           "team": "MTL",
           "teamName": "Montréal Canadiens",
           "player": "Ivan Demidov",
-          "status": "Out",
+          "status": "Day-to-day",
           "injury": "Undisclosed",
-          "updated": "2026-12-15T00:17Z",
-          "updatedCt": "Mon 6:17 PM CT"
+          "updated": "2026-12-17T14:37Z",
+          "updatedCt": "Thu 8:37 AM CT"
         },
         {
           "id": "injury-nhl-mtl-kaidenguhle",
@@ -2114,10 +2124,10 @@
           "team": "VAN",
           "teamName": "Vancouver Canucks",
           "player": "Tom Willander",
-          "status": "Out",
+          "status": "Day-to-day",
           "injury": "Lower Body",
-          "updated": "2026-12-17T06:00Z",
-          "updatedCt": "Thu 12:00 AM CT"
+          "updated": "2026-12-17T14:12Z",
+          "updatedCt": "Thu 8:12 AM CT"
         },
         {
           "id": "injury-nhl-van-zeevbuium",
@@ -2144,10 +2154,10 @@
           "team": "VGK",
           "teamName": "Vegas Golden Knights",
           "player": "Victor Olofsson",
-          "status": "Out",
+          "status": "Day-to-day",
           "injury": "Undisclosed",
-          "updated": "2026-12-17T02:43Z",
-          "updatedCt": "Wed 8:43 PM CT"
+          "updated": "2026-12-17T14:12Z",
+          "updatedCt": "Thu 8:12 AM CT"
         },
         {
           "id": "injury-nhl-wsh-jakobchychrun",
@@ -2191,6 +2201,24 @@
         }
       ],
       "headlines": [
+        {
+          "id": "headline-50803676",
+          "headline": "Wysh List: Will the Minnesota Wild keep Quinn Hughes?",
+          "blurb": "With around one year since the elite defenseman's trade from Vancouver, his future team beyond 2026-27 remains uncertain.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50803676/nhl-2026-27-quinn-hughes-minnesota-wild-trade-rumors-contract-future",
+          "published": "2026-12-17T12:22:36Z",
+          "timeCt": "Thu 6:22 AM CT"
+        },
+        {
+          "id": "headline-50800552",
+          "headline": "NHL Tonight: Keys to Devils-Maple Leafs, Thursday's seven other games",
+          "blurb": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50800552/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
+          "published": "2026-12-17T10:57:15Z",
+          "timeCt": "Thu 4:57 AM CT"
+        },
         {
           "id": "headline-50808011",
           "headline": "Golden Knights take losing streak into home matchup against the Islanders",
@@ -2280,24 +2308,6 @@
           "url": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl",
           "published": "2026-12-17T05:56:27Z",
           "timeCt": "Wed 11:56 PM CT"
-        },
-        {
-          "id": "headline-50806545",
-          "headline": "New York Islanders vs. Colorado Avalanche: Game Highlights",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50806545/game-highlights",
-          "published": "2026-12-17T05:16:34Z",
-          "timeCt": "Wed 11:16 PM CT"
-        },
-        {
-          "id": "headline-50806537",
-          "headline": "Vancouver Canucks vs. Anaheim Ducks: Game Highlights",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50806537/game-highlights",
-          "published": "2026-12-17T05:13:21Z",
-          "timeCt": "Wed 11:13 PM CT"
         }
       ]
     }

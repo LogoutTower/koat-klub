@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T11:26:12Z",
-  "updatedAtCt": "Dec 17, 5:26 AM CT",
+  "updatedAt": "2026-12-17T14:50:41Z",
+  "updatedAtCt": "Dec 17, 8:50 AM CT",
   "timezone": "America/Chicago",
   "staking": "Flat 1 unit on main plays and 0.5 units on longshots. Hit rate is wins divided by wins plus losses. Pushes, voids, and pending picks are not wins. ROI is profit divided by units risked on settled picks that have a price: a stored book price, or -110 on a model-line main play. That -110 is an assumption for the ledger, not a quoted line. Longshots without a book price stay in the hit rate and out of ROI. Top Alt Lines are a separate record. A settled rung uses its posted model price, not the board record.",
   "notes": [],
@@ -1343,6 +1343,11 @@
       "units": 1.0,
       "roiBasis": "assumed-minus-110",
       "freshness": "today",
+      "injury": {
+        "status": "Day-to-day",
+        "newsId": "injury-nba-dal-kyrieirving",
+        "teammatesOut": []
+      },
       "streak": {
         "count": 7,
         "kind": "hot",
