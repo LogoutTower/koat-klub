@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T20:52:56Z",
-  "updatedAtCt": "Dec 17, 2:52 PM CT",
+  "updatedAt": "2026-12-17T20:59:30Z",
+  "updatedAtCt": "Dec 17, 2:59 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -55,9 +55,9 @@
             },
             {
               "id": "hot-2026-12-17|NBA|4395712|points|UNDER|13.5|main",
-              "text": "Andrew Nembhard has cleared 13.5 Points in 7 straight counted games (W7). Bot 81% at that line.",
+              "text": "Andrew Nembhard has cleared 14.5 Points in 8 straight counted games (W8). Bot 81% at that line.",
               "facts": [
-                "W7",
+                "W8",
                 "Bot 81%"
               ],
               "pickId": "2026-12-17|NBA|4395712|points|UNDER|13.5|main",
@@ -187,7 +187,7 @@
           "notes": [
             {
               "id": "b2b-2026-12-17|NBA|4395712|points|UNDER|13.5|main",
-              "text": "Andrew Nembhard is on a back-to-back, 0 days between games. The points projection is 9.8 against 13.5.",
+              "text": "Andrew Nembhard is on a back-to-back, 0 days between games. The points projection is 9.8 against 14.5.",
               "facts": [
                 "0 days rest",
                 "9.8"
@@ -291,10 +291,10 @@
             },
             {
               "id": "edge-2026-12-17|NHL|8479318|points|UNDER|1.5|main",
-              "text": "Auston Matthews UNDER 1.5 Points. Projection 0.50, Bot 92%, L10 9/10, edge 95.",
+              "text": "Auston Matthews UNDER 0.5 Points. Projection 0.50, Bot 92%, L10 6/10, edge 95.",
               "facts": [
                 "Bot 92%",
-                "L10 9/10",
+                "L10 6/10",
                 "edge 95"
               ],
               "pickId": "2026-12-17|NHL|8479318|points|UNDER|1.5|main",
@@ -331,19 +331,6 @@
               "stat": "points"
             },
             {
-              "id": "hot-2026-12-17|NHL|8479318|points|UNDER|1.5|main",
-              "text": "Auston Matthews has cleared 1.5 Points in 6 straight counted games (W6). Bot 92% at that line.",
-              "facts": [
-                "W6",
-                "Bot 92%"
-              ],
-              "pickId": "2026-12-17|NHL|8479318|points|UNDER|1.5|main",
-              "playerId": "8479318",
-              "gameId": "2026020553",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
               "id": "hot-2026-12-17|NHL|8475218|sog|OVER|1.5|main",
               "text": "Mattias Ekholm has cleared 1.5 Shots on Goal in 8 straight counted games (W8). Bot 80% at that line.",
               "facts": [
@@ -353,6 +340,19 @@
               "pickId": "2026-12-17|NHL|8475218|sog|OVER|1.5|main",
               "playerId": "8475218",
               "gameId": "2026020557",
+              "sport": "NHL",
+              "stat": "sog"
+            },
+            {
+              "id": "hot-2026-12-17|NHL|8477942|sog|OVER|1.5|main",
+              "text": "Kevin Fiala has cleared 1.5 Shots on Goal in 6 straight counted games (W6). Bot 80% at that line.",
+              "facts": [
+                "W6",
+                "Bot 80%"
+              ],
+              "pickId": "2026-12-17|NHL|8477942|sog|OVER|1.5|main",
+              "playerId": "8477942",
+              "gameId": "2026020554",
               "sport": "NHL",
               "stat": "sog"
             },
@@ -390,10 +390,10 @@
           "notes": [
             {
               "id": "usage-2026-12-17|NHL|8474586|sog|UNDER|2.5|main",
-              "text": "Jared McCann, Berkly Catton listed out for SEA. Their combined season rate on the absence model is 1.5 points per game. Jordan Eberle UNDER 2.5 Shots on Goal is on the board.",
+              "text": "Berkly Catton listed out for SEA. Their combined season rate on the absence model is 0.8 points per game. Jordan Eberle UNDER 1.5 Shots on Goal is on the board.",
               "facts": [
-                "1.5 ppg out",
-                "Jared McCann, Berkly Catton"
+                "0.8 ppg out",
+                "Berkly Catton"
               ],
               "pickId": "2026-12-17|NHL|8474586|sog|UNDER|2.5|main",
               "playerId": "8474586",
