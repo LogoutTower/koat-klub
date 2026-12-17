@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T20:59:30Z",
-  "updatedAtCt": "Dec 17, 2:59 PM CT",
+  "updatedAt": "2026-12-17T21:44:29Z",
+  "updatedAtCt": "Dec 17, 3:44 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -154,11 +154,11 @@
             },
             {
               "id": "dvp-2026-12-17|NBA|4431680|threes|OVER|1.5|main",
-              "text": "DEN allows 5.9 3-pointers per game to Fs, +1.7 versus the 4.2 league average, rank 1 of the teams with 22 games. Onyeka Okongwu is a F.",
+              "text": "DEN allows 5.7 3-pointers per game to Fs, +1.5 versus the 4.2 league average, rank 1 of the teams with 22 games. Onyeka Okongwu is a F.",
               "facts": [
                 "rank 1",
-                "5.9 allowed",
-                "+1.7 vs avg"
+                "5.7 allowed",
+                "+1.5 vs avg"
               ],
               "pickId": "2026-12-17|NBA|4431680|threes|OVER|1.5|main",
               "playerId": "4431680",
@@ -574,11 +574,11 @@
             },
             {
               "id": "dvp-2026-12-20|NFL|4360939|receptions|UNDER|2.5|main",
-              "text": "PIT allows 12.5 receptions per game to WRs, +2.3 versus the 10.2 league average, rank 4 of the teams with 13 games. Rashod Bateman is a WR.",
+              "text": "PIT allows 12.2 receptions per game to WRs, +2.0 versus the 10.2 league average, rank 4 of the teams with 13 games. Rashod Bateman is a WR.",
               "facts": [
                 "rank 4",
-                "12.5 allowed",
-                "+2.3 vs avg"
+                "12.2 allowed",
+                "+2.0 vs avg"
               ],
               "pickId": "2026-12-20|NFL|4360939|receptions|UNDER|2.5|main",
               "playerId": "4360939",
@@ -771,11 +771,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-18|NBA|4395628|points|OVER|22.5|main",
-              "text": "SAC allows 39.8 points per game to Fs, +3.6 versus the 36.2 league average, rank 3 of the teams with 21 games. Zion Williamson is a F.",
+              "text": "SAC allows 39.8 points per game to Fs, +4.4 versus the 35.4 league average, rank 3 of the teams with 21 games. Zion Williamson is a F.",
               "facts": [
                 "rank 3",
                 "39.8 allowed",
-                "+3.6 vs avg"
+                "+4.4 vs avg"
               ],
               "pickId": "2026-12-18|NBA|4395628|points|OVER|22.5|main",
               "playerId": "4395628",
@@ -785,11 +785,11 @@
             },
             {
               "id": "dvp-2026-12-18|NBA|4397136|points|UNDER|15.5|main",
-              "text": "SAC allows 39.8 points per game to Fs, +3.6 versus the 36.2 league average, rank 3 of the teams with 21 games. Saddiq Bey is a F.",
+              "text": "SAC allows 39.8 points per game to Fs, +4.4 versus the 35.4 league average, rank 3 of the teams with 21 games. Saddiq Bey is a F.",
               "facts": [
                 "rank 3",
                 "39.8 allowed",
-                "+3.6 vs avg"
+                "+4.4 vs avg"
               ],
               "pickId": "2026-12-18|NBA|4397136|points|UNDER|15.5|main",
               "playerId": "4397136",
@@ -799,11 +799,11 @@
             },
             {
               "id": "dvp-2026-12-18|NBA|3064514|assists|UNDER|4.5|main",
-              "text": "ORL allows 8.1 assists per game to Fs, +1.3 versus the 6.8 league average, rank 4 of the teams with 23 games. Julius Randle is a F.",
+              "text": "ORL allows 7.7 assists per game to Fs, +1.1 versus the 6.6 league average, rank 4 of the teams with 23 games. Julius Randle is a F.",
               "facts": [
                 "rank 4",
-                "8.1 allowed",
-                "+1.3 vs avg"
+                "7.7 allowed",
+                "+1.1 vs avg"
               ],
               "pickId": "2026-12-18|NBA|3064514|assists|UNDER|4.5|main",
               "playerId": "3064514",

@@ -2,23 +2,23 @@
   "label": "Walk-forward model check",
   "disclaimer": "Replayed this season's prior games for players on today's slate, using only games already played. Opponent defense and teammate injuries are not applied. Flat 1 unit at -110 is a hypothetical price, not money that was bet. This is not the live receipt record.",
   "overall": {
-    "bets": 3740,
-    "wins": 2201,
-    "losses": 1539,
+    "bets": 3727,
+    "wins": 2193,
+    "losses": 1534,
     "pushes": 0,
-    "hitRate": 0.5885,
-    "unitsProfit": 461.9091,
-    "roi": 0.1235
+    "hitRate": 0.5884,
+    "unitsProfit": 459.6364,
+    "roi": 0.1233
   },
   "bySport": {
     "NBA": {
-      "bets": 881,
-      "wins": 499,
-      "losses": 382,
+      "bets": 868,
+      "wins": 491,
+      "losses": 377,
       "pushes": 0,
-      "hitRate": 0.5664,
-      "unitsProfit": 71.6364,
-      "roi": 0.0813
+      "hitRate": 0.5657,
+      "unitsProfit": 69.3636,
+      "roi": 0.0799
     },
     "NHL": {
       "bets": 2796,
@@ -41,31 +41,31 @@
   },
   "byStat": {
     "NBA:assists": {
-      "bets": 175,
-      "wins": 91,
-      "losses": 84,
+      "bets": 171,
+      "wins": 88,
+      "losses": 83,
       "pushes": 0,
-      "hitRate": 0.52,
-      "unitsProfit": -1.2727,
-      "roi": -0.0073
+      "hitRate": 0.5146,
+      "unitsProfit": -3.0,
+      "roi": -0.0175
     },
     "NBA:points": {
-      "bets": 214,
-      "wins": 121,
-      "losses": 93,
+      "bets": 208,
+      "wins": 117,
+      "losses": 91,
       "pushes": 0,
-      "hitRate": 0.5654,
-      "unitsProfit": 17.0,
-      "roi": 0.0794
+      "hitRate": 0.5625,
+      "unitsProfit": 15.3636,
+      "roi": 0.0739
     },
     "NBA:rebounds": {
-      "bets": 189,
-      "wins": 111,
-      "losses": 78,
+      "bets": 186,
+      "wins": 110,
+      "losses": 76,
       "pushes": 0,
-      "hitRate": 0.5873,
-      "unitsProfit": 22.9091,
-      "roi": 0.1212
+      "hitRate": 0.5914,
+      "unitsProfit": 24.0,
+      "roi": 0.129
     },
     "NBA:threes": {
       "bets": 303,
@@ -167,5 +167,5 @@
       "roi": 0.1814
     }
   },
-  "generatedAt": "2026-12-17T20:59:30Z"
+  "generatedAt": "2026-12-17T21:44:29Z"
 }
