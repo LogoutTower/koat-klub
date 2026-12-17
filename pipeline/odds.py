@@ -19,7 +19,7 @@ from urllib.error import HTTPError
 from pipeline.model import american_to_implied, counting_logs
 from pipeline.odds_budget import CREDIT_FLOOR, select_calls
 from pipeline.player_file import stat_value
-from pipeline.util import CT, HttpClient, fold_name, now_ct, parse_dt
+from pipeline.util import CT, UTC, HttpClient, fold_name, iso_z, now_ct, parse_dt
 
 ODDS_TTL = 20 * 3600
 
@@ -120,13 +120,13 @@ def fetch_targeted_odds(client: HttpClient, slate: date, wants: list[dict], stat
             remaining = meta["remaining"]
         elif remaining is not None:
             remaining = max(0, int(remaining) - cost)
-        sport = "NBA" if call["sport_key"] == "basketball_nba" else "NHL"
+        sport = SPORT_BY_KEY.get(call["sport_key"], "NHL")
         if isinstance(detail, dict):
             try:
                 start = parse_dt(detail.get("commence_time") or "")
             except ValueError:
                 start = moment
-            offers.extend(_offers_from_event(detail, sport, start))
+            offers.extend(_offers_from_event(detail, sport, iso_z(start)))
         if remaining is not None and remaining < CREDIT_FLOOR:
             errors.append("Stopped the odds pull so at least 40 credits stay on the free plan.")
             break
@@ -145,7 +145,7 @@ def fetch_targeted_odds(client: HttpClient, slate: date, wants: list[dict], stat
     note = state.get("note") or plan["note"]
     if unmatched:
         errors.append(f"{len(unmatched)} props had no matching event on the slate.")
-        return _result(offers, queried, note, bool(offers), state, errors)
+    return _result(offers, queried, note, bool(offers), state, errors)
 
 
 def _event_odds(client: HttpClient, sport_key: str, event_id: str, markets: str, key: str, allow_network: bool):
@@ -185,7 +185,7 @@ def _public_error(error: Exception) -> str:
     return text[:180]
 
 
-def _offers_from_event(event: dict, sport: str, start: datetime) -> list[dict]:
+def _offers_from_event(event: dict, sport: str, start: datetime | str) -> list[dict]:
     home = event.get("home_team") or ""
     away = event.get("away_team") or ""
     rows: list[dict] = []
@@ -378,6 +378,7 @@ def book_rows(offers: list[dict], direction: str) -> list[dict]:
 
 STAT_MARKET = {stat: market for market, stat in MARKET_STAT.items()}
 SPORT_KEY = {"NBA": "basketball_nba", "NHL": "icehockey_nhl", "NFL": "americanfootball_nfl"}
+SPORT_BY_KEY = {value: key for key, value in SPORT_KEY.items()}
 
 
 def lookup_stat(pick: dict) -> str:
@@ -669,6 +670,16 @@ def _read_state(path) -> dict:
     return loaded if isinstance(loaded, dict) else {"month": "", "used": 0, "remaining": None, "day": "", "pulled": False, "offers": [], "queried": []}
 
 
+def _json_default(value):
+    """Serialize dates as ISO-8601 so odds_state.json always saves."""
+    if isinstance(value, datetime):
+        moment = value if value.tzinfo is not None else value.replace(tzinfo=UTC)
+        return moment.astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+    if isinstance(value, date):
+        return value.isoformat()
+    raise TypeError(f"Object of type {type(value).__name__} is not JSON serializable")
+
+
 def _write_state(path, state: dict) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(state, indent=2) + "\n")
+    path.write_text(json.dumps(state, indent=2, default=_json_default) + "\n")
