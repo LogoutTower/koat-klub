@@ -8,6 +8,7 @@ from __future__ import annotations
 
 from datetime import date
 
+from pipeline.model import counting_logs
 from pipeline.types import GameInfo, LogGame, PlayerSpot, SportSlate
 from pipeline.util import ordinal
 
@@ -111,10 +112,17 @@ def _key(spot: PlayerSpot) -> str:
     return f"{spot.sport}:{spot.player_id}"
 
 
+def _played(spot: PlayerSpot) -> tuple[list[LogGame], list[LogGame]]:
+    logs = counting_logs(spot.logs, spot.sport)
+    history = counting_logs(spot.history or spot.logs, spot.sport)
+    target = (spot.opponent or "").upper()
+    h2h = [game for game in history if (game.opponent or "").upper() == target]
+    return logs, h2h
+
+
 def _player_record(spot: PlayerSpot, lines: dict[tuple, dict]) -> dict:
-    current_ids = {game.game_id for game in spot.logs}
-    history = spot.history or spot.logs
-    h2h = [game for game in history if (game.opponent or "").upper() == (spot.opponent or "").upper()]
+    logs, h2h = _played(spot)
+    current_ids = {game.game_id for game in logs}
     summary = {}
     line_map = {}
     directions = {}
@@ -125,7 +133,7 @@ def _player_record(spot: PlayerSpot, lines: dict[tuple, dict]) -> dict:
         if line is not None and direction:
             line_map[stat] = line
             directions[stat] = direction
-        summary[stat] = _summary(spot.logs, h2h, stat, line, direction)
+        summary[stat] = _summary(logs, h2h, stat, line, direction)
     return {
         "sport": spot.sport,
         "playerId": spot.player_id,
@@ -135,11 +143,11 @@ def _player_record(spot: PlayerSpot, lines: dict[tuple, dict]) -> dict:
         "opponent": spot.opponent,
         "gameId": spot.game_id,
         "headshot": spot.headshot,
-        "minutes": _minutes(spot.logs),
+        "minutes": _minutes(logs),
         "lines": line_map,
         "directions": directions,
         "summary": summary,
-        "recent": [_game_row(game, prior=False) for game in spot.logs[-10:]],
+        "recent": [_game_row(game, prior=False) for game in logs[-10:]],
         "h2h": [_game_row(game, prior=game.game_id not in current_ids) for game in h2h],
     }
 
@@ -247,12 +255,12 @@ def _category(slate, game, stat: str, label: str, group: str, spots: list[Player
         posted = lines.get((spot.sport, spot.player_id, stat))
         line = float(posted["line"]) if posted else None
         direction = posted["direction"] if posted else None
-        h2h = [item for item in (spot.history or spot.logs) if (item.opponent or "").upper() == (spot.opponent or "").upper()]
-        summary = _summary(spot.logs, h2h, stat, line, direction)
+        logs, h2h = _played(spot)
+        summary = _summary(logs, h2h, stat, line, direction)
         if summary["season"] is None and summary["l5"] is None and summary["l10"] is None:
             continue
-        home_logs = [item for item in spot.logs if item.home]
-        away_logs = [item for item in spot.logs if not item.home]
+        home_logs = [item for item in logs if item.home]
+        away_logs = [item for item in logs if not item.home]
         home_values = _recorded(home_logs, stat)
         away_values = _recorded(away_logs, stat)
         rows.append(
@@ -261,7 +269,7 @@ def _category(slate, game, stat: str, label: str, group: str, spots: list[Player
                 "player": spot.player,
                 "team": spot.team,
                 "position": spot.position,
-                "minutes": _minutes(spot.logs),
+                "minutes": _minutes(logs),
                 "season": summary["season"],
                 "l5": summary["l5"],
                 "l10": summary["l10"],

@@ -136,6 +136,37 @@ class PlayerFileTest(unittest.TestCase):
         self.assertIsNone(pra["players"][0]["line"])
         self.assertIsNone(pra["players"][0]["l10Hits"])
 
+    def test_zero_and_token_minutes_stay_out_of_the_chart_and_splits(self):
+        played = [
+            game(day, "NYK", {"points": 10, "rebounds": 6, "assists": 2}, minutes=20, game_id=f"nyk-{day}")
+            for day in range(1, 11)
+        ]
+        dnp = game(20, "DET", {"points": 0, "rebounds": 0, "assists": 0}, minutes=0, game_id="dnp")
+        cameo = game(21, "DET", {"points": 0, "rebounds": 0, "assists": 0, "threes": 0, "steals": 0, "blocks": 0}, minutes=2, game_id="cameo")
+        player = spot(played + [dnp, cameo], history=played + [dnp, cameo], opponent="DET")
+        payload = build_player_file(date(2026, 12, 16), [slate_with([player])], [])
+        record = payload["players"]["NBA:1"]
+        self.assertTrue(all(row["minutes"] >= 3 for row in record["recent"]))
+        self.assertFalse(any(row["minutes"] < 3 for row in record["recent"]))
+        self.assertEqual(record["h2h"], [])
+        self.assertIsNone(record["summary"]["rebounds"]["h2h"])
+        self.assertIsNone(record["summary"]["rebounds"]["h2hN"])
+        self.assertEqual(record["summary"]["rebounds"]["l5"], 6)
+        self.assertEqual(record["summary"]["rebounds"]["season"], 6)
+        table = next(cat for cat in payload["games"]["g1"]["categories"] if cat["id"] == "rebounds")
+        self.assertEqual(table["players"][0]["l5"], 6)
+        self.assertEqual(table["players"][0]["minutes"], 20)
+        nhl_logs = [game(day, "VGK", {"goals": 0, "assists": 0, "points": 0, "sog": 2}, minutes=12, game_id=f"nhl-{day}") for day in range(1, 6)]
+        scratch = game(8, "VGK", {"goals": 0, "assists": 0, "points": 0, "sog": 0}, minutes=0, game_id="scratch")
+        skater = spot(nhl_logs + [scratch], history=nhl_logs + [scratch], position="C", player_id="8", opponent="VGK")
+        skater.sport = "NHL"
+        skater.player = "Skater"
+        nhl = build_player_file(date(2026, 12, 16), [slate_with([skater], sport="NHL")], [])
+        row = nhl["players"]["NHL:8"]
+        self.assertEqual(len(row["recent"]), 5)
+        self.assertEqual(row["h2h"] and len(row["h2h"]), 5)
+        self.assertTrue(all(item["minutes"] > 0 for item in row["h2h"]))
+
     def test_a_failed_sport_keeps_the_previous_player_file(self):
         previous = {
             "slateDate": "2026-12-16",

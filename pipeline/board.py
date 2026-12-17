@@ -9,6 +9,7 @@ from pipeline.model import (
     NHL_STATS,
     STAT_LABELS,
     SpotContext,
+    counting_logs,
     double_double_probability,
     finish_eval,
     estimated_american,
@@ -419,7 +420,7 @@ def _pack(
 
 
 def _h2h_fields(spot: PlayerSpot, stat: str, line: float, direction: str, kind: str) -> dict:
-    info = h2h_summary(spot.history or spot.logs, stat, spot.opponent, line, direction)
+    info = h2h_summary(spot.history or spot.logs, stat, spot.opponent, line, direction, sport=spot.sport)
     games = info["h2hGames"]
     display = None
     if games:
@@ -472,10 +473,11 @@ def _why_top5(pick: dict, spot: PlayerSpot | None) -> list[str]:
         f"L5 {_avg_text(pick, 'l5Avg')} and L10 {_avg_text(pick, 'l10Avg')} next to a "
         f"{_avg_text(pick, 'seasonAvg')} season average"
     )
-    if spot and spot.logs:
-        recent = spot.logs[-5:]
+    played = counting_logs(spot.logs, spot.sport) if spot and spot.logs else []
+    if played:
+        recent = played[-5:]
         recent_minutes = sum(game.minutes for game in recent) / len(recent)
-        season_minutes = sum(game.minutes for game in spot.logs) / len(spot.logs)
+        season_minutes = sum(game.minutes for game in played) / len(played)
         unit = "TOI" if pick.get("sport") == "NHL" else "Minutes"
         form += f". {unit} {recent_minutes:.0f} over the last 5 vs {season_minutes:.0f} on the season"
     bullets.append(form + ".")
@@ -566,7 +568,7 @@ def _window(logs, predicate):
 
 
 def _double_double(slate, spot, rest, offers) -> dict | None:
-    logs = spot.logs
+    logs = counting_logs(spot.logs, slate.sport)
     if len(logs) < 10:
         return None
     ctx = _context(slate, spot, "points", rest)
@@ -655,7 +657,7 @@ def _double_double(slate, spot, rest, offers) -> dict | None:
 
 
 def _counting_longshot(slate, spot, rest, *, stat, label, line, threshold, low, high, offers, market_stat, point):
-    logs = spot.logs
+    logs = counting_logs(spot.logs, slate.sport)
     if len(logs) < 10:
         return None
     ctx = _context(slate, spot, stat, rest)

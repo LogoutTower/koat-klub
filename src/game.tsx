@@ -1,5 +1,6 @@
 import { PropCard } from "./components";
 import { GameStats } from "./gameStats";
+import { activePropFilter, PROP_FILTERS, propInFilter, visiblePropFilters } from "./playerMath";
 import type { Game, GameStatBlock, Pick, StatRow } from "./types";
 
 export function GameView({
@@ -17,6 +18,8 @@ export function GameView({
   statsLoading,
   statsError,
   onOpenStat,
+  propFilter,
+  onPropFilter,
 }: {
   game: Game;
   props: Pick[];
@@ -32,10 +35,21 @@ export function GameView({
   statsLoading?: boolean;
   statsError?: boolean;
   onOpenStat?: (row: StatRow, stat: string) => void;
+  propFilter: string;
+  onPropFilter: (id: string) => void;
 }) {
-  const ranked = [...props].sort((a, b) => b.edgeScore - a.edgeScore || b.prob - a.prob);
+  const categoryIds = (stats?.categories ?? [])
+    .filter((category) => category.players.length > 0)
+    .map((category) => category.id);
+  const chips = visiblePropFilters(game.sport, props.map((pick) => pick.stat), categoryIds);
+  const active = activePropFilter(propFilter, chips);
+  const activeChip = (PROP_FILTERS[game.sport] ?? []).find((chip) => chip.id === active);
+  const ranked = [...props]
+    .filter((pick) => propInFilter(pick.stat, active, game.sport))
+    .sort((a, b) => b.edgeScore - a.edgeScore || b.prob - a.prob);
   const homeBest = ranked.find((pick) => pick.team === game.home);
   const awayBest = ranked.find((pick) => pick.team === game.away);
+  const filterLabel = activeChip && active !== "all" ? activeChip.label : "";
   const markets = game.teamMarkets;
   return (
     <section>
@@ -71,14 +85,30 @@ export function GameView({
           </>
         )}
       </article>
+      {chips.length > 0 && (
+        <div className="prop-filters" role="group" aria-label="Prop filters">
+          {chips.map((chip) => (
+            <button
+              key={chip.id}
+              type="button"
+              className="chip"
+              aria-pressed={chip.id === active}
+              onClick={() => onPropFilter(chip.id)}
+            >
+              {chip.label}
+            </button>
+          ))}
+        </div>
+      )}
       <GameStats
         sport={game.sport}
         block={stats}
         loading={Boolean(statsLoading)}
         error={Boolean(statsError)}
         onPlayer={(row, stat) => onOpenStat?.(row, stat)}
+        filterId={active}
       />
-      <h3 className="section-label">Best on each team</h3>
+      <h3 className="section-label">{filterLabel ? `Best on each team · ${filterLabel}` : "Best on each team"}</h3>
       <div className="list">
         {awayBest ? (
           <PropCard
@@ -92,7 +122,7 @@ export function GameView({
             onOpenPlayer={onOpenPlayer ? () => onOpenPlayer(awayBest) : undefined}
           />
         ) : (
-          <div className="empty"><strong>No {game.away} prop</strong><p>Nobody on {game.away} cleared a model side.</p></div>
+          <div className="empty"><strong>No {game.away}{filterLabel ? ` ${filterLabel}` : ""} prop</strong><p>Nobody on {game.away} cleared a {filterLabel || "model"} side.</p></div>
         )}
         {homeBest ? (
           <PropCard
@@ -106,14 +136,14 @@ export function GameView({
             onOpenPlayer={onOpenPlayer ? () => onOpenPlayer(homeBest) : undefined}
           />
         ) : (
-          <div className="empty"><strong>No {game.home} prop</strong><p>Nobody on {game.home} cleared a model side.</p></div>
+          <div className="empty"><strong>No {game.home}{filterLabel ? ` ${filterLabel}` : ""} prop</strong><p>Nobody on {game.home} cleared a {filterLabel || "model"} side.</p></div>
         )}
       </div>
-      <h3 className="section-label">Every prop, best edge first</h3>
+      <h3 className="section-label">{filterLabel ? `Every ${filterLabel} prop, best edge first` : "Every prop, best edge first"}</h3>
       {ranked.length === 0 ? (
         <div className="empty">
-          <strong>No player props</strong>
-          <p>The model did not have a side for anyone in this game.</p>
+          <strong>{filterLabel ? `No ${filterLabel} props` : "No player props"}</strong>
+          <p>{filterLabel ? `Nothing in this game is a ${filterLabel} side.` : "The model did not have a side for anyone in this game."}</p>
         </div>
       ) : (
         <div className="list">

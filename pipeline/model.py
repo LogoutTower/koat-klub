@@ -13,7 +13,7 @@ import math
 from dataclasses import dataclass
 
 from pipeline.types import Eval, LogGame
-from pipeline.util import clamp
+from pipeline.util import clamp, minutes_count
 
 NBA_STATS = ("points", "rebounds", "assists", "threes")
 NHL_STATS = ("points", "goals", "assists", "sog")
@@ -176,7 +176,13 @@ def venue_factor(logs: list[LogGame], stat: str, home: bool, sport: str) -> floa
     return 1.020 if home else 0.985
 
 
+def counting_logs(logs: list[LogGame], sport: str = "") -> list[LogGame]:
+    """Drop games that did not really play. See minutes_count."""
+    return [game for game in logs if minutes_count(game.minutes, sport)]
+
+
 def project_mean(logs: list[LogGame], stat: str, ctx: SpotContext) -> float:
+    logs = counting_logs(logs, ctx.sport)
     if len(logs) < 5:
         return 0.0
     recent = logs[-5:]
@@ -191,7 +197,8 @@ def project_mean(logs: list[LogGame], stat: str, ctx: SpotContext) -> float:
     mean *= ctx.opp_factor
     mean *= ctx.injury_factor
     if ctx.opponent:
-        mean *= h2h_factor(ctx.h2h_logs if ctx.h2h_logs is not None else logs, stat, ctx.opponent)
+        h2h = counting_logs(ctx.h2h_logs if ctx.h2h_logs is not None else logs, ctx.sport)
+        mean *= h2h_factor(h2h, stat, ctx.opponent)
     if ctx.sport == "NHL" and ctx.rest_days is not None and ctx.rest_days <= 0:
         mean *= 0.97
     season_avg = _avg(logs, stat)
@@ -216,8 +223,15 @@ def h2h_factor(logs: list[LogGame], stat: str, opponent: str) -> float:
     return clamp(_avg(meetings, stat) / baseline, 0.96, 1.04)
 
 
-def h2h_summary(logs: list[LogGame], stat: str, opponent: str, line: float, direction: str) -> dict:
-    meetings = h2h_games(logs, opponent)
+def h2h_summary(
+    logs: list[LogGame],
+    stat: str,
+    opponent: str,
+    line: float,
+    direction: str,
+    sport: str = "",
+) -> dict:
+    meetings = h2h_games(counting_logs(logs, sport), opponent)
     games = len(meetings)
     if games == 0:
         return {"h2hGames": 0, "h2hHits": 0, "h2hAvg": None, "h2hOpponent": opponent}
@@ -232,6 +246,7 @@ def h2h_summary(logs: list[LogGame], stat: str, opponent: str, line: float, dire
 
 def slow_mean(logs: list[LogGame], stat: str, ctx: SpotContext) -> float:
     """Season pace with venue and opponent only. Form, rest, and injuries stay out."""
+    logs = counting_logs(logs, ctx.sport)
     if not logs:
         return 0.0
     mean = _avg(logs, stat)
@@ -267,6 +282,7 @@ def finish_eval(
     *,
     line: float | None = None,
 ) -> Eval | None:
+    logs = counting_logs(logs, sport)
     if len(logs) < 8:
         return None
     mean = project_mean(logs, stat, ctx)

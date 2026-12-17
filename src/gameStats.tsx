@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { hitText, showNum, digitsFor } from "./playerMath";
 import type { GameStatBlock, StatCategory, StatRow } from "./types";
 
@@ -8,16 +7,17 @@ export function GameStats({
   loading,
   error,
   onPlayer,
+  filterId,
 }: {
   sport: string;
   block: GameStatBlock | undefined;
   loading: boolean;
   error: boolean;
   onPlayer: (row: StatRow, stat: string) => void;
+  filterId: string;
 }) {
   const groups = groupCategories(block?.categories ?? []);
-  const [groupId, setGroupId] = useState(groups[0]?.id ?? "");
-  const selected = groups.find((group) => group.id === groupId) ?? groups[0];
+  const shown = !filterId || filterId === "all" ? groups : groups.filter((group) => group.id === filterId);
   return (
     <section className="game-stats">
       <h3 className="section-label">Game stats</h3>
@@ -32,22 +32,12 @@ export function GameStats({
             {block.paceNote}
           </p>
           <p className="fine">{block.splitNote}</p>
-          <div className="scroller" aria-label="Stat categories">
-            {groups.map((group) => (
-              <button
-                key={group.id}
-                type="button"
-                className="chip"
-                aria-pressed={group.id === selected?.id}
-                onClick={() => setGroupId(group.id)}
-              >
-                {group.label}
-              </button>
-            ))}
-          </div>
-          {selected?.categories.map((category) => (
-            <CategoryTable key={category.id} sport={sport} category={category} onPlayer={onPlayer} />
-          ))}
+          {shown.length === 0 && <p className="note">No published logs for this stat.</p>}
+          {shown.map((group) =>
+            group.categories.map((category) => (
+              <CategoryTable key={category.id} sport={sport} category={category} onPlayer={onPlayer} />
+            )),
+          )}
         </>
       )}
     </section>

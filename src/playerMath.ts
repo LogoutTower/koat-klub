@@ -57,6 +57,51 @@ export function hitText(hits: number | null | undefined, games: number | null | 
   return `${hits}/${games}`;
 }
 
+export interface PropFilter {
+  id: string;
+  label: string;
+  stats: string[];
+}
+
+export const PROP_FILTERS: Record<string, PropFilter[]> = {
+  NBA: [
+    { id: "all", label: "All", stats: [] },
+    { id: "points", label: "Points", stats: ["points"] },
+    { id: "rebounds", label: "Rebounds", stats: ["rebounds"] },
+    { id: "assists", label: "Assists", stats: ["assists"] },
+    { id: "threes", label: "3PM", stats: ["threes"] },
+    { id: "pra", label: "PRA", stats: ["pra"] },
+    { id: "steals_blocks", label: "Stl/Blk", stats: ["steals", "blocks"] },
+  ],
+  NHL: [
+    { id: "all", label: "All", stats: [] },
+    { id: "sog", label: "Shots", stats: ["sog"] },
+    { id: "points", label: "Points", stats: ["points"] },
+    { id: "goals", label: "Goals", stats: ["goals"] },
+    { id: "assists", label: "Assists", stats: ["assists"] },
+    { id: "saves", label: "Saves", stats: ["saves"] },
+  ],
+};
+
+export function visiblePropFilters(sport: string, propStats: string[], categoryIds: string[]): PropFilter[] {
+  const chips = PROP_FILTERS[sport] ?? [];
+  const present = new Set([...propStats, ...categoryIds]);
+  const specific = chips.filter((chip) => chip.id !== "all" && chip.stats.some((stat) => present.has(stat)));
+  if (!specific.length) return [];
+  return [chips[0], ...specific];
+}
+
+export function activePropFilter(remembered: string, visible: PropFilter[]): string {
+  if (visible.some((chip) => chip.id === remembered)) return remembered;
+  return "all";
+}
+
+export function propInFilter(stat: string, filterId: string, sport: string): boolean {
+  if (!filterId || filterId === "all") return true;
+  const chip = (PROP_FILTERS[sport] ?? []).find((item) => item.id === filterId);
+  return Boolean(chip && chip.stats.includes(stat));
+}
+
 export function filterProps<T extends Searchable>(rows: T[], query: string): T[] {
   const tokens = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
   if (!tokens.length) return [];

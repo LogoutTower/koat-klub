@@ -6,7 +6,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date
 
 from pipeline.types import GameInfo, LogGame, PlayerSpot, SportSlate, TeamDefense
-from pipeline.util import HttpClient, fold_name, merge_logs, parse_dt, parse_minutes
+from pipeline.util import HttpClient, fold_name, merge_logs, minutes_count, parse_dt, parse_minutes
 
 SCHEDULE = "https://api-web.nhle.com/v1/schedule/{day}"
 STANDINGS = "https://api-web.nhle.com/v1/standings/now"
@@ -429,7 +429,7 @@ def _parse_logs(payload: dict, slate: date) -> list[LogGame]:
         if played >= slate:
             continue
         minutes = parse_minutes(game.get("toi"))
-        if minutes <= 0:
+        if not minutes_count(minutes, "NHL"):
             continue
         logs.append(
             LogGame(

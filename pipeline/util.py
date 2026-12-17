@@ -82,6 +82,20 @@ def parse_minutes(value: object) -> float:
         return 0.0
 
 
+def minutes_count(minutes: float | None, sport: str) -> bool:
+    """True when a game belongs in averages, hit rates, and the model.
+
+    Missing minutes and 0:00 never count, including an NHL line with 0:00
+    time on ice. An NBA check-in under 3 minutes is not a sample either:
+    a 2:00 line with a zero box was being read as a head-to-head game.
+    """
+    if minutes is None or minutes <= 0:
+        return False
+    if sport == "NBA" and minutes < 3:
+        return False
+    return True
+
+
 def num(value: object) -> float:
     if value is None:
         return 0.0

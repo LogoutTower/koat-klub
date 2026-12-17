@@ -10,6 +10,7 @@ from pipeline.grader import bucket, parse_nba_box, parse_nhl_box
 from pipeline.model import (
     SpotContext,
     book_half,
+    counting_logs,
     double_double_probability,
     finish_eval,
     estimated_american,
@@ -28,7 +29,7 @@ from pipeline.odds import best_number, book_rows, book_side_price, implied_edge,
 from pipeline.team_model import project_match
 from pipeline.run_daily import merge_picks
 from pipeline.types import LogGame, PlayerSpot, TeamDefense
-from pipeline.util import fold_name, made_of, parse_minutes
+from pipeline.util import fold_name, made_of, minutes_count, parse_minutes
 
 
 def make_logs(values: list[float], *, minutes: float = 32, step_days: int = 2, stat: str = "points") -> list[LogGame]:
@@ -167,6 +168,62 @@ class MathTests(unittest.TestCase):
         self.assertEqual(summary["h2hOpponent"], "BOS")
         self.assertTrue(implied_edge(0.40, 200))
         self.assertFalse(implied_edge(0.40, -150))
+
+    def test_zero_and_token_minutes_are_not_a_sample(self):
+        """A 0:00 line and a 2:00 zero box do not count. NHL keeps TOI above 0."""
+        self.assertFalse(minutes_count(None, "NBA"))
+        self.assertFalse(minutes_count(0, "NHL"))
+        self.assertFalse(minutes_count(2, "NBA"))
+        self.assertTrue(minutes_count(2.2, "NHL"))
+        logs = make_logs([10, 12, 14, 16, 18, 20, 22, 24], stat="rebounds")
+        dnp = make_logs([0], minutes=0, stat="rebounds")[0]
+        dnp.game_id = "dnp"
+        dnp.opponent = "DET"
+        cameo = make_logs([0], minutes=2, stat="rebounds")[0]
+        cameo.game_id = "cameo"
+        cameo.opponent = "DET"
+        real = make_logs([8], minutes=24, stat="rebounds")[0]
+        real.game_id = "real"
+        real.opponent = "DET"
+        mixed = logs + [dnp, cameo, real]
+        counted = counting_logs(mixed, "NBA")
+        self.assertEqual([game.game_id for game in counted], [game.game_id for game in logs] + ["real"])
+        ctx = SpotContext(
+            sport="NBA",
+            home=True,
+            rest_days=1,
+            opp_factor=1.0,
+            injury_factor=1.0,
+            opponent="DET",
+            h2h_logs=mixed,
+        )
+        clean = SpotContext(
+            sport="NBA",
+            home=True,
+            rest_days=1,
+            opp_factor=1.0,
+            injury_factor=1.0,
+            opponent="DET",
+            h2h_logs=logs + [real],
+        )
+        self.assertAlmostEqual(project_mean(mixed, "rebounds", ctx), project_mean(logs + [real], "rebounds", clean))
+        summary = h2h_summary(mixed, "rebounds", "DET", 5.5, "OVER", sport="NBA")
+        self.assertEqual(summary["h2hGames"], 1)
+        self.assertEqual(summary["h2hHits"], 1)
+        self.assertEqual(summary["h2hAvg"], 8.0)
+        evaluation = finish_eval(mixed, "rebounds", "NBA", ctx)
+        untouched = finish_eval(logs + [real], "rebounds", "NBA", clean)
+        self.assertIsNotNone(evaluation)
+        self.assertEqual(evaluation.sample, untouched.sample)
+        self.assertEqual(evaluation.sample, 9)
+        self.assertAlmostEqual(evaluation.l5_avg, untouched.l5_avg)
+        self.assertAlmostEqual(evaluation.season_avg, untouched.season_avg)
+        short = make_logs([1], minutes=2.2, stat="saves")[0]
+        zero = make_logs([0], minutes=0, stat="saves")[0]
+        zero.game_id = "zero-toi"
+        kept = counting_logs([short, zero], "NHL")
+        self.assertEqual(len(kept), 1)
+        self.assertEqual(kept[0].minutes, 2.2)
 
     def test_double_double_and_poisson_stay_in_range(self):
         self.assertTrue(is_double_double({"points": 22, "rebounds": 11, "assists": 3}))

@@ -616,13 +616,24 @@ details.how p { color: var(--muted); font-size: 13px; line-height: 1.5; }
   .list { grid-template-columns: 1fr 1fr; }
   .record-grid { grid-template-columns: repeat(4, 1fr); }
 }
+.prop-filters {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 8px;
+  overflow-x: auto;
+  margin: 12px -16px 4px;
+  padding: 2px 16px 10px;
+  scrollbar-width: none;
+}
+.prop-filters::-webkit-scrollbar { display: none; }
 .global-search {
   position: sticky;
   top: 0;
-  z-index: 16;
-  margin: 8px -16px 0;
-  padding: 8px 16px 10px;
-  background: rgba(6, 6, 8, 0.94);
+  z-index: 18;
+  margin: 0 -16px;
+  padding: 12px 16px 14px;
+  background: #060608;
+  border-bottom: 1px solid var(--line);
 }
 .search-label {
   display: grid;

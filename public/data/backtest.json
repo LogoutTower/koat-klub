@@ -2,23 +2,23 @@
   "label": "Walk-forward model check",
   "disclaimer": "Replayed this season's prior games for players on today's slate, using only games already played. Opponent defense and teammate injuries are not applied. Flat 1 unit at -110 is a hypothetical price, not money that was bet. This is not the live receipt record.",
   "overall": {
-    "bets": 1387,
-    "wins": 812,
-    "losses": 575,
+    "bets": 1378,
+    "wins": 809,
+    "losses": 569,
     "pushes": 0,
-    "hitRate": 0.5854,
-    "unitsProfit": 163.1818,
-    "roi": 0.1177
+    "hitRate": 0.5871,
+    "unitsProfit": 166.4545,
+    "roi": 0.1208
   },
   "bySport": {
     "NBA": {
-      "bets": 680,
-      "wins": 381,
-      "losses": 299,
+      "bets": 671,
+      "wins": 378,
+      "losses": 293,
       "pushes": 0,
-      "hitRate": 0.5603,
-      "unitsProfit": 47.3636,
-      "roi": 0.0697
+      "hitRate": 0.5633,
+      "unitsProfit": 50.6364,
+      "roi": 0.0755
     },
     "NHL": {
       "bets": 707,
@@ -41,31 +41,31 @@
       "roi": 0.04
     },
     "NBA:points": {
-      "bets": 172,
+      "bets": 171,
       "wins": 98,
-      "losses": 74,
+      "losses": 73,
       "pushes": 0,
-      "hitRate": 0.5698,
-      "unitsProfit": 15.0909,
-      "roi": 0.0877
+      "hitRate": 0.5731,
+      "unitsProfit": 16.0909,
+      "roi": 0.0941
     },
     "NBA:rebounds": {
-      "bets": 142,
-      "wins": 79,
-      "losses": 63,
+      "bets": 139,
+      "wins": 78,
+      "losses": 61,
       "pushes": 0,
-      "hitRate": 0.5563,
-      "unitsProfit": 8.8182,
-      "roi": 0.0621
+      "hitRate": 0.5612,
+      "unitsProfit": 9.9091,
+      "roi": 0.0713
     },
     "NBA:threes": {
-      "bets": 232,
-      "wins": 131,
-      "losses": 101,
+      "bets": 227,
+      "wins": 129,
+      "losses": 98,
       "pushes": 0,
-      "hitRate": 0.5647,
-      "unitsProfit": 18.0909,
-      "roi": 0.078
+      "hitRate": 0.5683,
+      "unitsProfit": 19.2727,
+      "roi": 0.0849
     },
     "NHL:assists": {
       "bets": 125,
@@ -104,5 +104,5 @@
       "roi": 0.1128
     }
   },
-  "generatedAt": "2026-12-17T01:02:09Z"
+  "generatedAt": "2026-12-17T01:29:51Z"
 }

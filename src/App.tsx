@@ -38,6 +38,7 @@ export function App() {
   const [logs, setLogs] = useState<PlayersFile | null>(null);
   const [logsState, setLogsState] = useState<"idle" | "loading" | "ready" | "error">("idle");
   const [sheet, setSheet] = useState<SheetRequest | null>(null);
+  const [propFilter, setPropFilter] = useState<{ NBA: string; NHL: string }>({ NBA: "all", NHL: "all" });
 
   useEffect(() => {
     const base = import.meta.env.BASE_URL;
@@ -302,6 +303,8 @@ export function App() {
                 statsLoading={logsState === "idle" || logsState === "loading"}
                 statsError={logsState === "error"}
                 onOpenStat={openStat}
+                propFilter={propFilter[view]}
+                onPropFilter={(id) => setPropFilter((current) => ({ ...current, [view]: id }))}
               />
             ) : (
             <>

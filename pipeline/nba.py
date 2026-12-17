@@ -7,7 +7,7 @@ from datetime import date
 
 from pipeline.model import is_double_double
 from pipeline.types import GameInfo, LogGame, PlayerSpot, SportSlate, TeamDefense
-from pipeline.util import CT, HttpClient, fold_name, made_of, merge_logs, num, parse_dt, parse_minutes
+from pipeline.util import CT, HttpClient, fold_name, made_of, merge_logs, minutes_count, num, parse_dt, parse_minutes
 
 SCOREBOARD = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={ymd}"
 STANDINGS = "https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"
@@ -303,7 +303,7 @@ def _parse_logs(payload: dict, slate: date) -> list[LogGame]:
                     if index < len(stats):
                         cells[label] = stats[index]
                 minutes = parse_minutes(cells.get("MIN"))
-                if minutes <= 0:
+                if not minutes_count(minutes, "NBA"):
                     continue
                 ct_date = parse_dt(meta["gameDate"]).astimezone(CT).date()
                 if ct_date >= slate:
