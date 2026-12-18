@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T19:03:58Z",
-  "updatedAtCt": "Dec 18, 1:03 PM CT",
+  "updatedAt": "2026-12-18T19:09:53Z",
+  "updatedAtCt": "Dec 18, 1:09 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -125,26 +125,12 @@
           "title": "Weaknesses to attack",
           "notes": [
             {
-              "id": "dvp-2026-12-18|NBA|4395628|points|OVER|22.5|main",
-              "text": "SAC allows 38.1 points per game to Fs, +3.1 versus the 35.0 league average, rank 4 of the teams with 22 games. Zion Williamson is a F.",
-              "facts": [
-                "rank 4",
-                "38.1 allowed",
-                "+3.1 vs avg"
-              ],
-              "pickId": "2026-12-18|NBA|4395628|points|OVER|22.5|main",
-              "playerId": "4395628",
-              "gameId": "401910143",
-              "sport": "NBA",
-              "stat": "points"
-            },
-            {
               "id": "dvp-2026-12-18|NBA|3064514|assists|UNDER|4.5|main",
-              "text": "ORL allows 7.0 assists per game to Fs, +0.8 versus the 6.2 league average, rank 4 of the teams with 20 games. Julius Randle is a F.",
+              "text": "ORL allows 7.2 assists per game to Fs, +0.9 versus the 6.3 league average, rank 4 of the teams with 20 games. Julius Randle is a F.",
               "facts": [
                 "rank 4",
-                "7.0 allowed",
-                "+0.8 vs avg"
+                "7.2 allowed",
+                "+0.9 vs avg"
               ],
               "pickId": "2026-12-18|NBA|3064514|assists|UNDER|4.5|main",
               "playerId": "3064514",
