@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T20:16:06Z",
-  "updatedAtCt": "Dec 18, 2:16 PM CT",
+  "updatedAt": "2026-12-18T23:19:04Z",
+  "updatedAtCt": "Dec 18, 5:19 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -26,16 +26,16 @@
               "stat": "double_double"
             },
             {
-              "id": "edge-2026-12-18|NBA|6583|double_double|OVER|0.5|main",
-              "text": "Anthony Davis OVER Yes Double-Double. Projection 72%, Bot 72%, L10 9/10, edge 97.",
+              "id": "edge-2026-12-18|NBA|5104157|double_double|OVER|0.5|main",
+              "text": "Victor Wembanyama OVER Yes Double-Double. Projection 87%, Bot 87%, L10 9/10, edge 97.",
               "facts": [
-                "Bot 72%",
+                "Bot 87%",
                 "L10 9/10",
                 "edge 97"
               ],
-              "pickId": "2026-12-18|NBA|6583|double_double|OVER|0.5|main",
-              "playerId": "6583",
-              "gameId": "401910135",
+              "pickId": "2026-12-18|NBA|5104157|double_double|OVER|0.5|main",
+              "playerId": "5104157",
+              "gameId": "401910144",
               "sport": "NBA",
               "stat": "double_double"
             },
@@ -106,17 +106,17 @@
               "storyId": "story-nba-5174983-career-points-250"
             },
             {
-              "id": "story-story-nba-6583-career-points-20000",
-              "text": "Anthony Davis has 19,979 career points and averages 24.75 per game. Needs 21 more for 20,000. That is inside 1.5× the average (37.12).",
+              "id": "story-story-nba-3032977-career-double_double-500",
+              "text": "Giannis Antetokounmpo has 499 career double-doubles and averages 0.75 per game. Needs 1 more for 500. That is inside 1.5× the average (1.12).",
               "facts": [
                 "ESPN career totals"
               ],
               "pickId": null,
-              "playerId": "6583",
-              "gameId": "401910135",
+              "playerId": "3032977",
+              "gameId": "401910134",
               "sport": "NBA",
-              "stat": "points",
-              "storyId": "story-nba-6583-career-points-20000"
+              "stat": "double_double",
+              "storyId": "story-nba-3032977-career-double_double-500"
             }
           ]
         },
@@ -126,11 +126,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-18|NBA|4395628|points|OVER|22.5|main",
-              "text": "SAC allows 38.1 points per game to Fs, +3.0 versus the 35.1 league average, rank 4 of the teams with 22 games. Zion Williamson is a F.",
+              "text": "SAC allows 38.1 points per game to Fs, +3.9 versus the 34.2 league average, rank 4 of the teams with 22 games. Zion Williamson is a F.",
               "facts": [
                 "rank 4",
                 "38.1 allowed",
-                "+3.0 vs avg"
+                "+3.9 vs avg"
               ],
               "pickId": "2026-12-18|NBA|4395628|points|OVER|22.5|main",
               "playerId": "4395628",
@@ -140,10 +140,10 @@
             },
             {
               "id": "dvp-2026-12-18|NBA|3064514|assists|UNDER|4.5|main",
-              "text": "ORL allows 7.1 assists per game to Fs, +0.8 versus the 6.3 league average, rank 4 of the teams with 20 games. Julius Randle is a F.",
+              "text": "ORL allows 7.0 assists per game to Fs, +0.8 versus the 6.2 league average, rank 4 of the teams with 20 games. Julius Randle is a F.",
               "facts": [
                 "rank 4",
-                "7.1 allowed",
+                "7.0 allowed",
                 "+0.8 vs avg"
               ],
               "pickId": "2026-12-18|NBA|3064514|assists|UNDER|4.5|main",
@@ -336,11 +336,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-18|NHL|8481557|points|UNDER|1.5|main",
-              "text": "ANA allows 4.72 points per game to Fs, +0.7 versus the 3.99 league average, rank 4 of the teams with 36 games. Matt Boldy is a L.",
+              "text": "ANA allows 4.72 points per game to Fs, +0.7 versus the 4.0 league average, rank 4 of the teams with 36 games. Matt Boldy is a L.",
               "facts": [
                 "rank 4",
                 "4.72 allowed",
-                "+0.73 vs avg"
+                "+0.72 vs avg"
               ],
               "pickId": "2026-12-18|NHL|8481557|points|UNDER|1.5|main",
               "playerId": "8481557",
@@ -350,11 +350,11 @@
             },
             {
               "id": "dvp-2026-12-18|NHL|8471724|sog|UNDER|2.5|main",
-              "text": "SEA allows 7.5 shots on goal per game to Ds, +1.1 versus the 6.4 league average, rank 3 of the teams with 33 games. Kris Letang is a D.",
+              "text": "SEA allows 7.3 shots on goal per game to Ds, +0.9 versus the 6.4 league average, rank 3 of the teams with 33 games. Kris Letang is a D.",
               "facts": [
                 "rank 3",
-                "7.5 allowed",
-                "+1.1 vs avg"
+                "7.3 allowed",
+                "+0.9 vs avg"
               ],
               "pickId": "2026-12-18|NHL|8471724|sog|UNDER|2.5|main",
               "playerId": "8471724",
@@ -364,11 +364,11 @@
             },
             {
               "id": "dvp-2026-12-18|NHL|8471215|points|UNDER|1.5|main",
-              "text": "SEA allows 4.85 points per game to Fs, +0.9 versus the 3.99 league average, rank 3 of the teams with 33 games. Evgeni Malkin is a C.",
+              "text": "SEA allows 4.85 points per game to Fs, +0.8 versus the 4.0 league average, rank 3 of the teams with 33 games. Evgeni Malkin is a C.",
               "facts": [
                 "rank 3",
                 "4.85 allowed",
-                "+0.86 vs avg"
+                "+0.85 vs avg"
               ],
               "pickId": "2026-12-18|NHL|8471215|points|UNDER|1.5|main",
               "playerId": "8471215",
@@ -639,20 +639,6 @@
               "stat": "receptions"
             },
             {
-              "id": "dvp-2026-12-20|NFL|4360939|receptions|UNDER|2.5|main",
-              "text": "PIT allows 12.2 receptions per game to WRs, +2.1 versus the 10.1 league average, rank 4 of the teams with 13 games. Rashod Bateman is a WR.",
-              "facts": [
-                "rank 4",
-                "12.2 allowed",
-                "+2.1 vs avg"
-              ],
-              "pickId": "2026-12-20|NFL|4360939|receptions|UNDER|2.5|main",
-              "playerId": "4360939",
-              "gameId": "401873128",
-              "sport": "NFL",
-              "stat": "receptions"
-            },
-            {
               "id": "dvp-2026-12-20|NFL|3917315|pass_tds|OVER|0.5|main",
               "text": "DET allows 2.1 passing tds per game to QBs, +0.6 versus the 1.5 league average, rank 1 of the teams with 11 games. Kyler Murray is a QB.",
               "facts": [
@@ -667,27 +653,13 @@
               "stat": "pass_tds"
             },
             {
-              "id": "dvp-2026-12-20|NFL|3916433|rec_yds|OVER|59.5|main",
-              "text": "HOU allows 159.2 receiving yards per game to WRs, +24.3 versus the 134.9 league average, rank 4 of the teams with 13 games. Jakobi Meyers is a WR.",
-              "facts": [
-                "rank 4",
-                "159.2 allowed",
-                "+24.3 vs avg"
-              ],
-              "pickId": "2026-12-20|NFL|3916433|rec_yds|OVER|59.5|main",
-              "playerId": "3916433",
-              "gameId": "401873132",
-              "sport": "NFL",
-              "stat": "rec_yds"
-            },
-            {
-              "id": "usage-2026-12-20|NFL|3916433|rec_yds|OVER|59.5|main",
-              "text": "Trevor Lawrence listed out for JAX. Their combined season rate on the absence model is 243.6 points per game. Jakobi Meyers OVER 59.5 Receiving Yards is on the board.",
+              "id": "usage-2026-12-20|NFL|3916433|rec_yds|OVER|58.5|main",
+              "text": "Trevor Lawrence listed out for JAX. Their combined season rate on the absence model is 243.6 points per game. Jakobi Meyers OVER 58.5 Receiving Yards is on the board.",
               "facts": [
                 "243.6 ppg out",
                 "Trevor Lawrence"
               ],
-              "pickId": "2026-12-20|NFL|3916433|rec_yds|OVER|59.5|main",
+              "pickId": "2026-12-20|NFL|3916433|rec_yds|OVER|58.5|main",
               "playerId": "3916433",
               "gameId": "401873132",
               "sport": "NFL",
@@ -1015,17 +987,17 @@
               "stat": "points"
             },
             {
-              "id": "hot-2026-12-19|NBA|6442|points|UNDER|21.5|main",
-              "text": "Kyrie Irving has cleared 21.5 Points in 7 straight counted games (W7). Bot 69% at that line.",
+              "id": "hot-2026-12-19|NBA|4278049|rebounds|OVER|6.5|main",
+              "text": "Daniel Gafford has cleared 6.5 Rebounds in 6 straight counted games (W6). Bot 78% at that line.",
               "facts": [
-                "W7",
-                "Bot 69%"
+                "W6",
+                "Bot 78%"
               ],
-              "pickId": "2026-12-19|NBA|6442|points|UNDER|21.5|main",
-              "playerId": "6442",
+              "pickId": "2026-12-19|NBA|4278049|rebounds|OVER|6.5|main",
+              "playerId": "4278049",
               "gameId": "401910147",
               "sport": "NBA",
-              "stat": "points"
+              "stat": "rebounds"
             },
             {
               "id": "story-story-nba-4397189-career-blocks-250",
@@ -1041,17 +1013,17 @@
               "storyId": "story-nba-4397189-career-blocks-250"
             },
             {
-              "id": "story-story-nba-4397183-season-steals-25",
-              "text": "Aaron Wiggins has 24 season steals and averages 0.92 per game. Needs 1 more for 25. That is inside 1.5× the average (1.38).",
+              "id": "story-story-nba-4066457-season-assists-100",
+              "text": "Austin Reaves has 98 season assists and averages 4.9 per game. Needs 2 more for 100. That is inside 1.5× the average (7.35).",
               "facts": [
                 "ESPN season totals"
               ],
               "pickId": null,
-              "playerId": "4397183",
-              "gameId": "401910146",
+              "playerId": "4066457",
+              "gameId": "401910148",
               "sport": "NBA",
-              "stat": "steals",
-              "storyId": "story-nba-4397183-season-steals-25"
+              "stat": "assists",
+              "storyId": "story-nba-4066457-season-assists-100"
             }
           ]
         },
@@ -1061,10 +1033,10 @@
           "notes": [
             {
               "id": "dvp-2026-12-19|NBA|4348700|rebounds|OVER|5.5|main",
-              "text": "ATL allows 11.4 rebounds per game to Cs, +1.9 versus the 9.5 league average, rank 4 of the teams with 22 games. Goga Bitadze is a C.",
+              "text": "ATL allows 11.1 rebounds per game to Cs, +1.9 versus the 9.2 league average, rank 3 of the teams with 22 games. Goga Bitadze is a C.",
               "facts": [
-                "rank 4",
-                "11.4 allowed",
+                "rank 3",
+                "11.1 allowed",
                 "+1.9 vs avg"
               ],
               "pickId": "2026-12-19|NBA|4348700|rebounds|OVER|5.5|main",
@@ -1087,17 +1059,17 @@
               "stat": "points"
             },
             {
-              "id": "usage-2026-12-19|NBA|3135045|threes|UNDER|3.5|main",
-              "text": "Coby White listed out for CHA. Their combined season rate on the absence model is 18.1 points per game. Grayson Allen UNDER 3.5 3-Pointers is on the board.",
+              "id": "usage-2026-12-19|NBA|4278049|points|OVER|11.5|main",
+              "text": "Kyrie Irving listed out for DAL. Their combined season rate on the absence model is 19.4 points per game. Daniel Gafford OVER 11.5 Points is on the board.",
               "facts": [
-                "18.1 ppg out",
-                "Coby White"
+                "19.4 ppg out",
+                "Kyrie Irving"
               ],
-              "pickId": "2026-12-19|NBA|3135045|threes|UNDER|3.5|main",
-              "playerId": "3135045",
-              "gameId": "401910145",
+              "pickId": "2026-12-19|NBA|4278049|points|OVER|11.5|main",
+              "playerId": "4278049",
+              "gameId": "401910147",
               "sport": "NBA",
-              "stat": "threes"
+              "stat": "points"
             },
             {
               "id": "pace-401910145",
@@ -1257,11 +1229,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-19|NHL|8486103|points|OVER|0.5|main",
-              "text": "VAN allows 6.05 points per game to Fs, +2.1 versus the 3.99 league average, rank 1 of the teams with 37 games. Ivar Stenberg is a L.",
+              "text": "VAN allows 6.05 points per game to Fs, +2.0 versus the 4.0 league average, rank 1 of the teams with 37 games. Ivar Stenberg is a L.",
               "facts": [
                 "rank 1",
                 "6.05 allowed",
-                "+2.06 vs avg"
+                "+2.05 vs avg"
               ],
               "pickId": "2026-12-19|NHL|8486103|points|OVER|0.5|main",
               "playerId": "8486103",
@@ -1271,11 +1243,11 @@
             },
             {
               "id": "dvp-2026-12-19|NHL|8477495|points|UNDER|1.5|main",
-              "text": "CGY allows 2.25 points per game to Ds, +0.4 versus the 1.89 league average, rank 4 of the teams with 36 games. Seth Jones is a D.",
+              "text": "CGY allows 2.25 points per game to Ds, +0.4 versus the 1.87 league average, rank 3 of the teams with 36 games. Seth Jones is a D.",
               "facts": [
-                "rank 4",
+                "rank 3",
                 "2.25 allowed",
-                "+0.36 vs avg"
+                "+0.38 vs avg"
               ],
               "pickId": "2026-12-19|NHL|8477495|points|UNDER|1.5|main",
               "playerId": "8477495",
@@ -1285,11 +1257,11 @@
             },
             {
               "id": "dvp-2026-12-19|NHL|8484227|points|OVER|0.5|main",
-              "text": "VAN allows 6.05 points per game to Fs, +2.1 versus the 3.99 league average, rank 1 of the teams with 37 games. Will Smith is a C.",
+              "text": "VAN allows 6.05 points per game to Fs, +2.0 versus the 4.0 league average, rank 1 of the teams with 37 games. Will Smith is a C.",
               "facts": [
                 "rank 1",
                 "6.05 allowed",
-                "+2.06 vs avg"
+                "+2.05 vs avg"
               ],
               "pickId": "2026-12-19|NHL|8484227|points|OVER|0.5|main",
               "playerId": "8484227",
@@ -1299,11 +1271,11 @@
             },
             {
               "id": "dvp-2026-12-19|NHL|8484801|points|OVER|1.5|longshot",
-              "text": "VAN allows 6.05 2+ points per game to Fs, +2.1 versus the 3.99 league average, rank 1 of the teams with 37 games. Macklin Celebrini is a C.",
+              "text": "VAN allows 6.05 2+ points per game to Fs, +2.0 versus the 4.0 league average, rank 1 of the teams with 37 games. Macklin Celebrini is a C.",
               "facts": [
                 "rank 1",
                 "6.05 allowed",
-                "+2.06 vs avg"
+                "+2.05 vs avg"
               ],
               "pickId": "2026-12-19|NHL|8484801|points|OVER|1.5|longshot",
               "playerId": "8484801",

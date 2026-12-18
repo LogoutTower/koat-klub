@@ -2527,25 +2527,6 @@
       "text": "Aday Mara has 234 career points and averages 11.14 per game. Needs 16 more for 250. That is inside 1.5× the average (16.71)."
     },
     {
-      "id": "story-nba-6583-career-points-20000",
-      "kind": "career",
-      "sport": "NBA",
-      "slateDate": "2026-12-18",
-      "playerId": "6583",
-      "player": "Anthony Davis",
-      "team": "WSH",
-      "opponent": "NY",
-      "gameId": "401910135",
-      "stat": "points",
-      "statLabel": "points",
-      "have": 19979,
-      "need": 21,
-      "target": 20000,
-      "average": 24.75,
-      "source": "ESPN career totals",
-      "text": "Anthony Davis has 19,979 career points and averages 24.75 per game. Needs 21 more for 20,000. That is inside 1.5× the average (37.12)."
-    },
-    {
       "id": "story-nba-3032977-career-double_double-500",
       "kind": "career",
       "sport": "NBA",
@@ -3613,25 +3594,6 @@
       "average": 3.69,
       "source": "ESPN season totals",
       "text": "Victor Wembanyama has 96 season blocks and averages 3.69 per game. Needs 4 more for 100. That is inside 1.5× the average (5.54)."
-    },
-    {
-      "id": "story-nba-4277847-season-threes-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-18",
-      "playerId": "4277847",
-      "player": "Wendell Carter Jr.",
-      "team": "ORL",
-      "opponent": "BKN",
-      "gameId": "401910137",
-      "stat": "threes",
-      "statLabel": "threes",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 0.96,
-      "source": "ESPN season totals",
-      "text": "Wendell Carter Jr. has 24 season threes and averages 0.96 per game. Needs 1 more for 25. That is inside 1.5× the average (1.44)."
     },
     {
       "id": "story-nba-3064440-season-assists-50",
@@ -7124,25 +7086,6 @@
       "target": 25
     },
     {
-      "id": "story-nba-4397183-season-steals-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-19",
-      "playerId": "4397183",
-      "player": "Aaron Wiggins",
-      "team": "ATL",
-      "opponent": "ORL",
-      "gameId": "401910146",
-      "stat": "steals",
-      "statLabel": "steals",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 0.92,
-      "source": "ESPN season totals",
-      "text": "Aaron Wiggins has 24 season steals and averages 0.92 per game. Needs 1 more for 25. That is inside 1.5× the average (1.38)."
-    },
-    {
       "id": "story-nba-4066457-season-assists-100",
       "kind": "season",
       "sport": "NBA",
@@ -7371,25 +7314,6 @@
       "text": "Kris Dunn has 96 season rebounds and averages 3.84 per game. Needs 4 more for 100. That is inside 1.5× the average (5.76)."
     },
     {
-      "id": "story-nba-6442-season-assists-100",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-19",
-      "playerId": "6442",
-      "player": "Kyrie Irving",
-      "team": "DAL",
-      "opponent": "CHI",
-      "gameId": "401910147",
-      "stat": "assists",
-      "statLabel": "assists",
-      "have": 99,
-      "need": 1,
-      "target": 100,
-      "average": 4.95,
-      "source": "ESPN season totals",
-      "text": "Kyrie Irving has 99 season assists and averages 4.95 per game. Needs 1 more for 100. That is inside 1.5× the average (7.43)."
-    },
-    {
       "id": "story-nba-4433249-season-assists-50",
       "kind": "season",
       "sport": "NBA",
@@ -7483,25 +7407,6 @@
       "average": 0.89,
       "source": "ESPN season totals",
       "text": "Toumani Camara has 24 season steals and averages 0.89 per game. Needs 1 more for 25. That is inside 1.5× the average (1.33)."
-    },
-    {
-      "id": "story-nba-4277847-season-threes-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-19",
-      "playerId": "4277847",
-      "player": "Wendell Carter Jr.",
-      "team": "ORL",
-      "opponent": "ATL",
-      "gameId": "401910146",
-      "stat": "threes",
-      "statLabel": "threes",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 0.96,
-      "source": "ESPN season totals",
-      "text": "Wendell Carter Jr. has 24 season threes and averages 0.96 per game. Needs 1 more for 25. That is inside 1.5× the average (1.44)."
     },
     {
       "id": "story-nba-4703889-streak-threes-5",
@@ -7973,6 +7878,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2026-12-18T20:16:06Z",
-  "updatedAtCt": "Dec 18, 2:16 PM CT"
+  "updatedAt": "2026-12-18T23:19:04Z",
+  "updatedAtCt": "Dec 18, 5:19 PM CT"
 }
