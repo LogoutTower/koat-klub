@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T19:33:58Z",
-  "updatedAtCt": "Dec 18, 1:33 PM CT",
+  "updatedAt": "2026-12-18T20:16:06Z",
+  "updatedAtCt": "Dec 18, 2:16 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -55,7 +55,7 @@
             },
             {
               "id": "hot-2026-12-18|NBA|4592492|points|OVER|12.5|main",
-              "text": "Bones Hyland has cleared 12.5 Points in 8 straight counted games (W8). Bot 79% at that line.",
+              "text": "Bones Hyland has cleared 14.5 Points in 8 straight counted games (W8). Bot 79% at that line.",
               "facts": [
                 "W8",
                 "Bot 79%"
@@ -167,7 +167,7 @@
             },
             {
               "id": "usage-2026-12-18|NBA|4348700|rebounds|OVER|5.5|main",
-              "text": "Franz Wagner listed out for ORL. Their combined season rate on the absence model is 24.7 points per game. Goga Bitadze OVER 5.5 Rebounds is on the board.",
+              "text": "Franz Wagner listed out for ORL. Their combined season rate on the absence model is 24.7 points per game. Goga Bitadze OVER 8.5 Rebounds is on the board.",
               "facts": [
                 "24.7 ppg out",
                 "Franz Wagner"
@@ -223,10 +223,10 @@
           "notes": [
             {
               "id": "edge-2026-12-18|NHL|8480800|assists|UNDER|1.5|main",
-              "text": "Quinn Hughes UNDER 1.5 Assists. Projection 0.97, Bot 82%, L10 9/10, edge 88.",
+              "text": "Quinn Hughes UNDER 0.5 Assists. Projection 0.97, Bot 82%, L10 2/10, edge 88.",
               "facts": [
                 "Bot 82%",
-                "L10 9/10",
+                "L10 2/10",
                 "edge 88"
               ],
               "pickId": "2026-12-18|NHL|8480800|assists|UNDER|1.5|main",
@@ -262,19 +262,6 @@
               "gameId": "2026020564",
               "sport": "NHL",
               "stat": "points"
-            },
-            {
-              "id": "hot-2026-12-18|NHL|8480800|assists|UNDER|1.5|main",
-              "text": "Quinn Hughes has cleared 1.5 Assists in 7 straight counted games (W7). Bot 82% at that line.",
-              "facts": [
-                "W7",
-                "Bot 82%"
-              ],
-              "pickId": "2026-12-18|NHL|8480800|assists|UNDER|1.5|main",
-              "playerId": "8480800",
-              "gameId": "2026020564",
-              "sport": "NHL",
-              "stat": "assists"
             },
             {
               "id": "hot-2026-12-18|NHL|8481557|points|UNDER|1.5|main",
@@ -327,6 +314,19 @@
               "sport": "NHL",
               "stat": "sog",
               "storyId": "story-nhl-8478851-season-sog-25"
+            },
+            {
+              "id": "story-story-nhl-8476399-season-points-25",
+              "text": "Blake Coleman has 24 season points and averages 0.67 per game. Needs 1 more for 25. That is inside 1.5× the average (1.01).",
+              "facts": [
+                "player game log"
+              ],
+              "pickId": null,
+              "playerId": "8476399",
+              "gameId": "2026020564",
+              "sport": "NHL",
+              "stat": "points",
+              "storyId": "story-nhl-8476399-season-points-25"
             }
           ]
         },
@@ -392,7 +392,7 @@
             },
             {
               "id": "usage-2026-12-18|NHL|8480800|assists|UNDER|1.5|main",
-              "text": "Kirill Kaprizov listed out for MIN. Their combined season rate on the absence model is 1.5 points per game. Quinn Hughes UNDER 1.5 Assists is on the board.",
+              "text": "Kirill Kaprizov listed out for MIN. Their combined season rate on the absence model is 1.5 points per game. Quinn Hughes UNDER 0.5 Assists is on the board.",
               "facts": [
                 "1.5 ppg out",
                 "Kirill Kaprizov"
@@ -422,6 +422,18 @@
           "id": "caution",
           "title": "Caution",
           "notes": [
+            {
+              "id": "l10-2026-12-18|NHL|8480800|assists|UNDER|1.5|main",
+              "text": "Quinn Hughes UNDER 0.5 Assists is 2/10 over the last 10 counted games.",
+              "facts": [
+                "L10 2/10"
+              ],
+              "pickId": "2026-12-18|NHL|8480800|assists|UNDER|1.5|main",
+              "playerId": "8480800",
+              "gameId": "2026020564",
+              "sport": "NHL",
+              "stat": "assists"
+            },
             {
               "id": "b2b-2026-12-18|NHL|8480336|sog|UNDER|2.5|main",
               "text": "Sean Walker is on a back-to-back, 0 days between games. The shots on goal projection is 1.7 against 2.5.",

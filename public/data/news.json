@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-18T19:33:58Z",
-  "updatedAtCt": "Dec 18, 1:33 PM CT",
+  "updatedAt": "2026-12-18T20:16:06Z",
+  "updatedAtCt": "Dec 18, 2:16 PM CT",
   "source": "ESPN public injury and news feeds",
   "sports": {
     "NBA": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-18T19:33:58Z",
-      "updatedAtCt": "Dec 18, 1:33 PM CT",
+      "updatedAt": "2026-12-18T20:16:06Z",
+      "updatedAtCt": "Dec 18, 2:16 PM CT",
       "note": null,
       "injuries": [
         {
@@ -425,10 +425,10 @@
           "team": "IND",
           "teamName": "Indiana Pacers",
           "player": "Tyrese Haliburton",
-          "status": "Day-to-day",
+          "status": "Out",
           "injury": "Leg Soreness",
-          "updated": "2026-12-18T04:42Z",
-          "updatedCt": "Thu 10:42 PM CT"
+          "updated": "2026-12-18T20:00Z",
+          "updatedCt": "Fri 2:00 PM CT"
         },
         {
           "id": "injury-nba-lac-aarongordon",
@@ -897,8 +897,8 @@
           "player": "Luke Kennard",
           "status": "Out",
           "injury": "Back Sprain",
-          "updated": "2026-12-18T19:03Z",
-          "updatedCt": "Fri 1:03 PM CT"
+          "updated": "2026-12-18T20:01Z",
+          "updatedCt": "Fri 2:01 PM CT"
         },
         {
           "id": "injury-nba-phx-markwilliams",
@@ -1133,6 +1133,24 @@
       ],
       "headlines": [
         {
+          "id": "headline-50820370",
+          "headline": "What do the Pacers do with Tyrese Haliburton missing extended time?",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50820370/what-do-pacers-do-tyrese-haliburton-missing-extended",
+          "published": "2026-12-18T20:16:37Z",
+          "timeCt": "Fri 2:16 PM CT"
+        },
+        {
+          "id": "headline-50820283",
+          "headline": "Sources: Pacers' Tyrese Haliburton to miss extended time with hamstring strain",
+          "blurb": "Pacers star Tyrese Haliburton will miss extended time due to an aggravated strain of his left hamstring, sources told ESPN's Shams Charania.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended",
+          "published": "2026-12-18T20:16:55Z",
+          "timeCt": "Fri 2:16 PM CT"
+        },
+        {
           "id": "headline-50817835",
           "headline": "Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka",
           "blurb": "André Snellings breaks down Friday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
@@ -1221,32 +1239,14 @@
           "url": "https://www.espn.com/nba/recap?gameId=401910132",
           "published": "2026-12-18T04:53:32Z",
           "timeCt": "Thu 10:53 PM CT"
-        },
-        {
-          "id": "headline-50815512",
-          "headline": "Atlanta Hawks vs. Denver Nuggets: Game Highlights",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50815512/game-highlights",
-          "published": "2026-12-18T04:39:49Z",
-          "timeCt": "Thu 10:39 PM CT"
-        },
-        {
-          "id": "headline-50815466",
-          "headline": "Kelly Oubre Jr. scores 33 as Haliburton leaves early and Pacers rout short-handed Warriors 129-106",
-          "blurb": "Kelly Oubre Jr. scored a season-high 33 points and was 8 for 12 on 3-pointers, Tyrese Haliburton added 13 points and six assists before...",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/recap?gameId=401910120",
-          "published": "2026-12-18T04:31:52Z",
-          "timeCt": "Thu 10:31 PM CT"
         }
       ]
     },
     "NHL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-18T19:33:58Z",
-      "updatedAtCt": "Dec 18, 1:33 PM CT",
+      "updatedAt": "2026-12-18T20:16:06Z",
+      "updatedAtCt": "Dec 18, 2:16 PM CT",
       "note": null,
       "injuries": [
         {
@@ -2414,8 +2414,8 @@
     "NFL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-18T19:33:58Z",
-      "updatedAtCt": "Dec 18, 1:33 PM CT",
+      "updatedAt": "2026-12-18T20:16:06Z",
+      "updatedAtCt": "Dec 18, 2:16 PM CT",
       "note": null,
       "injuries": [
         {
@@ -3933,10 +3933,10 @@
           "team": "CIN",
           "teamName": "Cincinnati Bengals",
           "player": "B.J. Hill",
-          "status": "Questionable",
-          "injury": "Illness",
-          "updated": "2026-12-16T20:54Z",
-          "updatedCt": "Wed 2:54 PM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-18T19:40Z",
+          "updatedCt": "Fri 1:40 PM CT"
         },
         {
           "id": "injury-nfl-cin-barrettcarter",
@@ -4095,8 +4095,8 @@
           "player": "Joe Burrow",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-18T17:31Z",
-          "updatedCt": "Fri 11:31 AM CT"
+          "updated": "2026-12-18T19:38Z",
+          "updatedCt": "Fri 1:38 PM CT"
         },
         {
           "id": "injury-nfl-cin-landonrobinson",
@@ -4145,8 +4145,8 @@
           "player": "Samaje Perine",
           "status": "Questionable",
           "injury": "Hip",
-          "updated": "2026-12-18T17:44Z",
-          "updatedCt": "Fri 11:44 AM CT"
+          "updated": "2026-12-18T19:43Z",
+          "updatedCt": "Fri 1:43 PM CT"
         },
         {
           "id": "injury-nfl-cin-tahjbrooks",
@@ -5315,8 +5315,8 @@
           "player": "Karl Brooks",
           "status": "Out",
           "injury": "Knee",
-          "updated": "2026-12-18T16:50Z",
-          "updatedCt": "Fri 10:50 AM CT"
+          "updated": "2026-12-18T19:47Z",
+          "updatedCt": "Fri 1:47 PM CT"
         },
         {
           "id": "injury-nfl-gb-lukasvanness",
@@ -7013,10 +7013,10 @@
           "team": "LAR",
           "teamName": "Los Angeles Rams",
           "player": "Josh Wallace",
-          "status": "Questionable",
+          "status": "Out",
           "injury": "Hamstring",
-          "updated": "2026-12-17T01:07Z",
-          "updatedCt": "Wed 7:07 PM CT"
+          "updated": "2026-12-18T19:37Z",
+          "updatedCt": "Fri 1:37 PM CT"
         },
         {
           "id": "injury-nfl-lar-kamcurl",
@@ -7085,18 +7085,18 @@
           "player": "Myles Garrett",
           "status": "Questionable",
           "injury": "Knee",
-          "updated": "2026-12-16T21:19Z",
-          "updatedCt": "Wed 3:19 PM CT"
+          "updated": "2026-12-18T19:33Z",
+          "updatedCt": "Fri 1:33 PM CT"
         },
         {
           "id": "injury-nfl-lar-omarspeights",
           "team": "LAR",
           "teamName": "Los Angeles Rams",
           "player": "Omar Speights",
-          "status": "Doubtful",
+          "status": "Out",
           "injury": "Knee - MCL Sprain",
-          "updated": "2026-12-17T00:54Z",
-          "updatedCt": "Wed 6:54 PM CT"
+          "updated": "2026-12-18T19:37Z",
+          "updatedCt": "Fri 1:37 PM CT"
         },
         {
           "id": "injury-nfl-lar-pukanacua",
@@ -7113,8 +7113,8 @@
           "team": "LAR",
           "teamName": "Los Angeles Rams",
           "player": "Trent McDuffie",
-          "status": "Questionable",
-          "injury": "Ankle",
+          "status": "Active",
+          "injury": null,
           "updated": "2026-12-18T01:23Z",
           "updatedCt": "Thu 7:23 PM CT"
         },
@@ -7925,8 +7925,8 @@
           "player": "Alvin Kamara",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-17T22:20Z",
-          "updatedCt": "Thu 4:20 PM CT"
+          "updated": "2026-12-18T19:58Z",
+          "updatedCt": "Fri 1:58 PM CT"
         },
         {
           "id": "injury-nfl-no-asimrichards",
@@ -8045,8 +8045,8 @@
           "player": "Jalen Moreno-Cropper",
           "status": "Questionable",
           "injury": "Concussion",
-          "updated": "2026-12-18T19:18Z",
-          "updatedCt": "Fri 1:18 PM CT"
+          "updated": "2026-12-18T20:09Z",
+          "updatedCt": "Fri 2:09 PM CT"
         },
         {
           "id": "injury-nfl-no-jordyntyson",
@@ -8325,8 +8325,8 @@
           "player": "Jermaine Eluemunor",
           "status": "Questionable",
           "injury": "Chest",
-          "updated": "2026-12-18T19:18Z",
-          "updatedCt": "Fri 1:18 PM CT"
+          "updated": "2026-12-18T20:01Z",
+          "updatedCt": "Fri 2:01 PM CT"
         },
         {
           "id": "injury-nfl-nyg-jevonholland",
@@ -9164,7 +9164,7 @@
           "teamName": "Pittsburgh Steelers",
           "player": "Zach Frazier",
           "status": "Questionable",
-          "injury": "Knee",
+          "injury": null,
           "updated": "2026-12-17T16:24Z",
           "updatedCt": "Thu 10:24 AM CT"
         },
@@ -9913,8 +9913,8 @@
           "team": "TB",
           "teamName": "Tampa Bay Buccaneers",
           "player": "Tykee Smith",
-          "status": "Questionable",
-          "injury": "Ankle",
+          "status": "Active",
+          "injury": null,
           "updated": "2026-12-17T22:58Z",
           "updatedCt": "Thu 4:58 PM CT"
         },
@@ -10421,6 +10421,33 @@
       ],
       "headlines": [
         {
+          "id": "headline-50799439",
+          "headline": "Water treadmills, weights and workouts: Inside Titans RB Tony Pollard's routine",
+          "blurb": "The success of Tennessee's 29-year-old featured back is a testament to the sweat equity he puts in leading up to game days.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50799439/tennessee-titans-rb-tony-pollard-workout-routine",
+          "published": "2026-12-18T20:09:36Z",
+          "timeCt": "Fri 2:09 PM CT"
+        },
+        {
+          "id": "headline-50820296",
+          "headline": "Ravens to place Trey Hendrickson (elbow) on IR",
+          "blurb": "The Ravens are putting edge rusher Trey Hendrickson on IR with an elbow injury, ending a disappointing first season in Baltimore.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50820296/ravens-place-trey-hendrickson-elbow-ir",
+          "published": "2026-12-18T20:03:25Z",
+          "timeCt": "Fri 2:03 PM CT"
+        },
+        {
+          "id": "headline-50820210",
+          "headline": "Chuba Hubbard credits Panthers' 'superstar character' for team's success",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50820210/chuba-hubbard-credits-panthers-superstar-character-team-success",
+          "published": "2026-12-18T19:51:56Z",
+          "timeCt": "Fri 1:51 PM CT"
+        },
+        {
           "id": "headline-50793237",
           "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
           "blurb": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
@@ -10500,41 +10527,14 @@
           "url": "https://www.espn.com/nfl/story/_/id/50792452/amon-ra-st-brown-blocking-wide-receivers-cooper-kupp",
           "published": "2026-12-18T16:38:10Z",
           "timeCt": "Fri 10:38 AM CT"
-        },
-        {
-          "id": "headline-50818772",
-          "headline": "Dopp: AJ Barner 'is no better than a dart throw' in fantasy",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50818772/aj-barner-no-better-dart-throw-fantasy",
-          "published": "2026-12-18T16:49:33Z",
-          "timeCt": "Fri 10:49 AM CT"
-        },
-        {
-          "id": "headline-50790074",
-          "headline": "Fantasy football flex and superflex rankings for Week 15",
-          "blurb": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50790074/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
-          "published": "2026-12-18T15:57:54Z",
-          "timeCt": "Fri 9:57 AM CT"
-        },
-        {
-          "id": "headline-50818765",
-          "headline": "Mississippi State CB Kelley Jones to enter NFL draft",
-          "blurb": "Mississippi State CB Kelley Jones, a third-team All-America selection this season, is entering the NFL draft. He projects as a first-round pick by ESPN.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50818765/mississippi-state-cb-kelley-jones-enter-nfl-draft",
-          "published": "2026-12-18T16:12:32Z",
-          "timeCt": "Fri 10:12 AM CT"
         }
       ]
     },
     "CFB": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-18T19:33:58Z",
-      "updatedAtCt": "Dec 18, 1:33 PM CT",
+      "updatedAt": "2026-12-18T20:16:06Z",
+      "updatedAtCt": "Dec 18, 2:16 PM CT",
       "note": null,
       "injuries": [
         {
@@ -10570,13 +10570,58 @@
       ],
       "headlines": [
         {
+          "id": "headline-50799731",
+          "headline": "Transfers, court orders and flashes of brilliance: Thomas Castellanos' timeline",
+          "blurb": "Four schools, big upsets and a run to the CFP with Texas Tech before being ruled ineligible.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50799731/thomas-castellanos-texas-tech-red-raiders-line-cfp",
+          "published": "2026-12-18T20:06:06Z",
+          "timeCt": "Fri 2:06 PM CT"
+        },
+        {
+          "id": "headline-50820224",
+          "headline": "UConn Huskies vs. Florida Atlantic Owls: Full Highlights",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50820224/full-highlights",
+          "published": "2026-12-18T19:46:34Z",
+          "timeCt": "Fri 1:46 PM CT"
+        },
+        {
+          "id": "headline-50820208",
+          "headline": "Kalieb Osborne accounts for 5 touchdowns as UConn beats Florida Atlantic 42-17 in Boca Raton Bowl",
+          "blurb": "Kalieb Osborne threw for three touchdowns and ran for two more scores, Julian Allen had two touchdowns receiving, and UConn beat Florida Atlantic 42-17 on Friday in the Boca…",
+          "source": "ESPN",
+          "url": "https://www.espn.com/ncf/recap?gameId=401874405",
+          "published": "2026-12-18T19:44:32Z",
+          "timeCt": "Fri 1:44 PM CT"
+        },
+        {
+          "id": "headline-48958840",
+          "headline": "2026 College Football Playoff and bowl game schedule: When and where to watch",
+          "blurb": "The official bowl schedule is here! Over the course of six weeks, 37 bowl games and 11 CFP games will be played.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/page/CFPBowls26/2026-college-football-playoff-bowl-schedule-48-games",
+          "published": "2026-12-18T19:36:19Z",
+          "timeCt": "Fri 1:36 PM CT"
+        },
+        {
+          "id": "headline-50667330",
+          "headline": "2026 CFP, bowl game picks: We predicted the score of every game",
+          "blurb": "With the bowl schedule set, we tell you how every game will turn out, including the entire playoff.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
+          "published": "2026-12-18T19:36:05Z",
+          "timeCt": "Fri 1:36 PM CT"
+        },
+        {
           "id": "headline-50819983",
           "headline": "NCAA files emergency appeal to keep QB Thomas Castellanos off field vs. Miami",
           "blurb": "The NCAA is asking a Texas appeals court for an emergency order to prevent Texas Tech quarterback Thomas Castellanos from playing in this weekend's College Football Playoff.",
           "source": "ESPN",
           "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
-          "published": "2026-12-18T19:31:44Z",
-          "timeCt": "Fri 1:31 PM CT"
+          "published": "2026-12-18T20:05:08Z",
+          "timeCt": "Fri 2:05 PM CT"
         },
         {
           "id": "headline-50819590",
@@ -10584,8 +10629,8 @@
           "blurb": "Paige Shiver, a former assistant to ex-Michigan coach Sherrone Moore, filed a lawsuit against him and the university in state court Thursday.",
           "source": "ESPN",
           "url": "https://www.espn.com/college-football/story/_/id/50819590/paige-shiver-files-state-suit-vs-sherrone-moore-michigan",
-          "published": "2026-12-18T18:44:55Z",
-          "timeCt": "Fri 12:44 PM CT"
+          "published": "2026-12-18T20:14:37Z",
+          "timeCt": "Fri 2:14 PM CT"
         },
         {
           "id": "headline-50819586",
@@ -10631,51 +10676,6 @@
           "url": "https://www.espn.com/video/clip/_/id/50818729/course-curt-cignetti-look-bad-indiana-loses-byu",
           "published": "2026-12-18T16:01:24Z",
           "timeCt": "Fri 10:01 AM CT"
-        },
-        {
-          "id": "headline-49783645",
-          "headline": "Where is 'College GameDay'? 2026 schedule, locations, recaps",
-          "blurb": "What is the \"College GameDay\" schedule? Find out more about where the program will be each week of the 2026 college football season.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/49783645/where-college-gameday-2026-schedule-locations-recaps",
-          "published": "2026-12-18T15:38:02Z",
-          "timeCt": "Fri 9:38 AM CT"
-        },
-        {
-          "id": "headline-50818436",
-          "headline": "When is 'College GameDay' airing? CFP first-round schedule",
-          "blurb": "\"College GameDay\" heads to Utah and Tennessee for the College Football Playoff's first round.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50818436/2026-college-gameday-cfp-first-round-schedule",
-          "published": "2026-12-18T15:37:01Z",
-          "timeCt": "Fri 9:37 AM CT"
-        },
-        {
-          "id": "headline-50818654",
-          "headline": "Stephen A. goes in on 'vile' NCAA again over Castellanos' eligibility",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50818654/stephen-goes-vile-ncaa-again-castellanos-eligibility",
-          "published": "2026-12-18T15:40:21Z",
-          "timeCt": "Fri 9:40 AM CT"
-        },
-        {
-          "id": "headline-50813533",
-          "headline": "What every team is wearing for the first round of the CFP",
-          "blurb": "Miami's retro threads top the best uniform looks of the first round of the College Football Playoff.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50813533/college-football-playoff-first-round-uniforms",
-          "published": "2026-12-18T16:55:47Z",
-          "timeCt": "Fri 10:55 AM CT"
-        },
-        {
-          "id": "headline-50813162",
-          "headline": "Your unofficial guide to college football's most iconic stadium songs",
-          "blurb": "We broke down some of college football's most iconic non-fight song stadium staples.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50813162/college-football-iconic-stadium-songs",
-          "published": "2026-12-18T14:41:44Z",
-          "timeCt": "Fri 8:41 AM CT"
         }
       ]
     }
