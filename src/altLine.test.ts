@@ -72,3 +72,27 @@ test("an NFL yardage slider recalculates the over, the price, and the hit rate",
   assert.notEqual(lower.l5, higher.l5);
   assert.ok(lower.l10 && higher.l10);
 });
+
+test("a CFB yardage slider recalculates Bot %, Model Odds, and the hit rates", () => {
+  const pick = {
+    id: "2026-12-18|CFB|1|pass_yds|OVER|249.5|main",
+    slateDate: "2026-12-18",
+    sport: "CFB",
+    playerId: "1",
+    stat: "pass_yds",
+    direction: "OVER",
+    line: 249.5,
+    projection: 268,
+    std: 36,
+    projectionKind: "mean",
+    prob: 0.62,
+  } as Pick;
+  const samples = [280, 240, 310, 255, 270, 290, 230, 300, 260, 275];
+  const lower = buildAlt(pick, 229.5, samples, [210, 250]);
+  const higher = buildAlt(pick, 289.5, samples, [210, 250]);
+  assert.ok(lower.prob > higher.prob);
+  assert.notEqual(lower.oddsDisplay, higher.oddsDisplay);
+  assert.notEqual(lower.l5, higher.l5);
+  assert.notEqual(lower.l10, higher.l10);
+  assert.ok(String(lower.oddsDisplay).startsWith("Est."));
+});

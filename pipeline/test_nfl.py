@@ -4,6 +4,7 @@ import unittest
 from datetime import date
 from zoneinfo import ZoneInfo
 
+from pipeline.board import annotate_bot_top10
 from pipeline.grader import _settle, parse_nfl_box
 from pipeline.leaders import group_top
 from pipeline.model import SpotContext, finish_eval, min_sample, prop_stats
@@ -260,6 +261,38 @@ class NflOddsBudgetTests(unittest.TestCase):
         self.assertEqual(wants[0]["market"], "player_pass_yds")
         self.assertIn(("americanfootball_nfl", "NFL"), event_sports(wants))
         self.assertEqual(lookup_stat({"stat": "anytime_td", "statLabel": "Anytime TD"}), "anytime_td")
+
+    def test_friday_top_10_skips_a_sunday_nfl_game(self):
+        def row(name, player_id, start, slate_date, score):
+            return {
+                "id": player_id,
+                "playerId": player_id,
+                "player": name,
+                "sport": "NFL",
+                "statLabel": "Passing Yards",
+                "direction": "OVER",
+                "projectionKind": "mean",
+                "projectionDisplay": "250",
+                "lineDisplay": "240.5",
+                "startTimeUtc": start,
+                "slateDate": slate_date,
+                "edgeScore": score,
+                "prob": 0.7,
+                "l10Hits": 7,
+                "l10Games": 10,
+                "l5Hits": 4,
+                "l5Games": 5,
+                "l5Avg": 250,
+                "l10Avg": 248,
+                "seasonAvg": 245,
+                "h2hGames": 0,
+            }
+
+        friday = row("Friday QB", "fri", "2026-12-19T01:15:00Z", "2026-12-18", 70)
+        sunday = row("Cam Ward", "sun", "2026-12-20T18:00:00Z", "2026-12-20", 99)
+        annotate_bot_top10([sunday, friday], [], date(2026, 12, 18))
+        self.assertEqual(friday.get("botRank"), 1)
+        self.assertNotIn("botRank", sunday)
 
     def test_nfl_shares_the_same_floor_and_daily_cap(self):
         grouped = [

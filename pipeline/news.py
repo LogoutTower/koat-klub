@@ -14,7 +14,7 @@ from pipeline.util import fold_name, format_ct, format_ct_stamp, iso_z, parse_dt
 
 NEWS_URL = "https://site.api.espn.com/apis/site/v2/sports/{path}/news?limit=12"
 INJURY_URL = "https://site.api.espn.com/apis/site/v2/sports/{path}/injuries"
-PATHS = {"NBA": "basketball/nba", "NHL": "hockey/nhl", "NFL": "football/nfl"}
+PATHS = {"NBA": "basketball/nba", "NHL": "hockey/nhl", "NFL": "football/nfl", "CFB": "football/college-football"}
 STATUSES = {
     "out": "Out",
     "doubtful": "Doubtful",
@@ -32,7 +32,7 @@ def build_news(client, slates: list[SportSlate], previous: dict | None, moment: 
     teams = _team_index(slates)
     sports = {}
     failed = set(failed_sports)
-    for sport in ("NBA", "NHL", "NFL"):
+    for sport in ("NBA", "NHL", "NFL", "CFB"):
         prior = ((previous or {}).get("sports") or {}).get(sport)
         if sport in failed:
             sports[sport] = keep_sport(prior, "The slate fetch failed, so this report was left as last published.")

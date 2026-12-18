@@ -12,8 +12,8 @@ export function DvpTable({
   away: string;
 }) {
   const byPosition = file?.sports?.[sport]?.statsByPosition;
-  const positions = file?.sports?.[sport]?.positions ?? (sport === "NFL" ? ["QB", "RB", "WR", "TE"] : sport === "NBA" ? ["G", "F", "C"] : ["F", "D"]);
-  const stats = file?.sports?.[sport]?.stats ?? (sport === "NFL" ? ["pass_yds", "rush_yds", "rec_yds"] : sport === "NBA" ? ["points", "rebounds", "assists", "threes"] : ["sog", "points"]);
+  const positions = file?.sports?.[sport]?.positions ?? (sport === "NFL" || sport === "CFB" ? ["QB", "RB", "WR", "TE"] : sport === "NBA" ? ["G", "F", "C"] : ["F", "D"]);
+  const stats = file?.sports?.[sport]?.stats ?? (sport === "NFL" || sport === "CFB" ? ["pass_yds", "rush_yds", "rec_yds"] : sport === "NBA" ? ["points", "rebounds", "assists", "threes"] : ["sog", "points"]);
   return (
     <article className="dvp">
       <h3>Defense vs position</h3>

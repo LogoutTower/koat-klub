@@ -102,8 +102,8 @@ _STD_FLOOR = {
 
 
 def min_sample(sport: str) -> int:
-    """NFL weeks are shorter samples than an NBA or NHL month."""
-    return 6 if sport == "NFL" else 8
+    """Football weeks are shorter samples than an NBA or NHL month."""
+    return 6 if _football(sport) else 8
 
 
 def prop_stats(sport: str, position: str) -> tuple[str, ...]:
@@ -111,6 +111,8 @@ def prop_stats(sport: str, position: str) -> tuple[str, ...]:
         return NBA_STATS
     if sport == "NHL":
         return NHL_STATS
+    if not _football(sport):
+        return ()
     pos = (position or "").upper().split("-")[0].split("/")[0]
     if pos == "QB":
         return NFL_QB
@@ -130,6 +132,19 @@ class SpotContext:
     injury_factor: float = 1.0
     opponent: str = ""
     h2h_logs: list[LogGame] | None = None
+    neutral: bool = False
+
+
+def _football(sport: str) -> bool:
+    return sport in {"NFL", "CFB"}
+
+
+def _bound(table: dict, sport: str, stat: str) -> float:
+    if (sport, stat) in table:
+        return table[(sport, stat)]
+    if sport == "CFB" and ("NFL", stat) in table:
+        return table[("NFL", stat)]
+    raise KeyError((sport, stat))
 
 
 def norm_cdf(x: float) -> float:
@@ -242,7 +257,7 @@ def venue_factor(logs: list[LogGame], stat: str, home: bool, sport: str) -> floa
             return 1.0 + (ratio - 1.0) * 0.5
     if sport == "NBA":
         return 1.012 if home else 0.990
-    if sport == "NFL":
+    if _football(sport):
         return 1.008 if home else 0.992
     return 1.020 if home else 0.985
 
@@ -259,7 +274,7 @@ def project_mean(logs: list[LogGame], stat: str, ctx: SpotContext) -> float:
     recent = logs[-5:]
     rate = 0.62 * _per_minute(recent, stat) + 0.38 * _per_minute(logs, stat)
     expected_minutes = 0.65 * _minutes(recent) + 0.35 * _minutes(logs)
-    if ctx.sport == "NFL":
+    if _football(ctx.sport):
         if ctx.rest_days is not None and ctx.rest_days <= 3:
             expected_minutes *= 0.985
         elif ctx.rest_days is not None and ctx.rest_days >= 6:
@@ -269,7 +284,8 @@ def project_mean(logs: list[LogGame], stat: str, ctx: SpotContext) -> float:
     elif ctx.rest_days is not None and ctx.rest_days >= 2:
         expected_minutes *= 1.012 if ctx.sport == "NBA" else 1.018
     mean = rate * expected_minutes
-    mean *= venue_factor(logs, stat, ctx.home, ctx.sport)
+    if not ctx.neutral:
+        mean *= venue_factor(logs, stat, ctx.home, ctx.sport)
     mean *= ctx.opp_factor
     mean *= ctx.injury_factor
     if ctx.opponent:
@@ -364,7 +380,7 @@ def finish_eval(
     mean = project_mean(logs, stat, ctx)
     slow = slow_mean(logs, stat, ctx)
     benchmark = book_half(slow) if line is None else line
-    min_edge = MIN_EDGE[(sport, stat)]
+    min_edge = _bound(MIN_EDGE, sport, stat)
     edge = mean - benchmark
     if edge >= min_edge:
         direction: str | None = "OVER"
@@ -380,7 +396,7 @@ def finish_eval(
     ):
         direction = None
     recent_values = [game.values.get(stat, 0.0) for game in logs[-10:]]
-    std = max(_STD_FLOOR[(sport, stat)], _stdev(recent_values))
+    std = max(_bound(_STD_FLOOR, sport, stat), _stdev(recent_values))
     if direction is None:
         # Score the closer side so callers can still inspect the number.
         direction_for_prob = "OVER" if edge >= 0 else "UNDER"
@@ -460,7 +476,7 @@ def market_relevant(ev: Eval, sport: str, stat: str) -> bool:
             if ev.line < minimums.get(stat, 0.0):
                 return False
         return True
-    if sport == "NFL":
+    if _football(sport):
         floors = {
             "pass_yds": 150.0,
             "pass_tds": 0.6,
@@ -493,7 +509,7 @@ def passes_main_gates(ev: Eval, sport: str, stat: str) -> bool:
         return False
     if ev.sample < min_sample(sport) or ev.l10_n < 5 or ev.l5_n < 4:
         return False
-    if abs(ev.edge) + 1e-9 < MIN_EDGE[(sport, stat)]:
+    if abs(ev.edge) + 1e-9 < _bound(MIN_EDGE, sport, stat):
         return False
     if ev.l10_n and (ev.l10_hits / ev.l10_n) < 0.50:
         return False
@@ -557,7 +573,7 @@ def opp_factor(sport: str, stat: str, allowed: float, league_allowed: float, pac
         raw = defense_ratio if stat == "points" else (0.55 * defense_ratio + 0.45 * pace_ratio)
         factor = 1.0 + (raw - 1.0) * 0.70
         return clamp(factor, 0.92, 1.08)
-    if sport == "NFL":
+    if _football(sport):
         raw = 0.75 * defense_ratio + 0.25 * pace_ratio
         factor = 1.0 + (raw - 1.0) * 0.65
         return clamp(factor, 0.90, 1.10)
@@ -574,7 +590,7 @@ def injury_factor(sport: str, stat: str, missing_usage: float) -> float:
     """missing_usage is the sum of out teammates' season scoring rates above a cutoff."""
     if missing_usage <= 0:
         return 1.0
-    if sport == "NFL":
+    if _football(sport):
         return 1.0 + min(0.05, 0.0004 * missing_usage)
     if sport == "NBA":
         bump = min(0.06, 0.0022 * missing_usage)

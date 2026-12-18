@@ -90,7 +90,7 @@ export function PlayerSheet({
               {request.team}
               {request.position ? ` · ${request.position}` : ""}
               {request.opponent ? ` vs ${request.opponent}` : ""}
-              {record?.minutes != null && request.sport !== "NFL" ? ` · ${request.sport === "NHL" ? "TOI" : "MIN"} ${showNum(record.minutes, 1)}` : ""}
+              {record?.minutes != null && request.sport !== "NFL" && request.sport !== "CFB" ? ` · ${request.sport === "NHL" ? "TOI" : "MIN"} ${showNum(record.minutes, 1)}` : ""}
             </p>
           </div>
           <button type="button" className="icon-x" aria-label="Close" onClick={onClose}>×</button>

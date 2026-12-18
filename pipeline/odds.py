@@ -377,7 +377,12 @@ def book_rows(offers: list[dict], direction: str) -> list[dict]:
 
 
 STAT_MARKET = {stat: market for market, stat in MARKET_STAT.items()}
-SPORT_KEY = {"NBA": "basketball_nba", "NHL": "icehockey_nhl", "NFL": "americanfootball_nfl"}
+SPORT_KEY = {
+    "NBA": "basketball_nba",
+    "NHL": "icehockey_nhl",
+    "NFL": "americanfootball_nfl",
+    "CFB": "americanfootball_ncaaf",
+}
 SPORT_BY_KEY = {value: key for key, value in SPORT_KEY.items()}
 
 
@@ -391,24 +396,27 @@ def lookup_stat(pick: dict) -> str:
 
 
 def on_listed_slate(pick: dict, slate_date: str) -> bool:
-    """NFL props stay on the weekly board, so a Sunday game still counts on Thursday."""
+    """Football props stay on the weekly board, so a later game can still match a listed pick."""
     text = pick.get("slateDate")
     if text == slate_date:
         return True
-    if pick.get("sport") != "NFL" or not text:
+    sport = pick.get("sport")
+    if sport not in {"NFL", "CFB"} or not text:
         return False
     try:
         gap = abs((date.fromisoformat(str(text)) - date.fromisoformat(slate_date)).days)
     except ValueError:
         return False
-    return gap <= 6
+    return gap <= (7 if sport == "CFB" else 6)
 
 
 def event_sports(wants: list[dict]) -> list[tuple[str, str]]:
-    """NBA and NHL event lists stay. NFL is listed only when a wanted pick is NFL."""
+    """NBA and NHL event lists stay. A football key is listed only when a wanted pick is that sport."""
     rows = [("basketball_nba", "NBA"), ("icehockey_nhl", "NHL")]
     if any(want.get("sport") == "NFL" for want in wants):
         rows.append(("americanfootball_nfl", "NFL"))
+    if any(want.get("sport") == "CFB" for want in wants):
+        rows.append(("americanfootball_ncaaf", "CFB"))
     return rows
 
 
@@ -614,6 +622,9 @@ def _list_events(client: HttpClient, key: str, slate: date, wants: list[dict] | 
             gap = abs((start.astimezone(CT).date() - slate).days)
             if sport == "NFL":
                 if gap > 6:
+                    continue
+            elif sport == "CFB":
+                if gap > 7:
                     continue
             elif start.astimezone(CT).date() != slate:
                 continue

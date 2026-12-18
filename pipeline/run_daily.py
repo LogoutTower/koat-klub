@@ -13,6 +13,7 @@ import math
 import re
 import sys
 from collections import Counter
+from dataclasses import replace
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
@@ -25,6 +26,7 @@ from pipeline.milestones import build_milestone_file, public_ladder, rank_top
 from pipeline.news import apply_injury_flags, build_news
 from pipeline.notes import build_notes
 from pipeline.leaders import apply_posted_lines, build_leaders
+from pipeline.cfb import fetch_cfb
 from pipeline.nba import fetch_nba
 from pipeline.nfl import fetch_nfl
 from pipeline.nhl import fetch_nhl
@@ -82,9 +84,10 @@ def main(argv: list[str] | None = None) -> int:
     nba = _load_sport("NBA", lambda: fetch_nba(client, slate), warnings)
     nhl = _load_sport("NHL", lambda: fetch_nhl(client, slate), warnings)
     nfl = _load_sport("NFL", lambda: fetch_nfl(client, slate), warnings)
+    cfb = _load_sport("CFB", lambda: fetch_cfb(client, slate), warnings)
 
-    if _sport_failed(nba) and _sport_failed(nhl) and _sport_failed(nfl):
-        print("[koat] NBA, NHL, and NFL failed; leaving published JSON unchanged", file=sys.stderr)
+    if _sport_failed(nba) and _sport_failed(nhl) and _sport_failed(nfl) and _sport_failed(cfb):
+        print("[koat] NBA, NHL, NFL, and CFB failed; leaving published JSON unchanged", file=sys.stderr)
         return 1
 
     offers: list[dict] = []
@@ -102,7 +105,7 @@ def main(argv: list[str] | None = None) -> int:
     live_spots = []
     built_slates = []
     failed_sports: list[str] = []
-    for sport, slate_obj in (("NBA", nba), ("NHL", nhl), ("NFL", nfl)):
+    for sport, slate_obj in (("NBA", nba), ("NHL", nhl), ("NFL", nfl), ("CFB", cfb)):
         if _sport_failed(slate_obj):
             kept = _preserve(previous, sport, slate)
             picks.extend(kept["picks"])
@@ -146,10 +149,13 @@ def main(argv: list[str] | None = None) -> int:
     for row in early["picks"] + early["catalog"]:
         row["freshness"] = "early"
     today_spots = list(live_spots)
+    _add_same_day_football(early, (nfl, cfb), tomorrow_date)
     built_slates.extend(early["slates"])
     live_spots.extend(early["spots"])
 
-    annotate_bot_top10(picks, today_spots)
+    annotate_bot_top10(picks, today_spots, slate)
+    if early["picks"]:
+        annotate_bot_top10(early["picks"], early["spots"], tomorrow_date)
     chosen_ids = {pick["id"] for pick in picks}
     for row in catalog:
         row["onBoard"] = row["id"] in chosen_ids
@@ -199,6 +205,7 @@ def main(argv: list[str] | None = None) -> int:
 
     leaders = build_leaders(today_slates)
     nfl_slate = next((item for item in today_slates if item.sport == "NFL"), None)
+    cfb_slate = next((item for item in today_slates if item.sport == "CFB"), None)
     board = {
         "meta": {
             "product": "Koat Klub",
@@ -226,6 +233,11 @@ def main(argv: list[str] | None = None) -> int:
                 "label": getattr(nfl_slate, "week_label", "") if nfl_slate else "",
                 "games": len(nfl_slate.games) if nfl_slate else 0,
             },
+            "cfb": {
+                "seasonYear": getattr(cfb_slate, "season_year", None),
+                "label": getattr(cfb_slate, "week_label", "") if cfb_slate else "",
+                "games": len(cfb_slate.games) if cfb_slate else 0,
+            },
             "sports": sports_meta,
             "warnings": [_clean_warning(item) for item in warnings if _clean_warning(item)],
             "verification": verification,
@@ -233,14 +245,15 @@ def main(argv: list[str] | None = None) -> int:
                 "nba": "ESPN public scoreboard, standings, injuries, rosters, and player game logs",
                 "nhl": "NHL public schedule, standings, club stats, and player game logs; ESPN injury report",
                 "nfl": "ESPN public NFL scoreboard, standings, injuries, rosters, and player game logs",
-                "odds": "The Odds API us region, one afternoon pull per Central day, only for Bot's Top 10, then Koat's Top 10, then Top Alt Lines. includeLinks and includeSids ride on that request. americanfootball_nfl is requested only when an NFL pick is in one of those lists.",
+                "cfb": "ESPN public college football scoreboard, team statistics, injuries, rosters, and player game logs",
+                "odds": "The Odds API us region, one afternoon pull per Central day, only for Bot's Top 10, then Koat's Top 10, then Top Alt Lines. includeLinks and includeSids ride on that request. americanfootball_nfl is requested only when an NFL pick is in one of those lists. americanfootball_ncaaf is requested only when a CFB pick is in one of those lists.",
             },
             "model": {
                 "summary": (
                     "Recent per-minute production (62% last 5, 38% season) times expected minutes, "
                     "then venue, opponent, rest, teammate-absence, and a head-to-head adjustment of at most 4% "
                     "when the player has faced that opponent at least twice. "
-                    "NFL uses the same blend on counted games. A game with no pass attempt, rush, target, or reception is left out, and each counted game is one appearance. "
+                    "NFL and college football use the same blend on counted games. A game with no pass attempt, rush, target, or reception is left out, and each counted game is one appearance. A neutral-site bowl does not get a home bump. "
                     "The model line is the season pace with the same venue and opponent adjustments, "
                     "set at the half point above its floor (23.8 becomes 23.5). "
                     "Play up to is the last half point, or the shortest price, where that edge remains. "
@@ -417,7 +430,7 @@ def _build_slate_day(client, day: date, offers: dict, warnings: list[str], previ
         }
         print(f"[early {sport.lower()}] {sports[sport]['main']} main", flush=True)
     if picks:
-        annotate_bot_top10(picks, spots)
+        annotate_bot_top10(picks, spots, day)
     chosen = {pick["id"] for pick in picks}
     for row in catalog:
         row["onBoard"] = row["id"] in chosen
@@ -426,6 +439,41 @@ def _build_slate_day(client, day: date, offers: dict, warnings: list[str], previ
     if catalog:
         _validate_picks(catalog)
     return {"slates": slates, "games": games, "picks": picks, "catalog": catalog, "spots": spots, "sports": sports, "failed": day_failed}
+
+
+def _add_same_day_football(early: dict, slates: tuple, day: date) -> None:
+    """Tomorrow's Top 10 can include football that starts that day. Later games stay on the sport tab."""
+    for source in slates:
+        sliced = _on_day(source, day)
+        if sliced is None:
+            continue
+        built = build_picks(sliced, [])
+        for row in built:
+            row["freshness"] = "early"
+            row["onBoard"] = True
+        _validate_picks(built)
+        early["picks"].extend(built)
+        early["spots"].extend(sliced.spots)
+        early["games"].extend(public_game(game, project_game(sliced, game)) for game in sliced.games)
+        early["sports"][sliced.sport] = {
+            "games": len(sliced.games),
+            "players": len(sliced.spots),
+            "main": sum(1 for pick in built if pick["tier"] == "main"),
+            "longshot": sum(1 for pick in built if pick["tier"] == "longshot"),
+            "status": "early",
+            "note": "Games that start on this Central Time date. The full week stays on the sport tab.",
+        }
+
+
+def _on_day(slate: SportSlate | None, day: date) -> SportSlate | None:
+    if slate is None or _sport_failed(slate):
+        return None
+    games = [game for game in slate.games if game.start.astimezone(CT).date() == day]
+    if not games:
+        return None
+    ids = {game.id for game in games}
+    spots = [spot for spot in slate.spots if spot.game_id in ids]
+    return replace(slate, slate_date=day, games=games, spots=spots)
 
 
 def _load_sport(name: str, loader, warnings: list[str]) -> SportSlate | None:
@@ -450,7 +498,7 @@ def _preserve(previous: dict | None, sport: str, slate: date) -> dict:
     picks = [
         pick
         for pick in previous.get("picks") or []
-        if pick.get("sport") == sport and (sport == "NFL" or pick.get("slateDate") == slate.isoformat())
+        if pick.get("sport") == sport and (sport in {"NFL", "CFB"} or pick.get("slateDate") == slate.isoformat())
     ]
     games = [game for game in previous.get("games") or [] if game.get("sport") == sport]
     return {"picks": picks, "games": games}
@@ -462,7 +510,7 @@ def _preserve_catalog(previous: dict | None, sport: str, slate: date) -> list[di
     return [
         row
         for row in previous.get("catalog") or []
-        if row.get("sport") == sport and (sport == "NFL" or row.get("slateDate") == slate.isoformat())
+        if row.get("sport") == sport and (sport in {"NFL", "CFB"} or row.get("slateDate") == slate.isoformat())
     ]
 
 
@@ -617,7 +665,7 @@ def _clean_warning(text: str) -> str:
 
 def _catalog_counts(rows: list[dict]) -> str:
     counts = Counter(row.get("sport") for row in rows)
-    return " ".join(f"{sport} {counts[sport]}" for sport in ("NBA", "NHL", "NFL") if counts.get(sport)) or "0"
+    return " ".join(f"{sport} {counts[sport]}" for sport in ("NBA", "NHL", "NFL", "CFB") if counts.get(sport)) or "0"
 
 
 def _read_json(path: Path) -> dict | None:

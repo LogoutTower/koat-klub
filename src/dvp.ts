@@ -39,7 +39,7 @@ export function lookupCell(file: DvpFile | null, sport: string, team: string, po
 
 function bucketFor(sport: string, position: string): string | null {
   const token = (position || "").split(/[-/]/)[0].toUpperCase();
-  if (sport === "NFL") return ["QB", "RB", "WR", "TE"].includes(token) ? token : null;
+  if (sport === "NFL" || sport === "CFB") return ["QB", "RB", "WR", "TE"].includes(token) ? token : null;
   if (sport === "NBA") {
     if (token === "G" || token === "PG" || token === "SG") return "G";
     if (token === "F" || token === "SF" || token === "PF") return "F";

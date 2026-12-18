@@ -29,6 +29,7 @@ class GameInfo:
     week: int | None = None
     week_label: str = ""
     featured: bool = False
+    neutral: bool = False
 
 
 @dataclass
@@ -62,6 +63,7 @@ class PlayerSpot:
     logs: list[LogGame]
     history: list[LogGame] = field(default_factory=list)
     out: bool = False
+    neutral: bool = False
 
 
 @dataclass

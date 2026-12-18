@@ -55,6 +55,7 @@ def project_game(slate: SportSlate, game: GameInfo) -> dict:
         home_rest=team_rest(slate, game.home),
         away_rest=team_rest(slate, game.away),
         league_pace=slate.league_pace,
+        neutral=bool(getattr(game, "neutral", False)),
     )
 
 
@@ -70,6 +71,7 @@ def project_match(
     home_rest: int | None,
     away_rest: int | None,
     league_pace: float,
+    neutral: bool = False,
 ) -> dict:
     notes: list[str] = []
     missing = [
@@ -101,8 +103,11 @@ def project_match(
     away_score = ((away.scored_per_game + home.allowed_per_game) / 2.0) * pace
     home_score *= _rest_factor(sport, home_rest, home_abbrev, notes)
     away_score *= _rest_factor(sport, away_rest, away_abbrev, notes)
-    if sport == "NFL":
+    if sport in {"NFL", "CFB"}:
         bump, margin_sd, total_sd, unit = NFL_HOME_BUMP, NFL_MARGIN_SD, NFL_TOTAL_SD, "points"
+        if neutral:
+            bump = 0.0
+            notes.append("Neutral site, so neither side gets a home bump.")
     elif sport == "NBA":
         bump, margin_sd, total_sd, unit = NBA_HOME_BUMP, NBA_MARGIN_SD, NBA_TOTAL_SD, "points"
     else:
@@ -138,7 +143,7 @@ def _rest_factor(sport: str, rest: int | None, abbrev: str, notes: list[str]) ->
     if rest is None:
         notes.append(f"Rest was unknown for {abbrev}, so no rest adjustment was applied.")
         return 1.0
-    if sport == "NFL":
+    if sport in {"NFL", "CFB"}:
         if rest <= 3:
             notes.append(f"{abbrev} is on a short week ({rest} days), so its score is trimmed.")
             return 0.985

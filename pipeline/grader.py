@@ -15,6 +15,8 @@ NHL_SCHEDULE = "https://api-web.nhle.com/v1/schedule/{day}"
 NHL_BOX = "https://api-web.nhle.com/v1/gamecenter/{game_id}/boxscore"
 NFL_SCOREBOARD = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates={ymd}"
 NFL_SUMMARY = "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event={game_id}"
+CFB_SCOREBOARD = "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates={ymd}&limit=200"
+CFB_SUMMARY = "https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event={game_id}"
 
 
 def parse_nba_box(summary: dict) -> dict[str, dict]:
@@ -111,8 +113,17 @@ def parse_nfl_box(summary: dict) -> dict[str, dict]:
     return found
 
 
+def _cfb_game_states(client: HttpClient, day: date) -> dict[str, str]:
+    payload = client.get_json(CFB_SCOREBOARD.format(ymd=day.strftime("%Y%m%d")), ttl=300)
+    return _football_states(payload)
+
+
 def _nfl_game_states(client: HttpClient, day: date) -> dict[str, str]:
     payload = client.get_json(NFL_SCOREBOARD.format(ymd=day.strftime("%Y%m%d")), ttl=300)
+    return _football_states(payload)
+
+
+def _football_states(payload: dict) -> dict[str, str]:
     states: dict[str, str] = {}
     for event in payload.get("events") or []:
         comp = (event.get("competitions") or [{}])[0]
@@ -159,6 +170,7 @@ def grade_picks(client: HttpClient, picks: list[dict], *, now: datetime) -> list
     nba_state: dict[str, str] = {}
     nhl_state: dict[str, str] = {}
     nfl_state: dict[str, str] = {}
+    cfb_state: dict[str, str] = {}
     for day_text in dates:
         day = date.fromisoformat(day_text)
         try:
@@ -174,10 +186,16 @@ def grade_picks(client: HttpClient, picks: list[dict], *, now: datetime) -> list
                 nfl_state.update(_nfl_game_states(client, day))
             except Exception as error:  # noqa: BLE001
                 notes.append(f"NFL scoreboard for {day_text} failed: {error}")
+        if any(pick.get("sport") == "CFB" and pick.get("slateDate") == day_text for pick in pending):
+            try:
+                cfb_state.update(_cfb_game_states(client, day))
+            except Exception as error:  # noqa: BLE001
+                notes.append(f"CFB scoreboard for {day_text} failed: {error}")
 
     nba_box: dict[str, dict[str, dict]] = {}
     nhl_box: dict[str, dict[str, dict]] = {}
     nfl_box: dict[str, dict[str, dict]] = {}
+    cfb_box: dict[str, dict[str, dict]] = {}
     for pick in pending:
         game_id = str(pick["gameId"])
         if pick["sport"] == "NBA" and nba_state.get(game_id) == "final" and game_id not in nba_box:
@@ -201,10 +219,17 @@ def grade_picks(client: HttpClient, picks: list[dict], *, now: datetime) -> list
             except Exception as error:  # noqa: BLE001
                 notes.append(f"NFL box score {game_id} failed: {error}")
                 nfl_box[game_id] = {}
+        if pick["sport"] == "CFB" and cfb_state.get(game_id) == "final" and game_id not in cfb_box:
+            try:
+                summary = client.get_json(CFB_SUMMARY.format(game_id=game_id), ttl=300)
+                cfb_box[game_id] = parse_nfl_box(summary)
+            except Exception as error:  # noqa: BLE001
+                notes.append(f"CFB box score {game_id} failed: {error}")
+                cfb_box[game_id] = {}
 
     graded_at = iso_z(now)
-    states = {"NBA": nba_state, "NHL": nhl_state, "NFL": nfl_state}
-    boxes = {"NBA": nba_box, "NHL": nhl_box, "NFL": nfl_box}
+    states = {"NBA": nba_state, "NHL": nhl_state, "NFL": nfl_state, "CFB": cfb_state}
+    boxes = {"NBA": nba_box, "NHL": nhl_box, "NFL": nfl_box, "CFB": cfb_box}
     for pick in pending:
         game_id = str(pick["gameId"])
         state = states.get(pick["sport"], {}).get(game_id)
@@ -345,6 +370,7 @@ def summarize_receipts(picks: list[dict]) -> dict:
             "NBA": bucket([pick for pick in picks if pick.get("sport") == "NBA"]),
             "NHL": bucket([pick for pick in picks if pick.get("sport") == "NHL"]),
             "NFL": bucket([pick for pick in picks if pick.get("sport") == "NFL"]),
+            "CFB": bucket([pick for pick in picks if pick.get("sport") == "CFB"]),
         },
         "byTier": {
             "main": bucket([pick for pick in picks if pick.get("tier") == "main"]),

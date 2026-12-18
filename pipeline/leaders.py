@@ -32,6 +32,13 @@ LEADER_ORDER = (
     ("NFL", "completions", "projection"),
     ("NFL", "pass_tds", "projection"),
     ("NFL", "anytime_td", "probability"),
+    ("CFB", "pass_yds", "projection"),
+    ("CFB", "rush_yds", "projection"),
+    ("CFB", "rec_yds", "projection"),
+    ("CFB", "receptions", "projection"),
+    ("CFB", "completions", "projection"),
+    ("CFB", "pass_tds", "projection"),
+    ("CFB", "anytime_td", "probability"),
     ("NBA", "points", "projection"),
     ("NBA", "rebounds", "projection"),
     ("NBA", "assists", "projection"),
@@ -100,7 +107,7 @@ def build_leaders(slates: list[SportSlate]) -> list[dict]:
                 row = _counting_row(slate, spot, "pra", rest, logs=_pra_logs(spot.logs), history=_pra_logs(spot.history or spot.logs))
                 if row:
                     rows.append(row)
-            if slate.sport == "NFL" and (spot.position or "").upper() in {"RB", "WR", "TE"}:
+            if slate.sport in {"NFL", "CFB"} and (spot.position or "").upper() in {"RB", "WR", "TE"}:
                 row = _td_row(slate, spot, rest)
                 if row:
                     rows.append(row)

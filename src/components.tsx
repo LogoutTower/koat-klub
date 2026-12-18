@@ -12,10 +12,12 @@ export function Header({
   meta,
   koatMode,
   onKoatMode,
+  onGuide,
 }: {
   meta: BoardFile["meta"] | null;
   koatMode: boolean;
   onKoatMode: () => void;
+  onGuide: () => void;
 }) {
   const [socialNote, setSocialNote] = useState<{ text: string; at: number } | null>(null);
   useEffect(() => {
@@ -44,6 +46,9 @@ export function Header({
           <button type="button" className="icon-btn" aria-label="X link coming soon" onClick={() => setSocialNote({ text: "X link coming soon", at: Date.now() })}>
             <IconX />
           </button>
+          <button type="button" className="icon-btn guide-btn" aria-label="How to Use" title="How to Use" onClick={onGuide}>
+            ?
+          </button>
           <button type="button" className="icon-btn" aria-label="Discord link coming soon" onClick={() => setSocialNote({ text: "Discord link coming soon", at: Date.now() })}>
             <IconDiscord />
           </button>
@@ -65,7 +70,7 @@ export function BottomNav({
 }: {
   view: string;
   boardSport: "NBA" | "NHL";
-  onChange: (view: "NBA" | "NHL" | "NFL" | "milestones" | "notes" | "news" | "top" | "receipts") => void;
+  onChange: (view: "NBA" | "NHL" | "NFL" | "CFB" | "milestones" | "notes" | "news" | "top" | "receipts") => void;
 }) {
   const board = view === "NBA" || view === "NHL";
   const tabs = [
@@ -76,6 +81,7 @@ export function BottomNav({
     ["news", "News"],
     ["receipts", "Receipts"],
     ["NFL", "NFL"],
+    ["CFB", "CFB"],
   ] as const;
   return (
     <nav className="bottom-nav" aria-label="Sections">
@@ -107,14 +113,14 @@ export function Filters({
   onStat,
   onQuery,
 }: {
-  sport: "ALL" | "NBA" | "NHL" | "NFL";
+  sport: "ALL" | "NBA" | "NHL" | "NFL" | "CFB";
   day: "today" | "tomorrow";
   sort: "edge" | "l10" | "bot";
   tier: string;
   side: string;
   stat: string;
   query: string;
-  onSport: (value: "ALL" | "NBA" | "NHL" | "NFL") => void;
+  onSport: (value: "ALL" | "NBA" | "NHL" | "NFL" | "CFB") => void;
   onDay: (value: "today" | "tomorrow") => void;
   onSort: (value: "edge" | "l10" | "bot") => void;
   onTier: (value: string) => void;
@@ -126,14 +132,14 @@ export function Filters({
     ? [["", "All stats"], ["points", "PTS"], ["rebounds", "REB"], ["assists", "AST"], ["threes", "3PM"], ["double_double", "DD"]]
     : sport === "NHL"
       ? [["", "All stats"], ["points", "PTS"], ["goals", "G"], ["assists", "AST"], ["sog", "SOG"]]
-      : sport === "NFL"
+      : sport === "NFL" || sport === "CFB"
         ? [["", "All stats"], ["pass_yds", "Pass Yds"], ["rush_yds", "Rush"], ["rec_yds", "Rec Yds"], ["receptions", "Rec"], ["completions", "Comp"], ["pass_tds", "Pass TD"], ["anytime_td", "Anytime TD"]]
         : [["", "All stats"]];
   return (
     <div className="tools sticky-tools">
       <div className="filter-row">
       <div className="scroller" aria-label="Sport and day">
-        {(["ALL", "NBA", "NHL", "NFL"] as const).map((name) => (
+        {(["ALL", "NBA", "NHL", "NFL", "CFB"] as const).map((name) => (
           <button key={name} type="button" className="chip" aria-pressed={sport === name} onClick={() => onSport(name)}>{name === "ALL" ? "All" : name}</button>
         ))}
         <button type="button" className="chip" aria-pressed={day === "today"} onClick={() => onDay("today")}>Today</button>
@@ -254,7 +260,7 @@ export function PropCard({
         <span className="row-who">
           <strong>{pick.player}</strong>
           <small>
-            {pick.team} {pick.home ? "vs" : "@"} {pick.opponent} · {pick.startTimeCt}
+            {pick.matchup} · {pick.startTimeCt}
             {pick.streak ? ` · ${pick.streak.label}` : ""}
             {pick.tags.includes("B2B") ? " · B2B" : ""}
           </small>
@@ -482,7 +488,7 @@ export function ReceiptsView({
         </article>
       </div>
       <div className="split">
-        {(["NBA", "NHL", "NFL"] as const).map((name) => (
+        {(["NBA", "NHL", "NFL", "CFB"] as const).map((name) => (
           <article key={name}>
             <span>{name}</span>
             <b>

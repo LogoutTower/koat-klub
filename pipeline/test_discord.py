@@ -84,6 +84,12 @@ class DiscordFormatTests(unittest.TestCase):
 
     def test_nfl_offers_keep_the_nfl_label(self):
         self.assertEqual(SPORT_BY_KEY["americanfootball_nfl"], "NFL")
+        self.assertEqual(SPORT_BY_KEY["americanfootball_ncaaf"], "CFB")
+
+    def test_the_daily_post_counts_cfb_picks(self):
+        payload = bot_top10_message(board_with(pick(sport="CFB", player="Quarterback", botRank=1)), model_only=True)
+        self.assertIn("CFB 1", payload["embeds"][0]["description"])
+        self.assertIn("Quarterback", payload["embeds"][0]["fields"][0]["name"])
 
     def test_channel_override_falls_back_to_the_single_webhook(self):
         env = {"DISCORD_WEBHOOK_URL": WEBHOOK, "DISCORD_WEBHOOK_BOT_TOP10": OVERRIDE}

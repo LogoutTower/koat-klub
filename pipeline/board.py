@@ -33,13 +33,18 @@ from pipeline.model import (
 from pipeline.odds import best_number, best_price, book_label, book_rows, book_side_price, implied_edge, related_offers
 from pipeline.team_model import project_game
 from pipeline.types import Eval, LogGame, PlayerSpot, SportSlate
-from pipeline.util import CT, clamp, fold_name, format_ct, iso_z, ordinal
+from pipeline.util import CT, clamp, fold_name, format_ct, iso_z, ordinal, parse_dt
 
 LIMITS = {
     "NBA": {"main": 12, "longshot": 8, "main_stat": 5, "long_stat": 4, "main_game": 4, "long_game": 3},
     "NHL": {"main": 10, "longshot": 6, "main_stat": 4, "long_stat": 3, "main_game": 4, "long_game": 2},
     "NFL": {"main": 12, "longshot": 8, "main_stat": 4, "long_stat": 4, "main_game": 5, "long_game": 3},
+    "CFB": {"main": 12, "longshot": 8, "main_stat": 4, "long_stat": 4, "main_game": 5, "long_game": 3},
 }
+
+
+def _football(sport: str) -> bool:
+    return sport in {"NFL", "CFB"}
 
 
 def build_picks(slate: SportSlate, offers: list[dict] | None = None) -> list[dict]:
@@ -77,7 +82,7 @@ def build_picks(slate: SportSlate, offers: list[dict] | None = None) -> list[dic
                 longshots.append(anytime)
             if two_points:
                 longshots.append(two_points)
-        if slate.sport == "NFL" and (spot.position or "").upper() in {"RB", "WR", "TE"}:
+        if _football(slate.sport) and (spot.position or "").upper() in {"RB", "WR", "TE"}:
             anytime = _td_prop(slate, spot, rest, offers, two=False)
             two_scores = _td_prop(slate, spot, rest, offers, two=True)
             if anytime:
@@ -166,7 +171,7 @@ def build_catalog(slate: SportSlate, offers: list[dict] | None = None) -> list[d
                 rows.append(anytime)
             if two_points:
                 rows.append(two_points)
-        if slate.sport == "NFL" and _position_token(spot.position) in NFL_SKILL:
+        if _football(slate.sport) and _position_token(spot.position) in NFL_SKILL:
             anytime = _td_prop(slate, spot, rest, offers, two=False) or _td_prop(slate, spot, rest, offers, two=False, gated=False)
             two_scores = _td_prop(slate, spot, rest, offers, two=True) or _td_prop(slate, spot, rest, offers, two=True, gated=False)
             if anytime:
@@ -195,7 +200,7 @@ def _catalog_stats(sport: str, position: str) -> tuple[str, ...]:
         return CATALOG_NBA
     if sport == "NHL":
         return CATALOG_NHL
-    if sport == "NFL":
+    if _football(sport):
         return prop_stats(sport, position)
     return ()
 
@@ -321,9 +326,20 @@ def spot_context(slate: SportSlate, spot: PlayerSpot, stat: str, rest: int | Non
 
 
 def _as_of(slate: SportSlate, spot: PlayerSpot):
-    if slate.sport == "NFL":
+    if _football(slate.sport):
         return spot.start.astimezone(CT).date()
     return slate.slate_date
+
+
+def plays_on(pick: dict, slate_date) -> bool:
+    """True when the game starts on this Central Time date."""
+    text = pick.get("startTimeUtc")
+    if text:
+        try:
+            return parse_dt(str(text)).astimezone(CT).date() == slate_date
+        except (TypeError, ValueError):
+            pass
+    return str(pick.get("slateDate") or "") == getattr(slate_date, "isoformat", lambda: str(slate_date))()
 
 
 def _context(slate: SportSlate, spot: PlayerSpot, stat: str, rest: int | None) -> SpotContext:
@@ -332,7 +348,7 @@ def _context(slate: SportSlate, spot: PlayerSpot, stat: str, rest: int | None) -
     league_allowed = slate.league_allowed
     pace = defense.pace if defense else 0.0
     shots = defense.shots_against_per_game if defense else None
-    if slate.sport == "NFL":
+    if _football(slate.sport):
         pos = (spot.position or "").upper()
         positioned = slate.position_allowed.get(f"{spot.opponent}|{pos}|{stat}")
         league_pos = slate.league_position_allowed.get(f"{pos}|{stat}")
@@ -361,6 +377,7 @@ def _context(slate: SportSlate, spot: PlayerSpot, stat: str, rest: int | None) -
         injury_factor=injury_factor(slate.sport, stat, missing),
         opponent=spot.opponent,
         h2h_logs=spot.history or spot.logs,
+        neutral=bool(getattr(spot, "neutral", False)),
     )
 
 
@@ -476,7 +493,7 @@ def _pack(
     book_quotes=None,
 ) -> dict:
     outs = [name for name in slate.out_names.get(spot.team, []) if fold_name(name) != fold_name(spot.player)]
-    tags = ["Home" if spot.home else "Away"]
+    tags = ["Neutral" if getattr(spot, "neutral", False) else "Home" if spot.home else "Away"]
     if rest is not None and rest <= 0:
         tags.append("B2B")
     elif rest is not None and rest >= 2:
@@ -515,7 +532,7 @@ def _pack(
         "teamName": spot.team_name,
         "opponent": spot.opponent,
         "opponentName": spot.opponent_name,
-        "matchup": f"{spot.team} vs {spot.opponent}" if spot.home else f"{spot.team} @ {spot.opponent}",
+        "matchup": f"{spot.team} vs {spot.opponent}" if spot.home or getattr(spot, "neutral", False) else f"{spot.team} @ {spot.opponent}",
         "home": spot.home,
         "gameId": str(spot.game_id),
         "startTimeUtc": iso_z(spot.start),
@@ -583,13 +600,14 @@ def _bot_key(pick: dict) -> tuple:
     return (score, float(pick.get("prob") or 0), float(pick.get("edgeScore") or 0))
 
 
-def annotate_bot_top10(picks: list[dict], spots: list[PlayerSpot]) -> None:
-    """Rank the day's board across both sports. Koat's list is not an input."""
+def annotate_bot_top10(picks: list[dict], spots: list[PlayerSpot], slate_date=None) -> None:
+    """Rank games that start on the slate date. A later game in the same week stays off this list."""
     by_player = {str(spot.player_id): spot for spot in spots}
     for pick in picks:
         pick.pop("botRank", None)
         pick.pop("whyTop5", None)
-    ranked = sorted(picks, key=_bot_key, reverse=True)[:10]
+    pool = [pick for pick in picks if slate_date is None or plays_on(pick, slate_date)]
+    ranked = sorted(pool, key=_bot_key, reverse=True)[:10]
     for rank, pick in enumerate(ranked, start=1):
         pick["botRank"] = rank
         if rank <= 5:
@@ -620,7 +638,7 @@ def _why_top5(pick: dict, spot: PlayerSpot | None) -> list[str]:
         recent = played[-5:]
         recent_minutes = sum(game.minutes for game in recent) / len(recent)
         season_minutes = sum(game.minutes for game in played) / len(played)
-        if pick.get("sport") == "NFL":
+        if _football(str(pick.get("sport") or "")):
             pass
         else:
             unit = "TOI" if pick.get("sport") == "NHL" else "Minutes"
@@ -672,7 +690,10 @@ def _quote(price: int | None, prob: float, book: str | None = None) -> dict:
 
 def _context_clause(slate: SportSlate, spot: PlayerSpot, stat: str, rest: int | None, outs: list[str]) -> str:
     defense = slate.defense.get(spot.opponent)
-    place = "home vs" if spot.home else "away at"
+    if getattr(spot, "neutral", False):
+        place = "neutral vs"
+    else:
+        place = "home vs" if spot.home else "away at"
     clause = f"{place} {spot.opponent}"
     if defense and slate.league_allowed:
         if slate.sport == "NHL" and stat == "sog" and defense.shots_against_per_game and slate.league_shots_against:
@@ -684,12 +705,12 @@ def _context_clause(slate: SportSlate, spot: PlayerSpot, stat: str, rest: int | 
             allowed = defense.allowed_per_game
             league = slate.league_allowed
             rank = defense.rank_against
-            noun = "points allowed" if slate.sport in {"NBA", "NFL"} else "goals against"
+            noun = "points allowed" if slate.sport in {"NBA", "NFL", "CFB"} else "goals against"
         field = len(slate.defense) or (30 if slate.sport == "NBA" else 32)
         rank_bit = f"{ordinal(rank)} of {field} in fewest {noun}, " if rank else ""
         clause = f"{place} {spot.opponent} ({rank_bit}{allowed:.1f} vs {league:.1f} league)"
     extras = []
-    if slate.sport == "NFL":
+    if _football(slate.sport):
         if rest is not None and rest <= 3:
             extras.append(f"on a short week ({rest} days)")
         elif rest is not None and rest >= 6:
@@ -924,7 +945,7 @@ def _td_prop(slate, spot, rest, offers, *, two: bool, gated: bool = True):
     price = None
     line_source = "model"
     book = None
-    related = related_offers(offers or [], sport="NFL", stat=market_stat, player=spot.player, team_name=spot.team_name)
+    related = related_offers(offers or [], sport=slate.sport, stat=market_stat, player=spot.player, team_name=spot.team_name)
     point = line
     related = [offer for offer in related if offer.get("point") is None or abs(float(offer["point"]) - point) <= 0.01]
     quotes = book_rows(related, "OVER")
@@ -1074,6 +1095,7 @@ def _select(
 
 
 def public_game(game, markets: dict | None = None) -> dict:
+    neutral = bool(getattr(game, "neutral", False))
     row = {
         "id": str(game.id),
         "sport": game.sport,
@@ -1081,7 +1103,7 @@ def public_game(game, markets: dict | None = None) -> dict:
         "home": game.home,
         "awayName": game.away_name,
         "homeName": game.home_name,
-        "label": f"{game.away} @ {game.home}",
+        "label": f"{game.away} {'vs' if neutral else '@'} {game.home}",
         "startTimeUtc": iso_z(game.start),
         "startTimeCt": format_ct(game.start),
         "status": game.status,
@@ -1091,6 +1113,8 @@ def public_game(game, markets: dict | None = None) -> dict:
         row["weekLabel"] = game.week_label
     if getattr(game, "featured", False):
         row["featured"] = True
+    if neutral:
+        row["neutral"] = True
     if markets is not None:
         row["teamMarkets"] = markets
     return row

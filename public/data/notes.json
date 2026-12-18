@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T18:28:55Z",
-  "updatedAtCt": "Dec 18, 12:28 PM CT",
+  "updatedAt": "2026-12-18T19:03:58Z",
+  "updatedAtCt": "Dec 18, 1:03 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -290,14 +290,14 @@
               "stat": "points"
             },
             {
-              "id": "hot-2026-12-18|NHL|8476483|sog|UNDER|2.5|main",
-              "text": "Rickard Rakell has cleared 2.5 Shots on Goal in 6 straight counted games (W6). Bot 78% at that line.",
+              "id": "hot-2026-12-18|NHL|8471724|sog|UNDER|2.5|main",
+              "text": "Kris Letang has cleared 2.5 Shots on Goal in 6 straight counted games (W6). Bot 84% at that line.",
               "facts": [
                 "W6",
-                "Bot 78%"
+                "Bot 84%"
               ],
-              "pickId": "2026-12-18|NHL|8476483|sog|UNDER|2.5|main",
-              "playerId": "8476483",
+              "pickId": "2026-12-18|NHL|8471724|sog|UNDER|2.5|main",
+              "playerId": "8471724",
               "gameId": "2026020563",
               "sport": "NHL",
               "stat": "sog"
@@ -336,31 +336,17 @@
           "notes": [
             {
               "id": "dvp-2026-12-18|NHL|8481557|points|UNDER|1.5|main",
-              "text": "ANA allows 4.75 points per game to Fs, +0.8 versus the 4.0 league average, rank 4 of the teams with 36 games. Matt Boldy is a L.",
+              "text": "ANA allows 4.72 points per game to Fs, +0.7 versus the 3.98 league average, rank 4 of the teams with 36 games. Matt Boldy is a L.",
               "facts": [
                 "rank 4",
-                "4.75 allowed",
-                "+0.75 vs avg"
+                "4.72 allowed",
+                "+0.74 vs avg"
               ],
               "pickId": "2026-12-18|NHL|8481557|points|UNDER|1.5|main",
               "playerId": "8481557",
               "gameId": "2026020564",
               "sport": "NHL",
               "stat": "points"
-            },
-            {
-              "id": "dvp-2026-12-18|NHL|8476483|sog|UNDER|2.5|main",
-              "text": "SEA allows 12.8 shots on goal per game to Fs, +1.5 versus the 11.3 league average, rank 4 of the teams with 33 games. Rickard Rakell is a R.",
-              "facts": [
-                "rank 4",
-                "12.8 allowed",
-                "+1.5 vs avg"
-              ],
-              "pickId": "2026-12-18|NHL|8476483|sog|UNDER|2.5|main",
-              "playerId": "8476483",
-              "gameId": "2026020563",
-              "sport": "NHL",
-              "stat": "sog"
             },
             {
               "id": "dvp-2026-12-18|NHL|8471724|sog|UNDER|2.5|main",
@@ -378,17 +364,31 @@
             },
             {
               "id": "dvp-2026-12-18|NHL|8471215|points|UNDER|1.5|main",
-              "text": "SEA allows 4.85 points per game to Fs, +0.8 versus the 4.0 league average, rank 3 of the teams with 33 games. Evgeni Malkin is a C.",
+              "text": "SEA allows 4.85 points per game to Fs, +0.9 versus the 3.98 league average, rank 3 of the teams with 33 games. Evgeni Malkin is a C.",
               "facts": [
                 "rank 3",
                 "4.85 allowed",
-                "+0.85 vs avg"
+                "+0.87 vs avg"
               ],
               "pickId": "2026-12-18|NHL|8471215|points|UNDER|1.5|main",
               "playerId": "8471215",
               "gameId": "2026020563",
               "sport": "NHL",
               "stat": "points"
+            },
+            {
+              "id": "dvp-2026-12-18|NHL|8480208|sog|UNDER|2.5|main",
+              "text": "CHI allows 13.2 shots on goal per game to Fs, +1.9 versus the 11.3 league average, rank 1 of the teams with 34 games. Drake Batherson is a R.",
+              "facts": [
+                "rank 1",
+                "13.2 allowed",
+                "+1.9 vs avg"
+              ],
+              "pickId": "2026-12-18|NHL|8480208|sog|UNDER|2.5|main",
+              "playerId": "8480208",
+              "gameId": "2026020560",
+              "sport": "NHL",
+              "stat": "sog"
             },
             {
               "id": "usage-2026-12-18|NHL|8480800|assists|UNDER|1.5|main",
@@ -432,19 +432,6 @@
               "pickId": "2026-12-18|NHL|8480336|sog|UNDER|2.5|main",
               "playerId": "8480336",
               "gameId": "2026020565",
-              "sport": "NHL",
-              "stat": "sog"
-            },
-            {
-              "id": "b2b-2026-12-18|NHL|8476483|sog|UNDER|2.5|main",
-              "text": "Rickard Rakell is on a back-to-back, 0 days between games. The shots on goal projection is 1.5 against 2.5.",
-              "facts": [
-                "0 days rest",
-                "1.5"
-              ],
-              "pickId": "2026-12-18|NHL|8476483|sog|UNDER|2.5|main",
-              "playerId": "8476483",
-              "gameId": "2026020563",
               "sport": "NHL",
               "stat": "sog"
             },
@@ -528,9 +515,9 @@
             },
             {
               "id": "edge-2026-12-20|NFL|4882093|anytime_td|OVER|0.5|longshot",
-              "text": "Bhayshul Tuten OVER Yes Anytime TD. Projection 62%, Bot 62%, L10 7/10, edge 90.",
+              "text": "Bhayshul Tuten OVER Yes Anytime TD. Projection 61%, Bot 61%, L10 7/10, edge 90.",
               "facts": [
-                "Bot 62%",
+                "Bot 61%",
                 "L10 7/10",
                 "edge 90"
               ],
@@ -627,11 +614,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-20|NFL|4038441|receptions|OVER|2.5|main",
-              "text": "PIT allows 5.4 receptions per game to RBs, +1.6 versus the 3.8 league average, rank 1 of the teams with 12 games. Justice Hill is a RB.",
+              "text": "PIT allows 4.8 receptions per game to RBs, +1.1 versus the 3.7 league average, rank 2 of the teams with 12 games. Justice Hill is a RB.",
               "facts": [
-                "rank 1",
-                "5.4 allowed",
-                "+1.6 vs avg"
+                "rank 2",
+                "4.8 allowed",
+                "+1.1 vs avg"
               ],
               "pickId": "2026-12-20|NFL|4038441|receptions|OVER|2.5|main",
               "playerId": "4038441",
@@ -752,6 +739,190 @@
               "stat": "two_td"
             }
           ]
+        }
+      ]
+    },
+    {
+      "slateDate": "2026-12-18",
+      "sport": "CFB",
+      "sections": [
+        {
+          "id": "highlights",
+          "title": "Highlights",
+          "notes": [
+            {
+              "id": "edge-2026-12-19|CFB|5169039|anytime_td|OVER|0.5|longshot",
+              "text": "Jaylen Jenkins OVER Yes Anytime TD. Projection 64%, Bot 64%, L10 8/10, edge 93.",
+              "facts": [
+                "Bot 64%",
+                "L10 8/10",
+                "edge 93"
+              ],
+              "pickId": "2026-12-19|CFB|5169039|anytime_td|OVER|0.5|longshot",
+              "playerId": "5169039",
+              "gameId": "401935635",
+              "sport": "CFB",
+              "stat": "anytime_td"
+            },
+            {
+              "id": "edge-2026-12-23|CFB|5258999|anytime_td|OVER|0.5|longshot",
+              "text": "JJ Garner OVER Yes Anytime TD. Projection 62%, Bot 62%, L10 8/10, edge 93.",
+              "facts": [
+                "Bot 62%",
+                "L10 8/10",
+                "edge 93"
+              ],
+              "pickId": "2026-12-23|CFB|5258999|anytime_td|OVER|0.5|longshot",
+              "playerId": "5258999",
+              "gameId": "401874412",
+              "sport": "CFB",
+              "stat": "anytime_td"
+            },
+            {
+              "id": "edge-2026-12-21|CFB|5085006|anytime_td|OVER|0.5|longshot",
+              "text": "Jalen Buckley OVER Yes Anytime TD. Projection 72%, Bot 72%, L10 7/10, edge 90.",
+              "facts": [
+                "Bot 72%",
+                "L10 7/10",
+                "edge 90"
+              ],
+              "pickId": "2026-12-21|CFB|5085006|anytime_td|OVER|0.5|longshot",
+              "playerId": "5085006",
+              "gameId": "401874408",
+              "sport": "CFB",
+              "stat": "anytime_td"
+            },
+            {
+              "id": "hot-2026-12-18|CFB|5221043|rec_yds|OVER|42.5|main",
+              "text": "Walker Lyons has cleared 42.5 Receiving Yards in 5 straight counted games (W5). Bot 68% at that line.",
+              "facts": [
+                "W5",
+                "Bot 68%"
+              ],
+              "pickId": "2026-12-18|CFB|5221043|rec_yds|OVER|42.5|main",
+              "playerId": "5221043",
+              "gameId": "401874295",
+              "sport": "CFB",
+              "stat": "rec_yds"
+            },
+            {
+              "id": "story-story-cfb-4918111-season-td_total-20",
+              "text": "A'Marion Peterson has 18 season touchdowns and averages 1.5 per game. Needs 2 more for 20. That is inside 1.5× the average (2.25).",
+              "facts": [
+                "player game log"
+              ],
+              "pickId": null,
+              "playerId": "4918111",
+              "gameId": "401874413",
+              "sport": "CFB",
+              "stat": "td_total",
+              "storyId": "story-cfb-4918111-season-td_total-20"
+            },
+            {
+              "id": "story-story-cfb-5086628-season-receptions-25",
+              "text": "AJ Jones has 23 season receptions and averages 2.88 per game. Needs 2 more for 25. That is inside 1.5× the average (4.32).",
+              "facts": [
+                "player game log"
+              ],
+              "pickId": null,
+              "playerId": "5086628",
+              "gameId": "401874407",
+              "sport": "CFB",
+              "stat": "receptions",
+              "storyId": "story-cfb-5086628-season-receptions-25"
+            },
+            {
+              "id": "story-story-cfb-5166308-season-rush_yds-1000",
+              "text": "Adam Jones has 999 season rushing yards and averages 76.85 per game. Needs 1 more for 1,000. That is inside 1.5× the average (115.27).",
+              "facts": [
+                "player game log"
+              ],
+              "pickId": null,
+              "playerId": "5166308",
+              "gameId": "401935635",
+              "sport": "CFB",
+              "stat": "rush_yds",
+              "storyId": "story-cfb-5166308-season-rush_yds-1000"
+            },
+            {
+              "id": "story-story-cfb-5153399-season-rec_yds-1000",
+              "text": "Adjatay Dabbs has 923 season receiving yards and averages 76.92 per game. Needs 77 more for 1,000. That is inside 1.5× the average (115.38).",
+              "facts": [
+                "player game log"
+              ],
+              "pickId": null,
+              "playerId": "5153399",
+              "gameId": "401874410",
+              "sport": "CFB",
+              "stat": "rec_yds",
+              "storyId": "story-cfb-5153399-season-rec_yds-1000"
+            }
+          ]
+        },
+        {
+          "id": "attack",
+          "title": "Weaknesses to attack",
+          "notes": [
+            {
+              "id": "dvp-2026-12-24|CFB|4870607|pass_tds|OVER|1.5|main",
+              "text": "SDSU allows 2.6 passing tds per game to QBs, +0.9 versus the 1.7 league average, rank 2 of the teams with 5 games. Jackson Arnold is a QB.",
+              "facts": [
+                "rank 2",
+                "2.6 allowed",
+                "+0.9 vs avg"
+              ],
+              "pickId": "2026-12-24|CFB|4870607|pass_tds|OVER|1.5|main",
+              "playerId": "4870607",
+              "gameId": "401874416",
+              "sport": "CFB",
+              "stat": "pass_tds"
+            },
+            {
+              "id": "dvp-2026-12-19|CFB|4773919|completions|OVER|9.5|main",
+              "text": "MIA allows 21.4 completions per game to QBs, +2.4 versus the 19.0 league average, rank 5 of the teams with 13 games. Thomas Castellanos is a QB.",
+              "facts": [
+                "rank 5",
+                "21.4 allowed",
+                "+2.4 vs avg"
+              ],
+              "pickId": "2026-12-19|CFB|4773919|completions|OVER|9.5|main",
+              "playerId": "4773919",
+              "gameId": "401874298",
+              "sport": "CFB",
+              "stat": "completions"
+            },
+            {
+              "id": "pace-401874405",
+              "text": "CONN pace 56.8 and FAU pace 70.2 differ by 13.5. Pace is goals scored plus goals allowed per game.",
+              "facts": [
+                "56.8",
+                "70.2"
+              ],
+              "pickId": null,
+              "playerId": null,
+              "gameId": "401874405",
+              "sport": "CFB",
+              "stat": null
+            },
+            {
+              "id": "pace-401874406",
+              "text": "CIN pace 60.9 and ALA pace 53.9 differ by 7.0. Pace is goals scored plus goals allowed per game.",
+              "facts": [
+                "60.9",
+                "53.9"
+              ],
+              "pickId": null,
+              "playerId": null,
+              "gameId": "401874406",
+              "sport": "CFB",
+              "stat": null
+            }
+          ]
+        },
+        {
+          "id": "caution",
+          "title": "Caution",
+          "notes": []
         }
       ]
     },
@@ -1074,11 +1245,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-19|NHL|8486103|points|OVER|0.5|main",
-              "text": "VAN allows 6.05 points per game to Fs, +2.0 versus the 4.0 league average, rank 1 of the teams with 37 games. Ivar Stenberg is a L.",
+              "text": "VAN allows 6.05 points per game to Fs, +2.1 versus the 3.98 league average, rank 1 of the teams with 37 games. Ivar Stenberg is a L.",
               "facts": [
                 "rank 1",
                 "6.05 allowed",
-                "+2.05 vs avg"
+                "+2.07 vs avg"
               ],
               "pickId": "2026-12-19|NHL|8486103|points|OVER|0.5|main",
               "playerId": "8486103",
@@ -1102,11 +1273,11 @@
             },
             {
               "id": "dvp-2026-12-19|NHL|8484227|points|OVER|0.5|main",
-              "text": "VAN allows 6.05 points per game to Fs, +2.0 versus the 4.0 league average, rank 1 of the teams with 37 games. Will Smith is a C.",
+              "text": "VAN allows 6.05 points per game to Fs, +2.1 versus the 3.98 league average, rank 1 of the teams with 37 games. Will Smith is a C.",
               "facts": [
                 "rank 1",
                 "6.05 allowed",
-                "+2.05 vs avg"
+                "+2.07 vs avg"
               ],
               "pickId": "2026-12-19|NHL|8484227|points|OVER|0.5|main",
               "playerId": "8484227",
@@ -1116,11 +1287,11 @@
             },
             {
               "id": "dvp-2026-12-19|NHL|8484801|points|OVER|1.5|longshot",
-              "text": "VAN allows 6.05 2+ points per game to Fs, +2.0 versus the 4.0 league average, rank 1 of the teams with 37 games. Macklin Celebrini is a C.",
+              "text": "VAN allows 6.05 2+ points per game to Fs, +2.1 versus the 3.98 league average, rank 1 of the teams with 37 games. Macklin Celebrini is a C.",
               "facts": [
                 "rank 1",
                 "6.05 allowed",
-                "+2.05 vs avg"
+                "+2.07 vs avg"
               ],
               "pickId": "2026-12-19|NHL|8484801|points|OVER|1.5|longshot",
               "playerId": "8484801",

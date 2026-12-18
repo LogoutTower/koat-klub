@@ -42,7 +42,7 @@ def position_bucket(sport: str, position: str) -> str | None:
     if not text:
         return None
     primary = text.split("-")[0].split("/")[0]
-    if sport == "NFL":
+    if sport in {"NFL", "CFB"}:
         return primary if primary in NFL_POS else None
     if sport == "NBA":
         if primary in {"G", "PG", "SG"}:
@@ -64,7 +64,7 @@ def position_bucket(sport: str, position: str) -> str | None:
 def _plan(sport: str) -> tuple[tuple[str, ...], dict[str, tuple[str, ...]]]:
     if sport == "NBA":
         return NBA_POS, {pos: NBA_STATS for pos in NBA_POS}
-    if sport == "NFL":
+    if sport in {"NFL", "CFB"}:
         return NFL_POS, NFL_STATS
     return NHL_POS, {pos: NHL_STATS for pos in NHL_POS}
 
@@ -103,7 +103,7 @@ def build_dvp(slates: list[SportSlate]) -> dict:
     for (sport, team, bucket, _game_id), cell in games.items():
         by_team.setdefault((sport, team, bucket), []).append(cell)
     sports = {}
-    plans = (("NBA", *_plan("NBA")), ("NHL", *_plan("NHL")), ("NFL", *_plan("NFL")))
+    plans = (("NBA", *_plan("NBA")), ("NHL", *_plan("NHL")), ("NFL", *_plan("NFL")), ("CFB", *_plan("CFB")))
     for sport, positions, stats_for in plans:
         stats = tuple(dict.fromkeys(stat for group in stats_for.values() for stat in group))
         teams: dict[str, dict] = {}
@@ -152,6 +152,7 @@ def build_dvp(slates: list[SportSlate]) -> dict:
             "league": league,
             "teams": teams,
         }
+    _overlay_cfb_rates(slates, sports, names)
     softest = {}
     for slate in slates:
         rows = []
@@ -197,11 +198,70 @@ def build_dvp(slates: list[SportSlate]) -> dict:
         "method": (
             "Each cell adds the logged players at that position in one game against the team, "
             "then averages those games. Rank 1 allows the most. A cell stays blank under 5 games, "
-            "or when fewer than 4 teams have a sample."
+            "or when fewer than 4 teams have a sample. College football uses ESPN's opponent season "
+            "rate when the player-log sample is shorter than that. Receiving yards and receptions are "
+            "the team receiving line, so wide receivers and tight ends share it."
         ),
         "sports": sports,
         "softest": softest,
     }
+
+
+def _overlay_cfb_rates(slates: list[SportSlate], sports: dict, names: dict) -> None:
+    """Fill college cells from the opponent season rate when logs do not cover five games."""
+    for slate in slates:
+        if slate.sport != "CFB" or not slate.position_allowed:
+            continue
+        positions, stats_for = _plan("CFB")
+        block = sports.setdefault(
+            "CFB",
+            {
+                "positions": list(positions),
+                "stats": list(dict.fromkeys(stat for group in stats_for.values() for stat in group)),
+                "statsByPosition": {pos: list(group) for pos, group in stats_for.items()},
+                "league": {pos: {} for pos in positions},
+                "teams": {},
+            },
+        )
+        grouped: dict[tuple, dict] = {}
+        for key, average in slate.position_allowed.items():
+            parts = str(key).split("|")
+            if len(parts) != 3 or not isinstance(average, (int, float)) or average <= 0:
+                continue
+            team, pos, stat = parts
+            defense = slate.defense.get(team)
+            games = int(round(defense.games_played)) if defense and defense.games_played else 0
+            if games < MIN_GAMES:
+                continue
+            existing = ((block["teams"].get(team) or {}).get(pos) or {}).get(stat)
+            if isinstance(existing, dict) and existing.get("rank") is not None:
+                continue
+            grouped.setdefault((pos, stat), {})[team] = (float(average), games, defense.name if defense else names.get(("CFB", team), team))
+        for (pos, stat), teams in grouped.items():
+            if len(teams) < 4:
+                continue
+            rates = [item[0] for item in teams.values()]
+            league = round(sum(rates) / len(rates), 1)
+            ordered = sorted(teams.items(), key=lambda item: -item[1][0])
+            last = None
+            rank = 0
+            block["league"].setdefault(pos, {})[stat] = league
+            for index, (team, (allowed, games, team_name)) in enumerate(ordered, start=1):
+                if allowed != last:
+                    rank = index
+                    last = allowed
+                row = block["teams"].setdefault(team, {"name": team_name, **{name: {} for name in positions}})
+                row["name"] = team_name
+                cell = {
+                    "allowed": round(allowed, 1),
+                    "games": games,
+                    "diff": round(allowed - league, 1),
+                    "rank": rank,
+                    "league": league,
+                }
+                slot = row.setdefault(pos, {"games": games})
+                slot["games"] = max(int(slot.get("games") or 0), games)
+                slot[stat] = cell
 
 
 def lookup_cell(dvp: dict, sport: str, team: str, position: str, stat: str) -> dict | None:

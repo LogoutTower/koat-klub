@@ -46,6 +46,7 @@ LADDERS = {
         "receptions": (3, 4, 5, 6, 7, 8),
     },
 }
+LADDERS["CFB"] = LADDERS["NFL"]
 LABELS = {
     "points": "Points",
     "rebounds": "Rebounds",
@@ -166,7 +167,7 @@ def _spot_rungs(slate: SportSlate, spot: PlayerSpot) -> list[dict]:
     if spot.out or not spot.player or slate.sport not in LADDERS:
         return []
     logs = counting_logs(spot.logs, slate.sport)
-    needed = 6 if slate.sport == "NFL" else MIN_GAMES
+    needed = 6 if slate.sport in {"NFL", "CFB"} else MIN_GAMES
     if len(logs) < needed:
         return []
     history = counting_logs(spot.history or spot.logs, slate.sport)
@@ -233,7 +234,7 @@ def _row(slate: SportSlate, spot: PlayerSpot, logs, h2h, stat: str, rung: int, m
         "teamName": spot.team_name,
         "opponent": spot.opponent,
         "opponentName": spot.opponent_name,
-        "matchup": f"{spot.team} vs {spot.opponent}" if spot.home else f"{spot.team} @ {spot.opponent}",
+        "matchup": f"{spot.team} vs {spot.opponent}" if spot.home or getattr(spot, "neutral", False) else f"{spot.team} @ {spot.opponent}",
         "home": spot.home,
         "gameId": str(spot.game_id),
         "startTimeUtc": iso_z(spot.start),

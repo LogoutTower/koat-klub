@@ -40,7 +40,7 @@ NFL_CATEGORIES = (
     ("receptions", "Receptions", "receptions"),
     ("anytime_td", "Anytime TD", "anytime_td"),
 )
-CATEGORIES = {"NBA": NBA_CATEGORIES, "NHL": NHL_CATEGORIES, "NFL": NFL_CATEGORIES}
+CATEGORIES = {"NBA": NBA_CATEGORIES, "NHL": NHL_CATEGORIES, "NFL": NFL_CATEGORIES, "CFB": NFL_CATEGORIES}
 
 SPLIT_NOTE = (
     "Home and away columns are each player's own games at that stat. "
@@ -90,7 +90,7 @@ def build_player_file(
             by_game.setdefault(spot.game_id, []).append(spot)
             record = _player_record(spot, lines, slate.slate_date)
             players[f"{spot.sport}:{spot.player_id}:{slate.slate_date.isoformat()}"] = record
-            if spot.sport == "NFL":
+            if spot.sport in {"NFL", "CFB"}:
                 players[f"{spot.sport}:{spot.player_id}:{spot.start.astimezone(CT).date().isoformat()}"] = record
             if slate.slate_date == slate_date:
                 players[_key(spot)] = record
@@ -199,7 +199,7 @@ def _player_record(spot: PlayerSpot, lines: dict[tuple, dict], slate_date: date)
 
 def _categories(spot: PlayerSpot) -> tuple:
     rows = CATEGORIES[spot.sport]
-    if spot.sport != "NFL":
+    if spot.sport not in {"NFL", "CFB"}:
         return rows
     pos = (spot.position or "").upper()
     if pos == "QB":
@@ -291,7 +291,7 @@ def _game_block(slate: SportSlate, game: GameInfo, spots: list[PlayerSpot], line
         pace.append({"team": abbrev, "value": round(defense.pace, 1) if defense and defense.pace > 0 else None})
     if slate.sport == "NHL":
         pace_note = "Pace is goals scored plus goals allowed per game."
-    elif slate.sport == "NFL":
+    elif slate.sport in {"NFL", "CFB"}:
         pace_note = "Pace is points scored plus points allowed per game."
     else:
         pace_note = "Pace is points scored plus points allowed per game."
@@ -299,7 +299,7 @@ def _game_block(slate: SportSlate, game: GameInfo, spots: list[PlayerSpot], line
         _category(slate, game, stat, label, group, spots, lines)
         for stat, label, group in CATEGORIES[slate.sport]
     ]
-    if slate.sport == "NFL":
+    if slate.sport in {"NFL", "CFB"}:
         categories = [row for row in categories if row.get("players")]
     return {
         "sport": slate.sport,

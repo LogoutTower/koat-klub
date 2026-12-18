@@ -103,7 +103,7 @@ export function NflHub({
       <div className="scroller games" role="group" aria-label="NFL games">
         {ordered.map((game) => (
           <button key={game.id} type="button" className="chip" onClick={() => onGame(game.id)}>
-            {game.label}
+            {game.label} · {game.startTimeCt}
           </button>
         ))}
       </div>

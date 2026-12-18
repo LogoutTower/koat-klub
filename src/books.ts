@@ -5,6 +5,7 @@ export interface BookLink {
   NBA: string;
   NHL: string;
   NFL?: string;
+  CFB?: string;
 }
 
 export const BOOKS: BookLink[] = [
@@ -15,6 +16,7 @@ export const BOOKS: BookLink[] = [
     NBA: "https://sportsbook.fanduel.com/basketball",
     NHL: "https://sportsbook.fanduel.com/hockey",
     NFL: "https://sportsbook.fanduel.com/football",
+    CFB: "https://sportsbook.fanduel.com/football",
   },
   {
     id: "draftkings",
@@ -23,6 +25,7 @@ export const BOOKS: BookLink[] = [
     NBA: "https://sportsbook.draftkings.com/leagues/basketball/nba",
     NHL: "https://sportsbook.draftkings.com/leagues/hockey/nhl",
     NFL: "https://sportsbook.draftkings.com/leagues/football/nfl",
+    CFB: "https://sportsbook.draftkings.com/leagues/football/ncaaf",
   },
   {
     id: "betmgm",
@@ -84,6 +87,7 @@ export function bookById(id: string): BookLink {
 export function bookHref(id: string, sports: string[]): string {
   const book = bookById(id);
   if (sports.length === 1 && sports[0] === "NFL") return book.NFL ?? book.home;
+  if (sports.length === 1 && sports[0] === "CFB") return book.CFB ?? book.NFL ?? book.home;
   if (sports.length === 1 && (sports[0] === "NBA" || sports[0] === "NHL")) return book[sports[0]];
   return book.home;
 }

@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-18T18:28:55Z",
-  "updatedAtCt": "Dec 18, 12:28 PM CT",
+  "updatedAt": "2026-12-18T19:03:58Z",
+  "updatedAtCt": "Dec 18, 1:03 PM CT",
   "source": "ESPN public injury and news feeds",
   "sports": {
     "NBA": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-18T18:28:55Z",
-      "updatedAtCt": "Dec 18, 12:28 PM CT",
+      "updatedAt": "2026-12-18T19:03:58Z",
+      "updatedAtCt": "Dec 18, 1:03 PM CT",
       "note": null,
       "injuries": [
         {
@@ -297,8 +297,8 @@
           "player": "Javonte Green",
           "status": "Out",
           "injury": "Groin Strain",
-          "updated": "2026-12-17T22:07Z",
-          "updatedCt": "Thu 4:07 PM CT"
+          "updated": "2026-12-18T18:12Z",
+          "updatedCt": "Fri 12:12 PM CT"
         },
         {
           "id": "injury-nba-det-paulreed",
@@ -695,10 +695,10 @@
           "team": "NO",
           "teamName": "New Orleans Pelicans",
           "player": "Bryce McGowens",
-          "status": "Day-to-day",
+          "status": "Out",
           "injury": "Illness",
-          "updated": "2026-12-17T20:32Z",
-          "updatedCt": "Thu 2:32 PM CT"
+          "updated": "2026-12-18T18:33Z",
+          "updatedCt": "Fri 12:33 PM CT"
         },
         {
           "id": "injury-nba-no-karlomatkovic",
@@ -897,8 +897,8 @@
           "player": "Luke Kennard",
           "status": "Out",
           "injury": "Back Sprain",
-          "updated": "2026-12-18T18:08Z",
-          "updatedCt": "Fri 12:08 PM CT"
+          "updated": "2026-12-18T18:32Z",
+          "updatedCt": "Fri 12:32 PM CT"
         },
         {
           "id": "injury-nba-phx-markwilliams",
@@ -1245,8 +1245,8 @@
     "NHL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-18T18:28:55Z",
-      "updatedAtCt": "Dec 18, 12:28 PM CT",
+      "updatedAt": "2026-12-18T19:03:58Z",
+      "updatedAtCt": "Dec 18, 1:03 PM CT",
       "note": null,
       "injuries": [
         {
@@ -1435,9 +1435,9 @@
           "teamName": "Colorado Avalanche",
           "player": "Mackenzie Blackwood",
           "status": "Out",
-          "injury": "Ankle",
-          "updated": "2026-12-17T14:35Z",
-          "updatedCt": "Thu 8:35 AM CT"
+          "injury": "Ankle Surgery",
+          "updated": "2026-12-18T18:47Z",
+          "updatedCt": "Fri 12:47 PM CT"
         },
         {
           "id": "injury-nhl-col-nathanmackinnon",
@@ -1884,10 +1884,10 @@
           "team": "PIT",
           "teamName": "Pittsburgh Penguins",
           "player": "Blake Lizotte",
-          "status": "Day-to-day",
-          "injury": "Undisclosed",
-          "updated": "2026-12-18T13:55Z",
-          "updatedCt": "Fri 7:55 AM CT"
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-12-18T18:28Z",
+          "updatedCt": "Fri 12:28 PM CT"
         },
         {
           "id": "injury-nhl-pit-egorchinakhov",
@@ -1898,16 +1898,6 @@
           "injury": "Lower Body",
           "updated": "2026-12-16T16:58Z",
           "updatedCt": "Wed 10:58 AM CT"
-        },
-        {
-          "id": "injury-nhl-pit-elmersoderblom",
-          "team": "PIT",
-          "teamName": "Pittsburgh Penguins",
-          "player": "Elmer Soderblom",
-          "status": "IR",
-          "injury": "Upper Body",
-          "updated": "2026-12-04T16:08Z",
-          "updatedCt": "Fri 10:08 AM CT"
         },
         {
           "id": "injury-nhl-pit-owenpickering",
@@ -1924,10 +1914,10 @@
           "team": "PIT",
           "teamName": "Pittsburgh Penguins",
           "player": "Rickard Rakell",
-          "status": "Day-to-day",
+          "status": "IR",
           "injury": "Upper Body",
-          "updated": "2026-12-18T02:30Z",
-          "updatedCt": "Thu 8:30 PM CT"
+          "updated": "2026-12-18T18:29Z",
+          "updatedCt": "Fri 12:29 PM CT"
         },
         {
           "id": "injury-nhl-pit-ryangraves",
@@ -2434,8 +2424,8 @@
     "NFL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-18T18:28:55Z",
-      "updatedAtCt": "Dec 18, 12:28 PM CT",
+      "updatedAt": "2026-12-18T19:03:58Z",
+      "updatedAtCt": "Dec 18, 1:03 PM CT",
       "note": null,
       "injuries": [
         {
@@ -2745,8 +2735,8 @@
           "player": "Brian Robinson Jr.",
           "status": "IR",
           "injury": "Hamstring",
-          "updated": "2026-12-17T20:24Z",
-          "updatedCt": "Thu 2:24 PM CT"
+          "updated": "2026-12-18T18:34Z",
+          "updatedCt": "Fri 12:34 PM CT"
         },
         {
           "id": "injury-nfl-atl-cjhenderson",
@@ -2873,10 +2863,10 @@
           "team": "ATL",
           "teamName": "Atlanta Falcons",
           "player": "Kyle Pitts Sr.",
-          "status": "Questionable",
+          "status": "Active",
           "injury": null,
-          "updated": "2026-12-17T20:08Z",
-          "updatedCt": "Thu 2:08 PM CT"
+          "updated": "2026-12-18T18:27Z",
+          "updatedCt": "Fri 12:27 PM CT"
         },
         {
           "id": "injury-nfl-atl-lacalelondon",
@@ -2934,7 +2924,7 @@
           "teamName": "Atlanta Falcons",
           "player": "Zachariah Branch",
           "status": "Questionable",
-          "injury": "Hamstring",
+          "injury": null,
           "updated": "2026-12-17T20:27Z",
           "updatedCt": "Thu 2:27 PM CT"
         },
@@ -3063,10 +3053,10 @@
           "team": "BAL",
           "teamName": "Baltimore Ravens",
           "player": "Keyon Martin",
-          "status": "Questionable",
+          "status": "Out",
           "injury": "Concussion",
-          "updated": "2026-12-13T21:02Z",
-          "updatedCt": "Sun 3:02 PM CT"
+          "updated": "2026-12-18T18:37Z",
+          "updatedCt": "Fri 12:37 PM CT"
         },
         {
           "id": "injury-nfl-bal-lamarjackson",
@@ -3113,10 +3103,10 @@
           "team": "BAL",
           "teamName": "Baltimore Ravens",
           "player": "Nate Wiggins",
-          "status": "Questionable",
+          "status": "Out",
           "injury": "Concussion",
-          "updated": "2026-12-17T00:44Z",
-          "updatedCt": "Wed 6:44 PM CT"
+          "updated": "2026-12-18T18:38Z",
+          "updatedCt": "Fri 12:38 PM CT"
         },
         {
           "id": "injury-nfl-bal-nnamdimadubuike",
@@ -3163,10 +3153,10 @@
           "team": "BAL",
           "teamName": "Baltimore Ravens",
           "player": "Trey Hendrickson",
-          "status": "Questionable",
+          "status": "IR",
           "injury": "Elbow",
-          "updated": "2026-12-17T00:37Z",
-          "updatedCt": "Wed 6:37 PM CT"
+          "updated": "2026-12-18T18:36Z",
+          "updatedCt": "Fri 12:36 PM CT"
         },
         {
           "id": "injury-nfl-bal-tylerloop",
@@ -3175,8 +3165,8 @@
           "player": "Tyler Loop",
           "status": "IR",
           "injury": "Groin",
-          "updated": "2026-12-16T20:18Z",
-          "updatedCt": "Wed 2:18 PM CT"
+          "updated": "2026-12-18T18:44Z",
+          "updatedCt": "Fri 12:44 PM CT"
         },
         {
           "id": "injury-nfl-bal-zayflowers",
@@ -4205,8 +4195,8 @@
           "player": "Denzel Boston",
           "status": "Questionable",
           "injury": "Concussion",
-          "updated": "2026-12-18T17:19Z",
-          "updatedCt": "Fri 11:19 AM CT"
+          "updated": "2026-12-18T18:25Z",
+          "updatedCt": "Fri 12:25 PM CT"
         },
         {
           "id": "injury-nfl-cle-derekbarnett",
@@ -4343,7 +4333,7 @@
           "team": "CLE",
           "teamName": "Cleveland Browns",
           "player": "Mike Hall Jr.",
-          "status": "Questionable",
+          "status": "Out",
           "injury": "Concussion",
           "updated": "2026-12-18T01:39Z",
           "updatedCt": "Thu 7:39 PM CT"
@@ -4373,10 +4363,10 @@
           "team": "CLE",
           "teamName": "Cleveland Browns",
           "player": "Quinshon Judkins",
-          "status": "Questionable",
+          "status": "Out",
           "injury": "Concussion",
-          "updated": "2026-12-18T17:14Z",
-          "updatedCt": "Fri 11:14 AM CT"
+          "updated": "2026-12-18T18:30Z",
+          "updatedCt": "Fri 12:30 PM CT"
         },
         {
           "id": "injury-nfl-cle-raheimsanders",
@@ -5055,8 +5045,8 @@
           "player": "Isiah Pacheco",
           "status": "Questionable",
           "injury": "Ankle",
-          "updated": "2026-12-17T21:27Z",
-          "updatedCt": "Thu 3:27 PM CT"
+          "updated": "2026-12-18T18:47Z",
+          "updatedCt": "Fri 12:47 PM CT"
         },
         {
           "id": "injury-nfl-det-jacobsaylors",
@@ -7665,8 +7655,8 @@
           "player": "T.J. Hockenson",
           "status": "Questionable",
           "injury": "Illness",
-          "updated": "2026-12-17T21:52Z",
-          "updatedCt": "Thu 3:52 PM CT"
+          "updated": "2026-12-18T18:34Z",
+          "updatedCt": "Fri 12:34 PM CT"
         },
         {
           "id": "injury-nfl-min-taifelton",
@@ -8065,8 +8055,8 @@
           "player": "Jalen Moreno-Cropper",
           "status": "Questionable",
           "injury": "Concussion",
-          "updated": "2026-12-18T18:23Z",
-          "updatedCt": "Fri 12:23 PM CT"
+          "updated": "2026-12-18T18:38Z",
+          "updatedCt": "Fri 12:38 PM CT"
         },
         {
           "id": "injury-nfl-no-jordyntyson",
@@ -8345,8 +8335,8 @@
           "player": "Jermaine Eluemunor",
           "status": "Questionable",
           "injury": "Chest",
-          "updated": "2026-12-18T18:15Z",
-          "updatedCt": "Fri 12:15 PM CT"
+          "updated": "2026-12-18T18:44Z",
+          "updatedCt": "Fri 12:44 PM CT"
         },
         {
           "id": "injury-nfl-nyg-jevonholland",
@@ -9905,8 +9895,8 @@
           "player": "Sean Tucker",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-17T18:28Z",
-          "updatedCt": "Thu 12:28 PM CT"
+          "updated": "2026-12-18T18:22Z",
+          "updatedCt": "Fri 12:22 PM CT"
         },
         {
           "id": "injury-nfl-tb-tedhurst",
@@ -10441,6 +10431,15 @@
       ],
       "headlines": [
         {
+          "id": "headline-50819811",
+          "headline": "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+          "blurb": "Build a winning DFS lineup with our DraftKings NFL Week 15 cheat sheet identifying the best stacks and values",
+          "source": "ESPN",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50819811/draftkings-nfl-dfs-values-week-15",
+          "published": "2026-12-18T18:33:54Z",
+          "timeCt": "Fri 12:33 PM CT"
+        },
+        {
           "id": "headline-48476156",
           "headline": "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
           "blurb": "Who are the favorites to win seasonlong honors? Here are the odds for MVP, Rookie of the Year and more.",
@@ -10538,15 +10537,155 @@
           "url": "https://www.espn.com/video/clip/_/id/50818755/should-fantasy-managers-cam-skattebo",
           "published": "2026-12-18T16:36:29Z",
           "timeCt": "Fri 10:36 AM CT"
+        }
+      ]
+    },
+    "CFB": {
+      "ok": true,
+      "stale": false,
+      "updatedAt": "2026-12-18T19:03:58Z",
+      "updatedAtCt": "Dec 18, 1:03 PM CT",
+      "note": null,
+      "injuries": [
+        {
+          "id": "injury-cfb-floridagators-kahleiljackson",
+          "team": "",
+          "teamName": "Florida Gators",
+          "player": "Kahleil Jackson",
+          "status": "Out",
+          "injury": null,
+          "updated": "2020-11-21T18:31Z",
+          "updatedCt": "Sat 12:31 PM CT"
         },
         {
-          "id": "headline-50818733",
-          "headline": "Jaguars rule out Trevor Lawrence, task Quinn Ewers with division-clinching shot",
-          "blurb": "Jaguars quarterback Trevor Lawrence will not play against the Texans as he remains in the concussion protocol, coach Liam Coen told reporters.",
+          "id": "injury-cfb-riceowls-braylenwalker",
+          "team": "",
+          "teamName": "Rice Owls",
+          "player": "Braylen Walker",
+          "status": "Active",
+          "injury": null,
+          "updated": "2022-11-26T22:30Z",
+          "updatedCt": "Sat 4:30 PM CT"
+        },
+        {
+          "id": "injury-cfb-virginiacavaliers-willbettridge",
+          "team": "",
+          "teamName": "Virginia Cavaliers",
+          "player": "Will Bettridge",
+          "status": "Active",
+          "injury": null,
+          "updated": "2022-11-03T01:19Z",
+          "updatedCt": "Wed 8:19 PM CT"
+        }
+      ],
+      "headlines": [
+        {
+          "id": "headline-50819590",
+          "headline": "Paige Shiver files suit against Sherrone Moore, Michigan in state court",
+          "blurb": "Paige Shiver, a former assistant to ex-Michigan coach Sherrone Moore, filed a lawsuit against him and the university in state court Thursday.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans",
-          "published": "2026-12-18T16:30:03Z",
-          "timeCt": "Fri 10:30 AM CT"
+          "url": "https://www.espn.com/college-football/story/_/id/50819590/paige-shiver-files-state-suit-vs-sherrone-moore-michigan",
+          "published": "2026-12-18T18:44:55Z",
+          "timeCt": "Fri 12:44 PM CT"
+        },
+        {
+          "id": "headline-50819586",
+          "headline": "Jake Dickert details what to expect from Michigan's offense",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50819586/jake-dickert-details-expect-michigan-offense",
+          "published": "2026-12-18T18:18:52Z",
+          "timeCt": "Fri 12:18 PM CT"
+        },
+        {
+          "id": "headline-50819194",
+          "headline": "QB Mason Heintschel to return to Pitt in '27 after ACL tear",
+          "blurb": "Pittsburgh quarterback Mason Heintschel, who is 11-3 as a starter and is recovering from an ACL tear, will return to the Panthers for his junior season in 2027.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50819194/sources-qb-mason-heintschel-return-pittsburgh-27",
+          "published": "2026-12-18T17:30:12Z",
+          "timeCt": "Fri 11:30 AM CT"
+        },
+        {
+          "id": "headline-50818965",
+          "headline": "New DC Blake Baker embracing Ohio State's 'national championship' standard",
+          "blurb": "Blake Baker, who had led one of the nation's top defenses at LSU this season, has officially been named defensive coordinator at Ohio State.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50818965/ohio-state-announces-blake-baker-new-defensive-coordinator",
+          "published": "2026-12-18T17:33:04Z",
+          "timeCt": "Fri 11:33 AM CT"
+        },
+        {
+          "id": "headline-50818765",
+          "headline": "Mississippi State CB Kelley Jones to enter NFL draft",
+          "blurb": "Mississippi State CB Kelley Jones, a third-team All-America selection this season, is entering the NFL draft. He projects as a first-round pick by ESPN.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50818765/mississippi-state-cb-kelley-jones-enter-nfl-draft",
+          "published": "2026-12-18T16:12:32Z",
+          "timeCt": "Fri 10:12 AM CT"
+        },
+        {
+          "id": "headline-50818729",
+          "headline": "Stephen A: Of course Curt Cignetti will look bad if Indiana loses to BYU",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50818729/course-curt-cignetti-look-bad-indiana-loses-byu",
+          "published": "2026-12-18T16:01:24Z",
+          "timeCt": "Fri 10:01 AM CT"
+        },
+        {
+          "id": "headline-49783645",
+          "headline": "Where is 'College GameDay'? 2026 schedule, locations, recaps",
+          "blurb": "What is the \"College GameDay\" schedule? Find out more about where the program will be each week of the 2026 college football season.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/49783645/where-college-gameday-2026-schedule-locations-recaps",
+          "published": "2026-12-18T15:38:02Z",
+          "timeCt": "Fri 9:38 AM CT"
+        },
+        {
+          "id": "headline-50818436",
+          "headline": "When is 'College GameDay' airing? CFP first-round schedule",
+          "blurb": "\"College GameDay\" heads to Utah and Tennessee for the College Football Playoff's first round.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50818436/2026-college-gameday-cfp-first-round-schedule",
+          "published": "2026-12-18T15:37:01Z",
+          "timeCt": "Fri 9:37 AM CT"
+        },
+        {
+          "id": "headline-50818654",
+          "headline": "Stephen A. goes in on 'vile' NCAA again over Castellanos' eligibility",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50818654/stephen-goes-vile-ncaa-again-castellanos-eligibility",
+          "published": "2026-12-18T15:40:21Z",
+          "timeCt": "Fri 9:40 AM CT"
+        },
+        {
+          "id": "headline-50813533",
+          "headline": "What every team is wearing for the first round of the CFP",
+          "blurb": "Miami's retro threads top the best uniform looks of the first round of the College Football Playoff.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50813533/college-football-playoff-first-round-uniforms",
+          "published": "2026-12-18T16:55:47Z",
+          "timeCt": "Fri 10:55 AM CT"
+        },
+        {
+          "id": "headline-50813162",
+          "headline": "Your unofficial guide to college football's most iconic stadium songs",
+          "blurb": "We broke down some of college football's most iconic non-fight song stadium staples.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50813162/college-football-iconic-stadium-songs",
+          "published": "2026-12-18T14:41:44Z",
+          "timeCt": "Fri 8:41 AM CT"
+        },
+        {
+          "id": "headline-50818003",
+          "headline": "Orlovsky in disbelief over upcoming timeline for Castellanos' eligibility",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50818003/orlovsky-disbelief-upcoming-line-castellanos-eligibility",
+          "published": "2026-12-18T14:31:15Z",
+          "timeCt": "Fri 8:31 AM CT"
         }
       ]
     }

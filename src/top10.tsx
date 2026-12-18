@@ -71,8 +71,8 @@ export function TopTen({
   }, []);
 
   const bot = useMemo(
-    () => picks.filter((pick) => typeof pick.botRank === "number").sort((a, b) => (a.botRank ?? 0) - (b.botRank ?? 0)),
-    [picks],
+    () => picks.filter((pick) => typeof pick.botRank === "number" && onSlateDay(pick)).sort((a, b) => (a.botRank ?? 0) - (b.botRank ?? 0)),
+    [picks, slateDate],
   );
   const editing = koatMode && !preview;
   const publicFile = preview ? draft : published;
@@ -101,7 +101,15 @@ export function TopTen({
     });
   }
 
-  function toggleSport(sport: "NBA" | "NHL" | "NFL") {
+  function onSlateDay(pick: Pick): boolean {
+    if (!slateDate) return true;
+    const start = new Date(pick.startTimeUtc);
+    if (Number.isNaN(start.getTime())) return pick.slateDate === slateDate;
+    const ct = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago", year: "numeric", month: "2-digit", day: "2-digit" }).format(start);
+    return ct === slateDate;
+  }
+
+  function toggleSport(sport: "NBA" | "NHL" | "NFL" | "CFB") {
     const has = draft.sports.includes(sport);
     const sports = has ? draft.sports.filter((item) => item !== sport) : [...draft.sports, sport];
     const nextSports = sports.length ? sports : draft.sports;
@@ -229,7 +237,7 @@ export function TopTen({
             }}
           />
           <div className="presets">
-            {(["NBA", "NHL", "NFL"] as const).map((sport) => (
+            {(["NBA", "NHL", "NFL", "CFB"] as const).map((sport) => (
               <button key={sport} type="button" aria-pressed={draft.sports.includes(sport)} onClick={() => toggleSport(sport)}>
                 {sport}
               </button>
@@ -394,7 +402,7 @@ function koatText(file: KoatFile, slateDate: string): string {
 }
 
 export function readDraft(slateDate: string): KoatFile {
-  const empty: KoatFile = { date: slateDate, sports: ["NBA", "NHL"], updatedAt: null, picks: [] };
+  const empty: KoatFile = { date: slateDate, sports: ["NBA", "NHL", "NFL", "CFB"], updatedAt: null, picks: [] };
   try {
     const raw = localStorage.getItem(DRAFT_KEY);
     if (!raw) return empty;
@@ -402,7 +410,7 @@ export function readDraft(slateDate: string): KoatFile {
     if (!parsed || !Array.isArray(parsed.picks)) return empty;
     return {
       date: parsed.date || slateDate,
-      sports: parsed.sports?.length ? parsed.sports : ["NBA", "NHL"],
+      sports: parsed.sports?.length ? parsed.sports : ["NBA", "NHL", "NFL", "CFB"],
       updatedAt: parsed.updatedAt ?? null,
       updatedAtCt: parsed.updatedAtCt,
       picks: parsed.picks.slice(0, 10),

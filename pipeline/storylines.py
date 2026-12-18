@@ -273,7 +273,7 @@ def storylines_for_spot(spot, slate_date: date, totals: dict | None, bio: dict |
             items.append(row)
     if not totals.get("season"):
         fallback = ("points", "rebounds", "assists", "threes", "goals", "sog")
-        if spot.sport == "NFL":
+        if spot.sport in {"NFL", "CFB"}:
             fallback = ("pass_yds", "rush_yds", "rec_yds", "pass_tds", "receptions", "completions", "td_total")
         for stat in fallback:
             logged = log_total(spot.logs, spot.sport, stat)
@@ -352,7 +352,7 @@ def storylines_for_spot(spot, slate_date: date, totals: dict | None, bio: dict |
         )
         break
     streaks = [("threes", 1, "a three"), ("points", 10, "10 points"), ("goals", 1, "a goal")]
-    if getattr(spot, "sport", "") == "NFL":
+    if getattr(spot, "sport", "") in {"NFL", "CFB"}:
         streaks = [("pass_yds", 250, "250 passing yards"), ("rush_yds", 80, "80 rushing yards"), ("rec_yds", 80, "80 receiving yards"), ("receptions", 6, "6 receptions")]
     for stat, minimum, noun in streaks:
         run = counting_streak(spot.logs, spot.sport, stat, minimum)
@@ -424,7 +424,7 @@ def build_storylines(client: HttpClient, slates: list[SportSlate], news: dict) -
 
 
 def _marks(sport: str, stat: str, *, season: bool) -> tuple[int, ...]:
-    if sport == "NFL":
+    if sport in {"NFL", "CFB"}:
         table = NFL_SEASON if season else NFL_CAREER
         return tuple(table.get(stat) or ())
     return SEASON_MARKS if season else CAREER_MARKS

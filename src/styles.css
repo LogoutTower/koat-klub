@@ -875,16 +875,74 @@ details.how p { color: var(--muted); font-size: 13px; line-height: 1.5; }
   padding-bottom: var(--safe);
 }
 .bottom-nav button {
-  flex: 1 1 0;
-  min-width: 0;
-  min-height: 52px;
+  flex: 0 0 auto;
+  min-width: 64px;
+  min-height: 48px;
   border: 0;
   background: transparent;
   color: var(--muted);
   font-size: 11px;
   font-weight: 600;
   line-height: 1.15;
-  padding: 6px 2px;
+  padding: 6px 10px;
+  white-space: nowrap;
+}
+.guide-btn { font-weight: 700; font-size: 16px; color: var(--gold-2); }
+.guide-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: rgba(0, 0, 0, 0.72);
+  display: grid;
+  align-items: end;
+  padding: 12px;
+}
+.guide {
+  width: min(560px, 100%);
+  margin: 0 auto;
+  max-height: min(86vh, 760px);
+  overflow: auto;
+  background: #0c0e12;
+  color: var(--text);
+  border: 1px solid rgba(212, 164, 76, 0.45);
+  border-radius: 16px;
+  padding: 16px 16px 20px;
+  box-shadow: 0 16px 50px rgba(0, 0, 0, 0.45);
+}
+.guide-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.guide-kicker {
+  margin: 0;
+  color: var(--gold-2);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 700;
+}
+.guide h2 { margin: 2px 0 0; font-size: 28px; }
+.guide-close {
+  min-height: 36px;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 164, 76, 0.5);
+  color: var(--gold-2);
+  padding: 0 12px;
+  background: transparent;
+}
+.guide-list { margin: 12px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.guide-list li {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+.guide-list strong { display: block; color: var(--ivory); }
+.guide-list p { margin: 4px 0 0; color: var(--muted); font-size: 14px; line-height: 1.4; }
+@media (max-width: 719px) {
+  .top { align-items: center; gap: 8px; }
+  .brand { gap: 8px; }
+  .logo { width: 48px; }
+  .brand em { font-size: 15px; line-height: 1.05; }
+  .stamp { margin: 2px 0 0; font-size: 11px; line-height: 1.2; }
+  .icon-btn { width: 32px; height: 32px; border-radius: 10px; }
+  .socials { gap: 4px; flex: none; }
+  .guide { border-radius: 14px; }
 }
 .bottom-nav button[aria-current="page"] { color: var(--lime); }
 .prop-row {
@@ -1021,6 +1079,7 @@ details.how p { color: var(--muted); font-size: 13px; line-height: 1.5; }
   text-align: left;
   color: inherit;
   width: 100%;
+  margin: 0 0 8px;
 }
 .featured small { color: var(--gold-2); letter-spacing: 0.04em; text-transform: uppercase; font-size: 11px; }
 .featured strong { display: block; margin-top: 4px; font-size: 18px; }

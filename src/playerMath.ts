@@ -94,6 +94,16 @@ export const PROP_FILTERS: Record<string, PropFilter[]> = {
     { id: "assists", label: "Assists", stats: ["assists"] },
     { id: "saves", label: "Saves", stats: ["saves"] },
   ],
+  CFB: [
+    { id: "all", label: "All", stats: [] },
+    { id: "pass_yds", label: "Pass Yds", stats: ["pass_yds"] },
+    { id: "rush_yds", label: "Rush", stats: ["rush_yds"] },
+    { id: "rec_yds", label: "Rec Yds", stats: ["rec_yds"] },
+    { id: "receptions", label: "Rec", stats: ["receptions"] },
+    { id: "completions", label: "Comp", stats: ["completions"] },
+    { id: "pass_tds", label: "Pass TD", stats: ["pass_tds"] },
+    { id: "anytime_td", label: "Anytime TD", stats: ["anytime_td", "two_td"] },
+  ],
   NFL: [
     { id: "all", label: "All", stats: [] },
     { id: "pass_yds", label: "Pass Yds", stats: ["pass_yds"] },

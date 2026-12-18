@@ -420,8 +420,12 @@ def _qualifies(position: str, logs: list[LogGame]) -> bool:
     return False
 
 
-def parse_nfl_logs(payload: dict, before: date) -> list[LogGame]:
-    """Regular-season games before `before`. A zero snap line is dropped."""
+def parse_nfl_logs(payload: dict, before: date, *, include_postseason: bool = False) -> list[LogGame]:
+    """Counted games before `before`. A zero snap line is dropped.
+
+    Regular season is the sample. Postseason games are included only when the
+    caller asks, and only if they were already played.
+    """
     if not isinstance(payload, dict):
         return []
     events = payload.get("events") or {}
@@ -429,7 +433,7 @@ def parse_nfl_logs(payload: dict, before: date) -> list[LogGame]:
     by_id: dict[str, LogGame] = {}
     for season in payload.get("seasonTypes") or []:
         label = str(season.get("displayName") or "")
-        if "regular" not in label.lower():
+        if not _keep_season(label, include_postseason):
             continue
         for category in season.get("categories") or []:
             names = category.get("names") or top_names
@@ -463,6 +467,17 @@ def parse_nfl_logs(payload: dict, before: date) -> list[LogGame]:
                     values=values,
                 )
     return sorted(by_id.values(), key=lambda game: (game.ct_date, game.game_id))
+
+
+def _keep_season(label: str, include_postseason: bool) -> bool:
+    text = label.lower()
+    if "preseason" in text or "pre-season" in text:
+        return False
+    if "regular" in text:
+        return True
+    if not include_postseason:
+        return False
+    return any(word in text for word in ("post", "bowl", "playoff", "cfp"))
 
 
 def map_stat_row(names: list, cells: list) -> dict[str, float]:

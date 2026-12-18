@@ -169,7 +169,7 @@ def bot_top10_message(board: dict, *, model_only: bool) -> dict | None:
     for pick in picks:
         sport = str(pick.get("sport") or "")
         counts[sport] = counts.get(sport, 0) + 1
-    breakdown = " · ".join(f"{sport} {counts[sport]}" for sport in ("NBA", "NHL", "NFL") if counts.get(sport))
+    breakdown = " · ".join(f"{sport} {counts[sport]}" for sport in ("NBA", "NHL", "NFL", "CFB") if counts.get(sport))
     note = "Book lines were not pulled. Every line below is Model Odds." if model_only else "A book name is shown only when that line was pulled. Every other line is Model Odds."
     fields = [
         {"name": f"{int(pick['botRank'])} · {pick.get('player') or 'Player'}", "value": _pick_line(pick)}

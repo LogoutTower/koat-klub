@@ -2,13 +2,13 @@
   "label": "Walk-forward model check",
   "disclaimer": "Replayed this season's prior games for players on today's slate, using only games already played. Opponent defense and teammate injuries are not applied. Flat 1 unit at -110 is a hypothetical price, not money that was bet. This is not the live receipt record.",
   "overall": {
-    "bets": 4106,
-    "wins": 2431,
-    "losses": 1675,
+    "bets": 4109,
+    "wins": 2433,
+    "losses": 1676,
     "pushes": 0,
     "hitRate": 0.5921,
-    "unitsProfit": 535.0,
-    "roi": 0.1303
+    "unitsProfit": 535.8182,
+    "roi": 0.1304
   },
   "bySport": {
     "NBA": {
@@ -21,22 +21,22 @@
       "roi": 0.0813
     },
     "NHL": {
-      "bets": 3162,
-      "wins": 1895,
-      "losses": 1267,
+      "bets": 3157,
+      "wins": 1893,
+      "losses": 1264,
       "pushes": 0,
-      "hitRate": 0.5993,
-      "unitsProfit": 455.7273,
-      "roi": 0.1441
+      "hitRate": 0.5996,
+      "unitsProfit": 456.9091,
+      "roi": 0.1447
     },
     "NFL": {
-      "bets": 63,
-      "wins": 37,
-      "losses": 26,
+      "bets": 71,
+      "wins": 41,
+      "losses": 30,
       "pushes": 0,
-      "hitRate": 0.5873,
-      "unitsProfit": 7.6364,
-      "roi": 0.1212
+      "hitRate": 0.5775,
+      "unitsProfit": 7.2727,
+      "roi": 0.1024
     }
   },
   "byStat": {
@@ -86,13 +86,13 @@
       "roi": -0.3636
     },
     "NFL:pass_tds": {
-      "bets": 16,
+      "bets": 18,
       "wins": 9,
-      "losses": 7,
+      "losses": 9,
       "pushes": 0,
-      "hitRate": 0.5625,
-      "unitsProfit": 1.1818,
-      "roi": 0.0739
+      "hitRate": 0.5,
+      "unitsProfit": -0.8182,
+      "roi": -0.0455
     },
     "NFL:pass_yds": {
       "bets": 4,
@@ -104,22 +104,22 @@
       "roi": -0.0455
     },
     "NFL:rec_yds": {
-      "bets": 7,
-      "wins": 3,
-      "losses": 4,
+      "bets": 9,
+      "wins": 4,
+      "losses": 5,
       "pushes": 0,
-      "hitRate": 0.4286,
-      "unitsProfit": -1.2727,
-      "roi": -0.1818
+      "hitRate": 0.4444,
+      "unitsProfit": -1.3636,
+      "roi": -0.1515
     },
     "NFL:receptions": {
-      "bets": 28,
-      "wins": 19,
-      "losses": 9,
+      "bets": 32,
+      "wins": 22,
+      "losses": 10,
       "pushes": 0,
-      "hitRate": 0.6786,
-      "unitsProfit": 8.2727,
-      "roi": 0.2955
+      "hitRate": 0.6875,
+      "unitsProfit": 10.0,
+      "roi": 0.3125
     },
     "NFL:rush_yds": {
       "bets": 5,
@@ -149,23 +149,23 @@
       "roi": -0.3636
     },
     "NHL:points": {
-      "bets": 1517,
+      "bets": 1516,
       "wins": 947,
-      "losses": 570,
+      "losses": 569,
       "pushes": 0,
-      "hitRate": 0.6243,
-      "unitsProfit": 290.9091,
-      "roi": 0.1918
+      "hitRate": 0.6247,
+      "unitsProfit": 291.9091,
+      "roi": 0.1926
     },
     "NHL:sog": {
-      "bets": 1024,
-      "wins": 633,
-      "losses": 391,
+      "bets": 1020,
+      "wins": 631,
+      "losses": 389,
       "pushes": 0,
-      "hitRate": 0.6182,
-      "unitsProfit": 184.4545,
-      "roi": 0.1801
+      "hitRate": 0.6186,
+      "unitsProfit": 184.6364,
+      "roi": 0.181
     }
   },
-  "generatedAt": "2026-12-18T18:28:55Z"
+  "generatedAt": "2026-12-18T19:03:58Z"
 }

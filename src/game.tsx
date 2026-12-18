@@ -65,7 +65,7 @@ export function GameView({
     <section>
       <button type="button" className="ghost back-edit" onClick={onBack}>All {game.sport} games</button>
       <header className="game-head">
-        <h2>{game.away} @ {game.home}</h2>
+        <h2>{game.neutral ? `${game.away} vs ${game.home}` : `${game.away} @ ${game.home}`}</h2>
         <p>{game.startTimeCt}</p>
       </header>
       <DvpTable file={dvp ?? null} sport={game.sport} home={game.home} away={game.away} />
