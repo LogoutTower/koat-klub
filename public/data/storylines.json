@@ -4624,25 +4624,6 @@
       "text": "Cutter Gauthier has a goal in 4 straight counted games and averages 0.83 per game. One more makes it 5."
     },
     {
-      "id": "story-nba-5041939-career-assists-500",
-      "kind": "career",
-      "sport": "NBA",
-      "slateDate": "2026-12-19",
-      "playerId": "5041939",
-      "player": "Cooper Flagg",
-      "team": "DAL",
-      "opponent": "CHI",
-      "gameId": "401910147",
-      "stat": "assists",
-      "statLabel": "assists",
-      "have": 495,
-      "need": 5,
-      "target": 500,
-      "average": 7.46,
-      "source": "ESPN career totals",
-      "text": "Cooper Flagg has 495 career assists and averages 7.46 per game. Needs 5 more for 500. That is inside 1.5× the average (11.19)."
-    },
-    {
       "id": "story-nba-4397189-career-blocks-250",
       "kind": "career",
       "sport": "NBA",
@@ -4662,44 +4643,6 @@
       "text": "Jalen Smith has 249 career blocks and averages 0.87 per game. Needs 1 more for 250. That is inside 1.5× the average (1.3)."
     },
     {
-      "id": "story-nba-3936299-career-blocks-250",
-      "kind": "career",
-      "sport": "NBA",
-      "slateDate": "2026-12-19",
-      "playerId": "3936299",
-      "player": "Jamal Murray",
-      "team": "DEN",
-      "opponent": "LAL",
-      "gameId": "401910148",
-      "stat": "blocks",
-      "statLabel": "blocks",
-      "have": 249,
-      "need": 1,
-      "target": 250,
-      "average": 1.0,
-      "source": "ESPN career totals",
-      "text": "Jamal Murray has 249 career blocks and averages 1.0 per game. Needs 1 more for 250. That is inside 1.5× the average (1.5)."
-    },
-    {
-      "id": "story-nba-5081727-career-threes-100",
-      "kind": "career",
-      "sport": "NBA",
-      "slateDate": "2026-12-19",
-      "playerId": "5081727",
-      "player": "Sidy Cissoko",
-      "team": "POR",
-      "opponent": "CHA",
-      "gameId": "401910145",
-      "stat": "threes",
-      "statLabel": "threes",
-      "have": 98,
-      "need": 2,
-      "target": 100,
-      "average": 1.35,
-      "source": "ESPN career totals",
-      "text": "Sidy Cissoko has 98 career threes and averages 1.35 per game. Needs 2 more for 100. That is inside 1.5× the average (2.03)."
-    },
-    {
       "id": "story-nba-5149077-debut",
       "kind": "debut",
       "sport": "NBA",
@@ -4710,10 +4653,10 @@
       "opponent": "ORL",
       "gameId": "401910146",
       "source": "ESPN bio",
-      "text": "Kingston Flemings is in a first season. ESPN lists 21 games played.",
-      "have": 21,
+      "text": "Kingston Flemings is in a first season. ESPN lists 22 games played.",
+      "have": 22,
       "need": 0,
-      "target": 21
+      "target": 22
     },
     {
       "id": "story-nba-4873153-debut",
@@ -4726,10 +4669,10 @@
       "opponent": "CHI",
       "gameId": "401910147",
       "source": "ESPN bio",
-      "text": "Morez Johnson Jr. is in a first season. ESPN lists 24 games played.",
-      "have": 24,
+      "text": "Morez Johnson Jr. is in a first season. ESPN lists 25 games played.",
+      "have": 25,
       "need": 0,
-      "target": 24
+      "target": 25
     },
     {
       "id": "story-nba-4698719-debut",
@@ -4742,10 +4685,29 @@
       "opponent": "LAL",
       "gameId": "401910148",
       "source": "ESPN bio",
-      "text": "Trevon Brazile is in a first season. ESPN lists 24 games played.",
-      "have": 24,
+      "text": "Trevon Brazile is in a first season. ESPN lists 25 games played.",
+      "have": 25,
       "need": 0,
-      "target": 24
+      "target": 25
+    },
+    {
+      "id": "story-nba-4397183-season-steals-25",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-19",
+      "playerId": "4397183",
+      "player": "Aaron Wiggins",
+      "team": "ATL",
+      "opponent": "ORL",
+      "gameId": "401910146",
+      "stat": "steals",
+      "statLabel": "steals",
+      "have": 24,
+      "need": 1,
+      "target": 25,
+      "average": 0.92,
+      "source": "ESPN season totals",
+      "text": "Aaron Wiggins has 24 season steals and averages 0.92 per game. Needs 1 more for 25. That is inside 1.5× the average (1.38)."
     },
     {
       "id": "story-nba-4066457-season-assists-100",
@@ -4786,7 +4748,7 @@
       "text": "Austin Reaves has 48 season threes and averages 2.4 per game. Needs 2 more for 50. That is inside 1.5× the average (3.6)."
     },
     {
-      "id": "story-nba-3138160-season-assists-50",
+      "id": "story-nba-3138160-season-steals-25",
       "kind": "season",
       "sport": "NBA",
       "slateDate": "2026-12-19",
@@ -4795,52 +4757,33 @@
       "team": "DAL",
       "opponent": "CHI",
       "gameId": "401910147",
-      "stat": "assists",
-      "statLabel": "assists",
-      "have": 49,
+      "stat": "steals",
+      "statLabel": "steals",
+      "have": 24,
       "need": 1,
-      "target": 50,
-      "average": 2.72,
+      "target": 25,
+      "average": 1.26,
       "source": "ESPN season totals",
-      "text": "Caleb Martin has 49 season assists and averages 2.72 per game. Needs 1 more for 50. That is inside 1.5× the average (4.08)."
+      "text": "Caleb Martin has 24 season steals and averages 1.26 per game. Needs 1 more for 25. That is inside 1.5× the average (1.89)."
     },
     {
-      "id": "story-nba-3978-season-rebounds-50",
+      "id": "story-nba-5041939-season-blocks-25",
       "kind": "season",
       "sport": "NBA",
       "slateDate": "2026-12-19",
-      "playerId": "3978",
-      "player": "DeMar DeRozan",
-      "team": "DEN",
-      "opponent": "LAL",
-      "gameId": "401910148",
-      "stat": "rebounds",
-      "statLabel": "rebounds",
-      "have": 47,
-      "need": 3,
-      "target": 50,
-      "average": 2.14,
+      "playerId": "5041939",
+      "player": "Cooper Flagg",
+      "team": "DAL",
+      "opponent": "CHI",
+      "gameId": "401910147",
+      "stat": "blocks",
+      "statLabel": "blocks",
+      "have": 24,
+      "need": 1,
+      "target": 25,
+      "average": 0.96,
       "source": "ESPN season totals",
-      "text": "DeMar DeRozan has 47 season rebounds and averages 2.14 per game. Needs 3 more for 50. That is inside 1.5× the average (3.21)."
-    },
-    {
-      "id": "story-nba-3978-season-assists-50",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-19",
-      "playerId": "3978",
-      "player": "DeMar DeRozan",
-      "team": "DEN",
-      "opponent": "LAL",
-      "gameId": "401910148",
-      "stat": "assists",
-      "statLabel": "assists",
-      "have": 48,
-      "need": 2,
-      "target": 50,
-      "average": 2.18,
-      "source": "ESPN season totals",
-      "text": "DeMar DeRozan has 48 season assists and averages 2.18 per game. Needs 2 more for 50. That is inside 1.5× the average (3.27)."
+      "text": "Cooper Flagg has 24 season blocks and averages 0.96 per game. Needs 1 more for 25. That is inside 1.5× the average (1.44)."
     },
     {
       "id": "story-nba-4066218-season-points-100",
@@ -4938,6 +4881,25 @@
       "text": "Jalen Suggs has 24 season steals and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     },
     {
+      "id": "story-nba-3936299-season-blocks-25",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-19",
+      "playerId": "3936299",
+      "player": "Jamal Murray",
+      "team": "DEN",
+      "opponent": "LAL",
+      "gameId": "401910148",
+      "stat": "blocks",
+      "statLabel": "blocks",
+      "have": 24,
+      "need": 1,
+      "target": 25,
+      "average": 1.0,
+      "source": "ESPN season totals",
+      "text": "Jamal Murray has 24 season blocks and averages 1.0 per game. Needs 1 more for 25. That is inside 1.5× the average (1.5)."
+    },
+    {
       "id": "story-nba-4432181-season-points-100",
       "kind": "season",
       "sport": "NBA",
@@ -4949,12 +4911,12 @@
       "gameId": "401910148",
       "stat": "points",
       "statLabel": "points",
-      "have": 88,
-      "need": 12,
+      "have": 98,
+      "need": 2,
       "target": 100,
-      "average": 11.0,
+      "average": 10.89,
       "source": "ESPN season totals",
-      "text": "Julian Strawther has 88 season points and averages 11.0 per game. Needs 12 more for 100. That is inside 1.5× the average (16.5)."
+      "text": "Julian Strawther has 98 season points and averages 10.89 per game. Needs 2 more for 100. That is inside 1.5× the average (16.34)."
     },
     {
       "id": "story-nba-2991139-season-rebounds-100",
@@ -5014,6 +4976,25 @@
       "text": "Moussa Diabate has 48 season assists and averages 2.18 per game. Needs 2 more for 50. That is inside 1.5× the average (3.27)."
     },
     {
+      "id": "story-nba-4431680-season-threes-50",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-19",
+      "playerId": "4431680",
+      "player": "Onyeka Okongwu",
+      "team": "ATL",
+      "opponent": "ORL",
+      "gameId": "401910146",
+      "stat": "threes",
+      "statLabel": "threes",
+      "have": 49,
+      "need": 1,
+      "target": 50,
+      "average": 1.88,
+      "source": "ESPN season totals",
+      "text": "Onyeka Okongwu has 49 season threes and averages 1.88 per game. Needs 1 more for 50. That is inside 1.5× the average (2.82)."
+    },
+    {
       "id": "story-nba-2583632-season-threes-25",
       "kind": "season",
       "sport": "NBA",
@@ -5033,25 +5014,6 @@
       "text": "Royce O'Neale has 24 season threes and averages 1.33 per game. Needs 1 more for 25. That is inside 1.5× the average (2.0)."
     },
     {
-      "id": "story-nba-4593125-season-rebounds-50",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-19",
-      "playerId": "4593125",
-      "player": "Santi Aldama",
-      "team": "DAL",
-      "opponent": "CHI",
-      "gameId": "401910147",
-      "stat": "rebounds",
-      "statLabel": "rebounds",
-      "have": 47,
-      "need": 3,
-      "target": 50,
-      "average": 2.94,
-      "source": "ESPN season totals",
-      "text": "Santi Aldama has 47 season rebounds and averages 2.94 per game. Needs 3 more for 50. That is inside 1.5× the average (4.41)."
-    },
-    {
       "id": "story-nba-5081727-season-assists-50",
       "kind": "season",
       "sport": "NBA",
@@ -5066,9 +5028,9 @@
       "have": 49,
       "need": 1,
       "target": 50,
-      "average": 1.88,
+      "average": 1.81,
       "source": "ESPN season totals",
-      "text": "Sidy Cissoko has 49 season assists and averages 1.88 per game. Needs 1 more for 50. That is inside 1.5× the average (2.82)."
+      "text": "Sidy Cissoko has 49 season assists and averages 1.81 per game. Needs 1 more for 50. That is inside 1.5× the average (2.71)."
     },
     {
       "id": "story-nba-4431736-season-steals-25",
@@ -5085,9 +5047,9 @@
       "have": 24,
       "need": 1,
       "target": 25,
-      "average": 0.92,
+      "average": 0.89,
       "source": "ESPN season totals",
-      "text": "Toumani Camara has 24 season steals and averages 0.92 per game. Needs 1 more for 25. That is inside 1.5× the average (1.38)."
+      "text": "Toumani Camara has 24 season steals and averages 0.89 per game. Needs 1 more for 25. That is inside 1.5× the average (1.33)."
     },
     {
       "id": "story-nba-4277847-season-threes-25",
@@ -5107,25 +5069,6 @@
       "average": 0.96,
       "source": "ESPN season totals",
       "text": "Wendell Carter Jr. has 24 season threes and averages 0.96 per game. Needs 1 more for 25. That is inside 1.5× the average (1.44)."
-    },
-    {
-      "id": "story-nba-5211175-season-threes-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-19",
-      "playerId": "5211175",
-      "player": "Zaccharie Risacher",
-      "team": "DAL",
-      "opponent": "CHI",
-      "gameId": "401910147",
-      "stat": "threes",
-      "statLabel": "threes",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 0.96,
-      "source": "ESPN season totals",
-      "text": "Zaccharie Risacher has 24 season threes and averages 0.96 per game. Needs 1 more for 25. That is inside 1.5× the average (1.44)."
     },
     {
       "id": "story-nba-4703889-streak-threes-5",
@@ -5597,6 +5540,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2026-12-18T09:40:23Z",
-  "updatedAtCt": "Dec 18, 3:40 AM CT"
+  "updatedAt": "2026-12-18T14:38:32Z",
+  "updatedAtCt": "Dec 18, 8:38 AM CT"
 }

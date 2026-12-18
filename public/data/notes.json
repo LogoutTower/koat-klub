@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T09:40:23Z",
-  "updatedAtCt": "Dec 18, 3:40 AM CT",
+  "updatedAt": "2026-12-18T14:38:32Z",
+  "updatedAtCt": "Dec 18, 8:38 AM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -364,10 +364,10 @@
             },
             {
               "id": "dvp-2026-12-18|NHL|8471724|sog|UNDER|2.5|main",
-              "text": "SEA allows 7.5 shots on goal per game to Ds, +1.1 versus the 6.4 league average, rank 3 of the teams with 33 games. Kris Letang is a D.",
+              "text": "SEA allows 7.6 shots on goal per game to Ds, +1.1 versus the 6.5 league average, rank 3 of the teams with 33 games. Kris Letang is a D.",
               "facts": [
                 "rank 3",
-                "7.5 allowed",
+                "7.6 allowed",
                 "+1.1 vs avg"
               ],
               "pickId": "2026-12-18|NHL|8471724|sog|UNDER|2.5|main",
@@ -832,19 +832,6 @@
               "stat": "points"
             },
             {
-              "id": "story-story-nba-5041939-career-assists-500",
-              "text": "Cooper Flagg has 495 career assists and averages 7.46 per game. Needs 5 more for 500. That is inside 1.5× the average (11.19).",
-              "facts": [
-                "ESPN career totals"
-              ],
-              "pickId": null,
-              "playerId": "5041939",
-              "gameId": "401910147",
-              "sport": "NBA",
-              "stat": "assists",
-              "storyId": "story-nba-5041939-career-assists-500"
-            },
-            {
               "id": "story-story-nba-4397189-career-blocks-250",
               "text": "Jalen Smith has 249 career blocks and averages 0.87 per game. Needs 1 more for 250. That is inside 1.5× the average (1.3).",
               "facts": [
@@ -856,6 +843,19 @@
               "sport": "NBA",
               "stat": "blocks",
               "storyId": "story-nba-4397189-career-blocks-250"
+            },
+            {
+              "id": "story-story-nba-4397183-season-steals-25",
+              "text": "Aaron Wiggins has 24 season steals and averages 0.92 per game. Needs 1 more for 25. That is inside 1.5× the average (1.38).",
+              "facts": [
+                "ESPN season totals"
+              ],
+              "pickId": null,
+              "playerId": "4397183",
+              "gameId": "401910146",
+              "sport": "NBA",
+              "stat": "steals",
+              "storyId": "story-nba-4397183-season-steals-25"
             }
           ]
         },

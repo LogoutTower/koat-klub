@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-18T09:40:23Z",
-  "updatedAtCt": "Dec 18, 3:40 AM CT",
+  "updatedAt": "2026-12-18T14:38:32Z",
+  "updatedAtCt": "Dec 18, 8:38 AM CT",
   "source": "ESPN public injury and news feeds",
   "sports": {
     "NBA": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-18T09:40:23Z",
-      "updatedAtCt": "Dec 18, 3:40 AM CT",
+      "updatedAt": "2026-12-18T14:38:32Z",
+      "updatedAtCt": "Dec 18, 8:38 AM CT",
       "note": null,
       "injuries": [
         {
@@ -887,8 +887,8 @@
           "player": "Luke Kennard",
           "status": "Out",
           "injury": "Back Sprain",
-          "updated": "2026-12-18T09:01Z",
-          "updatedCt": "Fri 3:01 AM CT"
+          "updated": "2026-12-18T14:00Z",
+          "updatedCt": "Fri 8:00 AM CT"
         },
         {
           "id": "injury-nba-phx-markwilliams",
@@ -1113,13 +1113,49 @@
       ],
       "headlines": [
         {
+          "id": "headline-50782048",
+          "headline": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
+          "blurb": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+          "published": "2026-12-18T12:42:50Z",
+          "timeCt": "Fri 6:42 AM CT"
+        },
+        {
+          "id": "headline-50810719",
+          "headline": "NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
+          "blurb": "Brian Windhorst and Tim MacMahon canvass the league on Aaron Gordon trade aftermath and Cleveland's options before the deadline.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
+          "published": "2026-12-18T12:51:41Z",
+          "timeCt": "Fri 6:51 AM CT"
+        },
+        {
+          "id": "headline-50810263",
+          "headline": "Why Luka Doncic's dominance is historic -- but dangerous",
+          "blurb": "The Lakers' star is averaging 36, 7 and 8, with the third-highest usage rate in NBA history. Even if Doncic can successfully sustain playing this way ... should the Lakers even…",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50810263/los-angeles-lakers-luka-doncic-nba-usage",
+          "published": "2026-12-18T11:56:33Z",
+          "timeCt": "Fri 5:56 AM CT"
+        },
+        {
+          "id": "headline-50811998",
+          "headline": "Inside Lions LB Bobby Wagner's pickup games with ex-NBAers Isaiah Thomas and Jamal Crawford",
+          "blurb": "Wagner's Seattle runs with former NBA stars Isaiah Thomas and Jamal Crawford helped keep him in shape for his opportunity in Detroit.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50811998/bobby-wagner-jamal-crawford-isaiah-thomas-pickup-basketball",
+          "published": "2026-12-18T11:00:35Z",
+          "timeCt": "Fri 5:00 AM CT"
+        },
+        {
           "id": "headline-50816045",
-          "headline": "Joel Embiid shines with 30, declares 'I'm not getting traded' after Sixers' win",
+          "headline": "Joel Embiid shines with 30, declares 'I'm not getting traded' after Sixers win",
           "blurb": "Sixers star Joel Embiid shrugged off reports that he might be traded and scored 30 points in Thursday's 111-108 win over the Mavericks.",
           "source": "ESPN",
           "url": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
-          "published": "2026-12-18T06:17:51Z",
-          "timeCt": "Fri 12:17 AM CT"
+          "published": "2026-12-18T11:20:19Z",
+          "timeCt": "Fri 5:20 AM CT"
         },
         {
           "id": "headline-50815653",
@@ -1183,50 +1219,14 @@
           "url": "https://www.espn.com/video/clip/_/id/50814632/game-highlights",
           "published": "2026-12-18T06:11:31Z",
           "timeCt": "Fri 12:11 AM CT"
-        },
-        {
-          "id": "headline-50814303",
-          "headline": "Nuggets' David Adelman feels sting of trading away 'friend' Aaron Gordon",
-          "blurb": "Nuggets coach David Adelman was still a little shaken a day after Aaron Gordon, who helped Denver win its first and only NBA title, was traded to the LA Clippers on Wednesday…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50814303/nuggets-david-adelman-feels-sting-trading-away-aaron-gordon",
-          "published": "2026-12-18T02:24:40Z",
-          "timeCt": "Thu 8:24 PM CT"
-        },
-        {
-          "id": "headline-50813789",
-          "headline": "NBA to hold preseason games in Doha amid Europe league ambitions",
-          "blurb": "The NBA has announced plans to hold an annual preseason game in Doha as part of a collaboration with Qatar Sports Investments that could have a wider impact on a proposed…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50813789/nba-hold-preseason-games-doha-amid-europe-league-ambitions",
-          "published": "2026-12-18T02:08:00Z",
-          "timeCt": "Thu 8:08 PM CT"
-        },
-        {
-          "id": "headline-50812658",
-          "headline": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50812658/how-nba-expansion-teams-las-vegas-seattle-build-their-rosters",
-          "published": "2026-12-17T22:40:04Z",
-          "timeCt": "Thu 4:40 PM CT"
-        },
-        {
-          "id": "headline-50812648",
-          "headline": "Baxter Holmes details Kawhi Leonard's deal with the NBA that blindsided the Clippers",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50812648/baxter-holmes-details-kawhi-leonard-deal-nba-blindsided-clippers",
-          "published": "2026-12-17T22:38:13Z",
-          "timeCt": "Thu 4:38 PM CT"
         }
       ]
     },
     "NHL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-18T09:40:23Z",
-      "updatedAtCt": "Dec 18, 3:40 AM CT",
+      "updatedAt": "2026-12-18T14:38:32Z",
+      "updatedAtCt": "Dec 18, 8:38 AM CT",
       "note": null,
       "injuries": [
         {
@@ -1346,8 +1346,8 @@
           "player": "Bowen Byram",
           "status": "IR",
           "injury": "Upper Body",
-          "updated": "2026-12-13T03:26Z",
-          "updatedCt": "Sat 9:26 PM CT"
+          "updated": "2026-12-18T14:09Z",
+          "updatedCt": "Fri 8:09 AM CT"
         },
         {
           "id": "injury-nhl-chi-connorbedard",
@@ -1366,8 +1366,8 @@
           "player": "Patrick Kane",
           "status": "IR",
           "injury": "Lower Body",
-          "updated": "2026-12-13T03:28Z",
-          "updatedCt": "Sat 9:28 PM CT"
+          "updated": "2026-12-18T14:06Z",
+          "updatedCt": "Fri 8:06 AM CT"
         },
         {
           "id": "injury-nhl-col-joshmanson",
@@ -1454,20 +1454,20 @@
           "team": "DAL",
           "teamName": "Dallas Stars",
           "player": "Tyler Myers",
-          "status": "Out",
+          "status": "Day-to-day",
           "injury": "Lower Body",
-          "updated": "2026-12-13T04:15Z",
-          "updatedCt": "Sat 10:15 PM CT"
+          "updated": "2026-12-18T13:55Z",
+          "updatedCt": "Fri 7:55 AM CT"
         },
         {
           "id": "injury-nhl-det-johngibson",
           "team": "DET",
           "teamName": "Detroit Red Wings",
           "player": "John Gibson",
-          "status": "Out",
+          "status": "Day-to-day",
           "injury": "Undisclosed",
-          "updated": "2026-12-17T23:54Z",
-          "updatedCt": "Thu 5:54 PM CT"
+          "updated": "2026-12-18T13:55Z",
+          "updatedCt": "Fri 7:55 AM CT"
         },
         {
           "id": "injury-nhl-det-masonappleton",
@@ -1816,8 +1816,8 @@
           "player": "William Eklund",
           "status": "IR",
           "injury": "Ankle",
-          "updated": "2026-12-02T17:56Z",
-          "updatedCt": "Wed 11:56 AM CT"
+          "updated": "2026-12-18T14:15Z",
+          "updatedCt": "Fri 8:15 AM CT"
         },
         {
           "id": "injury-nhl-phi-danvladar",
@@ -1844,10 +1844,10 @@
           "team": "PIT",
           "teamName": "Pittsburgh Penguins",
           "player": "Blake Lizotte",
-          "status": "Out",
+          "status": "Day-to-day",
           "injury": "Undisclosed",
-          "updated": "2026-12-17T16:18Z",
-          "updatedCt": "Thu 10:18 AM CT"
+          "updated": "2026-12-18T13:55Z",
+          "updatedCt": "Fri 7:55 AM CT"
         },
         {
           "id": "injury-nhl-pit-egorchinakhov",
@@ -2004,10 +2004,10 @@
           "team": "TBL",
           "teamName": "Tampa Bay Lightning",
           "player": "Andrei Vasilevskiy",
-          "status": "Out",
+          "status": "Day-to-day",
           "injury": "Undisclosed",
-          "updated": "2026-12-18T06:36Z",
-          "updatedCt": "Fri 12:36 AM CT"
+          "updated": "2026-12-18T13:55Z",
+          "updatedCt": "Fri 7:55 AM CT"
         },
         {
           "id": "injury-nhl-tbl-brandonhagel",
@@ -2282,6 +2282,42 @@
       ],
       "headlines": [
         {
+          "id": "headline-50813295",
+          "headline": "Five logical NHL trades that we'd love to see: Karlsson, Michkov, O'Reilly on the move",
+          "blurb": "There have already been blockbuster deals this season. Here are a handful of others that make too much sense.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50813295/nhl-2026-27-trades-top-players-prospects-karlsson-michkov-oreilly-binnington",
+          "published": "2026-12-18T10:36:46Z",
+          "timeCt": "Fri 4:36 AM CT"
+        },
+        {
+          "id": "headline-50810555",
+          "headline": "NHL Power Rankings: A lucky or unlucky player for all 32 teams",
+          "blurb": "Which players are due for a rebound -- or a downturn? Here's one for each club, plus the new 1-32 poll.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50810555/nhl-2026-27-power-rankings-top-teams-players-statistics-trends-projections",
+          "published": "2026-12-18T10:43:00Z",
+          "timeCt": "Fri 4:43 AM CT"
+        },
+        {
+          "id": "headline-50810183",
+          "headline": "NHL Tonight: Hurricanes-Avalanche highlights Friday's eight-game schedule",
+          "blurb": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50810183/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
+          "published": "2026-12-18T10:48:00Z",
+          "timeCt": "Fri 4:48 AM CT"
+        },
+        {
+          "id": "headline-50502384",
+          "headline": "The Connor McDavid Scoring Tracker: Can the Oilers' superstar break 200 points?",
+          "blurb": "Follow along game by game as No. 97 looks to break a benchmark that only No. 99 has done in NHL history.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50502384/nhl-2026-27-connor-mcdavid-scoring-200-points-stats-record-wayne-gretzky",
+          "published": "2026-12-18T10:58:18Z",
+          "timeCt": "Fri 4:58 AM CT"
+        },
+        {
           "id": "headline-50816661",
           "headline": "Devils and Bruins face off in Eastern Conference play",
           "blurb": "Boston Bruins (19-14-1, in the Atlantic Division) vs. New Jersey Devils (26-9, in the Metropolitan Division)",
@@ -2352,50 +2388,14 @@
           "url": "https://www.espn.com/nhl/preview?gameId=401892956",
           "published": "2026-12-18T09:11:33Z",
           "timeCt": "Fri 3:11 AM CT"
-        },
-        {
-          "id": "headline-50816653",
-          "headline": "Sharks bring 3-game win streak into matchup with the Canucks",
-          "blurb": "San Jose Sharks (17-18-3, in the Pacific Division) vs. Vancouver Canucks (7-28-2, in the Pacific Division)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/preview?gameId=401892969",
-          "published": "2026-12-18T09:11:32Z",
-          "timeCt": "Fri 3:11 AM CT"
-        },
-        {
-          "id": "headline-50816651",
-          "headline": "Colorado takes on Carolina after Roy's hat trick",
-          "blurb": "Carolina Hurricanes (26-5-3, in the Metropolitan Division) vs. Colorado Avalanche (21-9-4, in the Central Division)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/preview?gameId=401892959",
-          "published": "2026-12-18T09:10:45Z",
-          "timeCt": "Fri 3:10 AM CT"
-        },
-        {
-          "id": "headline-50816650",
-          "headline": "Oilers host the Mammoth after McDavid's 2-goal game",
-          "blurb": "Utah Mammoth (20-13-4, in the Central Division) vs. Edmonton Oilers (25-8-4, in the Pacific Division)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/preview?gameId=401892963",
-          "published": "2026-12-18T09:10:44Z",
-          "timeCt": "Fri 3:10 AM CT"
-        },
-        {
-          "id": "headline-50815800",
-          "headline": "Rick Bowness watches Jackets' OT win from press box due to ongoing health issue",
-          "blurb": "Blue Jackets coach Rick Bowness wasn't behind the bench for Thursday night's 4-3 OT win over Seattle as he continues to deal with an undisclosed health issue.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/story/_/id/50815800/ongoing-health-issue-keeps-blue-jackets-rick-bowness-away",
-          "published": "2026-12-18T05:23:13Z",
-          "timeCt": "Thu 11:23 PM CT"
         }
       ]
     },
     "NFL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-18T09:40:23Z",
-      "updatedAtCt": "Dec 18, 3:40 AM CT",
+      "updatedAt": "2026-12-18T14:38:32Z",
+      "updatedAtCt": "Dec 18, 8:38 AM CT",
       "note": null,
       "injuries": [
         {
@@ -8025,8 +8025,8 @@
           "player": "Jalen Moreno-Cropper",
           "status": "Questionable",
           "injury": "Concussion",
-          "updated": "2026-12-18T09:01Z",
-          "updatedCt": "Fri 3:01 AM CT"
+          "updated": "2026-12-18T14:01Z",
+          "updatedCt": "Fri 8:01 AM CT"
         },
         {
           "id": "injury-nfl-no-jordyntyson",
@@ -8305,8 +8305,8 @@
           "player": "Jermaine Eluemunor",
           "status": "Questionable",
           "injury": "Chest",
-          "updated": "2026-12-18T09:01Z",
-          "updatedCt": "Fri 3:01 AM CT"
+          "updated": "2026-12-18T14:01Z",
+          "updatedCt": "Fri 8:01 AM CT"
         },
         {
           "id": "injury-nfl-nyg-jevonholland",
@@ -9375,8 +9375,8 @@
           "player": "Mike Evans",
           "status": "Questionable",
           "injury": "Achilles",
-          "updated": "2026-12-18T04:47Z",
-          "updatedCt": "Thu 10:47 PM CT"
+          "updated": "2026-12-18T04:01Z",
+          "updatedCt": "Thu 10:01 PM CT"
         },
         {
           "id": "injury-nfl-sf-siranneal",
@@ -10401,112 +10401,112 @@
       ],
       "headlines": [
         {
-          "id": "headline-50816194",
-          "headline": "Niners lose Mike Evans to new Achilles injury, Deebo Samuel to shoulder issue",
-          "blurb": "Niners receivers Mike Evans (Achilles) and Deebo Samuel left with injuries in Thursday night's win over the Chargers as the team closes in on the NFC's No. 1 seed.",
+          "id": "headline-50799342",
+          "headline": "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
+          "blurb": "Adam Rank catches you up on the vital information and insight to make your toughest lineup decisions.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
-          "published": "2026-12-18T08:03:55Z",
-          "timeCt": "Fri 2:03 AM CT"
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50799342/fantasy-football-lineup-sit-start-nfl-week-15",
+          "published": "2026-12-18T13:32:12Z",
+          "timeCt": "Fri 7:32 AM CT"
         },
         {
-          "id": "headline-50815509",
-          "headline": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
-          "blurb": "Even two turnovers by MVP favorite Brock Purdy couldn't derail the NFC West champion",
+          "id": "headline-50780613",
+          "headline": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
+          "blurb": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/recap?gameId=401873124",
-          "published": "2026-12-18T05:40:32Z",
-          "timeCt": "Thu 11:40 PM CT"
+          "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals",
+          "published": "2026-12-18T13:16:46Z",
+          "timeCt": "Fri 7:16 AM CT"
         },
         {
-          "id": "headline-50810635",
-          "headline": "Week 15 TNF 49ers at Chargers: See the highlights, key plays",
-          "blurb": "Take a look back at the biggest plays from Thursday night's game between Los Angeles and San Francisco at SoFi Stadium.",
+          "id": "headline-40699880",
+          "headline": "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win",
+          "blurb": "Fantasy managers counting on 49ers players should start rooting for the Bears to keep winning.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50810635/nfl-thursday-night-football-49ers-chargers-purdy-herbert",
-          "published": "2026-12-18T05:44:31Z",
-          "timeCt": "Thu 11:44 PM CT"
+          "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+          "published": "2026-12-18T13:50:15Z",
+          "timeCt": "Fri 7:50 AM CT"
         },
         {
-          "id": "headline-50664996",
-          "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
-          "blurb": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
+          "id": "headline-50808812",
+          "headline": "Need fantasy football lineup advice? Join our live Q&A, noon ET",
+          "blurb": "ESPN fantasy football expert Eric Moody is here to answer your pressing questions live from noon to 1 p.m. ET.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
-          "published": "2026-12-18T04:32:17Z",
-          "timeCt": "Thu 10:32 PM CT"
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50808812/fantasy-football-start-sit-lineup-advice-week-15",
+          "published": "2026-12-18T13:39:33Z",
+          "timeCt": "Fri 7:39 AM CT"
         },
         {
-          "id": "headline-50814226",
-          "headline": "MVP leader Brock Purdy, 49ers deliver jolt to Chargers",
-          "blurb": "San Francisco cruised to its seventh straight victory as the offense continued to roll vs. Chargers on Thursday.",
+          "id": "headline-50803269",
+          "headline": "NFL Week 15 preview: Picks, predictions, schedule, betting odds, fantasy tips",
+          "blurb": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more. We have picks, predictions and more for 15 games this weekend.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50814226/49ers-chargers-brock-purdy-justin-herbert-tnf",
-          "published": "2026-12-18T05:30:22Z",
-          "timeCt": "Thu 11:30 PM CT"
+          "url": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026",
+          "published": "2026-12-18T14:13:43Z",
+          "timeCt": "Fri 8:13 AM CT"
         },
         {
-          "id": "headline-50815370",
-          "headline": "49ers take down Chargers to improve to 13-1",
-          "blurb": null,
+          "id": "headline-50809766",
+          "headline": "2027 NFL offseason: 10 players who could be surprise cuts, trade candidates",
+          "blurb": "Is DK Metcalf's time in Pittsburgh running out? Could the 49ers face salary cap decisions on Nick Bosa? Has Courtland Sutton become dispensable in Denver?",
           "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50815370/49ers-take-chargers-improve-13-1",
-          "published": "2026-12-18T04:24:11Z",
-          "timeCt": "Thu 10:24 PM CT"
+          "url": "https://www.espn.com/nfl/story/_/id/50809766/2027-offseason-surprise-cuts-trades-cap-move-graziano",
+          "published": "2026-12-18T11:29:04Z",
+          "timeCt": "Fri 5:29 AM CT"
         },
         {
-          "id": "headline-50793237",
-          "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
-          "blurb": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+          "id": "headline-50802990",
+          "headline": "Jaguars hope their rushing success continues with Bhayshul Tuten, J.K. Dobbins",
+          "blurb": "The Jaguars 1-2 punch at running back was on display vs. the Steelers. But can it continue vs. the Texans on Sunday -- and the rest of the way?",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms",
-          "published": "2026-12-18T03:52:43Z",
-          "timeCt": "Thu 9:52 PM CT"
+          "url": "https://www.espn.com/nfl/story/_/id/50802990/jaguars-run-game-success-rb-bhayshul-tuten-jk-dobbins",
+          "published": "2026-12-18T11:00:22Z",
+          "timeCt": "Fri 5:00 AM CT"
         },
         {
-          "id": "headline-50813336",
-          "headline": "NFL Week 15 Arrivals: Brock Purdy keeps it clean ahead of 49ers-Chargers",
-          "blurb": "Players in the NFL show us their best fits to set the tone during pregame in Week 15.",
+          "id": "headline-50792452",
+          "headline": "Pancakes, a broken helmet and the art of being a physical WR",
+          "blurb": "Amon-Ra St. Brown and Cooper Kupp are elite pass catchers, and they're among a WR group that emphasizes physicality.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15",
-          "published": "2026-12-18T00:42:11Z",
-          "timeCt": "Thu 6:42 PM CT"
+          "url": "https://www.espn.com/nfl/story/_/id/50792452/amon-ra-st-brown-blocking-wide-receivers-cooper-kupp",
+          "published": "2026-12-18T11:00:10Z",
+          "timeCt": "Fri 5:00 AM CT"
         },
         {
-          "id": "headline-50813403",
-          "headline": "Commanders and standout rookie LB Sonny Styles hope to shut down Falcons' running game",
-          "blurb": "As with any player taken with the seventh pick in the NFL draft, the Washington Commanders had high hopes for linebacker Sonny Styles.",
+          "id": "headline-50811998",
+          "headline": "Inside Lions LB Bobby Wagner's pickup games with ex-NBAers Isaiah Thomas and Jamal Crawford",
+          "blurb": "Wagner's Seattle runs with former NBA stars Isaiah Thomas and Jamal Crawford helped keep him in shape for his opportunity in Detroit.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/preview?gameId=401873127",
-          "published": "2026-12-18T00:25:33Z",
-          "timeCt": "Thu 6:25 PM CT"
+          "url": "https://www.espn.com/nfl/story/_/id/50811998/bobby-wagner-jamal-crawford-isaiah-thomas-pickup-basketball",
+          "published": "2026-12-18T11:00:35Z",
+          "timeCt": "Fri 5:00 AM CT"
         },
         {
-          "id": "headline-50813292",
-          "headline": "Rams, Cowboys both seek a skid-snapping win late in seasons rife with disappointment",
-          "blurb": "Although the Dallas Cowboys and the Los Angeles Rams are still part of the NFC playoff race, they're currently on the outside looking in — and...",
+          "id": "headline-50799467",
+          "headline": "Is Browns vs. Giants the biggest game at MetLife Stadium in a decade?",
+          "blurb": "Sunday's Week 15 game is at least playoff-like for New York, so let's look back at the biggest games at MetLife Stadium.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/preview?gameId=401873136",
-          "published": "2026-12-18T00:05:40Z",
-          "timeCt": "Thu 6:05 PM CT"
+          "url": "https://www.espn.com/nfl/story/_/id/50799467/giants-browns-week-15-biggest-game-metlife-decade",
+          "published": "2026-12-18T13:40:29Z",
+          "timeCt": "Fri 7:40 AM CT"
         },
         {
-          "id": "headline-50813228",
-          "headline": "Broncos chase another AFC West title while Raiders seek a spark in rematch",
-          "blurb": "The Broncos and Raiders, meeting for the second time in less than a month, are on considerably different trajectories as they prepare for...",
+          "id": "headline-50813746",
+          "headline": "If playoff push falters, Steelers need to test young QBs",
+          "blurb": "While Mason Rudolph might be the answer for now, Pittsburgh's future rests on the evaluation of its other rostered passers.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/preview?gameId=401873137",
-          "published": "2026-12-17T23:44:44Z",
-          "timeCt": "Thu 5:44 PM CT"
+          "url": "https://www.espn.com/nfl/story/_/id/50813746/playoff-push-falters-pittsburgh-steelers-test-young-qbs",
+          "published": "2026-12-18T11:00:10Z",
+          "timeCt": "Fri 5:00 AM CT"
         },
         {
-          "id": "headline-50813160",
-          "headline": "Panthers hope to avoid playoff race drama, wrap up NFC South title this weekend",
-          "blurb": "Carolina tight end Tommy Tremble remembers the stress of having to wait a full 24 hours after the Panthers' final regular-season game last season to learn if he and his teammates…",
+          "id": "headline-50811996",
+          "headline": "A look at Week 15's biggest games through the Next Gen lens",
+          "blurb": "Here's an advanced metrics look at Browns vs. Giants, Bears vs. Bills and Patriots vs. Chiefs.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/preview?gameId=401873129",
-          "published": "2026-12-17T23:36:33Z",
-          "timeCt": "Thu 5:36 PM CT"
+          "url": "https://www.espn.com/nfl/story/_/id/50811996/next-gen-bears-bills-chiefs-patriots-browns-giants",
+          "published": "2026-12-18T11:00:24Z",
+          "timeCt": "Fri 5:00 AM CT"
         }
       ]
     }
