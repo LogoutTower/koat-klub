@@ -1,4 +1,4 @@
-const SHELL = "koat-klub-shell-v8";
+const SHELL = "koat-klub-shell-v9";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(SHELL).then((cache) => cache.addAll(["./", "./index.html", "./manifest.webmanifest"])));

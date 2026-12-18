@@ -66,6 +66,15 @@ export function App() {
   const [milestoneGame, setMilestoneGame] = useState<string | null>(null);
 
   useEffect(() => {
+    const openHash = () => {
+      if (window.location.hash === "#receipts") setView("receipts");
+    };
+    openHash();
+    window.addEventListener("hashchange", openHash);
+    return () => window.removeEventListener("hashchange", openHash);
+  }, []);
+
+  useEffect(() => {
     const base = import.meta.env.BASE_URL;
     Promise.all([
       fetch(`${base}data/picks.json`).then((response) => {

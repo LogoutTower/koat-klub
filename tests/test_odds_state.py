@@ -78,7 +78,7 @@ class OddsStateDatetimeTest(unittest.TestCase):
     def test_naive_datetime_is_treated_as_utc(self) -> None:
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "odds_state.json"
-            _write_state(path, {"pulled": True, "offers": [{"start": datetime(2026, 12, 18, 1, 30)}]})  
+            _write_state(path, {"pulled": True, "offers": [{"start": datetime(2026, 12, 18, 1, 30)}]})
             self.assertEqual(json.loads(path.read_text())["offers"][0]["start"], "2026-12-18T01:30:00Z")
 
 

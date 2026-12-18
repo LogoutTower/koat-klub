@@ -14,6 +14,22 @@ on:
         description: Slate date YYYY-MM-DD in US Central. Leave blank for today.
         required: false
         type: string
+      discord_test:
+        description: Print Discord embed JSON and do not send.
+        required: false
+        default: false
+        type: boolean
+      force_discord:
+        description: Send a live Discord post. none follows the normal once-per-day rules.
+        required: false
+        default: none
+        type: choice
+        options:
+          - none
+          - bot_top10
+          - koat_top10
+          - receipts
+          - all
 
 permissions:
   contents: write
@@ -42,11 +58,25 @@ jobs:
       - name: Grade results and build today's board
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_WEBHOOK_BOT_TOP10: ${{ secrets.DISCORD_WEBHOOK_BOT_TOP10 }}
+          DISCORD_WEBHOOK_KOAT_TOP10: ${{ secrets.DISCORD_WEBHOOK_KOAT_TOP10 }}
+          DISCORD_WEBHOOK_RECEIPTS: ${{ secrets.DISCORD_WEBHOOK_RECEIPTS }}
         run: |
           if [ -n "${{ inputs.date }}" ]; then
             python -m pipeline.run_daily --date "${{ inputs.date }}"
           else
             python -m pipeline.run_daily
+          fi
+          discord_test="${{ inputs.discord_test }}"
+          force_discord="${{ inputs.force_discord }}"
+          if [ "$discord_test" = "true" ]; then
+            python -m pipeline.discord_poster --dry-run --force-post all
+          else
+            python -m pipeline.discord_poster
+            if [ -n "$force_discord" ] && [ "$force_discord" != "none" ]; then
+              python -m pipeline.discord_poster --force-post "$force_discord"
+            fi
           fi
 
       - name: Commit the board when it changed
@@ -54,6 +84,9 @@ jobs:
           git config user.name "Koat Klub"
           git config user.email "koat-klub@users.noreply.github.com"
           git add public/data/picks.json public/data/players.json public/data/milestones.json public/data/news.json public/data/receipts.json public/data/backtest.json public/data/dvp.json public/data/notes.json public/data/storylines.json public/data/odds_state.json
+          if [ -f public/data/discord_state.json ]; then
+            git add public/data/discord_state.json
+          fi
           if git diff --cached --quiet; then
             echo "Board unchanged."
           else

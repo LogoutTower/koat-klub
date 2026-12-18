@@ -39,6 +39,12 @@ The News tab shows ESPN injury reports and headlines. Each headline links to the
 
 When `ODDS_API_KEY` is set, the pipeline pulls book lines once per Central day, at or after 2:00 PM CT, for NBA, NHL, and NFL together. The request uses the us region and asks only for the markets behind Bot's Top 10, then Koat's Top 10, then Top Alt Lines. `americanfootball_nfl` is included only when an NFL pick is in one of those lists, so an off day spends no NFL credits. `includeLinks` and `includeSids` ride on that same request. The published credit cost is markets times regions, so those flags do not add a credit. One region and a 15-credit daily cap keep a 500-credit month inside the plan: 30 days at that cap is 450, and the hard floor stops a 31-day month before it would fall under 40 credits left. Bot's Top 10 is not skipped by the monthly pace check. Only the floor (stop under 40 remaining) can block it. Later days keep about 9 credits a day for that list. A card that was requested and is not offered says `No book line yet`. A card that was not requested stays on `Model Odds`. A posted line says `Real line · FanDuel` (or whichever book had the best number). The saved pull lives in `public/data/odds_state.json` so the next hourly run does not call the API again. That file has no key. The slip holds 20 legs. Open in FanDuel or DraftKings builds a pre-filled slip when those legs have selection ids. Legs without an id are named, and the link opens the book instead.
 
+## Discord
+
+The hourly job can post to Discord with a webhook. No bot token and no extra host. Set `DISCORD_WEBHOOK_URL` to send every post to one channel. `DISCORD_WEBHOOK_BOT_TOP10`, `DISCORD_WEBHOOK_KOAT_TOP10`, and `DISCORD_WEBHOOK_RECEIPTS` override that channel for one post type and fall back to the shared URL. If none of those are set, the poster logs a line and exits 0.
+
+Bot's Top 10 posts once per Central slate day, after the book pull, or once after 4:00 PM CT if the pull never happened. Those late cards say Model Odds. Koat's Top 10 posts when `koat_picks.json` has picks and its content changed. A graded slate posts once on Receipts. `public/data/discord_state.json` remembers what was already sent so the hourly run does not repeat it. `python -m pipeline.discord_poster --dry-run` prints the embed JSON and does not send. `--force-post bot_top10`, `koat_top10`, `receipts`, or `all` sends that post again.
+
 ## The model
 
 `pipeline/model.py` is the whole formula. Model version is stored on the board.
