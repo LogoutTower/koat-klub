@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-18T19:09:53Z",
-  "updatedAtCt": "Dec 18, 1:09 PM CT",
+  "updatedAt": "2026-12-18T19:27:37Z",
+  "updatedAtCt": "Dec 18, 1:27 PM CT",
   "source": "ESPN public injury and news feeds",
   "sports": {
     "NBA": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-18T19:09:53Z",
-      "updatedAtCt": "Dec 18, 1:09 PM CT",
+      "updatedAt": "2026-12-18T19:27:37Z",
+      "updatedAtCt": "Dec 18, 1:27 PM CT",
       "note": null,
       "injuries": [
         {
@@ -615,10 +615,10 @@
           "team": "MIL",
           "teamName": "Milwaukee Bucks",
           "player": "Nate Ament",
-          "status": "Day-to-day",
+          "status": "Out",
           "injury": "Back Spasms",
-          "updated": "2026-12-17T22:53Z",
-          "updatedCt": "Thu 4:53 PM CT"
+          "updated": "2026-12-18T19:03Z",
+          "updatedCt": "Fri 1:03 PM CT"
         },
         {
           "id": "injury-nba-mil-tylerherro",
@@ -897,8 +897,8 @@
           "player": "Luke Kennard",
           "status": "Out",
           "injury": "Back Sprain",
-          "updated": "2026-12-18T18:58Z",
-          "updatedCt": "Fri 12:58 PM CT"
+          "updated": "2026-12-18T19:03Z",
+          "updatedCt": "Fri 1:03 PM CT"
         },
         {
           "id": "injury-nba-phx-markwilliams",
@@ -1245,8 +1245,8 @@
     "NHL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-18T19:09:53Z",
-      "updatedAtCt": "Dec 18, 1:09 PM CT",
+      "updatedAt": "2026-12-18T19:27:37Z",
+      "updatedAtCt": "Dec 18, 1:27 PM CT",
       "note": null,
       "injuries": [
         {
@@ -1328,6 +1328,16 @@
           "injury": "Undisclosed",
           "updated": "2026-12-18T17:30Z",
           "updatedCt": "Fri 11:30 AM CT"
+        },
+        {
+          "id": "injury-nhl-buf-mattgrzelcyk",
+          "team": "BUF",
+          "teamName": "Buffalo Sabres",
+          "player": "Matt Grzelcyk",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-10-13T20:51Z",
+          "updatedCt": "Tue 3:51 PM CT"
         },
         {
           "id": "injury-nhl-buf-mattiassamuelsson",
@@ -1600,6 +1610,16 @@
           "updatedCt": "Sat 10:23 AM CT"
         },
         {
+          "id": "injury-nhl-fla-jonahgadjovich",
+          "team": "FLA",
+          "teamName": "Florida Panthers",
+          "player": "Jonah Gadjovich",
+          "status": "IR",
+          "injury": "Neck Surgery",
+          "updated": "2026-11-19T16:20Z",
+          "updatedCt": "Thu 10:20 AM CT"
+        },
+        {
           "id": "injury-nhl-fla-matthewtkachuk",
           "team": "FLA",
           "teamName": "Florida Panthers",
@@ -1614,10 +1634,10 @@
           "team": "LAK",
           "teamName": "Los Angeles Kings",
           "player": "Darcy Kuemper",
-          "status": "Day-to-day",
+          "status": "IR",
           "injury": "Undisclosed",
-          "updated": "2026-12-18T03:32Z",
-          "updatedCt": "Thu 9:32 PM CT"
+          "updated": "2026-12-18T19:06Z",
+          "updatedCt": "Fri 1:06 PM CT"
         },
         {
           "id": "injury-nhl-min-kirillkaprizov",
@@ -1700,6 +1720,16 @@
           "updatedCt": "Fri 11:06 AM CT"
         },
         {
+          "id": "injury-nhl-nyi-alexanderromanov",
+          "team": "NYI",
+          "teamName": "New York Islanders",
+          "player": "Alexander Romanov",
+          "status": "IR",
+          "injury": "Knee Surgery",
+          "updated": "2026-10-19T13:56Z",
+          "updatedCt": "Mon 8:56 AM CT"
+        },
+        {
           "id": "injury-nhl-nyi-anthonyduclair",
           "team": "NYI",
           "teamName": "New York Islanders",
@@ -1770,6 +1800,36 @@
           "updatedCt": "Thu 1:38 PM CT"
         },
         {
+          "id": "injury-nhl-nyr-igorshesterkin",
+          "team": "NYR",
+          "teamName": "New York Rangers",
+          "player": "Igor Shesterkin",
+          "status": "IR",
+          "injury": "Knee Surgery",
+          "updated": "2026-10-11T21:06Z",
+          "updatedCt": "Sun 4:06 PM CT"
+        },
+        {
+          "id": "injury-nhl-nyr-joeveleno",
+          "team": "NYR",
+          "teamName": "New York Rangers",
+          "player": "Joe Veleno",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-11-20T16:23Z",
+          "updatedCt": "Fri 10:23 AM CT"
+        },
+        {
+          "id": "injury-nhl-nyr-oliverbjorkstrand",
+          "team": "NYR",
+          "teamName": "New York Rangers",
+          "player": "Oliver Bjorkstrand",
+          "status": "IR",
+          "injury": "Upper Body",
+          "updated": "2026-11-21T16:33Z",
+          "updatedCt": "Sat 10:33 AM CT"
+        },
+        {
           "id": "injury-nhl-nyr-paveldorofeyev",
           "team": "NYR",
           "teamName": "New York Rangers",
@@ -1808,6 +1868,16 @@
           "injury": "Lower Body",
           "updated": "2026-12-07T16:44Z",
           "updatedCt": "Mon 10:44 AM CT"
+        },
+        {
+          "id": "injury-nhl-phi-nikitagrebenkin",
+          "team": "PHI",
+          "teamName": "Philadelphia Flyers",
+          "player": "Nikita Grebenkin",
+          "status": "IR",
+          "injury": "Back",
+          "updated": "2026-10-10T16:58Z",
+          "updatedCt": "Sat 11:58 AM CT"
         },
         {
           "id": "injury-nhl-pit-blakelizotte",
@@ -1850,6 +1920,16 @@
           "updatedCt": "Fri 12:29 PM CT"
         },
         {
+          "id": "injury-nhl-pit-ryangraves",
+          "team": "PIT",
+          "teamName": "Pittsburgh Penguins",
+          "player": "Ryan Graves",
+          "status": "IR",
+          "injury": "Knee",
+          "updated": "2026-09-27T15:21Z",
+          "updatedCt": "Sun 10:21 AM CT"
+        },
+        {
           "id": "injury-nhl-pit-trevorvanriemsdyk",
           "team": "PIT",
           "teamName": "Pittsburgh Penguins",
@@ -1890,16 +1970,6 @@
           "updatedCt": "Wed 1:01 PM CT"
         },
         {
-          "id": "injury-nhl-sea-jaredmccann",
-          "team": "SEA",
-          "teamName": "Seattle Kraken",
-          "player": "Jared McCann",
-          "status": "IR",
-          "injury": "Lower Body",
-          "updated": "2026-12-18T16:56Z",
-          "updatedCt": "Fri 10:56 AM CT"
-        },
-        {
           "id": "injury-nhl-sea-mackiesamoskevich",
           "team": "SEA",
           "teamName": "Seattle Kraken",
@@ -1928,6 +1998,16 @@
           "injury": "Lower Body",
           "updated": "2026-12-18T02:58Z",
           "updatedCt": "Thu 8:58 PM CT"
+        },
+        {
+          "id": "injury-nhl-stl-toreykrug",
+          "team": "STL",
+          "teamName": "St. Louis Blues",
+          "player": "Torey Krug",
+          "status": "IR",
+          "injury": "Ankle",
+          "updated": "2026-10-13T01:42Z",
+          "updatedCt": "Mon 8:42 PM CT"
         },
         {
           "id": "injury-nhl-stl-tylertucker",
@@ -2030,6 +2110,26 @@
           "updatedCt": "Thu 9:22 PM CT"
         },
         {
+          "id": "injury-nhl-tor-maxdomi",
+          "team": "TOR",
+          "teamName": "Toronto Maple Leafs",
+          "player": "Max Domi",
+          "status": "IR",
+          "injury": "Back Surgery",
+          "updated": "2026-09-30T18:51Z",
+          "updatedCt": "Wed 1:51 PM CT"
+        },
+        {
+          "id": "injury-nhl-tor-mileswood",
+          "team": "TOR",
+          "teamName": "Toronto Maple Leafs",
+          "player": "Miles Wood",
+          "status": "IR",
+          "injury": "Undisclosed",
+          "updated": "2026-10-29T00:11Z",
+          "updatedCt": "Wed 7:11 PM CT"
+        },
+        {
           "id": "injury-nhl-tor-williamvilleneuve",
           "team": "TOR",
           "teamName": "Toronto Maple Leafs",
@@ -2110,6 +2210,16 @@
           "updatedCt": "Tue 12:03 PM CT"
         },
         {
+          "id": "injury-nhl-van-thatcherdemko",
+          "team": "VAN",
+          "teamName": "Vancouver Canucks",
+          "player": "Thatcher Demko",
+          "status": "IR",
+          "injury": "Hip Surgery",
+          "updated": "2026-09-28T17:58Z",
+          "updatedCt": "Mon 12:58 PM CT"
+        },
+        {
           "id": "injury-nhl-van-tomwillander",
           "team": "VAN",
           "teamName": "Vancouver Canucks",
@@ -2178,9 +2288,28 @@
           "injury": "Lower Body",
           "updated": "2026-12-10T16:38Z",
           "updatedCt": "Thu 10:38 AM CT"
+        },
+        {
+          "id": "injury-nhl-wpg-nickbjugstad",
+          "team": "WPG",
+          "teamName": "Winnipeg Jets",
+          "player": "Nick Bjugstad",
+          "status": "IR",
+          "injury": "Pectoral Surgery",
+          "updated": "2026-10-23T16:48Z",
+          "updatedCt": "Fri 11:48 AM CT"
         }
       ],
       "headlines": [
+        {
+          "id": "headline-50819560",
+          "headline": "Greener pastures? How Larkin, Tkachuk, others have fared in their new homes",
+          "blurb": "Checking in on how some prominent players have settled into their new homes, and which one you might want to trade for on your own fantasy hockey squad.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/fantasy/hockey/story/_/id/50819560/fantasy-hockey-trade-signing-offseason-move-expectation",
+          "published": "2026-12-18T19:23:58Z",
+          "timeCt": "Fri 1:23 PM CT"
+        },
         {
           "id": "headline-50819258",
           "headline": "Capitals' Boone Jenner out week-to-week with finger fracture",
@@ -2279,23 +2408,14 @@
           "url": "https://www.espn.com/nhl/preview?gameId=401892965",
           "published": "2026-12-18T09:11:36Z",
           "timeCt": "Fri 3:11 AM CT"
-        },
-        {
-          "id": "headline-50816655",
-          "headline": "Kraken play the Penguins after Winterton's 2-goal game",
-          "blurb": "Seattle Kraken (15-13-5, in the Pacific Division) vs. Pittsburgh Penguins (14-18-3, in the Metropolitan Division)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/preview?gameId=401892957",
-          "published": "2026-12-18T09:11:34Z",
-          "timeCt": "Fri 3:11 AM CT"
         }
       ]
     },
     "NFL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-18T19:09:53Z",
-      "updatedAtCt": "Dec 18, 1:09 PM CT",
+      "updatedAt": "2026-12-18T19:27:37Z",
+      "updatedAtCt": "Dec 18, 1:27 PM CT",
       "note": null,
       "injuries": [
         {
@@ -3015,8 +3135,8 @@
           "player": "Riley Patterson",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-15T02:00Z",
-          "updatedCt": "Mon 8:00 PM CT"
+          "updated": "2026-12-18T19:17Z",
+          "updatedCt": "Fri 1:17 PM CT"
         },
         {
           "id": "injury-nfl-bal-treyhendrickson",
@@ -3025,8 +3145,8 @@
           "player": "Trey Hendrickson",
           "status": "IR",
           "injury": "Elbow",
-          "updated": "2026-12-18T18:36Z",
-          "updatedCt": "Fri 12:36 PM CT"
+          "updated": "2026-12-18T19:10Z",
+          "updatedCt": "Fri 1:10 PM CT"
         },
         {
           "id": "injury-nfl-bal-tylerloop",
@@ -4095,8 +4215,8 @@
           "player": "Dylan Sampson",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-13T23:31Z",
-          "updatedCt": "Sun 5:31 PM CT"
+          "updated": "2026-12-18T19:04Z",
+          "updatedCt": "Fri 1:04 PM CT"
         },
         {
           "id": "injury-nfl-cle-elgtonjenkins",
@@ -7514,7 +7634,7 @@
           "teamName": "Minnesota Vikings",
           "player": "Myles Price",
           "status": "Questionable",
-          "injury": "Groin",
+          "injury": null,
           "updated": "2026-12-18T00:47Z",
           "updatedCt": "Thu 6:47 PM CT"
         },
@@ -7875,8 +7995,8 @@
           "player": "Charlie Smyth",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-18T19:04Z",
-          "updatedCt": "Fri 1:04 PM CT"
+          "updated": "2026-12-18T00:38Z",
+          "updatedCt": "Thu 6:38 PM CT"
         },
         {
           "id": "injury-nfl-no-chrisolave",
@@ -7925,8 +8045,8 @@
           "player": "Jalen Moreno-Cropper",
           "status": "Questionable",
           "injury": "Concussion",
-          "updated": "2026-12-18T19:04Z",
-          "updatedCt": "Fri 1:04 PM CT"
+          "updated": "2026-12-18T19:18Z",
+          "updatedCt": "Fri 1:18 PM CT"
         },
         {
           "id": "injury-nfl-no-jordyntyson",
@@ -7963,8 +8083,8 @@
           "team": "NO",
           "teamName": "New Orleans Saints",
           "player": "Kelvin Banks Jr.",
-          "status": "Questionable",
-          "injury": "Toe",
+          "status": "Active",
+          "injury": null,
           "updated": "2026-12-18T01:56Z",
           "updatedCt": "Thu 7:56 PM CT"
         },
@@ -8205,8 +8325,8 @@
           "player": "Jermaine Eluemunor",
           "status": "Questionable",
           "injury": "Chest",
-          "updated": "2026-12-18T19:01Z",
-          "updatedCt": "Fri 1:01 PM CT"
+          "updated": "2026-12-18T19:05Z",
+          "updatedCt": "Fri 1:05 PM CT"
         },
         {
           "id": "injury-nfl-nyg-jevonholland",
@@ -10301,6 +10421,15 @@
       ],
       "headlines": [
         {
+          "id": "headline-50793237",
+          "headline": "NFL Week 15 uniforms: Bills rocking red helmets, Vikings debut 'Rivalries'",
+          "blurb": "Here's a look at what each NFL team is wearing in Week 15, led by an alternate helmet for the Buffalo Bills.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50793237/nfl-week-15-uniforms",
+          "published": "2026-12-18T19:16:22Z",
+          "timeCt": "Fri 1:16 PM CT"
+        },
+        {
           "id": "headline-50819656",
           "headline": "Patriots vs. Chiefs: Where to watch 'Monday Night Football'",
           "blurb": "Here's what to know about the Week 15 matchup.",
@@ -10315,8 +10444,8 @@
           "blurb": "The Browns ruled out RB Quinshon Judkins for Sunday's game at the Giants as he continues to recover from a concussion, while WR Denzel Boston is questionable.",
           "source": "ESPN",
           "url": "https://www.espn.com/nfl/story/_/id/50819938/browns-rb-quinshon-judkins-again-ruled-concussion",
-          "published": "2026-12-18T19:07:17Z",
-          "timeCt": "Fri 1:07 PM CT"
+          "published": "2026-12-18T19:16:51Z",
+          "timeCt": "Fri 1:16 PM CT"
         },
         {
           "id": "headline-50819811",
@@ -10398,23 +10527,14 @@
           "url": "https://www.espn.com/college-football/story/_/id/50818765/mississippi-state-cb-kelley-jones-enter-nfl-draft",
           "published": "2026-12-18T16:12:32Z",
           "timeCt": "Fri 10:12 AM CT"
-        },
-        {
-          "id": "headline-50792718",
-          "headline": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
-          "blurb": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
-          "published": "2026-12-18T15:55:22Z",
-          "timeCt": "Fri 9:55 AM CT"
         }
       ]
     },
     "CFB": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-18T19:09:53Z",
-      "updatedAtCt": "Dec 18, 1:09 PM CT",
+      "updatedAt": "2026-12-18T19:27:37Z",
+      "updatedAtCt": "Dec 18, 1:27 PM CT",
       "note": null,
       "injuries": [
         {
@@ -10449,6 +10569,15 @@
         }
       ],
       "headlines": [
+        {
+          "id": "headline-50819983",
+          "headline": "NCAA files emergency appeal to keep QB Thomas Castellanos off field vs. Miami",
+          "blurb": "The NCAA is asking a Texas appeals court for an emergency order to prevent Texas Tech quarterback Thomas Castellanos from playing in this weekend's College Football Playoff.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
+          "published": "2026-12-18T19:19:46Z",
+          "timeCt": "Fri 1:19 PM CT"
+        },
         {
           "id": "headline-50819590",
           "headline": "Paige Shiver files suit against Sherrone Moore, Michigan in state court",
@@ -10547,15 +10676,6 @@
           "url": "https://www.espn.com/college-football/story/_/id/50813162/college-football-iconic-stadium-songs",
           "published": "2026-12-18T14:41:44Z",
           "timeCt": "Fri 8:41 AM CT"
-        },
-        {
-          "id": "headline-50818003",
-          "headline": "Orlovsky in disbelief over upcoming timeline for Castellanos' eligibility",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50818003/orlovsky-disbelief-upcoming-line-castellanos-eligibility",
-          "published": "2026-12-18T14:31:15Z",
-          "timeCt": "Fri 8:31 AM CT"
         }
       ]
     }

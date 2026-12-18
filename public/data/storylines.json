@@ -2766,22 +2766,6 @@
       "target": 22
     },
     {
-      "id": "story-nba-5164559-debut",
-      "kind": "debut",
-      "sport": "NBA",
-      "slateDate": "2026-12-18",
-      "playerId": "5164559",
-      "player": "Nate Ament",
-      "team": "MIL",
-      "opponent": "PHX",
-      "gameId": "401910141",
-      "source": "ESPN bio",
-      "text": "Nate Ament is in a first season. ESPN lists 25 games played.",
-      "have": 25,
-      "need": 0,
-      "target": 25
-    },
-    {
       "id": "story-nba-5107157-debut",
       "kind": "debut",
       "sport": "NBA",
@@ -7989,6 +7973,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2026-12-18T19:09:53Z",
-  "updatedAtCt": "Dec 18, 1:09 PM CT"
+  "updatedAt": "2026-12-18T19:27:37Z",
+  "updatedAtCt": "Dec 18, 1:27 PM CT"
 }

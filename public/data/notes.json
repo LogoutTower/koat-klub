@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T19:09:53Z",
-  "updatedAtCt": "Dec 18, 1:09 PM CT",
+  "updatedAt": "2026-12-18T19:27:37Z",
+  "updatedAtCt": "Dec 18, 1:27 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -125,12 +125,26 @@
           "title": "Weaknesses to attack",
           "notes": [
             {
-              "id": "dvp-2026-12-18|NBA|3064514|assists|UNDER|4.5|main",
-              "text": "ORL allows 7.2 assists per game to Fs, +0.9 versus the 6.3 league average, rank 4 of the teams with 20 games. Julius Randle is a F.",
+              "id": "dvp-2026-12-18|NBA|4395628|points|OVER|22.5|main",
+              "text": "SAC allows 38.1 points per game to Fs, +3.0 versus the 35.1 league average, rank 4 of the teams with 22 games. Zion Williamson is a F.",
               "facts": [
                 "rank 4",
-                "7.2 allowed",
-                "+0.9 vs avg"
+                "38.1 allowed",
+                "+3.0 vs avg"
+              ],
+              "pickId": "2026-12-18|NBA|4395628|points|OVER|22.5|main",
+              "playerId": "4395628",
+              "gameId": "401910143",
+              "sport": "NBA",
+              "stat": "points"
+            },
+            {
+              "id": "dvp-2026-12-18|NBA|3064514|assists|UNDER|4.5|main",
+              "text": "ORL allows 7.1 assists per game to Fs, +0.8 versus the 6.3 league average, rank 4 of the teams with 20 games. Julius Randle is a F.",
+              "facts": [
+                "rank 4",
+                "7.1 allowed",
+                "+0.8 vs avg"
               ],
               "pickId": "2026-12-18|NBA|3064514|assists|UNDER|4.5|main",
               "playerId": "3064514",
@@ -322,11 +336,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-18|NHL|8481557|points|UNDER|1.5|main",
-              "text": "ANA allows 4.72 points per game to Fs, +0.7 versus the 3.98 league average, rank 4 of the teams with 36 games. Matt Boldy is a L.",
+              "text": "ANA allows 4.72 points per game to Fs, +0.7 versus the 3.99 league average, rank 4 of the teams with 36 games. Matt Boldy is a L.",
               "facts": [
                 "rank 4",
                 "4.72 allowed",
-                "+0.74 vs avg"
+                "+0.73 vs avg"
               ],
               "pickId": "2026-12-18|NHL|8481557|points|UNDER|1.5|main",
               "playerId": "8481557",
@@ -350,11 +364,11 @@
             },
             {
               "id": "dvp-2026-12-18|NHL|8471215|points|UNDER|1.5|main",
-              "text": "SEA allows 4.85 points per game to Fs, +0.9 versus the 3.98 league average, rank 3 of the teams with 33 games. Evgeni Malkin is a C.",
+              "text": "SEA allows 4.85 points per game to Fs, +0.9 versus the 3.99 league average, rank 3 of the teams with 33 games. Evgeni Malkin is a C.",
               "facts": [
                 "rank 3",
                 "4.85 allowed",
-                "+0.87 vs avg"
+                "+0.86 vs avg"
               ],
               "pickId": "2026-12-18|NHL|8471215|points|UNDER|1.5|main",
               "playerId": "8471215",
@@ -1231,11 +1245,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-19|NHL|8486103|points|OVER|0.5|main",
-              "text": "VAN allows 6.05 points per game to Fs, +2.1 versus the 3.98 league average, rank 1 of the teams with 37 games. Ivar Stenberg is a L.",
+              "text": "VAN allows 6.05 points per game to Fs, +2.1 versus the 3.99 league average, rank 1 of the teams with 37 games. Ivar Stenberg is a L.",
               "facts": [
                 "rank 1",
                 "6.05 allowed",
-                "+2.07 vs avg"
+                "+2.06 vs avg"
               ],
               "pickId": "2026-12-19|NHL|8486103|points|OVER|0.5|main",
               "playerId": "8486103",
@@ -1259,11 +1273,11 @@
             },
             {
               "id": "dvp-2026-12-19|NHL|8484227|points|OVER|0.5|main",
-              "text": "VAN allows 6.05 points per game to Fs, +2.1 versus the 3.98 league average, rank 1 of the teams with 37 games. Will Smith is a C.",
+              "text": "VAN allows 6.05 points per game to Fs, +2.1 versus the 3.99 league average, rank 1 of the teams with 37 games. Will Smith is a C.",
               "facts": [
                 "rank 1",
                 "6.05 allowed",
-                "+2.07 vs avg"
+                "+2.06 vs avg"
               ],
               "pickId": "2026-12-19|NHL|8484227|points|OVER|0.5|main",
               "playerId": "8484227",
@@ -1273,11 +1287,11 @@
             },
             {
               "id": "dvp-2026-12-19|NHL|8484801|points|OVER|1.5|longshot",
-              "text": "VAN allows 6.05 2+ points per game to Fs, +2.1 versus the 3.98 league average, rank 1 of the teams with 37 games. Macklin Celebrini is a C.",
+              "text": "VAN allows 6.05 2+ points per game to Fs, +2.1 versus the 3.99 league average, rank 1 of the teams with 37 games. Macklin Celebrini is a C.",
               "facts": [
                 "rank 1",
                 "6.05 allowed",
-                "+2.07 vs avg"
+                "+2.06 vs avg"
               ],
               "pickId": "2026-12-19|NHL|8484801|points|OVER|1.5|longshot",
               "playerId": "8484801",
