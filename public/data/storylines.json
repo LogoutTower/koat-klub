@@ -186,6 +186,25 @@
       "text": "Dominick Barlow has 45 season rebounds and averages 5.0 per game. Needs 5 more for 50. That is inside 1.5× the average (7.5)."
     },
     {
+      "id": "story-nba-3917376-season-rebounds-100",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-17",
+      "playerId": "3917376",
+      "player": "Jaylen Brown",
+      "team": "PHI",
+      "opponent": "DAL",
+      "gameId": "401910131",
+      "stat": "rebounds",
+      "statLabel": "rebounds",
+      "have": 96,
+      "need": 4,
+      "target": 100,
+      "average": 6.0,
+      "source": "ESPN season totals",
+      "text": "Jaylen Brown has 96 season rebounds and averages 6.0 per game. Needs 4 more for 100. That is inside 1.5× the average (9.0)."
+    },
+    {
       "id": "story-nba-4432181-season-points-100",
       "kind": "season",
       "sport": "NBA",
@@ -1053,20 +1072,6 @@
       "have": 13,
       "need": 0,
       "target": 13
-    },
-    {
-      "id": "story-nfl-4259545-return",
-      "kind": "return",
-      "sport": "NFL",
-      "slateDate": "2026-12-17",
-      "playerId": "4259545",
-      "player": "D'Andre Swift",
-      "team": "CHI",
-      "opponent": "BUF",
-      "gameId": "401873126",
-      "url": "https://www.espn.com/nfl/story/_/id/50811854/bears-rb-dandre-swift-return-lineup-vs-bills",
-      "source": "ESPN",
-      "text": "ESPN headline: Bears RB D'Andre Swift to return to lineup vs. Bills"
     },
     {
       "id": "story-nfl-4374302-season-receptions-100",
@@ -2703,25 +2708,6 @@
       "text": "Travis Etienne Jr. has 23 season receptions and averages 2.88 per game. Needs 2 more for 25. That is inside 1.5× the average (4.32)."
     },
     {
-      "id": "story-nfl-4686612-season-rec_yds-500",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-17",
-      "playerId": "4686612",
-      "player": "Tre' Harris",
-      "team": "LAC",
-      "opponent": "SF",
-      "gameId": "401873124",
-      "stat": "rec_yds",
-      "statLabel": "receiving yards",
-      "have": 442,
-      "need": 58,
-      "target": 500,
-      "average": 40.18,
-      "source": "ESPN season totals",
-      "text": "Tre' Harris has 442 season receiving yards and averages 40.18 per game. Needs 58 more for 500. That is inside 1.5× the average (60.27)."
-    },
-    {
       "id": "story-nfl-4360310-season-pass_tds-25",
       "kind": "season",
       "sport": "NFL",
@@ -2758,44 +2744,6 @@
       "average": 7.38,
       "source": "ESPN season totals",
       "text": "Trey McBride has 96 season receptions and averages 7.38 per game. Needs 4 more for 100. That is inside 1.5× the average (11.07)."
-    },
-    {
-      "id": "story-nfl-4572680-season-rec_yds-500",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-17",
-      "playerId": "4572680",
-      "player": "Tucker Kraft",
-      "team": "GB",
-      "opponent": "MIA",
-      "gameId": "401873133",
-      "stat": "rec_yds",
-      "statLabel": "receiving yards",
-      "have": 458,
-      "need": 42,
-      "target": 500,
-      "average": 35.23,
-      "source": "ESPN season totals",
-      "text": "Tucker Kraft has 458 season receiving yards and averages 35.23 per game. Needs 42 more for 500. That is inside 1.5× the average (52.84)."
-    },
-    {
-      "id": "story-nfl-4572680-season-receptions-50",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-17",
-      "playerId": "4572680",
-      "player": "Tucker Kraft",
-      "team": "GB",
-      "opponent": "MIA",
-      "gameId": "401873133",
-      "stat": "receptions",
-      "statLabel": "receptions",
-      "have": 46,
-      "need": 4,
-      "target": 50,
-      "average": 3.54,
-      "source": "ESPN season totals",
-      "text": "Tucker Kraft has 46 season receptions and averages 3.54 per game. Needs 4 more for 50. That is inside 1.5× the average (5.31)."
     },
     {
       "id": "story-nfl-4429059-season-rush_yds-500",
@@ -3764,25 +3712,6 @@
       "text": "Ajay Mitchell has 95 season assists and averages 3.96 per game. Needs 5 more for 100. That is inside 1.5× the average (5.94)."
     },
     {
-      "id": "story-nba-2991350-season-steals-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-18",
-      "playerId": "2991350",
-      "player": "Alex Caruso",
-      "team": "OKC",
-      "opponent": "CHA",
-      "gameId": "401910133",
-      "stat": "steals",
-      "statLabel": "steals",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 1.2,
-      "source": "ESPN season totals",
-      "text": "Alex Caruso has 24 season steals and averages 1.2 per game. Needs 1 more for 25. That is inside 1.5× the average (1.8)."
-    },
-    {
       "id": "story-nba-4684740-season-steals-25",
       "kind": "season",
       "sport": "NBA",
@@ -3990,25 +3919,6 @@
       "average": 1.0,
       "source": "ESPN season totals",
       "text": "Charles Bassey has 24 season assists and averages 1.0 per game. Needs 1 more for 25. That is inside 1.5× the average (1.5)."
-    },
-    {
-      "id": "story-nba-4278585-season-assists-100",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-18",
-      "playerId": "4278585",
-      "player": "Collin Gillespie",
-      "team": "PHX",
-      "opponent": "MIL",
-      "gameId": "401910141",
-      "stat": "assists",
-      "statLabel": "assists",
-      "have": 98,
-      "need": 2,
-      "target": 100,
-      "average": 3.92,
-      "source": "ESPN season totals",
-      "text": "Collin Gillespie has 98 season assists and averages 3.92 per game. Needs 2 more for 100. That is inside 1.5× the average (5.88)."
     },
     {
       "id": "story-nba-4065732-season-assists-50",
@@ -5582,6 +5492,6 @@
       "text": "Cutter Gauthier has a goal in 4 straight counted games and averages 0.83 per game. One more makes it 5."
     }
   ],
-  "updatedAt": "2026-12-17T21:44:29Z",
-  "updatedAtCt": "Dec 17, 3:44 PM CT"
+  "updatedAt": "2026-12-18T01:11:36Z",
+  "updatedAtCt": "Dec 17, 7:11 PM CT"
 }
