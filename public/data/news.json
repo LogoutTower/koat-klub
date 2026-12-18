@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-18T19:27:37Z",
-  "updatedAtCt": "Dec 18, 1:27 PM CT",
+  "updatedAt": "2026-12-18T19:33:58Z",
+  "updatedAtCt": "Dec 18, 1:33 PM CT",
   "source": "ESPN public injury and news feeds",
   "sports": {
     "NBA": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-18T19:27:37Z",
-      "updatedAtCt": "Dec 18, 1:27 PM CT",
+      "updatedAt": "2026-12-18T19:33:58Z",
+      "updatedAtCt": "Dec 18, 1:33 PM CT",
       "note": null,
       "injuries": [
         {
@@ -1245,8 +1245,8 @@
     "NHL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-18T19:27:37Z",
-      "updatedAtCt": "Dec 18, 1:27 PM CT",
+      "updatedAt": "2026-12-18T19:33:58Z",
+      "updatedAtCt": "Dec 18, 1:33 PM CT",
       "note": null,
       "injuries": [
         {
@@ -2414,8 +2414,8 @@
     "NFL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-18T19:27:37Z",
-      "updatedAtCt": "Dec 18, 1:27 PM CT",
+      "updatedAt": "2026-12-18T19:33:58Z",
+      "updatedAtCt": "Dec 18, 1:33 PM CT",
       "note": null,
       "injuries": [
         {
@@ -2915,8 +2915,8 @@
           "player": "Zachariah Branch",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-17T20:27Z",
-          "updatedCt": "Thu 2:27 PM CT"
+          "updated": "2026-12-18T19:20Z",
+          "updatedCt": "Fri 1:20 PM CT"
         },
         {
           "id": "injury-nfl-bal-adamrandall",
@@ -7633,10 +7633,10 @@
           "team": "MIN",
           "teamName": "Minnesota Vikings",
           "player": "Myles Price",
-          "status": "Questionable",
+          "status": "Active",
           "injury": null,
-          "updated": "2026-12-18T00:47Z",
-          "updatedCt": "Thu 6:47 PM CT"
+          "updated": "2026-12-18T19:18Z",
+          "updatedCt": "Fri 1:18 PM CT"
         },
         {
           "id": "injury-nfl-min-tjhockenson",
@@ -7645,8 +7645,8 @@
           "player": "T.J. Hockenson",
           "status": "Questionable",
           "injury": "Illness",
-          "updated": "2026-12-18T18:34Z",
-          "updatedCt": "Fri 12:34 PM CT"
+          "updated": "2026-12-18T19:16Z",
+          "updatedCt": "Fri 1:16 PM CT"
         },
         {
           "id": "injury-nfl-min-taifelton",
@@ -8325,8 +8325,8 @@
           "player": "Jermaine Eluemunor",
           "status": "Questionable",
           "injury": "Chest",
-          "updated": "2026-12-18T19:05Z",
-          "updatedCt": "Fri 1:05 PM CT"
+          "updated": "2026-12-18T19:18Z",
+          "updatedCt": "Fri 1:18 PM CT"
         },
         {
           "id": "injury-nfl-nyg-jevonholland",
@@ -10533,8 +10533,8 @@
     "CFB": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-18T19:27:37Z",
-      "updatedAtCt": "Dec 18, 1:27 PM CT",
+      "updatedAt": "2026-12-18T19:33:58Z",
+      "updatedAtCt": "Dec 18, 1:33 PM CT",
       "note": null,
       "injuries": [
         {
@@ -10575,8 +10575,8 @@
           "blurb": "The NCAA is asking a Texas appeals court for an emergency order to prevent Texas Tech quarterback Thomas Castellanos from playing in this weekend's College Football Playoff.",
           "source": "ESPN",
           "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
-          "published": "2026-12-18T19:19:46Z",
-          "timeCt": "Fri 1:19 PM CT"
+          "published": "2026-12-18T19:31:44Z",
+          "timeCt": "Fri 1:31 PM CT"
         },
         {
           "id": "headline-50819590",
