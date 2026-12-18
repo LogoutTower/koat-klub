@@ -631,25 +631,6 @@
       "text": "Devin Vassell has 48 season threes and averages 1.85 per game. Needs 2 more for 50. That is inside 1.5× the average (2.78)."
     },
     {
-      "id": "story-nba-6589-season-rebounds-100",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-18",
-      "playerId": "6589",
-      "player": "Draymond Green",
-      "team": "GS",
-      "opponent": "TOR",
-      "gameId": "401910139",
-      "stat": "rebounds",
-      "statLabel": "rebounds",
-      "have": 97,
-      "need": 3,
-      "target": 100,
-      "average": 4.62,
-      "source": "ESPN season totals",
-      "text": "Draymond Green has 97 season rebounds and averages 4.62 per game. Needs 3 more for 100. That is inside 1.5× the average (6.93)."
-    },
-    {
       "id": "story-nba-4066218-season-points-100",
       "kind": "season",
       "sport": "NBA",
@@ -4003,25 +3984,6 @@
       "text": "Travis Etienne Jr. has 23 season receptions and averages 2.88 per game. Needs 2 more for 25. That is inside 1.5× the average (4.32)."
     },
     {
-      "id": "story-nfl-4360310-season-pass_tds-25",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-18",
-      "playerId": "4360310",
-      "player": "Trevor Lawrence",
-      "team": "JAX",
-      "opponent": "HOU",
-      "gameId": "401873132",
-      "stat": "pass_tds",
-      "statLabel": "passing touchdowns",
-      "have": 23,
-      "need": 2,
-      "target": 25,
-      "average": 1.77,
-      "source": "ESPN season totals",
-      "text": "Trevor Lawrence has 23 season passing touchdowns and averages 1.77 per game. Needs 2 more for 25. That is inside 1.5× the average (2.66)."
-    },
-    {
       "id": "story-nfl-4361307-season-receptions-100",
       "kind": "season",
       "sport": "NFL",
@@ -5540,6 +5502,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2026-12-18T14:38:32Z",
-  "updatedAtCt": "Dec 18, 8:38 AM CT"
+  "updatedAt": "2026-12-18T18:28:55Z",
+  "updatedAtCt": "Dec 18, 12:28 PM CT"
 }

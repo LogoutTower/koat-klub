@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T14:38:32Z",
-  "updatedAtCt": "Dec 18, 8:38 AM CT",
+  "updatedAt": "2026-12-18T18:28:55Z",
+  "updatedAtCt": "Dec 18, 12:28 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -126,10 +126,10 @@
           "notes": [
             {
               "id": "dvp-2026-12-18|NBA|4395628|points|OVER|22.5|main",
-              "text": "SAC allows 38.6 points per game to Fs, +3.1 versus the 35.5 league average, rank 3 of the teams with 22 games. Zion Williamson is a F.",
+              "text": "SAC allows 38.1 points per game to Fs, +3.1 versus the 35.0 league average, rank 4 of the teams with 22 games. Zion Williamson is a F.",
               "facts": [
-                "rank 3",
-                "38.6 allowed",
+                "rank 4",
+                "38.1 allowed",
                 "+3.1 vs avg"
               ],
               "pickId": "2026-12-18|NBA|4395628|points|OVER|22.5|main",
@@ -140,11 +140,11 @@
             },
             {
               "id": "dvp-2026-12-18|NBA|3064514|assists|UNDER|4.5|main",
-              "text": "ORL allows 7.7 assists per game to Fs, +1.2 versus the 6.5 league average, rank 4 of the teams with 20 games. Julius Randle is a F.",
+              "text": "ORL allows 7.0 assists per game to Fs, +0.8 versus the 6.2 league average, rank 4 of the teams with 20 games. Julius Randle is a F.",
               "facts": [
                 "rank 4",
-                "7.7 allowed",
-                "+1.2 vs avg"
+                "7.0 allowed",
+                "+0.8 vs avg"
               ],
               "pickId": "2026-12-18|NBA|3064514|assists|UNDER|4.5|main",
               "playerId": "3064514",
@@ -364,10 +364,10 @@
             },
             {
               "id": "dvp-2026-12-18|NHL|8471724|sog|UNDER|2.5|main",
-              "text": "SEA allows 7.6 shots on goal per game to Ds, +1.1 versus the 6.5 league average, rank 3 of the teams with 33 games. Kris Letang is a D.",
+              "text": "SEA allows 7.5 shots on goal per game to Ds, +1.1 versus the 6.4 league average, rank 3 of the teams with 33 games. Kris Letang is a D.",
               "facts": [
                 "rank 3",
-                "7.6 allowed",
+                "7.5 allowed",
                 "+1.1 vs avg"
               ],
               "pickId": "2026-12-18|NHL|8471724|sog|UNDER|2.5|main",
@@ -527,30 +527,30 @@
               "stat": "anytime_td"
             },
             {
-              "id": "edge-2026-12-20|NFL|4596448|anytime_td|OVER|0.5|longshot",
-              "text": "Bucky Irving OVER Yes Anytime TD. Projection 65%, Bot 65%, L10 7/10, edge 90.",
-              "facts": [
-                "Bot 65%",
-                "L10 7/10",
-                "edge 90"
-              ],
-              "pickId": "2026-12-20|NFL|4596448|anytime_td|OVER|0.5|longshot",
-              "playerId": "4596448",
-              "gameId": "401873134",
-              "sport": "NFL",
-              "stat": "anytime_td"
-            },
-            {
               "id": "edge-2026-12-20|NFL|4882093|anytime_td|OVER|0.5|longshot",
-              "text": "Bhayshul Tuten OVER Yes Anytime TD. Projection 61%, Bot 61%, L10 7/10, edge 90.",
+              "text": "Bhayshul Tuten OVER Yes Anytime TD. Projection 62%, Bot 62%, L10 7/10, edge 90.",
               "facts": [
-                "Bot 61%",
+                "Bot 62%",
                 "L10 7/10",
                 "edge 90"
               ],
               "pickId": "2026-12-20|NFL|4882093|anytime_td|OVER|0.5|longshot",
               "playerId": "4882093",
               "gameId": "401873132",
+              "sport": "NFL",
+              "stat": "anytime_td"
+            },
+            {
+              "id": "edge-2026-12-20|NFL|4429096|anytime_td|OVER|0.5|longshot",
+              "text": "Blake Corum OVER Yes Anytime TD. Projection 51%, Bot 51%, L10 7/10, edge 90.",
+              "facts": [
+                "Bot 51%",
+                "L10 7/10",
+                "edge 90"
+              ],
+              "pickId": "2026-12-20|NFL|4429096|anytime_td|OVER|0.5|longshot",
+              "playerId": "4429096",
+              "gameId": "401873136",
               "sport": "NFL",
               "stat": "anytime_td"
             },
@@ -627,31 +627,17 @@
           "notes": [
             {
               "id": "dvp-2026-12-20|NFL|4038441|receptions|OVER|2.5|main",
-              "text": "PIT allows 5.2 receptions per game to RBs, +1.4 versus the 3.8 league average, rank 1 of the teams with 13 games. Justice Hill is a RB.",
+              "text": "PIT allows 5.4 receptions per game to RBs, +1.6 versus the 3.8 league average, rank 1 of the teams with 12 games. Justice Hill is a RB.",
               "facts": [
                 "rank 1",
-                "5.2 allowed",
-                "+1.4 vs avg"
+                "5.4 allowed",
+                "+1.6 vs avg"
               ],
               "pickId": "2026-12-20|NFL|4038441|receptions|OVER|2.5|main",
               "playerId": "4038441",
               "gameId": "401873128",
               "sport": "NFL",
               "stat": "receptions"
-            },
-            {
-              "id": "dvp-2026-12-20|NFL|4430737|rush_yds|UNDER|57.5|main",
-              "text": "DAL allows 102.5 rushing yards per game to RBs, +16.5 versus the 86.0 league average, rank 5 of the teams with 13 games. Kyren Williams is a RB.",
-              "facts": [
-                "rank 5",
-                "102.5 allowed",
-                "+16.5 vs avg"
-              ],
-              "pickId": "2026-12-20|NFL|4430737|rush_yds|UNDER|57.5|main",
-              "playerId": "4430737",
-              "gameId": "401873136",
-              "sport": "NFL",
-              "stat": "rush_yds"
             },
             {
               "id": "dvp-2026-12-20|NFL|4360939|receptions|UNDER|2.5|main",
@@ -682,17 +668,44 @@
               "stat": "pass_tds"
             },
             {
-              "id": "usage-2026-12-17|NFL|4038941|pass_tds|OVER|0.5|main",
-              "text": "Jake Browning, Tre' Harris, Kimani Vidal listed out for LAC. Their combined season rate on the absence model is 40.2 points per game. Justin Herbert OVER 0.5 Passing TDs is on the board.",
+              "id": "dvp-2026-12-20|NFL|3916433|rec_yds|OVER|59.5|main",
+              "text": "HOU allows 159.2 receiving yards per game to WRs, +24.3 versus the 134.9 league average, rank 4 of the teams with 13 games. Jakobi Meyers is a WR.",
               "facts": [
-                "40.2 ppg out",
-                "Jake Browning, Tre' Harris, Kimani Vidal"
+                "rank 4",
+                "159.2 allowed",
+                "+24.3 vs avg"
               ],
-              "pickId": "2026-12-17|NFL|4038941|pass_tds|OVER|0.5|main",
-              "playerId": "4038941",
-              "gameId": "401873124",
+              "pickId": "2026-12-20|NFL|3916433|rec_yds|OVER|59.5|main",
+              "playerId": "3916433",
+              "gameId": "401873132",
               "sport": "NFL",
-              "stat": "pass_tds"
+              "stat": "rec_yds"
+            },
+            {
+              "id": "usage-2026-12-20|NFL|3916433|rec_yds|OVER|59.5|main",
+              "text": "Trevor Lawrence listed out for JAX. Their combined season rate on the absence model is 243.6 points per game. Jakobi Meyers OVER 59.5 Receiving Yards is on the board.",
+              "facts": [
+                "243.6 ppg out",
+                "Trevor Lawrence"
+              ],
+              "pickId": "2026-12-20|NFL|3916433|rec_yds|OVER|59.5|main",
+              "playerId": "3916433",
+              "gameId": "401873132",
+              "sport": "NFL",
+              "stat": "rec_yds"
+            },
+            {
+              "id": "usage-2026-12-20|NFL|4882093|anytime_td|OVER|0.5|longshot",
+              "text": "Trevor Lawrence listed out for JAX. Their combined season rate on the absence model is 243.6 points per game. Bhayshul Tuten OVER Yes Anytime TD is on the board.",
+              "facts": [
+                "243.6 ppg out",
+                "Trevor Lawrence"
+              ],
+              "pickId": "2026-12-20|NFL|4882093|anytime_td|OVER|0.5|longshot",
+              "playerId": "4882093",
+              "gameId": "401873132",
+              "sport": "NFL",
+              "stat": "anytime_td"
             },
             {
               "id": "pace-401873124",
