@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T09:50:05Z",
-  "updatedAtCt": "Dec 19, 3:50 AM CT",
+  "updatedAt": "2026-12-19T15:20:34Z",
+  "updatedAtCt": "Dec 19, 9:20 AM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -93,30 +93,30 @@
               "stat": "rebounds"
             },
             {
-              "id": "story-story-nba-4397189-career-blocks-250",
-              "text": "Jalen Smith has 249 career blocks and averages 0.87 per game. Needs 1 more for 250. That is inside 1.5× the average (1.3).",
+              "id": "story-story-nba-4712849-career-steals-250",
+              "text": "Anthony Black has 249 career steals and averages 1.68 per game. Needs 1 more for 250. That is inside 1.5× the average (2.52).",
               "facts": [
                 "ESPN career totals"
               ],
               "pickId": null,
-              "playerId": "4397189",
-              "gameId": "401910147",
+              "playerId": "4712849",
+              "gameId": "401910146",
               "sport": "NBA",
-              "stat": "blocks",
-              "storyId": "story-nba-4397189-career-blocks-250"
+              "stat": "steals",
+              "storyId": "story-nba-4712849-career-steals-250"
             },
             {
-              "id": "story-story-nba-4066457-season-assists-100",
-              "text": "Austin Reaves has 98 season assists and averages 4.9 per game. Needs 2 more for 100. That is inside 1.5× the average (7.35).",
+              "id": "story-story-nba-3138160-season-steals-25",
+              "text": "Caleb Martin has 24 season steals and averages 1.26 per game. Needs 1 more for 25. That is inside 1.5× the average (1.89).",
               "facts": [
                 "ESPN season totals"
               ],
               "pickId": null,
-              "playerId": "4066457",
-              "gameId": "401910148",
+              "playerId": "3138160",
+              "gameId": "401910147",
               "sport": "NBA",
-              "stat": "assists",
-              "storyId": "story-nba-4066457-season-assists-100"
+              "stat": "steals",
+              "storyId": "story-nba-3138160-season-steals-25"
             }
           ]
         },
@@ -949,7 +949,7 @@
             },
             {
               "id": "story-story-nba-5174983-career-points-250",
-              "text": "Aday Mara has 234 career points and averages 11.14 per game. Needs 16 more for 250. That is inside 1.5× the average (16.71).",
+              "text": "Aday Mara has 240 career points and averages 10.91 per game. Needs 10 more for 250. That is inside 1.5× the average (16.37).",
               "facts": [
                 "ESPN career totals"
               ],

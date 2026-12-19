@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-19T09:50:05Z",
-  "updatedAtCt": "Dec 19, 3:50 AM CT",
+  "updatedAt": "2026-12-19T15:20:34Z",
+  "updatedAtCt": "Dec 19, 9:20 AM CT",
   "source": "ESPN public injury and news feeds",
   "sports": {
     "NBA": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-19T09:50:05Z",
-      "updatedAtCt": "Dec 19, 3:50 AM CT",
+      "updatedAt": "2026-12-19T15:20:34Z",
+      "updatedAtCt": "Dec 19, 9:20 AM CT",
       "note": null,
       "injuries": [
         {
@@ -937,8 +937,8 @@
           "player": "Luke Kennard",
           "status": "Out",
           "injury": "Back Sprain",
-          "updated": "2026-12-19T09:01Z",
-          "updatedCt": "Sat 3:01 AM CT"
+          "updated": "2026-12-19T15:01Z",
+          "updatedCt": "Sat 9:01 AM CT"
         },
         {
           "id": "injury-nba-phx-markwilliams",
@@ -1173,6 +1173,15 @@
       ],
       "headlines": [
         {
+          "id": "headline-50825914",
+          "headline": "Naz Reid, 26 games into Hornets tenure, wants to stay in Charlotte",
+          "blurb": "Naz Reid has been at the center of rampant trade speculation in the past week, but the Hornets' veteran forward says he would prefer to stay in Charlotte.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50825914/naz-reid-wants-stay-hornets",
+          "published": "2026-12-19T13:06:03Z",
+          "timeCt": "Sat 7:06 AM CT"
+        },
+        {
           "id": "headline-50825177",
           "headline": "Cleveland plays Utah on 5-game home skid",
           "blurb": "Utah Jazz (7-22, 13th in the Western Conference) vs. Cleveland Cavaliers (11-17, 11th in the Eastern Conference)",
@@ -1270,23 +1279,14 @@
           "url": "https://www.espn.com/nba/preview?gameId=401910145",
           "published": "2026-12-19T07:19:34Z",
           "timeCt": "Sat 1:19 AM CT"
-        },
-        {
-          "id": "headline-50825166",
-          "headline": "Boston faces Detroit, aims for 10th straight win",
-          "blurb": "Detroit Pistons (16-11, fifth in the Eastern Conference) vs. Boston Celtics (20-8, first in the Eastern Conference)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/preview?gameId=401910156",
-          "published": "2026-12-19T07:19:33Z",
-          "timeCt": "Sat 1:19 AM CT"
         }
       ]
     },
     "NHL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-19T09:50:05Z",
-      "updatedAtCt": "Dec 19, 3:50 AM CT",
+      "updatedAt": "2026-12-19T15:20:34Z",
+      "updatedAtCt": "Dec 19, 9:20 AM CT",
       "note": null,
       "injuries": [
         {
@@ -1436,8 +1436,8 @@
           "player": "Bowen Byram",
           "status": "IR",
           "injury": "Upper Body",
-          "updated": "2026-12-18T14:09Z",
-          "updatedCt": "Fri 8:09 AM CT"
+          "updated": "2026-12-19T15:03Z",
+          "updatedCt": "Sat 9:03 AM CT"
         },
         {
           "id": "injury-nhl-chi-connorbedard",
@@ -1458,6 +1458,16 @@
           "injury": "Lower Body",
           "updated": "2026-12-18T14:06Z",
           "updatedCt": "Fri 8:06 AM CT"
+        },
+        {
+          "id": "injury-nhl-chi-spencerknight",
+          "team": "CHI",
+          "teamName": "Chicago Blackhawks",
+          "player": "Spencer Knight",
+          "status": "Day-to-day",
+          "injury": "Illness",
+          "updated": "2026-12-19T15:09Z",
+          "updatedCt": "Sat 9:09 AM CT"
         },
         {
           "id": "injury-nhl-col-joshmanson",
@@ -2010,16 +2020,6 @@
           "updatedCt": "Thu 11:10 AM CT"
         },
         {
-          "id": "injury-nhl-tbl-andreivasilevskiy",
-          "team": "TBL",
-          "teamName": "Tampa Bay Lightning",
-          "player": "Andrei Vasilevskiy",
-          "status": "Day-to-day",
-          "injury": "Undisclosed",
-          "updated": "2026-12-18T13:55Z",
-          "updatedCt": "Fri 7:55 AM CT"
-        },
-        {
           "id": "injury-nhl-tbl-brandonhagel",
           "team": "TBL",
           "teamName": "Tampa Bay Lightning",
@@ -2242,6 +2242,15 @@
       ],
       "headlines": [
         {
+          "id": "headline-50820102",
+          "headline": "NHL Tonight: From Bruins-Devils through Sharks-Canucks, what to know for every Saturday game",
+          "blurb": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50820102/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
+          "published": "2026-12-19T11:55:10Z",
+          "timeCt": "Sat 5:55 AM CT"
+        },
+        {
           "id": "headline-50825532",
           "headline": "Wild bring win streak into matchup with the Canadiens",
           "blurb": "Montreal Canadiens (17-12-7, in the Atlantic Division) vs. Minnesota Wild (24-7-6, in the Central Division)",
@@ -2339,23 +2348,14 @@
           "url": "https://www.espn.com/video/clip/_/id/50823736/game-highlights",
           "published": "2026-12-19T03:52:19Z",
           "timeCt": "Fri 9:52 PM CT"
-        },
-        {
-          "id": "headline-50823670",
-          "headline": "Wild beat the Ducks 3-2 to pull even with Oilers in West",
-          "blurb": "Joel Eriksson Ek scored Minnesota's third power-play goal on a tip at 2:56 of the final period and the Wild beat the Anaheim Ducks 3-2 on Friday night to pull even with Edmonton…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/recap?gameId=401892958",
-          "published": "2026-12-19T03:45:34Z",
-          "timeCt": "Fri 9:45 PM CT"
         }
       ]
     },
     "NFL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-19T09:50:05Z",
-      "updatedAtCt": "Dec 19, 3:50 AM CT",
+      "updatedAt": "2026-12-19T15:20:34Z",
+      "updatedAtCt": "Dec 19, 9:20 AM CT",
       "note": null,
       "injuries": [
         {
@@ -7985,8 +7985,8 @@
           "player": "Jalen Moreno-Cropper",
           "status": "Questionable",
           "injury": "Concussion",
-          "updated": "2026-12-19T09:01Z",
-          "updatedCt": "Sat 3:01 AM CT"
+          "updated": "2026-12-19T15:01Z",
+          "updatedCt": "Sat 9:01 AM CT"
         },
         {
           "id": "injury-nfl-no-jordyntyson",
@@ -10361,6 +10361,96 @@
       ],
       "headlines": [
         {
+          "id": "headline-50820282",
+          "headline": "How to bet Seahawks-Eagles: Tips, analysis and our top prop plays",
+          "blurb": "Odds, analysis and picks to help you bet Saturday's Seahawks-Eagles game.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/espn/betting/story/_/id/50820282/nfl-week-15-odds-seahawks-eagles-betting-preview-props",
+          "published": "2026-12-19T13:37:42Z",
+          "timeCt": "Sat 7:37 AM CT"
+        },
+        {
+          "id": "headline-50676367",
+          "headline": "How to bet Bears-Bills: Tips, analysis and our top prop plays",
+          "blurb": "Odds, analysis and picks to help you bet Saturday's Bears-Bills game.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/espn/betting/story/_/id/50676367/nfl-week-15-odds-bears-bills-betting-preview-props",
+          "published": "2026-12-19T13:37:26Z",
+          "timeCt": "Sat 7:37 AM CT"
+        },
+        {
+          "id": "headline-50809979",
+          "headline": "NFL Week 15 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "blurb": "A touchdown for Matthew Golden? Fantasy potential for Cade Otton? And the Commanders taking control of the NFC East? Let's predict 15 things for Week 15.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026",
+          "published": "2026-12-19T11:46:24Z",
+          "timeCt": "Sat 5:46 AM CT"
+        },
+        {
+          "id": "headline-50799364",
+          "headline": "Ravens' Derrick Henry says slump is on him, but others call it 'collective effort'",
+          "blurb": "There are other factors in play for why the Baltimore RB is averaging a career-worst 3.9 yards per carry.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50799364/baltimore-ravens-derrick-henry-slump-blame-collective",
+          "published": "2026-12-19T11:00:13Z",
+          "timeCt": "Sat 5:00 AM CT"
+        },
+        {
+          "id": "headline-50800102",
+          "headline": "Why the Bills traded for DJ Moore ahead of the WR's crucial matchup vs. Bears",
+          "blurb": "Buffalo was able to fulfill its need for a WR1 by trading for Moore after three years in Chicago.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50800102/bills-dj-moore-trade-face-bears",
+          "published": "2026-12-19T11:00:12Z",
+          "timeCt": "Sat 5:00 AM CT"
+        },
+        {
+          "id": "headline-50808871",
+          "headline": "Healthy and primed, watch out for Saints WR Jordyn Tyson",
+          "blurb": "Wide receivers coach Keith Williams said the rookie's \"got a chance to be a really good player, great player if he continues on this trajectory.\"",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50808871/new-orleans-saints-jordyn-tyson-rookie-receiver-healthy",
+          "published": "2026-12-19T11:50:50Z",
+          "timeCt": "Sat 5:50 AM CT"
+        },
+        {
+          "id": "headline-49794361",
+          "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
+          "blurb": "It's Dolphins vs. Chargers vs. Titans for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+          "published": "2026-12-19T11:53:38Z",
+          "timeCt": "Sat 5:53 AM CT"
+        },
+        {
+          "id": "headline-50814600",
+          "headline": "Has the Raiders' lack of interior DL improvement haunted them?",
+          "blurb": "Is the Raiders' lack of improvement along the defensive line costing them? Why it's a glaring issue right now.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50814600/las-vegas-raiders-interior-defensive-line-struggles",
+          "published": "2026-12-19T11:00:03Z",
+          "timeCt": "Sat 5:00 AM CT"
+        },
+        {
+          "id": "headline-50820070",
+          "headline": "The Bears' WR room post-DJ Moore is deep and thriving",
+          "blurb": "With Rome Odunze and Luther Burden III leading the way, the Bears no longer rely on one alpha WR like DJ Moore.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50820070/bears-bills-dj-moore-rome-odunze-luther-burden",
+          "published": "2026-12-19T11:49:59Z",
+          "timeCt": "Sat 5:49 AM CT"
+        },
+        {
+          "id": "headline-49745176",
+          "headline": "2026 NFL playoff picture: Chances to make it, risers and fallers for Week 15",
+          "blurb": "With Week 15 underway, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+          "published": "2026-12-19T11:55:13Z",
+          "timeCt": "Sat 5:55 AM CT"
+        },
+        {
           "id": "headline-50822135",
           "headline": "Jaguars getting help back on special teams",
           "blurb": "Mike DiRocco explains the reinforcements the Jaguars are getting on special teams.",
@@ -10377,104 +10467,14 @@
           "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active",
           "published": "2026-12-19T00:56:17Z",
           "timeCt": "Fri 6:56 PM CT"
-        },
-        {
-          "id": "headline-50821638",
-          "headline": "Raiders want QB Fernando Mendoza to be 'evergreen tree,' trust the process",
-          "blurb": "While the Raiders admire rookie Fernando Mendoza's determination to be great, they want him to allow a bit of grace for himself and trust the process. \"Rome wasn't built in a…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50821638/raiders-want-rookie-qb-fernando-mendoza-evergreen-tree-trust-process",
-          "published": "2026-12-19T00:27:23Z",
-          "timeCt": "Fri 6:27 PM CT"
-        },
-        {
-          "id": "headline-50821430",
-          "headline": "What has gone wrong with the Steelers offense?",
-          "blurb": "What Brooke Pryor reports on the Steelers failing offense with Mason McCormick and Chris Boswell out on injury.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50821430/what-gone-wrong-steelers-offense",
-          "published": "2026-12-18T23:03:13Z",
-          "timeCt": "Fri 5:03 PM CT"
-        },
-        {
-          "id": "headline-50821308",
-          "headline": "Micah Parsons puts Packers' recent struggles on the players, not coaches",
-          "blurb": "Packers star Micah Parsons says coach Matt LaFleur and his staff are not to blame for team's recent struggles: \"It's not playcalls. It's players.\"",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50821308/parsons-puts-packers-struggles-players-not-coaches",
-          "published": "2026-12-18T22:54:18Z",
-          "timeCt": "Fri 4:54 PM CT"
-        },
-        {
-          "id": "headline-50821305",
-          "headline": "Arizona State receiver Reed Harris to enter NFL draft",
-          "blurb": "Arizona State's Reed Harris, rated as the 18th-best NFL prospect by ESPN's Mel Kiper, will enter the draft after leading the Big 12 with 1,332 receiving yards.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50821305/arizona-state-wide-receiver-reed-harris-enter-nfl-draft",
-          "published": "2026-12-18T23:17:53Z",
-          "timeCt": "Fri 5:17 PM CT"
-        },
-        {
-          "id": "headline-50820622",
-          "headline": "49ers' Mike Evans, Deebo Samuel likely not out long term",
-          "blurb": "49ers coach Kyle Shanahan said injuries to Mike Evans and Deebo Samuel will be monitored, and he was optimistic that neither player would be out long term.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
-          "published": "2026-12-18T21:34:28Z",
-          "timeCt": "Fri 3:34 PM CT"
-        },
-        {
-          "id": "headline-50820580",
-          "headline": "Bengals RB Samaje Perine questionable with hip injury",
-          "blurb": "Bengals running back Samaje Perine is questionable for Sunday's game against the Carolina Panthers because of a hip injury.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury",
-          "published": "2026-12-18T21:18:27Z",
-          "timeCt": "Fri 3:18 PM CT"
-        },
-        {
-          "id": "headline-50820509",
-          "headline": "Rams' McVay downplays speculation over his future: 'There's no news there'",
-          "blurb": "Rams head coach Sean McVay downplayed recent speculation about his future in L.A., saying \"there's no news there\" when asked about the matter Friday.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50820509/rams-mcvay-downplays-speculation-future-la",
-          "published": "2026-12-18T21:33:40Z",
-          "timeCt": "Fri 3:33 PM CT"
-        },
-        {
-          "id": "headline-50799439",
-          "headline": "Water treadmills, weights and workouts: Inside Titans RB Tony Pollard's routine",
-          "blurb": "The success of Tennessee's 29-year-old featured back is a testament to the sweat equity he puts in leading up to game days.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50799439/tennessee-titans-rb-tony-pollard-workout-routine",
-          "published": "2026-12-18T20:09:36Z",
-          "timeCt": "Fri 2:09 PM CT"
-        },
-        {
-          "id": "headline-50820296",
-          "headline": "Ravens to place Trey Hendrickson (elbow) on IR",
-          "blurb": "The Ravens are putting edge rusher Trey Hendrickson on IR with an elbow injury, ending a disappointing first season in Baltimore.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50820296/ravens-place-trey-hendrickson-elbow-ir",
-          "published": "2026-12-18T21:25:05Z",
-          "timeCt": "Fri 3:25 PM CT"
-        },
-        {
-          "id": "headline-50820210",
-          "headline": "Chuba Hubbard credits Panthers' 'superstar character' for team's success",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50820210/chuba-hubbard-credits-panthers-superstar-character-team-success",
-          "published": "2026-12-18T19:51:56Z",
-          "timeCt": "Fri 1:51 PM CT"
         }
       ]
     },
     "CFB": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-19T09:50:05Z",
-      "updatedAtCt": "Dec 19, 3:50 AM CT",
+      "updatedAt": "2026-12-19T15:20:34Z",
+      "updatedAtCt": "Dec 19, 9:20 AM CT",
       "note": null,
       "injuries": [
         {
@@ -10510,13 +10510,67 @@
       ],
       "headlines": [
         {
+          "id": "headline-50827228",
+          "headline": "Greg Sankey explains the opportunity the SEC has in CFP",
+          "blurb": "With three teams from the conference in the College Football Playoff, SEC Commissioner Greg Sankey joins SEC Nation and describes the opportunity the SEC has to compete.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50827228/greg-sankey-explains-opportunity-sec-cfp",
+          "published": "2026-12-19T15:15:53Z",
+          "timeCt": "Sat 9:15 AM CT"
+        },
+        {
+          "id": "headline-50827043",
+          "headline": "Shane Beamer discusses navigating the college football landscape",
+          "blurb": "With LaNorris Sellers returning for a fifth year at South Carolina, Beamer explains on Marty & McGee the importance of staying flexible as a head coach.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50827043/shane-beamer-discusses-navigating-college-football-landscape",
+          "published": "2026-12-19T14:27:31Z",
+          "timeCt": "Sat 8:27 AM CT"
+        },
+        {
+          "id": "headline-50826910",
+          "headline": "Shane Beamer discusses Texas vs. Boise State, managing rest vs. rust",
+          "blurb": "Shane Beamer highlights the \"grind\" that is the nine-game SEC schedule that the Longhorns weathered this season and explains how to deal with extended rest.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50826910/shane-beamer-discusses-texas-vs-boise-state-managing-rest-vs-rust",
+          "published": "2026-12-19T14:11:45Z",
+          "timeCt": "Sat 8:11 AM CT"
+        },
+        {
+          "id": "headline-50826888",
+          "headline": "Shane Beamer identifies keys for Tennessee to get the win over Iowa",
+          "blurb": "South Carolina's Beamer joins Marty & McGee from Knoxville to preview the Vols matchup against the Hawkeyes and explains what makes Tennessee so hard to beat.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50826888/shane-beamer-identifies-keys-tennessee-get-win-iowa",
+          "published": "2026-12-19T14:10:24Z",
+          "timeCt": "Sat 8:10 AM CT"
+        },
+        {
+          "id": "headline-50826803",
+          "headline": "Source: TCU finalizing hire of ex-Alabama OC Ryan Grubb",
+          "blurb": "Former Alabama offensive coordinator Ryan Grubb has finalized a deal to join Jason Eck's staff in the same role at TCU, a source told ESPN.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50826803/source-tcu-finalizing-hire-ex-alabama-oc-ryan-grubb",
+          "published": "2026-12-19T14:12:09Z",
+          "timeCt": "Sat 8:12 AM CT"
+        },
+        {
+          "id": "headline-50826790",
+          "headline": "Heather Dinich: Indiana's loss was a reflection of the entire Big Ten",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50826790/indiana-loss-was-reflection-entire-big-ten",
+          "published": "2026-12-19T13:55:29Z",
+          "timeCt": "Sat 7:55 AM CT"
+        },
+        {
           "id": "headline-50824999",
           "headline": "Curt Cignetti rues goal-line disaster that sank Indiana's CFP hopes against BYU",
-          "blurb": "From doorstep to disaster, Indiana had the ball at the 1 on its opening drive but surrendered a 100-yard pick-six three plays later in a CFP loss to BYU.",
+          "blurb": "From the doorstep to disaster, Indiana had the ball at the 1 on its opening drive but surrendered a 100-yard pick-six three plays later in a CFP loss to BYU.",
           "source": "ESPN",
           "url": "https://www.espn.com/college-football/story/_/id/50824999/indiana-curt-cignetti-rues-goal-line-disaster-cfp-loss-byu",
-          "published": "2026-12-19T06:58:17Z",
-          "timeCt": "Sat 12:58 AM CT"
+          "published": "2026-12-19T13:20:56Z",
+          "timeCt": "Sat 7:20 AM CT"
         },
         {
           "id": "headline-50823476",
@@ -10562,60 +10616,6 @@
           "url": "https://www.espn.com/college-football/story/_/id/50819139/college-football-playoff-first-round-sights-sounds",
           "published": "2026-12-19T04:56:24Z",
           "timeCt": "Fri 10:56 PM CT"
-        },
-        {
-          "id": "headline-50824248",
-          "headline": "BYU flexes Big 12 pride, plays 'our brand of football' in win over Indiana",
-          "blurb": "Playing for its conference as much as itself Friday night, BYU authored a 31-21 win over Indiana in the College Football Playoff, a victory in which the Big 12 Cougars played…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50824248/byu-muzzles-indiana-secures-berth-cfp-quarterfinals",
-          "published": "2026-12-19T08:50:57Z",
-          "timeCt": "Sat 2:50 AM CT"
-        },
-        {
-          "id": "headline-50824247",
-          "headline": "Anticipating 'Vol nation' presence, analyzing the matchup numbers",
-          "blurb": "SEC Nation predicts a deep and excited Tennessee presence for the first round of the CFP as they dive into the defensive numbers compared to Iowa before analyzing offensive film.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50824247/anticipating-vol-nation-presence-analyzing-matchup-numbers",
-          "published": "2026-12-19T04:33:20Z",
-          "timeCt": "Fri 10:33 PM CT"
-        },
-        {
-          "id": "headline-50824221",
-          "headline": "BYU defeat defending champs, will face Georgia in the Peach Bowl",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50824221/byu-defeat-defending-champs-face-georgia-peach-bowl",
-          "published": "2026-12-19T05:06:58Z",
-          "timeCt": "Fri 11:06 PM CT"
-        },
-        {
-          "id": "headline-50824205",
-          "headline": "The importance of Texas' run game, defensive pressure for first round",
-          "blurb": "The SEC Now crew advises the Longhorns to establish a run game and increase the pressure on the Boise State offense to open the College Football Playoff with a win.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50824205/the-importance-texas-run-game-defensive-pressure-first-round",
-          "published": "2026-12-19T04:33:03Z",
-          "timeCt": "Fri 10:33 PM CT"
-        },
-        {
-          "id": "headline-50824176",
-          "headline": "Steve Sarkisian says the SEC Championship game prepared Texas for CFP",
-          "blurb": "Sarkisian recalls how the challenges of fighting for the SEC title taught the Longhorns what it's going to take to make a playoff run as he discusses preparing for Boise State.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50824176/steve-sarkisian-says-sec-championship-game-prepared-texas-cfp",
-          "published": "2026-12-19T04:32:33Z",
-          "timeCt": "Fri 10:32 PM CT"
-        },
-        {
-          "id": "headline-50824174",
-          "headline": "Bachmeier leads No. 10 BYU to 31-21 CFP win over defending champion Indiana",
-          "blurb": "Kalani Sitake screamed and bounced amid the sea of blue and white engulfing him in the middle the field.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/ncf/recap?gameId=401874295",
-          "published": "2026-12-19T05:47:32Z",
-          "timeCt": "Fri 11:47 PM CT"
         }
       ]
     }

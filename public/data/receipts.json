@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T09:50:05Z",
-  "updatedAtCt": "Dec 19, 3:50 AM CT",
+  "updatedAt": "2026-12-19T15:20:34Z",
+  "updatedAtCt": "Dec 19, 9:20 AM CT",
   "timezone": "America/Chicago",
   "staking": "Flat 1 unit on main plays and 0.5 units on longshots. Hit rate is wins divided by wins plus losses. Pushes, voids, and pending picks are not wins. ROI is profit divided by units risked on settled picks that have a price: a stored book price, or -110 on a model-line main play. That -110 is an assumption for the ledger, not a quoted line. Longshots without a book price stay in the hit rate and out of ROI. Top Alt Lines are a separate record. A settled rung uses its posted model price, not the board record.",
   "notes": [],
