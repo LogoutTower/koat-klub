@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T15:20:34Z",
-  "updatedAtCt": "Dec 19, 9:20 AM CT",
+  "updatedAt": "2026-12-19T19:29:12Z",
+  "updatedAtCt": "Dec 19, 1:29 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -290,9 +290,9 @@
             },
             {
               "id": "edge-2026-12-19|NHL|8480800|assists|UNDER|1.5|main",
-              "text": "Quinn Hughes UNDER 1.5 Assists. Projection 0.77, Bot 90%, L10 9/10, edge 95.",
+              "text": "Quinn Hughes UNDER 1.5 Assists. Projection 0.73, Bot 91%, L10 9/10, edge 95.",
               "facts": [
-                "Bot 90%",
+                "Bot 91%",
                 "L10 9/10",
                 "edge 95"
               ],
@@ -330,10 +330,10 @@
             },
             {
               "id": "hot-2026-12-19|NHL|8480800|assists|UNDER|1.5|main",
-              "text": "Quinn Hughes has cleared 1.5 Assists in 8 straight counted games (W8). Bot 90% at that line.",
+              "text": "Quinn Hughes has cleared 1.5 Assists in 8 straight counted games (W8). Bot 91% at that line.",
               "facts": [
                 "W8",
-                "Bot 90%"
+                "Bot 91%"
               ],
               "pickId": "2026-12-19|NHL|8480800|assists|UNDER|1.5|main",
               "playerId": "8480800",
@@ -375,11 +375,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-19|NHL|8486103|points|OVER|0.5|main",
-              "text": "VAN allows 5.94 points per game to Fs, +1.9 versus the 3.99 league average, rank 1 of the teams with 33 games. Ivar Stenberg is a L.",
+              "text": "VAN allows 6.18 points per game to Fs, +2.1 versus the 4.05 league average, rank 1 of the teams with 33 games. Ivar Stenberg is a L.",
               "facts": [
                 "rank 1",
-                "5.94 allowed",
-                "+1.95 vs avg"
+                "6.18 allowed",
+                "+2.13 vs avg"
               ],
               "pickId": "2026-12-19|NHL|8486103|points|OVER|0.5|main",
               "playerId": "8486103",
@@ -403,11 +403,11 @@
             },
             {
               "id": "dvp-2026-12-19|NHL|8484227|points|OVER|0.5|main",
-              "text": "VAN allows 5.94 points per game to Fs, +1.9 versus the 3.99 league average, rank 1 of the teams with 33 games. Will Smith is a C.",
+              "text": "VAN allows 6.18 points per game to Fs, +2.1 versus the 4.05 league average, rank 1 of the teams with 33 games. Will Smith is a C.",
               "facts": [
                 "rank 1",
-                "5.94 allowed",
-                "+1.95 vs avg"
+                "6.18 allowed",
+                "+2.13 vs avg"
               ],
               "pickId": "2026-12-19|NHL|8484227|points|OVER|0.5|main",
               "playerId": "8484227",
@@ -417,11 +417,11 @@
             },
             {
               "id": "dvp-2026-12-19|NHL|8484801|points|OVER|1.5|longshot",
-              "text": "VAN allows 5.94 2+ points per game to Fs, +1.9 versus the 3.99 league average, rank 1 of the teams with 33 games. Macklin Celebrini is a C.",
+              "text": "VAN allows 6.18 2+ points per game to Fs, +2.1 versus the 4.05 league average, rank 1 of the teams with 33 games. Macklin Celebrini is a C.",
               "facts": [
                 "rank 1",
-                "5.94 allowed",
-                "+1.95 vs avg"
+                "6.18 allowed",
+                "+2.13 vs avg"
               ],
               "pickId": "2026-12-19|NHL|8484801|points|OVER|1.5|longshot",
               "playerId": "8484801",
@@ -450,10 +450,10 @@
           "notes": [
             {
               "id": "b2b-2026-12-19|NHL|8480800|assists|UNDER|1.5|main",
-              "text": "Quinn Hughes is on a back-to-back, 0 days between games. The assists projection is 0.77 against 1.5.",
+              "text": "Quinn Hughes is on a back-to-back, 0 days between games. The assists projection is 0.73 against 1.5.",
               "facts": [
                 "0 days rest",
-                "0.77"
+                "0.73"
               ],
               "pickId": "2026-12-19|NHL|8480800|assists|UNDER|1.5|main",
               "playerId": "8480800",
@@ -602,11 +602,11 @@
             },
             {
               "id": "dvp-2026-12-20|NFL|3917315|pass_tds|OVER|0.5|main",
-              "text": "DET allows 2.1 passing tds per game to QBs, +0.6 versus the 1.5 league average, rank 1 of the teams with 11 games. Kyler Murray is a QB.",
+              "text": "DET allows 1.9 passing tds per game to QBs, +0.5 versus the 1.4 league average, rank 5 of the teams with 12 games. Kyler Murray is a QB.",
               "facts": [
-                "rank 1",
-                "2.1 allowed",
-                "+0.6 vs avg"
+                "rank 5",
+                "1.9 allowed",
+                "+0.5 vs avg"
               ],
               "pickId": "2026-12-20|NFL|3917315|pass_tds|OVER|0.5|main",
               "playerId": "3917315",
@@ -980,20 +980,6 @@
           "title": "Weaknesses to attack",
           "notes": [
             {
-              "id": "dvp-2026-12-20|NBA|4873138|rebounds|UNDER|5.5|main",
-              "text": "CLE allows 12.2 rebounds per game to Gs, +0.7 versus the 11.5 league average, rank 5 of the teams with 21 games. Ace Bailey is a G.",
-              "facts": [
-                "rank 5",
-                "12.2 allowed",
-                "+0.7 vs avg"
-              ],
-              "pickId": "2026-12-20|NBA|4873138|rebounds|UNDER|5.5|main",
-              "playerId": "4873138",
-              "gameId": "401910152",
-              "sport": "NBA",
-              "stat": "rebounds"
-            },
-            {
               "id": "usage-2026-12-20|NBA|4395712|points|UNDER|13.5|main",
               "text": "Tyrese Haliburton listed out for IND. Their combined season rate on the absence model is 19.9 points per game. Andrew Nembhard UNDER 13.5 Points is on the board.",
               "facts": [
@@ -1177,11 +1163,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-20|NHL|8480208|sog|UNDER|2.5|main",
-              "text": "CHI allows 13.7 shots on goal per game to Fs, +2.3 versus the 11.4 league average, rank 1 of the teams with 30 games. Drake Batherson is a R.",
+              "text": "CHI allows 13.7 shots on goal per game to Fs, +2.2 versus the 11.5 league average, rank 1 of the teams with 30 games. Drake Batherson is a R.",
               "facts": [
                 "rank 1",
                 "13.7 allowed",
-                "+2.3 vs avg"
+                "+2.2 vs avg"
               ],
               "pickId": "2026-12-20|NHL|8480208|sog|UNDER|2.5|main",
               "playerId": "8480208",

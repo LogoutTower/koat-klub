@@ -5172,6 +5172,25 @@
       "text": "Malik Nabers has 917 season receiving yards and averages 70.54 per game. Needs 83 more for 1,000. That is inside 1.5× the average (105.81)."
     },
     {
+      "id": "story-nfl-4242512-season-rush_yds-250",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-19",
+      "playerId": "4242512",
+      "player": "Malik Willis",
+      "team": "MIA",
+      "opponent": "GB",
+      "gameId": "401873133",
+      "stat": "rush_yds",
+      "statLabel": "rushing yards",
+      "have": 232,
+      "need": 18,
+      "target": 250,
+      "average": 29.0,
+      "source": "ESPN season totals",
+      "text": "Malik Willis has 232 season rushing yards and averages 29.0 per game. Needs 18 more for 250. That is inside 1.5× the average (43.5)."
+    },
+    {
       "id": "story-nfl-3116365-season-receptions-50",
       "kind": "season",
       "sport": "NFL",
@@ -6342,25 +6361,6 @@
       "average": 1.69,
       "source": "ESPN season totals",
       "text": "Ace Bailey has 49 season threes and averages 1.69 per game. Needs 1 more for 50. That is inside 1.5× the average (2.54)."
-    },
-    {
-      "id": "story-nba-4900671-season-assists-100",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-20",
-      "playerId": "4900671",
-      "player": "Ajay Mitchell",
-      "team": "OKC",
-      "opponent": "ATL",
-      "gameId": "401910154",
-      "stat": "assists",
-      "statLabel": "assists",
-      "have": 99,
-      "need": 1,
-      "target": 100,
-      "average": 3.96,
-      "source": "ESPN season totals",
-      "text": "Ajay Mitchell has 99 season assists and averages 3.96 per game. Needs 1 more for 100. That is inside 1.5× the average (5.94)."
     },
     {
       "id": "story-nba-2991350-season-steals-25",
@@ -7776,6 +7776,6 @@
       "text": "Tony DeAngelo has 49 season shots and averages 1.48 per game. Needs 1 more for 50. That is inside 1.5× the average (2.22)."
     }
   ],
-  "updatedAt": "2026-12-19T15:20:34Z",
-  "updatedAtCt": "Dec 19, 9:20 AM CT"
+  "updatedAt": "2026-12-19T19:29:12Z",
+  "updatedAtCt": "Dec 19, 1:29 PM CT"
 }
