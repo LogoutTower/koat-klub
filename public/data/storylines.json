@@ -2855,25 +2855,6 @@
       "text": "Austin Reaves has 48 season threes and averages 2.4 per game. Needs 2 more for 50. That is inside 1.5× the average (3.6)."
     },
     {
-      "id": "story-nba-4593841-season-steals-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-18",
-      "playerId": "4593841",
-      "player": "Baylor Scheierman",
-      "team": "BOS",
-      "opponent": "UTAH",
-      "gameId": "401910136",
-      "stat": "steals",
-      "statLabel": "steals",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 0.89,
-      "source": "ESPN season totals",
-      "text": "Baylor Scheierman has 24 season steals and averages 0.89 per game. Needs 1 more for 25. That is inside 1.5× the average (1.33)."
-    },
-    {
       "id": "story-nba-5104155-season-rebounds-100",
       "kind": "season",
       "sport": "NBA",
@@ -3634,42 +3615,6 @@
       "text": "Zach LaVine has 49 season threes and averages 2.72 per game. Needs 1 more for 50. That is inside 1.5× the average (4.08)."
     },
     {
-      "id": "story-nba-4593841-streak-threes-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-18",
-      "playerId": "4593841",
-      "player": "Baylor Scheierman",
-      "team": "BOS",
-      "opponent": "UTAH",
-      "gameId": "401910136",
-      "stat": "threes",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 1.54,
-      "text": "Baylor Scheierman has a three in 4 straight counted games and averages 1.54 per game. One more makes it 5."
-    },
-    {
-      "id": "story-nba-4593841-streak-points-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-18",
-      "playerId": "4593841",
-      "player": "Baylor Scheierman",
-      "team": "BOS",
-      "opponent": "UTAH",
-      "gameId": "401910136",
-      "stat": "points",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 7.32,
-      "text": "Baylor Scheierman has 10 points in 4 straight counted games and averages 7.32 per game. One more makes it 5."
-    },
-    {
       "id": "story-nba-5241364-streak-threes-5",
       "kind": "streak",
       "sport": "NBA",
@@ -3992,6 +3937,24 @@
       "target": 5,
       "average": 1.35,
       "text": "Noah Clowney has a three in 4 straight counted games and averages 1.35 per game. One more makes it 5."
+    },
+    {
+      "id": "story-nba-4066354-streak-threes-10",
+      "kind": "streak",
+      "sport": "NBA",
+      "slateDate": "2026-12-18",
+      "playerId": "4066354",
+      "player": "Payton Pritchard",
+      "team": "BOS",
+      "opponent": "UTAH",
+      "gameId": "401910136",
+      "stat": "threes",
+      "source": "player game log",
+      "have": 9,
+      "need": 1,
+      "target": 10,
+      "average": 2.24,
+      "text": "Payton Pritchard has a three in 9 straight counted games and averages 2.24 per game. One more makes it 10."
     },
     {
       "id": "story-nba-4395625-streak-threes-5",
@@ -7070,22 +7033,6 @@
       "target": 25
     },
     {
-      "id": "story-nba-4698719-debut",
-      "kind": "debut",
-      "sport": "NBA",
-      "slateDate": "2026-12-19",
-      "playerId": "4698719",
-      "player": "Trevon Brazile",
-      "team": "DEN",
-      "opponent": "LAL",
-      "gameId": "401910148",
-      "source": "ESPN bio",
-      "text": "Trevon Brazile is in a first season. ESPN lists 25 games played.",
-      "have": 25,
-      "need": 0,
-      "target": 25
-    },
-    {
       "id": "story-nba-4066457-season-assists-100",
       "kind": "season",
       "sport": "NBA",
@@ -7878,6 +7825,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2026-12-18T23:19:04Z",
-  "updatedAtCt": "Dec 18, 5:19 PM CT"
+  "updatedAt": "2026-12-19T00:30:17Z",
+  "updatedAtCt": "Dec 18, 6:30 PM CT"
 }
