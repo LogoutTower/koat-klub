@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T00:30:17Z",
-  "updatedAtCt": "Dec 18, 6:30 PM CT",
+  "updatedAt": "2026-12-19T03:40:12Z",
+  "updatedAtCt": "Dec 18, 9:40 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -41,9 +41,9 @@
             },
             {
               "id": "edge-2026-12-18|NBA|4433136|double_double|OVER|0.5|longshot",
-              "text": "Walker Kessler OVER Yes Double-Double. Projection 54%, Bot 54%, L10 7/10, edge 90.",
+              "text": "Walker Kessler OVER Yes Double-Double. Projection 55%, Bot 55%, L10 7/10, edge 90.",
               "facts": [
-                "Bot 54%",
+                "Bot 55%",
                 "L10 7/10",
                 "edge 90"
               ],
@@ -68,10 +68,10 @@
             },
             {
               "id": "hot-2026-12-18|NBA|4395628|points|OVER|22.5|main",
-              "text": "Zion Williamson has cleared 22.5 Points in 5 straight counted games (W5). Bot 76% at that line.",
+              "text": "Zion Williamson has cleared 22.5 Points in 5 straight counted games (W5). Bot 75% at that line.",
               "facts": [
                 "W5",
-                "Bot 76%"
+                "Bot 75%"
               ],
               "pickId": "2026-12-18|NBA|4395628|points|OVER|22.5|main",
               "playerId": "4395628",
@@ -153,20 +153,6 @@
               "stat": "assists"
             },
             {
-              "id": "dvp-2026-12-18|NBA|4397136|points|UNDER|15.5|main",
-              "text": "SAC allows 37.9 points per game to Fs, +3.8 versus the 34.1 league average, rank 4 of the teams with 22 games. Saddiq Bey is a F.",
-              "facts": [
-                "rank 4",
-                "37.9 allowed",
-                "+3.8 vs avg"
-              ],
-              "pickId": "2026-12-18|NBA|4397136|points|UNDER|15.5|main",
-              "playerId": "4397136",
-              "gameId": "401910143",
-              "sport": "NBA",
-              "stat": "points"
-            },
-            {
               "id": "usage-2026-12-18|NBA|4433249|points|OVER|9.5|main",
               "text": "Coby White listed out for CHA. Their combined season rate on the absence model is 18.1 points per game. Moussa Diabate OVER 9.5 Points is on the board.",
               "facts": [
@@ -194,10 +180,10 @@
             },
             {
               "id": "pace-401910133",
-              "text": "OKC pace 223.5 and CHA pace 211.5 differ by 12.1. Pace is points scored plus points allowed per game.",
+              "text": "OKC pace 223.8 and CHA pace 212.2 differ by 11.6. Pace is points scored plus points allowed per game.",
               "facts": [
-                "223.5",
-                "211.5"
+                "223.8",
+                "212.2"
               ],
               "pickId": null,
               "playerId": null,
@@ -207,10 +193,10 @@
             },
             {
               "id": "pace-401910135",
-              "text": "NY pace 216.0 and WSH pace 225.0 differ by 9.0. Pace is points scored plus points allowed per game.",
+              "text": "NY pace 215.9 and WSH pace 224.6 differ by 8.6. Pace is points scored plus points allowed per game.",
               "facts": [
-                "216.0",
-                "225.0"
+                "215.9",
+                "224.6"
               ],
               "pickId": null,
               "playerId": null,
@@ -235,6 +221,20 @@
           "id": "highlights",
           "title": "Highlights",
           "notes": [
+            {
+              "id": "edge-2026-12-18|NHL|8474586|sog|UNDER|2.5|main",
+              "text": "Jordan Eberle UNDER 2.5 Shots on Goal. Projection 1.3, Bot 87%, L10 8/10, edge 91.",
+              "facts": [
+                "Bot 87%",
+                "L10 8/10",
+                "edge 91"
+              ],
+              "pickId": "2026-12-18|NHL|8474586|sog|UNDER|2.5|main",
+              "playerId": "8474586",
+              "gameId": "2026020563",
+              "sport": "NHL",
+              "stat": "sog"
+            },
             {
               "id": "edge-2026-12-18|NHL|8480800|assists|UNDER|1.5|main",
               "text": "Quinn Hughes UNDER 0.5 Assists. Projection 0.97, Bot 82%, L10 2/10, edge 88.",
@@ -264,18 +264,17 @@
               "stat": "goals"
             },
             {
-              "id": "edge-2026-12-18|NHL|8481557|points|UNDER|1.5|main",
-              "text": "Matt Boldy UNDER 1.5 Points. Projection 0.91, Bot 81%, L10 9/10, edge 85.",
+              "id": "hot-2026-12-18|NHL|8474586|sog|UNDER|2.5|main",
+              "text": "Jordan Eberle has cleared 2.5 Shots on Goal in 7 straight counted games (W7). Bot 87% at that line.",
               "facts": [
-                "Bot 81%",
-                "L10 9/10",
-                "edge 85"
+                "W7",
+                "Bot 87%"
               ],
-              "pickId": "2026-12-18|NHL|8481557|points|UNDER|1.5|main",
-              "playerId": "8481557",
-              "gameId": "2026020564",
+              "pickId": "2026-12-18|NHL|8474586|sog|UNDER|2.5|main",
+              "playerId": "8474586",
+              "gameId": "2026020563",
               "sport": "NHL",
-              "stat": "points"
+              "stat": "sog"
             },
             {
               "id": "hot-2026-12-18|NHL|8481557|points|UNDER|1.5|main",
@@ -328,19 +327,6 @@
               "sport": "NHL",
               "stat": "sog",
               "storyId": "story-nhl-8478851-season-sog-25"
-            },
-            {
-              "id": "story-story-nhl-8476399-season-points-25",
-              "text": "Blake Coleman has 24 season points and averages 0.67 per game. Needs 1 more for 25. That is inside 1.5× the average (1.01).",
-              "facts": [
-                "player game log"
-              ],
-              "pickId": null,
-              "playerId": "8476399",
-              "gameId": "2026020564",
-              "sport": "NHL",
-              "stat": "points",
-              "storyId": "story-nhl-8476399-season-points-25"
             }
           ]
         },
@@ -373,20 +359,6 @@
               "pickId": "2026-12-18|NHL|8471724|sog|UNDER|2.5|main",
               "playerId": "8471724",
               "gameId": "2026020563",
-              "sport": "NHL",
-              "stat": "sog"
-            },
-            {
-              "id": "dvp-2026-12-18|NHL|8480208|sog|UNDER|2.5|main",
-              "text": "CHI allows 13.1 shots on goal per game to Fs, +1.8 versus the 11.3 league average, rank 1 of the teams with 34 games. Drake Batherson is a R.",
-              "facts": [
-                "rank 1",
-                "13.1 allowed",
-                "+1.8 vs avg"
-              ],
-              "pickId": "2026-12-18|NHL|8480208|sog|UNDER|2.5|main",
-              "playerId": "8480208",
-              "gameId": "2026020560",
               "sport": "NHL",
               "stat": "sog"
             },
@@ -436,6 +408,19 @@
           "id": "caution",
           "title": "Caution",
           "notes": [
+            {
+              "id": "b2b-2026-12-18|NHL|8474586|sog|UNDER|2.5|main",
+              "text": "Jordan Eberle is on a back-to-back, 0 days between games. The shots on goal projection is 1.3 against 2.5.",
+              "facts": [
+                "0 days rest",
+                "1.3"
+              ],
+              "pickId": "2026-12-18|NHL|8474586|sog|UNDER|2.5|main",
+              "playerId": "8474586",
+              "gameId": "2026020563",
+              "sport": "NHL",
+              "stat": "sog"
+            },
             {
               "id": "l10-2026-12-18|NHL|8480800|assists|UNDER|1.5|main",
               "text": "Quinn Hughes UNDER 0.5 Assists is 2/10 over the last 10 counted games.",
@@ -935,9 +920,9 @@
             },
             {
               "id": "edge-2026-12-19|NBA|4433136|double_double|OVER|0.5|longshot",
-              "text": "Walker Kessler OVER Yes Double-Double. Projection 58%, Bot 58%, L10 7/10, edge 90.",
+              "text": "Walker Kessler OVER Yes Double-Double. Projection 53%, Bot 53%, L10 7/10, edge 90.",
               "facts": [
-                "Bot 58%",
+                "Bot 53%",
                 "L10 7/10",
                 "edge 90"
               ],
@@ -948,44 +933,44 @@
               "stat": "double_double"
             },
             {
-              "id": "edge-2026-12-19|NBA|4433249|double_double|OVER|0.5|longshot",
-              "text": "Moussa Diabate OVER Yes Double-Double. Projection 49%, Bot 49%, L10 7/10, edge 90.",
+              "id": "edge-2026-12-19|NBA|5041939|double_double|OVER|0.5|longshot",
+              "text": "Cooper Flagg OVER Yes Double-Double. Projection 56%, Bot 56%, L10 6/10, edge 86.",
               "facts": [
-                "Bot 49%",
-                "L10 7/10",
-                "edge 90"
+                "Bot 56%",
+                "L10 6/10",
+                "edge 86"
               ],
-              "pickId": "2026-12-19|NBA|4433249|double_double|OVER|0.5|longshot",
-              "playerId": "4433249",
-              "gameId": "401910145",
+              "pickId": "2026-12-19|NBA|5041939|double_double|OVER|0.5|longshot",
+              "playerId": "5041939",
+              "gameId": "401910147",
               "sport": "NBA",
               "stat": "double_double"
             },
             {
-              "id": "hot-2026-12-19|NBA|4433249|points|OVER|9.5|main",
-              "text": "Moussa Diabate has cleared 9.5 Points in 6 straight counted games (W6). Bot 74% at that line.",
-              "facts": [
-                "W6",
-                "Bot 74%"
-              ],
-              "pickId": "2026-12-19|NBA|4433249|points|OVER|9.5|main",
-              "playerId": "4433249",
-              "gameId": "401910145",
-              "sport": "NBA",
-              "stat": "points"
-            },
-            {
               "id": "hot-2026-12-19|NBA|4433136|points|UNDER|12.5|main",
-              "text": "Walker Kessler has cleared 12.5 Points in 9 straight counted games (W9). Bot 70% at that line.",
+              "text": "Walker Kessler has cleared 12.5 Points in 10 straight counted games (W10). Bot 74% at that line.",
               "facts": [
-                "W9",
-                "Bot 70%"
+                "W10",
+                "Bot 74%"
               ],
               "pickId": "2026-12-19|NBA|4433136|points|UNDER|12.5|main",
               "playerId": "4433136",
               "gameId": "401910148",
               "sport": "NBA",
               "stat": "points"
+            },
+            {
+              "id": "hot-2026-12-19|NBA|4397014|threes|OVER|1.5|main",
+              "text": "Quentin Grimes has cleared 1.5 3-Pointers in 6 straight counted games (W6). Bot 80% at that line.",
+              "facts": [
+                "W6",
+                "Bot 80%"
+              ],
+              "pickId": "2026-12-19|NBA|4397014|threes|OVER|1.5|main",
+              "playerId": "4397014",
+              "gameId": "401910148",
+              "sport": "NBA",
+              "stat": "threes"
             },
             {
               "id": "hot-2026-12-19|NBA|4278049|rebounds|OVER|6.5|main",
@@ -1033,29 +1018,29 @@
           "title": "Weaknesses to attack",
           "notes": [
             {
-              "id": "dvp-2026-12-19|NBA|4348700|rebounds|OVER|5.5|main",
+              "id": "dvp-2026-12-19|NBA|4348700|rebounds|OVER|6.5|main",
               "text": "ATL allows 11.1 rebounds per game to Cs, +1.9 versus the 9.2 league average, rank 3 of the teams with 22 games. Goga Bitadze is a C.",
               "facts": [
                 "rank 3",
                 "11.1 allowed",
                 "+1.9 vs avg"
               ],
-              "pickId": "2026-12-19|NBA|4348700|rebounds|OVER|5.5|main",
+              "pickId": "2026-12-19|NBA|4348700|rebounds|OVER|6.5|main",
               "playerId": "4348700",
               "gameId": "401910146",
               "sport": "NBA",
               "stat": "rebounds"
             },
             {
-              "id": "usage-2026-12-19|NBA|4433249|points|OVER|9.5|main",
-              "text": "Coby White listed out for CHA. Their combined season rate on the absence model is 18.1 points per game. Moussa Diabate OVER 9.5 Points is on the board.",
+              "id": "usage-2026-12-19|NBA|4712849|points|UNDER|14.5|main",
+              "text": "Franz Wagner listed out for ORL. Their combined season rate on the absence model is 24.7 points per game. Anthony Black UNDER 14.5 Points is on the board.",
               "facts": [
-                "18.1 ppg out",
-                "Coby White"
+                "24.7 ppg out",
+                "Franz Wagner"
               ],
-              "pickId": "2026-12-19|NBA|4433249|points|OVER|9.5|main",
-              "playerId": "4433249",
-              "gameId": "401910145",
+              "pickId": "2026-12-19|NBA|4712849|points|UNDER|14.5|main",
+              "playerId": "4712849",
+              "gameId": "401910146",
               "sport": "NBA",
               "stat": "points"
             },
@@ -1074,10 +1059,10 @@
             },
             {
               "id": "pace-401910145",
-              "text": "POR pace 224.1 and CHA pace 211.5 differ by 12.7. Pace is points scored plus points allowed per game.",
+              "text": "POR pace 224.1 and CHA pace 212.2 differ by 12.0. Pace is points scored plus points allowed per game.",
               "facts": [
                 "224.1",
-                "211.5"
+                "212.2"
               ],
               "pickId": null,
               "playerId": null,
@@ -1087,9 +1072,9 @@
             },
             {
               "id": "pace-401910146",
-              "text": "ORL pace 219.0 and ATL pace 226.7 differ by 7.7. Pace is points scored plus points allowed per game.",
+              "text": "ORL pace 218.2 and ATL pace 226.7 differ by 8.5. Pace is points scored plus points allowed per game.",
               "facts": [
-                "219.0",
+                "218.2",
                 "226.7"
               ],
               "pickId": null,
@@ -1103,7 +1088,86 @@
         {
           "id": "caution",
           "title": "Caution",
-          "notes": []
+          "notes": [
+            {
+              "id": "b2b-2026-12-19|NBA|4433136|points|UNDER|12.5|main",
+              "text": "Walker Kessler is on a back-to-back, 0 days between games. The points projection is 9.9 against 12.5.",
+              "facts": [
+                "0 days rest",
+                "9.9"
+              ],
+              "pickId": "2026-12-19|NBA|4433136|points|UNDER|12.5|main",
+              "playerId": "4433136",
+              "gameId": "401910148",
+              "sport": "NBA",
+              "stat": "points"
+            },
+            {
+              "id": "b2b-2026-12-19|NBA|4712849|points|UNDER|14.5|main",
+              "text": "Anthony Black is on a back-to-back, 0 days between games. The points projection is 12.4 against 14.5.",
+              "facts": [
+                "0 days rest",
+                "12.4"
+              ],
+              "pickId": "2026-12-19|NBA|4712849|points|UNDER|14.5|main",
+              "playerId": "4712849",
+              "gameId": "401910146",
+              "sport": "NBA",
+              "stat": "points"
+            },
+            {
+              "id": "b2b-2026-12-19|NBA|4397014|threes|OVER|1.5|main",
+              "text": "Quentin Grimes is on a back-to-back, 0 days between games. The 3-pointers projection is 2.5 against 1.5.",
+              "facts": [
+                "0 days rest",
+                "2.5"
+              ],
+              "pickId": "2026-12-19|NBA|4397014|threes|OVER|1.5|main",
+              "playerId": "4397014",
+              "gameId": "401910148",
+              "sport": "NBA",
+              "stat": "threes"
+            },
+            {
+              "id": "b2b-2026-12-19|NBA|4348700|rebounds|OVER|6.5|main",
+              "text": "Goga Bitadze is on a back-to-back, 0 days between games. The rebounds projection is 8.0 against 6.5.",
+              "facts": [
+                "0 days rest",
+                "8.0"
+              ],
+              "pickId": "2026-12-19|NBA|4348700|rebounds|OVER|6.5|main",
+              "playerId": "4348700",
+              "gameId": "401910146",
+              "sport": "NBA",
+              "stat": "rebounds"
+            },
+            {
+              "id": "b2b-2026-12-19|NBA|4066457|assists|OVER|4.5|main",
+              "text": "Austin Reaves is on a back-to-back, 0 days between games. The assists projection is 6.0 against 4.5.",
+              "facts": [
+                "0 days rest",
+                "6.0"
+              ],
+              "pickId": "2026-12-19|NBA|4066457|assists|OVER|4.5|main",
+              "playerId": "4066457",
+              "gameId": "401910148",
+              "sport": "NBA",
+              "stat": "assists"
+            },
+            {
+              "id": "b2b-2026-12-19|NBA|3135045|threes|UNDER|3.5|main",
+              "text": "Grayson Allen is on a back-to-back, 0 days between games. The 3-pointers projection is 3.0 against 3.5.",
+              "facts": [
+                "0 days rest",
+                "3.0"
+              ],
+              "pickId": "2026-12-19|NBA|3135045|threes|UNDER|3.5|main",
+              "playerId": "3135045",
+              "gameId": "401910145",
+              "sport": "NBA",
+              "stat": "threes"
+            }
+          ]
         }
       ]
     },

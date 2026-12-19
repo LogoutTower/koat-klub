@@ -7356,6 +7356,60 @@
       "text": "Toumani Camara has 24 season steals and averages 0.89 per game. Needs 1 more for 25. That is inside 1.5× the average (1.33)."
     },
     {
+      "id": "story-nba-4432822-streak-points-5",
+      "kind": "streak",
+      "sport": "NBA",
+      "slateDate": "2026-12-19",
+      "playerId": "4432822",
+      "player": "Isaac Okoro",
+      "team": "CHI",
+      "opponent": "DAL",
+      "gameId": "401910147",
+      "stat": "points",
+      "source": "player game log",
+      "have": 4,
+      "need": 1,
+      "target": 5,
+      "average": 8.26,
+      "text": "Isaac Okoro has 10 points in 4 straight counted games and averages 8.26 per game. One more makes it 5."
+    },
+    {
+      "id": "story-nba-4432165-streak-threes-10",
+      "kind": "streak",
+      "sport": "NBA",
+      "slateDate": "2026-12-19",
+      "playerId": "4432165",
+      "player": "Jalen Suggs",
+      "team": "ORL",
+      "opponent": "ATL",
+      "gameId": "401910146",
+      "stat": "threes",
+      "source": "player game log",
+      "have": 9,
+      "need": 1,
+      "target": 10,
+      "average": 1.72,
+      "text": "Jalen Suggs has a three in 9 straight counted games and averages 1.72 per game. One more makes it 10."
+    },
+    {
+      "id": "story-nba-4432165-streak-points-5",
+      "kind": "streak",
+      "sport": "NBA",
+      "slateDate": "2026-12-19",
+      "playerId": "4432165",
+      "player": "Jalen Suggs",
+      "team": "ORL",
+      "opponent": "ATL",
+      "gameId": "401910146",
+      "stat": "points",
+      "source": "player game log",
+      "have": 4,
+      "need": 1,
+      "target": 5,
+      "average": 12.44,
+      "text": "Jalen Suggs has 10 points in 4 straight counted games and averages 12.44 per game. One more makes it 5."
+    },
+    {
       "id": "story-nba-4703889-streak-threes-5",
       "kind": "streak",
       "sport": "NBA",
@@ -7392,24 +7446,6 @@
       "text": "Julian Strawther has 10 points in 4 straight counted games and averages 10.89 per game. One more makes it 5."
     },
     {
-      "id": "story-nba-4711294-streak-points-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-19",
-      "playerId": "4711294",
-      "player": "Matas Buzelis",
-      "team": "CHI",
-      "opponent": "DAL",
-      "gameId": "401910147",
-      "stat": "points",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 15.85,
-      "text": "Matas Buzelis has 10 points in 4 straight counted games and averages 15.85 per game. One more makes it 5."
-    },
-    {
       "id": "story-nba-4431680-streak-threes-5",
       "kind": "streak",
       "sport": "NBA",
@@ -7426,6 +7462,24 @@
       "target": 5,
       "average": 1.88,
       "text": "Onyeka Okongwu has a three in 4 straight counted games and averages 1.88 per game. One more makes it 5."
+    },
+    {
+      "id": "story-nba-4431687-streak-threes-5",
+      "kind": "streak",
+      "sport": "NBA",
+      "slateDate": "2026-12-19",
+      "playerId": "4431687",
+      "player": "Patrick Williams",
+      "team": "CHI",
+      "opponent": "DAL",
+      "gameId": "401910147",
+      "stat": "threes",
+      "source": "player game log",
+      "have": 4,
+      "need": 1,
+      "target": 5,
+      "average": 1.15,
+      "text": "Patrick Williams has a three in 4 straight counted games and averages 1.15 per game. One more makes it 5."
     },
     {
       "id": "story-nba-4431736-streak-points-5",
@@ -7825,6 +7879,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2026-12-19T00:30:17Z",
-  "updatedAtCt": "Dec 18, 6:30 PM CT"
+  "updatedAt": "2026-12-19T03:40:12Z",
+  "updatedAtCt": "Dec 18, 9:40 PM CT"
 }
