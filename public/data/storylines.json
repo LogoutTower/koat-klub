@@ -3937,6 +3937,34 @@
       "target": 13
     },
     {
+      "id": "story-nfl-4241474-return",
+      "kind": "return",
+      "sport": "NFL",
+      "slateDate": "2026-12-19",
+      "playerId": "4241474",
+      "player": "Brian Robinson Jr.",
+      "team": "ATL",
+      "opponent": "WSH",
+      "gameId": "401873127",
+      "url": "https://www.espn.com/nfl/story/_/id/50829576/sources-falcons-rb-brian-robinson-go-ir-play-sunday",
+      "source": "ESPN",
+      "text": "ESPN headline: Sources: Falcons RB Brian Robinson Jr. to go off IR, play Sunday"
+    },
+    {
+      "id": "story-nfl-4242512-return",
+      "kind": "return",
+      "sport": "NFL",
+      "slateDate": "2026-12-19",
+      "playerId": "4242512",
+      "player": "Malik Willis",
+      "team": "MIA",
+      "opponent": "GB",
+      "gameId": "401873133",
+      "url": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
+      "source": "ESPN",
+      "text": "ESPN headline: Dolphins QB Malik Willis returning to face Packers after IR activation"
+    },
+    {
       "id": "story-nfl-4374302-season-receptions-100",
       "kind": "season",
       "sport": "NFL",
@@ -4163,6 +4191,25 @@
       "average": 2.88,
       "source": "ESPN season totals",
       "text": "Breece Hall has 23 season receptions and averages 2.88 per game. Needs 2 more for 25. That is inside 1.5× the average (4.32)."
+    },
+    {
+      "id": "story-nfl-4241474-season-rush_yds-250",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-19",
+      "playerId": "4241474",
+      "player": "Brian Robinson Jr.",
+      "team": "ATL",
+      "opponent": "WSH",
+      "gameId": "401873127",
+      "stat": "rush_yds",
+      "statLabel": "rushing yards",
+      "have": 211,
+      "need": 39,
+      "target": 250,
+      "average": 35.17,
+      "source": "ESPN season totals",
+      "text": "Brian Robinson Jr. has 211 season rushing yards and averages 35.17 per game. Needs 39 more for 250. That is inside 1.5× the average (52.76)."
     },
     {
       "id": "story-nfl-4361741-season-completions-300",
@@ -7472,23 +7519,42 @@
       "text": "Carter Yakemchuk has 23 season shots and averages 1.44 per game. Needs 2 more for 25. That is inside 1.5× the average (2.16)."
     },
     {
-      "id": "story-nhl-8477015-season-points-25",
+      "id": "story-nhl-8477956-season-assists-25",
       "kind": "season",
       "sport": "NHL",
       "slateDate": "2026-12-20",
-      "playerId": "8477015",
-      "player": "Connor Brown",
-      "team": "NJD",
-      "opponent": "NSH",
-      "gameId": "2026020581",
-      "stat": "points",
-      "statLabel": "points",
+      "playerId": "8477956",
+      "player": "David Pastrnak",
+      "team": "BOS",
+      "opponent": "PHI",
+      "gameId": "2026020576",
+      "stat": "assists",
+      "statLabel": "assists",
       "have": 24,
       "need": 1,
       "target": 25,
-      "average": 0.89,
+      "average": 0.83,
       "source": "player game log",
-      "text": "Connor Brown has 24 season points and averages 0.89 per game. Needs 1 more for 25. That is inside 1.5× the average (1.33)."
+      "text": "David Pastrnak has 24 season assists and averages 0.83 per game. Needs 1 more for 25. That is inside 1.5× the average (1.24)."
+    },
+    {
+      "id": "story-nhl-8477956-season-sog-100",
+      "kind": "season",
+      "sport": "NHL",
+      "slateDate": "2026-12-20",
+      "playerId": "8477956",
+      "player": "David Pastrnak",
+      "team": "BOS",
+      "opponent": "PHI",
+      "gameId": "2026020576",
+      "stat": "sog",
+      "statLabel": "shots",
+      "have": 96,
+      "need": 4,
+      "target": 100,
+      "average": 3.31,
+      "source": "player game log",
+      "text": "David Pastrnak has 96 season shots and averages 3.31 per game. Needs 4 more for 100. That is inside 1.5× the average (4.96)."
     },
     {
       "id": "story-nhl-8481559-season-points-50",
@@ -7502,12 +7568,12 @@
       "gameId": "2026020581",
       "stat": "points",
       "statLabel": "points",
-      "have": 48,
-      "need": 2,
+      "have": 49,
+      "need": 1,
       "target": 50,
-      "average": 1.37,
+      "average": 1.36,
       "source": "player game log",
-      "text": "Jack Hughes has 48 season points and averages 1.37 per game. Needs 2 more for 50. That is inside 1.5× the average (2.06)."
+      "text": "Jack Hughes has 49 season points and averages 1.36 per game. Needs 1 more for 50. That is inside 1.5× the average (2.04)."
     },
     {
       "id": "story-nhl-8478013-season-sog-25",
@@ -7581,9 +7647,9 @@
       "have": 24,
       "need": 1,
       "target": 25,
-      "average": 0.8,
+      "average": 0.77,
       "source": "player game log",
-      "text": "Jesper Bratt has 24 season points and averages 0.8 per game. Needs 1 more for 25. That is inside 1.5× the average (1.2)."
+      "text": "Jesper Bratt has 24 season points and averages 0.77 per game. Needs 1 more for 25. That is inside 1.5× the average (1.16)."
     },
     {
       "id": "story-nhl-8483468-season-sog-50",
@@ -7622,25 +7688,6 @@
       "average": 0.75,
       "source": "player game log",
       "text": "Joel Edmundson has 24 season shots and averages 0.75 per game. Needs 1 more for 25. That is inside 1.5× the average (1.12)."
-    },
-    {
-      "id": "story-nhl-8478399-season-sog-25",
-      "kind": "season",
-      "sport": "NHL",
-      "slateDate": "2026-12-20",
-      "playerId": "8478399",
-      "player": "Jonas Siegenthaler",
-      "team": "NJD",
-      "opponent": "NSH",
-      "gameId": "2026020581",
-      "stat": "sog",
-      "statLabel": "shots",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 0.69,
-      "source": "player game log",
-      "text": "Jonas Siegenthaler has 24 season shots and averages 0.69 per game. Needs 1 more for 25. That is inside 1.5× the average (1.03)."
     },
     {
       "id": "story-nhl-8481554-season-points-25",
@@ -7776,6 +7823,6 @@
       "text": "Tony DeAngelo has 49 season shots and averages 1.48 per game. Needs 1 more for 50. That is inside 1.5× the average (2.22)."
     }
   ],
-  "updatedAt": "2026-12-19T19:29:12Z",
-  "updatedAtCt": "Dec 19, 1:29 PM CT"
+  "updatedAt": "2026-12-19T21:28:42Z",
+  "updatedAtCt": "Dec 19, 3:28 PM CT"
 }

@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T19:29:12Z",
-  "updatedAtCt": "Dec 19, 1:29 PM CT",
+  "updatedAt": "2026-12-19T21:28:42Z",
+  "updatedAtCt": "Dec 19, 3:28 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -27,9 +27,9 @@
             },
             {
               "id": "edge-2026-12-19|NBA|4433136|double_double|OVER|0.5|longshot",
-              "text": "Walker Kessler OVER Yes Double-Double. Projection 53%, Bot 53%, L10 7/10, edge 90.",
+              "text": "Walker Kessler OVER Yes Double-Double. Projection 55%, Bot 55%, L10 7/10, edge 90.",
               "facts": [
-                "Bot 53%",
+                "Bot 55%",
                 "L10 7/10",
                 "edge 90"
               ],
@@ -55,10 +55,10 @@
             },
             {
               "id": "hot-2026-12-19|NBA|4433136|points|UNDER|12.5|main",
-              "text": "Walker Kessler has cleared 12.5 Points in 10 straight counted games (W10). Bot 74% at that line.",
+              "text": "Walker Kessler has cleared 12.5 Points in 10 straight counted games (W10). Bot 69% at that line.",
               "facts": [
                 "W10",
-                "Bot 74%"
+                "Bot 69%"
               ],
               "pickId": "2026-12-19|NBA|4433136|points|UNDER|12.5|main",
               "playerId": "4433136",
@@ -67,17 +67,17 @@
               "stat": "points"
             },
             {
-              "id": "hot-2026-12-19|NBA|4397014|threes|OVER|1.5|main",
-              "text": "Quentin Grimes has cleared 1.5 3-Pointers in 6 straight counted games (W6). Bot 80% at that line.",
+              "id": "hot-2026-12-19|NBA|4066457|points|OVER|25.5|main",
+              "text": "Austin Reaves has cleared 25.5 Points in 5 straight counted games (W5). Bot 74% at that line.",
               "facts": [
-                "W6",
-                "Bot 80%"
+                "W5",
+                "Bot 74%"
               ],
-              "pickId": "2026-12-19|NBA|4397014|threes|OVER|1.5|main",
-              "playerId": "4397014",
+              "pickId": "2026-12-19|NBA|4066457|points|OVER|25.5|main",
+              "playerId": "4066457",
               "gameId": "401910148",
               "sport": "NBA",
-              "stat": "threes"
+              "stat": "points"
             },
             {
               "id": "hot-2026-12-19|NBA|4278049|rebounds|OVER|6.5|main",
@@ -172,13 +172,26 @@
           "notes": [
             {
               "id": "b2b-2026-12-19|NBA|4433136|points|UNDER|12.5|main",
-              "text": "Walker Kessler is on a back-to-back, 0 days between games. The points projection is 9.9 against 12.5.",
+              "text": "Walker Kessler is on a back-to-back, 0 days between games. The points projection is 10.5 against 12.5.",
               "facts": [
                 "0 days rest",
-                "9.9"
+                "10.5"
               ],
               "pickId": "2026-12-19|NBA|4433136|points|UNDER|12.5|main",
               "playerId": "4433136",
+              "gameId": "401910148",
+              "sport": "NBA",
+              "stat": "points"
+            },
+            {
+              "id": "b2b-2026-12-19|NBA|4066457|points|OVER|25.5|main",
+              "text": "Austin Reaves is on a back-to-back, 0 days between games. The points projection is 30.1 against 25.5.",
+              "facts": [
+                "0 days rest",
+                "30.1"
+              ],
+              "pickId": "2026-12-19|NBA|4066457|points|OVER|25.5|main",
+              "playerId": "4066457",
               "gameId": "401910148",
               "sport": "NBA",
               "stat": "points"
@@ -198,10 +211,22 @@
             },
             {
               "id": "b2b-2026-12-19|NBA|4397014|threes|OVER|1.5|main",
-              "text": "Quentin Grimes is on a back-to-back, 0 days between games. The 3-pointers projection is 2.5 against 1.5.",
+              "text": "Quentin Grimes is on a back-to-back, 0 days between games. The 3-pointers projection is 2.7 against 2.5.",
               "facts": [
                 "0 days rest",
-                "2.5"
+                "2.7"
+              ],
+              "pickId": "2026-12-19|NBA|4397014|threes|OVER|1.5|main",
+              "playerId": "4397014",
+              "gameId": "401910148",
+              "sport": "NBA",
+              "stat": "threes"
+            },
+            {
+              "id": "l10-2026-12-19|NBA|4397014|threes|OVER|1.5|main",
+              "text": "Quentin Grimes OVER 2.5 3-Pointers is 3/10 over the last 10 counted games.",
+              "facts": [
+                "L10 3/10"
               ],
               "pickId": "2026-12-19|NBA|4397014|threes|OVER|1.5|main",
               "playerId": "4397014",
@@ -221,32 +246,6 @@
               "gameId": "401910146",
               "sport": "NBA",
               "stat": "rebounds"
-            },
-            {
-              "id": "b2b-2026-12-19|NBA|3135045|threes|UNDER|3.5|main",
-              "text": "Grayson Allen is on a back-to-back, 0 days between games. The 3-pointers projection is 2.9 against 3.5.",
-              "facts": [
-                "0 days rest",
-                "2.9"
-              ],
-              "pickId": "2026-12-19|NBA|3135045|threes|UNDER|3.5|main",
-              "playerId": "3135045",
-              "gameId": "401910145",
-              "sport": "NBA",
-              "stat": "threes"
-            },
-            {
-              "id": "b2b-2026-12-19|NBA|4066457|assists|OVER|4.5|main",
-              "text": "Austin Reaves is on a back-to-back, 0 days between games. The assists projection is 6.0 against 4.5.",
-              "facts": [
-                "0 days rest",
-                "6.0"
-              ],
-              "pickId": "2026-12-19|NBA|4066457|assists|OVER|4.5|main",
-              "playerId": "4066457",
-              "gameId": "401910148",
-              "sport": "NBA",
-              "stat": "assists"
             }
           ]
         }
@@ -276,10 +275,10 @@
             },
             {
               "id": "edge-2026-12-19|NHL|8479318|points|UNDER|1.5|main",
-              "text": "Auston Matthews UNDER 1.5 Points. Projection 0.49, Bot 92%, L10 9/10, edge 95.",
+              "text": "Auston Matthews UNDER 0.5 Points. Projection 0.49, Bot 92%, L10 7/10, edge 95.",
               "facts": [
                 "Bot 92%",
-                "L10 9/10",
+                "L10 7/10",
                 "edge 95"
               ],
               "pickId": "2026-12-19|NHL|8479318|points|UNDER|1.5|main",
@@ -290,10 +289,10 @@
             },
             {
               "id": "edge-2026-12-19|NHL|8480800|assists|UNDER|1.5|main",
-              "text": "Quinn Hughes UNDER 1.5 Assists. Projection 0.73, Bot 91%, L10 9/10, edge 95.",
+              "text": "Quinn Hughes UNDER 0.5 Assists. Projection 0.73, Bot 91%, L10 2/10, edge 95.",
               "facts": [
                 "Bot 91%",
-                "L10 9/10",
+                "L10 2/10",
                 "edge 95"
               ],
               "pickId": "2026-12-19|NHL|8480800|assists|UNDER|1.5|main",
@@ -316,30 +315,30 @@
               "stat": "points"
             },
             {
-              "id": "hot-2026-12-19|NHL|8479318|points|UNDER|1.5|main",
-              "text": "Auston Matthews has cleared 1.5 Points in 7 straight counted games (W7). Bot 92% at that line.",
+              "id": "hot-2026-12-19|NHL|8477495|points|UNDER|1.5|main",
+              "text": "Seth Jones has cleared 1.5 Points in 11 straight counted games (W11). Bot 84% at that line.",
               "facts": [
-                "W7",
-                "Bot 92%"
+                "W11",
+                "Bot 84%"
               ],
-              "pickId": "2026-12-19|NHL|8479318|points|UNDER|1.5|main",
-              "playerId": "8479318",
-              "gameId": "2026020570",
+              "pickId": "2026-12-19|NHL|8477495|points|UNDER|1.5|main",
+              "playerId": "8477495",
+              "gameId": "2026020568",
               "sport": "NHL",
               "stat": "points"
             },
             {
-              "id": "hot-2026-12-19|NHL|8480800|assists|UNDER|1.5|main",
-              "text": "Quinn Hughes has cleared 1.5 Assists in 8 straight counted games (W8). Bot 91% at that line.",
+              "id": "hot-2026-12-19|NHL|8484227|points|OVER|0.5|main",
+              "text": "Will Smith has cleared 0.5 Points in 6 straight counted games (W6). Bot 90% at that line.",
               "facts": [
-                "W8",
-                "Bot 91%"
+                "W6",
+                "Bot 90%"
               ],
-              "pickId": "2026-12-19|NHL|8480800|assists|UNDER|1.5|main",
-              "playerId": "8480800",
-              "gameId": "2026020573",
+              "pickId": "2026-12-19|NHL|8484227|points|OVER|0.5|main",
+              "playerId": "8484227",
+              "gameId": "2026020575",
               "sport": "NHL",
-              "stat": "assists"
+              "stat": "points"
             },
             {
               "id": "story-story-nhl-8478851-season-sog-25",
@@ -375,11 +374,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-19|NHL|8486103|points|OVER|0.5|main",
-              "text": "VAN allows 6.18 points per game to Fs, +2.1 versus the 4.05 league average, rank 1 of the teams with 33 games. Ivar Stenberg is a L.",
+              "text": "VAN allows 6.09 points per game to Fs, +2.1 versus the 3.95 league average, rank 1 of the teams with 33 games. Ivar Stenberg is a L.",
               "facts": [
                 "rank 1",
-                "6.18 allowed",
-                "+2.13 vs avg"
+                "6.09 allowed",
+                "+2.14 vs avg"
               ],
               "pickId": "2026-12-19|NHL|8486103|points|OVER|0.5|main",
               "playerId": "8486103",
@@ -389,11 +388,11 @@
             },
             {
               "id": "dvp-2026-12-19|NHL|8477495|points|UNDER|1.5|main",
-              "text": "CGY allows 2.3 points per game to Ds, +0.4 versus the 1.86 league average, rank 2 of the teams with 33 games. Seth Jones is a D.",
+              "text": "CGY allows 2.27 points per game to Ds, +0.4 versus the 1.86 league average, rank 2 of the teams with 33 games. Seth Jones is a D.",
               "facts": [
                 "rank 2",
-                "2.3 allowed",
-                "+0.44 vs avg"
+                "2.27 allowed",
+                "+0.41 vs avg"
               ],
               "pickId": "2026-12-19|NHL|8477495|points|UNDER|1.5|main",
               "playerId": "8477495",
@@ -403,11 +402,11 @@
             },
             {
               "id": "dvp-2026-12-19|NHL|8484227|points|OVER|0.5|main",
-              "text": "VAN allows 6.18 points per game to Fs, +2.1 versus the 4.05 league average, rank 1 of the teams with 33 games. Will Smith is a C.",
+              "text": "VAN allows 6.09 points per game to Fs, +2.1 versus the 3.95 league average, rank 1 of the teams with 33 games. Will Smith is a C.",
               "facts": [
                 "rank 1",
-                "6.18 allowed",
-                "+2.13 vs avg"
+                "6.09 allowed",
+                "+2.14 vs avg"
               ],
               "pickId": "2026-12-19|NHL|8484227|points|OVER|0.5|main",
               "playerId": "8484227",
@@ -416,29 +415,16 @@
               "stat": "points"
             },
             {
-              "id": "dvp-2026-12-19|NHL|8484801|points|OVER|1.5|longshot",
-              "text": "VAN allows 6.18 2+ points per game to Fs, +2.1 versus the 4.05 league average, rank 1 of the teams with 33 games. Macklin Celebrini is a C.",
+              "id": "dvp-2026-12-19|NHL|8482055|sog|OVER|1.5|main",
+              "text": "SJS allows 12.9 shots on goal per game to Fs, +1.6 versus the 11.3 league average, rank 3 of the teams with 34 games. Drew O'Connor is a L.",
               "facts": [
-                "rank 1",
-                "6.18 allowed",
-                "+2.13 vs avg"
+                "rank 3",
+                "12.9 allowed",
+                "+1.6 vs avg"
               ],
-              "pickId": "2026-12-19|NHL|8484801|points|OVER|1.5|longshot",
-              "playerId": "8484801",
+              "pickId": "2026-12-19|NHL|8482055|sog|OVER|1.5|main",
+              "playerId": "8482055",
               "gameId": "2026020575",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
-              "id": "usage-2026-12-19|NHL|8479987|sog|OVER|1.5|main",
-              "text": "Elias Lindholm listed out for BOS. Their combined season rate on the absence model is 0.8 points per game. Morgan Geekie OVER 1.5 Shots on Goal is on the board.",
-              "facts": [
-                "0.8 ppg out",
-                "Elias Lindholm"
-              ],
-              "pickId": "2026-12-19|NHL|8479987|sog|OVER|1.5|main",
-              "playerId": "8479987",
-              "gameId": "2026020567",
               "sport": "NHL",
               "stat": "sog"
             }
@@ -450,10 +436,22 @@
           "notes": [
             {
               "id": "b2b-2026-12-19|NHL|8480800|assists|UNDER|1.5|main",
-              "text": "Quinn Hughes is on a back-to-back, 0 days between games. The assists projection is 0.73 against 1.5.",
+              "text": "Quinn Hughes is on a back-to-back, 0 days between games. The assists projection is 0.73 against 0.5.",
               "facts": [
                 "0 days rest",
                 "0.73"
+              ],
+              "pickId": "2026-12-19|NHL|8480800|assists|UNDER|1.5|main",
+              "playerId": "8480800",
+              "gameId": "2026020573",
+              "sport": "NHL",
+              "stat": "assists"
+            },
+            {
+              "id": "l10-2026-12-19|NHL|8480800|assists|UNDER|1.5|main",
+              "text": "Quinn Hughes UNDER 0.5 Assists is 2/10 over the last 10 counted games.",
+              "facts": [
+                "L10 2/10"
               ],
               "pickId": "2026-12-19|NHL|8480800|assists|UNDER|1.5|main",
               "playerId": "8480800",
@@ -601,12 +599,26 @@
               "stat": "receptions"
             },
             {
+              "id": "dvp-2026-12-20|NFL|4360939|receptions|UNDER|2.5|main",
+              "text": "PIT allows 12.2 receptions per game to WRs, +2.1 versus the 10.1 league average, rank 4 of the teams with 13 games. Rashod Bateman is a WR.",
+              "facts": [
+                "rank 4",
+                "12.2 allowed",
+                "+2.1 vs avg"
+              ],
+              "pickId": "2026-12-20|NFL|4360939|receptions|UNDER|2.5|main",
+              "playerId": "4360939",
+              "gameId": "401873128",
+              "sport": "NFL",
+              "stat": "receptions"
+            },
+            {
               "id": "dvp-2026-12-20|NFL|3917315|pass_tds|OVER|0.5|main",
-              "text": "DET allows 1.9 passing tds per game to QBs, +0.5 versus the 1.4 league average, rank 5 of the teams with 12 games. Kyler Murray is a QB.",
+              "text": "DET allows 1.9 passing tds per game to QBs, +0.4 versus the 1.5 league average, rank 5 of the teams with 12 games. Kyler Murray is a QB.",
               "facts": [
                 "rank 5",
                 "1.9 allowed",
-                "+0.5 vs avg"
+                "+0.4 vs avg"
               ],
               "pickId": "2026-12-20|NFL|3917315|pass_tds|OVER|0.5|main",
               "playerId": "3917315",
@@ -615,13 +627,27 @@
               "stat": "pass_tds"
             },
             {
-              "id": "usage-2026-12-20|NFL|3916433|rec_yds|OVER|58.5|main",
-              "text": "Trevor Lawrence listed out for JAX. Their combined season rate on the absence model is 243.6 points per game. Jakobi Meyers OVER 58.5 Receiving Yards is on the board.",
+              "id": "dvp-2026-12-20|NFL|3916433|rec_yds|OVER|59.5|main",
+              "text": "HOU allows 158.8 receiving yards per game to WRs, +24.2 versus the 134.6 league average, rank 4 of the teams with 13 games. Jakobi Meyers is a WR.",
+              "facts": [
+                "rank 4",
+                "158.8 allowed",
+                "+24.2 vs avg"
+              ],
+              "pickId": "2026-12-20|NFL|3916433|rec_yds|OVER|59.5|main",
+              "playerId": "3916433",
+              "gameId": "401873132",
+              "sport": "NFL",
+              "stat": "rec_yds"
+            },
+            {
+              "id": "usage-2026-12-20|NFL|3916433|rec_yds|OVER|59.5|main",
+              "text": "Trevor Lawrence listed out for JAX. Their combined season rate on the absence model is 243.6 points per game. Jakobi Meyers OVER 59.5 Receiving Yards is on the board.",
               "facts": [
                 "243.6 ppg out",
                 "Trevor Lawrence"
               ],
-              "pickId": "2026-12-20|NFL|3916433|rec_yds|OVER|58.5|main",
+              "pickId": "2026-12-20|NFL|3916433|rec_yds|OVER|59.5|main",
               "playerId": "3916433",
               "gameId": "401873132",
               "sport": "NFL",
@@ -1117,17 +1143,17 @@
               "stat": "sog"
             },
             {
-              "id": "hot-2026-12-20|NHL|8481721|points|OVER|0.5|main",
-              "text": "Arseny Gritsyuk has cleared 0.5 Points in 7 straight counted games (W7). Bot 78% at that line.",
+              "id": "hot-2026-12-20|NHL|8477942|sog|OVER|1.5|main",
+              "text": "Kevin Fiala has cleared 1.5 Shots on Goal in 7 straight counted games (W7). Bot 79% at that line.",
               "facts": [
                 "W7",
-                "Bot 78%"
+                "Bot 79%"
               ],
-              "pickId": "2026-12-20|NHL|8481721|points|OVER|0.5|main",
-              "playerId": "8481721",
-              "gameId": "2026020581",
+              "pickId": "2026-12-20|NHL|8477942|sog|OVER|1.5|main",
+              "playerId": "8477942",
+              "gameId": "2026020579",
               "sport": "NHL",
-              "stat": "points"
+              "stat": "sog"
             },
             {
               "id": "story-story-nhl-8473986-season-sog-50",
@@ -1162,39 +1188,51 @@
           "title": "Weaknesses to attack",
           "notes": [
             {
-              "id": "dvp-2026-12-20|NHL|8480208|sog|UNDER|2.5|main",
-              "text": "CHI allows 13.7 shots on goal per game to Fs, +2.2 versus the 11.5 league average, rank 1 of the teams with 30 games. Drake Batherson is a R.",
+              "id": "usage-2026-12-20|NHL|8477404|points|UNDER|1.5|main",
+              "text": "Brandon Hagel listed out for TBL. Their combined season rate on the absence model is 1.1 points per game. Jake Guentzel UNDER 1.5 Points is on the board.",
               "facts": [
-                "rank 1",
-                "13.7 allowed",
-                "+2.2 vs avg"
+                "1.1 ppg out",
+                "Brandon Hagel"
               ],
-              "pickId": "2026-12-20|NHL|8480208|sog|UNDER|2.5|main",
-              "playerId": "8480208",
-              "gameId": "2026020577",
+              "pickId": "2026-12-20|NHL|8477404|points|UNDER|1.5|main",
+              "playerId": "8477404",
+              "gameId": "2026020578",
               "sport": "NHL",
-              "stat": "sog"
-            },
-            {
-              "id": "dvp-2026-12-20|NHL|8476462|sog|UNDER|2.5|main",
-              "text": "NSH allows 6.9 shots on goal per game to Ds, +0.7 versus the 6.2 league average, rank 4 of the teams with 30 games. Dougie Hamilton is a D.",
-              "facts": [
-                "rank 4",
-                "6.9 allowed",
-                "+0.7 vs avg"
-              ],
-              "pickId": "2026-12-20|NHL|8476462|sog|UNDER|2.5|main",
-              "playerId": "8476462",
-              "gameId": "2026020581",
-              "sport": "NHL",
-              "stat": "sog"
+              "stat": "points"
             }
           ]
         },
         {
           "id": "caution",
           "title": "Caution",
-          "notes": []
+          "notes": [
+            {
+              "id": "b2b-2026-12-20|NHL|8478414|sog|UNDER|3.5|main",
+              "text": "Timo Meier is on a back-to-back, 0 days between games. The shots on goal projection is 2.5 against 3.5.",
+              "facts": [
+                "0 days rest",
+                "2.5"
+              ],
+              "pickId": "2026-12-20|NHL|8478414|sog|UNDER|3.5|main",
+              "playerId": "8478414",
+              "gameId": "2026020581",
+              "sport": "NHL",
+              "stat": "sog"
+            },
+            {
+              "id": "b2b-2026-12-20|NHL|8480002|goals|OVER|0.5|longshot",
+              "text": "Nico Hischier is on a back-to-back, 0 days between games. The anytime goal projection is 45% against 1+.",
+              "facts": [
+                "0 days rest",
+                "45%"
+              ],
+              "pickId": "2026-12-20|NHL|8480002|goals|OVER|0.5|longshot",
+              "playerId": "8480002",
+              "gameId": "2026020581",
+              "sport": "NHL",
+              "stat": "goals"
+            }
+          ]
         }
       ]
     }
