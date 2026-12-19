@@ -3937,34 +3937,6 @@
       "target": 13
     },
     {
-      "id": "story-nfl-4241474-return",
-      "kind": "return",
-      "sport": "NFL",
-      "slateDate": "2026-12-19",
-      "playerId": "4241474",
-      "player": "Brian Robinson Jr.",
-      "team": "ATL",
-      "opponent": "WSH",
-      "gameId": "401873127",
-      "url": "https://www.espn.com/nfl/story/_/id/50829576/sources-falcons-rb-brian-robinson-go-ir-play-sunday",
-      "source": "ESPN",
-      "text": "ESPN headline: Sources: Falcons RB Brian Robinson Jr. to go off IR, play Sunday"
-    },
-    {
-      "id": "story-nfl-4242512-return",
-      "kind": "return",
-      "sport": "NFL",
-      "slateDate": "2026-12-19",
-      "playerId": "4242512",
-      "player": "Malik Willis",
-      "team": "MIA",
-      "opponent": "GB",
-      "gameId": "401873133",
-      "url": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
-      "source": "ESPN",
-      "text": "ESPN headline: Dolphins QB Malik Willis returning to face Packers after IR activation"
-    },
-    {
       "id": "story-nfl-4374302-season-receptions-100",
       "kind": "season",
       "sport": "NFL",
@@ -4193,25 +4165,6 @@
       "text": "Breece Hall has 23 season receptions and averages 2.88 per game. Needs 2 more for 25. That is inside 1.5× the average (4.32)."
     },
     {
-      "id": "story-nfl-4241474-season-rush_yds-250",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-19",
-      "playerId": "4241474",
-      "player": "Brian Robinson Jr.",
-      "team": "ATL",
-      "opponent": "WSH",
-      "gameId": "401873127",
-      "stat": "rush_yds",
-      "statLabel": "rushing yards",
-      "have": 211,
-      "need": 39,
-      "target": 250,
-      "average": 35.17,
-      "source": "ESPN season totals",
-      "text": "Brian Robinson Jr. has 211 season rushing yards and averages 35.17 per game. Needs 39 more for 250. That is inside 1.5× the average (52.76)."
-    },
-    {
       "id": "story-nfl-4361741-season-completions-300",
       "kind": "season",
       "sport": "NFL",
@@ -4419,6 +4372,25 @@
       "average": 2.15,
       "source": "ESPN season totals",
       "text": "Dak Prescott has 28 season passing touchdowns and averages 2.15 per game. Needs 2 more for 30. That is inside 1.5× the average (3.22)."
+    },
+    {
+      "id": "story-nfl-3917792-season-pass_yds-2000",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-19",
+      "playerId": "3917792",
+      "player": "Daniel Jones",
+      "team": "ATL",
+      "opponent": "WSH",
+      "gameId": "401873127",
+      "stat": "pass_yds",
+      "statLabel": "passing yards",
+      "have": 1974,
+      "need": 26,
+      "target": 2000,
+      "average": 179.45,
+      "source": "ESPN season totals",
+      "text": "Daniel Jones has 1,974 season passing yards and averages 179.45 per game. Needs 26 more for 2,000. That is inside 1.5× the average (269.17)."
     },
     {
       "id": "story-nfl-4241478-season-receptions-50",
@@ -5217,25 +5189,6 @@
       "average": 70.54,
       "source": "ESPN season totals",
       "text": "Malik Nabers has 917 season receiving yards and averages 70.54 per game. Needs 83 more for 1,000. That is inside 1.5× the average (105.81)."
-    },
-    {
-      "id": "story-nfl-4242512-season-rush_yds-250",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-19",
-      "playerId": "4242512",
-      "player": "Malik Willis",
-      "team": "MIA",
-      "opponent": "GB",
-      "gameId": "401873133",
-      "stat": "rush_yds",
-      "statLabel": "rushing yards",
-      "have": 232,
-      "need": 18,
-      "target": 250,
-      "average": 29.0,
-      "source": "ESPN season totals",
-      "text": "Malik Willis has 232 season rushing yards and averages 29.0 per game. Needs 18 more for 250. That is inside 1.5× the average (43.5)."
     },
     {
       "id": "story-nfl-3116365-season-receptions-50",
@@ -7823,6 +7776,6 @@
       "text": "Tony DeAngelo has 49 season shots and averages 1.48 per game. Needs 1 more for 50. That is inside 1.5× the average (2.22)."
     }
   ],
-  "updatedAt": "2026-12-19T21:28:42Z",
-  "updatedAtCt": "Dec 19, 3:28 PM CT"
+  "updatedAt": "2026-12-19T22:44:07Z",
+  "updatedAtCt": "Dec 19, 4:44 PM CT"
 }

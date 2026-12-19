@@ -2,32 +2,32 @@
   "label": "Walk-forward model check",
   "disclaimer": "Replayed this season's prior games for players on today's slate, using only games already played. Opponent defense and teammate injuries are not applied. Flat 1 unit at -110 is a hypothetical price, not money that was bet. This is not the live receipt record.",
   "overall": {
-    "bets": 4362,
-    "wins": 2560,
-    "losses": 1802,
+    "bets": 4356,
+    "wins": 2555,
+    "losses": 1801,
     "pushes": 0,
-    "hitRate": 0.5869,
-    "unitsProfit": 525.2727,
-    "roi": 0.1204
+    "hitRate": 0.5865,
+    "unitsProfit": 521.7273,
+    "roi": 0.1198
   },
   "bySport": {
     "NBA": {
-      "bets": 850,
-      "wins": 482,
-      "losses": 368,
+      "bets": 838,
+      "wins": 475,
+      "losses": 363,
       "pushes": 0,
-      "hitRate": 0.5671,
-      "unitsProfit": 70.1818,
-      "roi": 0.0826
+      "hitRate": 0.5668,
+      "unitsProfit": 68.8182,
+      "roi": 0.0821
     },
     "NHL": {
-      "bets": 3398,
-      "wins": 2011,
-      "losses": 1387,
+      "bets": 3404,
+      "wins": 2013,
+      "losses": 1391,
       "pushes": 0,
-      "hitRate": 0.5918,
-      "unitsProfit": 441.1818,
-      "roi": 0.1298
+      "hitRate": 0.5914,
+      "unitsProfit": 439.0,
+      "roi": 0.129
     },
     "NFL": {
       "bets": 114,
@@ -41,31 +41,31 @@
   },
   "byStat": {
     "NBA:assists": {
-      "bets": 175,
-      "wins": 92,
+      "bets": 173,
+      "wins": 90,
       "losses": 83,
       "pushes": 0,
-      "hitRate": 0.5257,
-      "unitsProfit": 0.6364,
-      "roi": 0.0036
+      "hitRate": 0.5202,
+      "unitsProfit": -1.1818,
+      "roi": -0.0068
     },
     "NBA:points": {
-      "bets": 210,
-      "wins": 115,
-      "losses": 95,
+      "bets": 203,
+      "wins": 111,
+      "losses": 92,
       "pushes": 0,
-      "hitRate": 0.5476,
-      "unitsProfit": 9.5455,
-      "roi": 0.0455
+      "hitRate": 0.5468,
+      "unitsProfit": 8.9091,
+      "roi": 0.0439
     },
     "NBA:rebounds": {
-      "bets": 175,
-      "wins": 103,
-      "losses": 72,
+      "bets": 172,
+      "wins": 102,
+      "losses": 70,
       "pushes": 0,
-      "hitRate": 0.5886,
-      "unitsProfit": 21.6364,
-      "roi": 0.1236
+      "hitRate": 0.593,
+      "unitsProfit": 22.7273,
+      "roi": 0.1321
     },
     "NBA:threes": {
       "bets": 290,
@@ -149,23 +149,23 @@
       "roi": -0.2198
     },
     "NHL:points": {
-      "bets": 1575,
-      "wins": 962,
-      "losses": 613,
+      "bets": 1579,
+      "wins": 964,
+      "losses": 615,
       "pushes": 0,
-      "hitRate": 0.6108,
-      "unitsProfit": 261.5455,
-      "roi": 0.1661
+      "hitRate": 0.6105,
+      "unitsProfit": 261.3636,
+      "roi": 0.1655
     },
     "NHL:sog": {
-      "bets": 1103,
+      "bets": 1105,
       "wins": 685,
-      "losses": 418,
+      "losses": 420,
       "pushes": 0,
-      "hitRate": 0.621,
-      "unitsProfit": 204.7273,
-      "roi": 0.1856
+      "hitRate": 0.6199,
+      "unitsProfit": 202.7273,
+      "roi": 0.1835
     }
   },
-  "generatedAt": "2026-12-19T21:28:42Z"
+  "generatedAt": "2026-12-19T22:44:07Z"
 }
