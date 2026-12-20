@@ -3611,25 +3611,6 @@
       "text": "Joe Burrow has 986 career rushing yards and averages 10.69 per game. Needs 14 more for 1,000. That is inside 1.5× the average (16.04)."
     },
     {
-      "id": "story-nfl-4429022-career-receptions-100",
-      "kind": "career",
-      "sport": "NFL",
-      "slateDate": "2026-12-20",
-      "playerId": "4429022",
-      "player": "Kayshon Boutte",
-      "team": "HOU",
-      "opponent": "JAX",
-      "gameId": "401873132",
-      "stat": "receptions",
-      "statLabel": "receptions",
-      "have": 99,
-      "need": 1,
-      "target": 100,
-      "average": 2.1,
-      "source": "ESPN season rows summed",
-      "text": "Kayshon Boutte has 99 career receptions and averages 2.1 per game. Needs 1 more for 100. That is inside 1.5× the average (3.15)."
-    },
-    {
       "id": "story-nfl-4635008-career-receptions-100",
       "kind": "career",
       "sport": "NFL",
@@ -7882,6 +7863,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2026-12-20T16:32:39Z",
-  "updatedAtCt": "Dec 20, 10:32 AM CT"
+  "updatedAt": "2026-12-20T17:34:40Z",
+  "updatedAtCt": "Dec 20, 11:34 AM CT"
 }

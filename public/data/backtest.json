@@ -2,13 +2,13 @@
   "label": "Walk-forward model check",
   "disclaimer": "Replayed this season's prior games for players on today's slate, using only games already played. Opponent defense and teammate injuries are not applied. Flat 1 unit at -110 is a hypothetical price, not money that was bet. This is not the live receipt record.",
   "overall": {
-    "bets": 4118,
-    "wins": 2418,
-    "losses": 1700,
+    "bets": 4103,
+    "wins": 2412,
+    "losses": 1691,
     "pushes": 0,
-    "hitRate": 0.5872,
-    "unitsProfit": 498.1818,
-    "roi": 0.121
+    "hitRate": 0.5879,
+    "unitsProfit": 501.7273,
+    "roi": 0.1223
   },
   "bySport": {
     "NBA": {
@@ -21,13 +21,13 @@
       "roi": 0.0848
     },
     "NHL": {
-      "bets": 2756,
-      "wins": 1642,
-      "losses": 1114,
+      "bets": 2741,
+      "wins": 1636,
+      "losses": 1105,
       "pushes": 0,
-      "hitRate": 0.5958,
-      "unitsProfit": 378.7273,
-      "roi": 0.1374
+      "hitRate": 0.5969,
+      "unitsProfit": 382.2727,
+      "roi": 0.1395
     },
     "NFL": {
       "bets": 65,
@@ -131,13 +131,13 @@
       "roi": 0.1455
     },
     "NHL:assists": {
-      "bets": 461,
+      "bets": 457,
       "wins": 236,
-      "losses": 225,
+      "losses": 221,
       "pushes": 0,
-      "hitRate": 0.5119,
-      "unitsProfit": -10.4545,
-      "roi": -0.0227
+      "hitRate": 0.5164,
+      "unitsProfit": -6.4545,
+      "roi": -0.0141
     },
     "NHL:goals": {
       "bets": 73,
@@ -149,23 +149,23 @@
       "roi": -0.32
     },
     "NHL:points": {
-      "bets": 1360,
-      "wins": 858,
-      "losses": 502,
+      "bets": 1351,
+      "wins": 853,
+      "losses": 498,
       "pushes": 0,
-      "hitRate": 0.6309,
-      "unitsProfit": 278.0,
-      "roi": 0.2044
+      "hitRate": 0.6314,
+      "unitsProfit": 277.4545,
+      "roi": 0.2054
     },
     "NHL:sog": {
-      "bets": 862,
-      "wins": 522,
-      "losses": 340,
+      "bets": 860,
+      "wins": 521,
+      "losses": 339,
       "pushes": 0,
-      "hitRate": 0.6056,
-      "unitsProfit": 134.5455,
-      "roi": 0.1561
+      "hitRate": 0.6058,
+      "unitsProfit": 134.6364,
+      "roi": 0.1566
     }
   },
-  "generatedAt": "2026-12-20T16:32:39Z"
+  "generatedAt": "2026-12-20T17:34:40Z"
 }

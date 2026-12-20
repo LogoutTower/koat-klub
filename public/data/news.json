@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T16:32:39Z",
-  "updatedAtCt": "Dec 20, 10:32 AM CT",
+  "updatedAt": "2026-12-20T17:34:40Z",
+  "updatedAtCt": "Dec 20, 11:34 AM CT",
   "source": "ESPN public injury and news feeds",
   "sports": {
     "NBA": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-20T16:32:39Z",
-      "updatedAtCt": "Dec 20, 10:32 AM CT",
+      "updatedAt": "2026-12-20T17:34:40Z",
+      "updatedAtCt": "Dec 20, 11:34 AM CT",
       "note": null,
       "injuries": [
         {
@@ -891,6 +891,16 @@
           "updatedCt": "Tue 2:17 PM CT"
         },
         {
+          "id": "injury-nba-phi-dominickbarlow",
+          "team": "PHI",
+          "teamName": "Philadelphia 76ers",
+          "player": "Dominick Barlow",
+          "status": "Day-to-day",
+          "injury": "Illness",
+          "updated": "2026-12-20T17:16Z",
+          "updatedCt": "Sun 11:16 AM CT"
+        },
+        {
           "id": "injury-nba-phi-jabariwalker",
           "team": "PHI",
           "teamName": "Philadelphia 76ers",
@@ -899,6 +909,16 @@
           "injury": "Illness",
           "updated": "2026-12-18T04:18Z",
           "updatedCt": "Thu 10:18 PM CT"
+        },
+        {
+          "id": "injury-nba-phi-joelembiid",
+          "team": "PHI",
+          "teamName": "Philadelphia 76ers",
+          "player": "Joel Embiid",
+          "status": "Day-to-day",
+          "injury": "Ankle",
+          "updated": "2026-12-20T17:13Z",
+          "updatedCt": "Sun 11:13 AM CT"
         },
         {
           "id": "injury-nba-phx-collingillespie",
@@ -937,8 +957,8 @@
           "player": "Luke Kennard",
           "status": "Out",
           "injury": "Back Sprain",
-          "updated": "2026-12-20T16:02Z",
-          "updatedCt": "Sun 10:02 AM CT"
+          "updated": "2026-12-20T17:16Z",
+          "updatedCt": "Sun 11:16 AM CT"
         },
         {
           "id": "injury-nba-phx-markwilliams",
@@ -1295,8 +1315,8 @@
     "NHL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-20T16:32:39Z",
-      "updatedAtCt": "Dec 20, 10:32 AM CT",
+      "updatedAt": "2026-12-20T17:34:40Z",
+      "updatedAtCt": "Dec 20, 11:34 AM CT",
       "note": null,
       "injuries": [
         {
@@ -1364,10 +1384,10 @@
           "team": "BOS",
           "teamName": "Boston Bruins",
           "player": "Will Borgen",
-          "status": "Day-to-day",
+          "status": "Out",
           "injury": "Undisclosed",
-          "updated": "2026-12-20T12:51Z",
-          "updatedCt": "Sun 6:51 AM CT"
+          "updated": "2026-12-20T17:06Z",
+          "updatedCt": "Sun 11:06 AM CT"
         },
         {
           "id": "injury-nhl-buf-jasonzucker",
@@ -1520,16 +1540,6 @@
           "updatedCt": "Wed 8:01 PM CT"
         },
         {
-          "id": "injury-nhl-dal-lianbichsel",
-          "team": "DAL",
-          "teamName": "Dallas Stars",
-          "player": "Lian Bichsel",
-          "status": "IR",
-          "injury": "Lower Body",
-          "updated": "2026-12-07T18:32Z",
-          "updatedCt": "Mon 12:32 PM CT"
-        },
-        {
           "id": "injury-nhl-dal-mattduchene",
           "team": "DAL",
           "teamName": "Dallas Stars",
@@ -1544,10 +1554,10 @@
           "team": "DAL",
           "teamName": "Dallas Stars",
           "player": "Mikko Rantanen",
-          "status": "Day-to-day",
+          "status": "IR",
           "injury": "Upper Body",
-          "updated": "2026-12-20T04:02Z",
-          "updatedCt": "Sat 10:02 PM CT"
+          "updated": "2026-12-20T17:25Z",
+          "updatedCt": "Sun 11:25 AM CT"
         },
         {
           "id": "injury-nhl-dal-nilslundkvist",
@@ -2292,6 +2302,15 @@
       ],
       "headlines": [
         {
+          "id": "headline-50838285",
+          "headline": "Drake Batherson scores 2 to spark Senators over Blackhawks 5-2 and a series split in Germany",
+          "blurb": "Tim Stutzle scored in his home country and Drake Batherson added two more goals Sunday to give the Ottawa Senators a 5-2 victory over the Chicago Blackhawks and a split in the…",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/recap?gameId=401891811",
+          "published": "2026-12-20T16:50:32Z",
+          "timeCt": "Sun 10:50 AM CT"
+        },
+        {
           "id": "headline-50838000",
           "headline": "Chicago Blackhawks vs. Ottawa Senators: Game Highlights",
           "blurb": null,
@@ -2306,8 +2325,8 @@
           "blurb": "Former NHL goaltender Antti Niemi, who backstopped the Blackhawks to their first Stanley Cup title in nearly five decades, has died at age 43.",
           "source": "ESPN",
           "url": "https://www.espn.com/nhl/story/_/id/50837060/former-nhl-goaltender-antti-niemi-dies-age-43",
-          "published": "2026-12-20T16:16:11Z",
-          "timeCt": "Sun 10:16 AM CT"
+          "published": "2026-12-20T17:19:51Z",
+          "timeCt": "Sun 11:19 AM CT"
         },
         {
           "id": "headline-50827932",
@@ -2389,23 +2408,14 @@
           "url": "https://www.espn.com/nhl/preview?gameId=401892982",
           "published": "2026-12-20T09:11:36Z",
           "timeCt": "Sun 3:11 AM CT"
-        },
-        {
-          "id": "headline-50836247",
-          "headline": "Maple Leafs bring 4-game losing streak into matchup with the Capitals",
-          "blurb": "Washington Capitals (18-15, in the Metropolitan Division) vs. Toronto Maple Leafs (12-19-6, in the Atlantic Division)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/preview?gameId=401892978",
-          "published": "2026-12-20T09:11:34Z",
-          "timeCt": "Sun 3:11 AM CT"
         }
       ]
     },
     "NFL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-20T16:32:39Z",
-      "updatedAtCt": "Dec 20, 10:32 AM CT",
+      "updatedAt": "2026-12-20T17:34:40Z",
+      "updatedAtCt": "Dec 20, 11:34 AM CT",
       "note": null,
       "injuries": [
         {
@@ -2669,24 +2679,14 @@
           "updatedCt": "Sun 5:53 PM CT"
         },
         {
-          "id": "injury-nfl-atl-bijanrobinson",
-          "team": "ATL",
-          "teamName": "Atlanta Falcons",
-          "player": "Bijan Robinson",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-13T21:48Z",
-          "updatedCt": "Sun 3:48 PM CT"
-        },
-        {
           "id": "injury-nfl-atl-billybowman",
           "team": "ATL",
           "teamName": "Atlanta Falcons",
           "player": "Billy Bowman Jr.",
           "status": "Out",
           "injury": "Hamstring",
-          "updated": "2026-12-19T01:53Z",
-          "updatedCt": "Fri 7:53 PM CT"
+          "updated": "2026-12-20T16:44Z",
+          "updatedCt": "Sun 10:44 AM CT"
         },
         {
           "id": "injury-nfl-atl-brandondorlus",
@@ -2733,10 +2733,10 @@
           "team": "ATL",
           "teamName": "Atlanta Falcons",
           "player": "Cameron Williams",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-17T01:49Z",
-          "updatedCt": "Wed 7:49 PM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:44Z",
+          "updatedCt": "Sun 10:44 AM CT"
         },
         {
           "id": "injury-nfl-atl-danieljones",
@@ -2753,20 +2753,10 @@
           "team": "ATL",
           "teamName": "Atlanta Falcons",
           "player": "DeMarcco Hellams",
-          "status": "Questionable",
-          "injury": "Foot",
-          "updated": "2026-12-18T22:55Z",
-          "updatedCt": "Fri 4:55 PM CT"
-        },
-        {
-          "id": "injury-nfl-atl-drakelondon",
-          "team": "ATL",
-          "teamName": "Atlanta Falcons",
-          "player": "Drake London",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-13T21:51Z",
-          "updatedCt": "Sun 3:51 PM CT"
+          "updated": "2026-12-20T17:16Z",
+          "updatedCt": "Sun 11:16 AM CT"
         },
         {
           "id": "injury-nfl-atl-gervondexter",
@@ -2777,6 +2767,16 @@
           "injury": null,
           "updated": "2026-12-18T18:50Z",
           "updatedCt": "Fri 12:50 PM CT"
+        },
+        {
+          "id": "injury-nfl-atl-jackstrand",
+          "team": "ATL",
+          "teamName": "Atlanta Falcons",
+          "player": "Jack Strand",
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:44Z",
+          "updatedCt": "Sun 10:44 AM CT"
         },
         {
           "id": "injury-nfl-atl-jahandotson",
@@ -2799,6 +2799,16 @@
           "updatedCt": "Mon 8:25 PM CT"
         },
         {
+          "id": "injury-nfl-atl-jammiller",
+          "team": "ATL",
+          "teamName": "Atlanta Falcons",
+          "player": "Jam Miller",
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:44Z",
+          "updatedCt": "Sun 10:44 AM CT"
+        },
+        {
           "id": "injury-nfl-atl-jamalhill",
           "team": "ATL",
           "teamName": "Atlanta Falcons",
@@ -2813,10 +2823,10 @@
           "team": "ATL",
           "teamName": "Atlanta Falcons",
           "player": "Josh Woods",
-          "status": "Questionable",
-          "injury": "Back",
-          "updated": "2026-12-17T20:18Z",
-          "updatedCt": "Thu 2:18 PM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T16:44Z",
+          "updatedCt": "Sun 10:44 AM CT"
         },
         {
           "id": "injury-nfl-atl-kendaldaniels",
@@ -2853,30 +2863,30 @@
           "team": "ATL",
           "teamName": "Atlanta Falcons",
           "player": "LaCale London",
-          "status": "Questionable",
-          "injury": "Hip",
-          "updated": "2026-12-18T23:00Z",
-          "updatedCt": "Fri 5:00 PM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T17:18Z",
+          "updatedCt": "Sun 11:18 AM CT"
         },
         {
           "id": "injury-nfl-atl-olamidezaccheaus",
           "team": "ATL",
           "teamName": "Atlanta Falcons",
           "player": "Olamide Zaccheaus",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-16T02:19Z",
-          "updatedCt": "Tue 8:19 PM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:52Z",
+          "updatedCt": "Sun 10:52 AM CT"
         },
         {
           "id": "injury-nfl-atl-robertlongerbeam",
           "team": "ATL",
           "teamName": "Atlanta Falcons",
           "player": "Robert Longerbeam",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:26Z",
-          "updatedCt": "Mon 10:26 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:44Z",
+          "updatedCt": "Sun 10:44 AM CT"
         },
         {
           "id": "injury-nfl-atl-sydneybrown",
@@ -2913,10 +2923,10 @@
           "team": "BAL",
           "teamName": "Baltimore Ravens",
           "player": "Adam Randall",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:27Z",
-          "updatedCt": "Mon 10:27 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:40Z",
+          "updatedCt": "Sun 10:40 AM CT"
         },
         {
           "id": "injury-nfl-bal-adisaisaac",
@@ -2933,10 +2943,10 @@
           "team": "BAL",
           "teamName": "Baltimore Ravens",
           "player": "Aeneas Peebles",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:27Z",
-          "updatedCt": "Mon 10:27 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:32Z",
+          "updatedCt": "Sun 10:32 AM CT"
         },
         {
           "id": "injury-nfl-bal-bilhalkone",
@@ -2989,14 +2999,14 @@
           "updatedCt": "Sat 6:26 PM CT"
         },
         {
-          "id": "injury-nfl-bal-jakobilane",
+          "id": "injury-nfl-bal-emeryjones",
           "team": "BAL",
           "teamName": "Baltimore Ravens",
-          "player": "Ja'Kobi Lane",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T01:26Z",
-          "updatedCt": "Sun 7:26 PM CT"
+          "player": "Emery Jones Jr.",
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:32Z",
+          "updatedCt": "Sun 10:32 AM CT"
         },
         {
           "id": "injury-nfl-bal-jacobybrissett",
@@ -3013,20 +3023,10 @@
           "team": "BAL",
           "teamName": "Baltimore Ravens",
           "player": "John Jenkins",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:27Z",
-          "updatedCt": "Mon 10:27 AM CT"
-        },
-        {
-          "id": "injury-nfl-bal-joshcuevas",
-          "team": "BAL",
-          "teamName": "Baltimore Ravens",
-          "player": "Josh Cuevas",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T01:13Z",
-          "updatedCt": "Sun 7:13 PM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:32Z",
+          "updatedCt": "Sun 10:32 AM CT"
         },
         {
           "id": "injury-nfl-bal-justicehill",
@@ -3045,8 +3045,8 @@
           "player": "Keyon Martin",
           "status": "Out",
           "injury": "Concussion",
-          "updated": "2026-12-19T02:04Z",
-          "updatedCt": "Fri 8:04 PM CT"
+          "updated": "2026-12-20T16:32Z",
+          "updatedCt": "Sun 10:32 AM CT"
         },
         {
           "id": "injury-nfl-bal-lamarjackson",
@@ -3083,10 +3083,10 @@
           "team": "BAL",
           "teamName": "Baltimore Ravens",
           "player": "Mike Green",
-          "status": "Questionable",
-          "injury": "Foot",
-          "updated": "2026-12-19T00:38Z",
-          "updatedCt": "Fri 6:38 PM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T16:44Z",
+          "updatedCt": "Sun 10:44 AM CT"
         },
         {
           "id": "injury-nfl-bal-natewiggins",
@@ -3095,8 +3095,8 @@
           "player": "Nate Wiggins",
           "status": "Out",
           "injury": "Concussion",
-          "updated": "2026-12-18T22:43Z",
-          "updatedCt": "Fri 4:43 PM CT"
+          "updated": "2026-12-20T16:32Z",
+          "updatedCt": "Sun 10:32 AM CT"
         },
         {
           "id": "injury-nfl-bal-nnamdimadubuike",
@@ -3129,6 +3129,16 @@
           "updatedCt": "Wed 4:14 PM CT"
         },
         {
+          "id": "injury-nfl-bal-rayshawnjenkins",
+          "team": "BAL",
+          "teamName": "Baltimore Ravens",
+          "player": "Rayshawn Jenkins",
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:32Z",
+          "updatedCt": "Sun 10:32 AM CT"
+        },
+        {
           "id": "injury-nfl-bal-treyhendrickson",
           "team": "BAL",
           "teamName": "Baltimore Ravens",
@@ -3143,10 +3153,10 @@
           "team": "BAL",
           "teamName": "Baltimore Ravens",
           "player": "Tyler Loop",
-          "status": "Questionable",
-          "injury": "Groin",
-          "updated": "2026-12-19T21:33Z",
-          "updatedCt": "Sat 3:33 PM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T16:33Z",
+          "updatedCt": "Sun 10:33 AM CT"
         },
         {
           "id": "injury-nfl-bal-zayflowers",
@@ -3195,8 +3205,8 @@
           "player": "Dawson Knox",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-15T05:54Z",
-          "updatedCt": "Mon 11:54 PM CT"
+          "updated": "2026-12-20T16:23Z",
+          "updatedCt": "Sun 10:23 AM CT"
         },
         {
           "id": "injury-nfl-buf-deealford",
@@ -3385,8 +3395,8 @@
           "player": "Ty Johnson",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-15T05:49Z",
-          "updatedCt": "Mon 11:49 PM CT"
+          "updated": "2026-12-20T16:19Z",
+          "updatedCt": "Sun 10:19 AM CT"
         },
         {
           "id": "injury-nfl-buf-tylerbass",
@@ -3443,20 +3453,20 @@
           "team": "CAR",
           "teamName": "Carolina Panthers",
           "player": "Damien Lewis",
-          "status": "Questionable",
-          "injury": "Ankle",
-          "updated": "2026-12-19T02:11Z",
-          "updatedCt": "Fri 8:11 PM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T16:42Z",
+          "updatedCt": "Sun 10:42 AM CT"
         },
         {
           "id": "injury-nfl-car-darrenwaller",
           "team": "CAR",
           "teamName": "Carolina Panthers",
           "player": "Darren Waller",
-          "status": "Doubtful",
+          "status": "Out",
           "injury": "Knee Soreness",
-          "updated": "2026-12-18T18:03Z",
-          "updatedCt": "Fri 12:03 PM CT"
+          "updated": "2026-12-20T16:41Z",
+          "updatedCt": "Sun 10:41 AM CT"
         },
         {
           "id": "injury-nfl-car-davidmoore",
@@ -3485,8 +3495,8 @@
           "player": "Devin Lloyd",
           "status": "Out",
           "injury": "Groin Strain",
-          "updated": "2026-12-15T15:42Z",
-          "updatedCt": "Tue 9:42 AM CT"
+          "updated": "2026-12-20T16:42Z",
+          "updatedCt": "Sun 10:42 AM CT"
         },
         {
           "id": "injury-nfl-car-feleipefranks",
@@ -3503,10 +3513,10 @@
           "team": "CAR",
           "teamName": "Carolina Panthers",
           "player": "Haynes King",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:28Z",
-          "updatedCt": "Mon 10:28 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T17:07Z",
+          "updatedCt": "Sun 11:07 AM CT"
         },
         {
           "id": "injury-nfl-car-ikemekwonu",
@@ -3585,8 +3595,8 @@
           "player": "Patrick Jones II",
           "status": "Out",
           "injury": "Ankle",
-          "updated": "2026-12-19T01:47Z",
-          "updatedCt": "Fri 7:47 PM CT"
+          "updated": "2026-12-20T16:42Z",
+          "updatedCt": "Sun 10:42 AM CT"
         },
         {
           "id": "injury-nfl-car-ryanfitzgerald",
@@ -3603,20 +3613,20 @@
           "team": "CAR",
           "teamName": "Carolina Panthers",
           "player": "Sam Hecht",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:28Z",
-          "updatedCt": "Mon 10:28 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:42Z",
+          "updatedCt": "Sun 10:42 AM CT"
         },
         {
           "id": "injury-nfl-car-terahedwards",
           "team": "CAR",
           "teamName": "Carolina Panthers",
           "player": "TeRah Edwards",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:28Z",
-          "updatedCt": "Mon 10:28 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:42Z",
+          "updatedCt": "Sun 10:42 AM CT"
         },
         {
           "id": "injury-nfl-car-tetairoamcmillan",
@@ -3819,6 +3829,16 @@
           "updatedCt": "Sat 5:52 PM CT"
         },
         {
+          "id": "injury-nfl-chi-kalifraymond",
+          "team": "CHI",
+          "teamName": "Chicago Bears",
+          "player": "Kalif Raymond",
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T16:27Z",
+          "updatedCt": "Sun 10:27 AM CT"
+        },
+        {
           "id": "injury-nfl-chi-kylemonangai",
           "team": "CHI",
           "teamName": "Chicago Bears",
@@ -3857,16 +3877,6 @@
           "injury": "Foot",
           "updated": "2026-12-19T21:52Z",
           "updatedCt": "Sat 3:52 PM CT"
-        },
-        {
-          "id": "injury-nfl-chi-qadirismail",
-          "team": "CHI",
-          "teamName": "Chicago Bears",
-          "player": "Qadir Ismail",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-15T00:11Z",
-          "updatedCt": "Mon 6:11 PM CT"
         },
         {
           "id": "injury-nfl-chi-romeodunze",
@@ -3953,20 +3963,10 @@
           "team": "CIN",
           "teamName": "Cincinnati Bengals",
           "player": "Brian Parker II",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:30Z",
-          "updatedCt": "Mon 10:30 AM CT"
-        },
-        {
-          "id": "injury-nfl-cin-bryancook",
-          "team": "CIN",
-          "teamName": "Cincinnati Bengals",
-          "player": "Bryan Cook",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-02T03:39Z",
-          "updatedCt": "Tue 9:39 PM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:36Z",
+          "updatedCt": "Sun 10:36 AM CT"
         },
         {
           "id": "injury-nfl-cin-chasebrown",
@@ -4069,14 +4069,24 @@
           "updatedCt": "Tue 8:20 PM CT"
         },
         {
+          "id": "injury-nfl-cin-jacobbayer",
+          "team": "CIN",
+          "teamName": "Cincinnati Bengals",
+          "player": "Jacob Bayer",
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:36Z",
+          "updatedCt": "Sun 10:36 AM CT"
+        },
+        {
           "id": "injury-nfl-cin-jalendavis",
           "team": "CIN",
           "teamName": "Cincinnati Bengals",
           "player": "Jalen Davis",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:30Z",
-          "updatedCt": "Mon 10:30 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:36Z",
+          "updatedCt": "Sun 10:36 AM CT"
         },
         {
           "id": "injury-nfl-cin-joeburrow",
@@ -4093,10 +4103,10 @@
           "team": "CIN",
           "teamName": "Cincinnati Bengals",
           "player": "Landon Robinson",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:30Z",
-          "updatedCt": "Mon 10:30 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:36Z",
+          "updatedCt": "Sun 10:36 AM CT"
         },
         {
           "id": "injury-nfl-cin-mikegesicki",
@@ -4113,10 +4123,10 @@
           "team": "CIN",
           "teamName": "Cincinnati Bengals",
           "player": "Mitchell Tinsley",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-13T16:49Z",
-          "updatedCt": "Sun 10:49 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:36Z",
+          "updatedCt": "Sun 10:36 AM CT"
         },
         {
           "id": "injury-nfl-cin-orenburks",
@@ -4133,10 +4143,10 @@
           "team": "CIN",
           "teamName": "Cincinnati Bengals",
           "player": "Samaje Perine",
-          "status": "Questionable",
-          "injury": "Hip",
-          "updated": "2026-12-20T13:10Z",
-          "updatedCt": "Sun 7:10 AM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T16:42Z",
+          "updatedCt": "Sun 10:42 AM CT"
         },
         {
           "id": "injury-nfl-cin-tahjbrooks",
@@ -4173,10 +4183,10 @@
           "team": "CLE",
           "teamName": "Cleveland Browns",
           "player": "Denzel Boston",
-          "status": "Questionable",
-          "injury": "Quadriceps",
-          "updated": "2026-12-20T12:08Z",
-          "updatedCt": "Sun 6:08 AM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T16:34Z",
+          "updatedCt": "Sun 10:34 AM CT"
         },
         {
           "id": "injury-nfl-cle-derekbarnett",
@@ -4243,10 +4253,10 @@
           "team": "CLE",
           "teamName": "Cleveland Browns",
           "player": "Isaiah Bond",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-13T16:49Z",
-          "updatedCt": "Sun 10:49 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:53Z",
+          "updatedCt": "Sun 10:53 AM CT"
         },
         {
           "id": "injury-nfl-cle-isaiahmcguire",
@@ -4283,10 +4293,10 @@
           "team": "CLE",
           "teamName": "Cleveland Browns",
           "player": "Justin Jefferson",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:30Z",
-          "updatedCt": "Mon 10:30 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:36Z",
+          "updatedCt": "Sun 10:36 AM CT"
         },
         {
           "id": "injury-nfl-cle-kcconcepcion",
@@ -4325,18 +4335,18 @@
           "player": "Mike Hall Jr.",
           "status": "Out",
           "injury": "Concussion",
-          "updated": "2026-12-19T01:59Z",
-          "updatedCt": "Fri 7:59 PM CT"
+          "updated": "2026-12-20T16:36Z",
+          "updatedCt": "Sun 10:36 AM CT"
         },
         {
           "id": "injury-nfl-cle-parkerbrailsford",
           "team": "CLE",
           "teamName": "Cleveland Browns",
           "player": "Parker Brailsford",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:30Z",
-          "updatedCt": "Mon 10:30 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:36Z",
+          "updatedCt": "Sun 10:36 AM CT"
         },
         {
           "id": "injury-nfl-cle-quinshonjudkins",
@@ -4345,8 +4355,8 @@
           "player": "Quinshon Judkins",
           "status": "Out",
           "injury": "Concussion",
-          "updated": "2026-12-18T17:14Z",
-          "updatedCt": "Fri 11:14 AM CT"
+          "updated": "2026-12-20T16:36Z",
+          "updatedCt": "Sun 10:36 AM CT"
         },
         {
           "id": "injury-nfl-cle-raheimsanders",
@@ -4373,20 +4383,20 @@
           "team": "CLE",
           "teamName": "Cleveland Browns",
           "player": "Taylen Green",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-13T17:14Z",
-          "updatedCt": "Sun 11:14 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:36Z",
+          "updatedCt": "Sun 10:36 AM CT"
         },
         {
           "id": "injury-nfl-cle-torianopride",
           "team": "CLE",
           "teamName": "Cleveland Browns",
           "player": "Toriano Pride Jr.",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:30Z",
-          "updatedCt": "Mon 10:30 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:36Z",
+          "updatedCt": "Sun 10:36 AM CT"
         },
         {
           "id": "injury-nfl-cle-tylanwallace",
@@ -5163,20 +5173,10 @@
           "team": "GB",
           "teamName": "Green Bay Packers",
           "player": "Aaron Banks",
-          "status": "Questionable",
+          "status": "Out",
           "injury": "Elbow",
-          "updated": "2026-12-19T02:49Z",
-          "updatedCt": "Fri 8:49 PM CT"
-        },
-        {
-          "id": "injury-nfl-gb-anthonycampbell",
-          "team": "GB",
-          "teamName": "Green Bay Packers",
-          "player": "Anthony Campbell",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:32Z",
-          "updatedCt": "Mon 10:32 AM CT"
+          "updated": "2026-12-20T16:39Z",
+          "updatedCt": "Sun 10:39 AM CT"
         },
         {
           "id": "injury-nfl-gb-benjaminstjuste",
@@ -5195,8 +5195,8 @@
           "player": "Brandon Cisse",
           "status": "Out",
           "injury": "Ankle Sprain",
-          "updated": "2026-12-15T19:55Z",
-          "updatedCt": "Tue 1:55 PM CT"
+          "updated": "2026-12-20T16:39Z",
+          "updatedCt": "Sun 10:39 AM CT"
         },
         {
           "id": "injury-nfl-gb-chrisbrooks",
@@ -5233,10 +5233,10 @@
           "team": "GB",
           "teamName": "Green Bay Packers",
           "player": "Donovan Jennings",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:32Z",
-          "updatedCt": "Mon 10:32 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:39Z",
+          "updatedCt": "Sun 10:39 AM CT"
         },
         {
           "id": "injury-nfl-gb-drakedabney",
@@ -5253,10 +5253,10 @@
           "team": "GB",
           "teamName": "Green Bay Packers",
           "player": "Jager Burton",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:32Z",
-          "updatedCt": "Mon 10:32 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:39Z",
+          "updatedCt": "Sun 10:39 AM CT"
         },
         {
           "id": "injury-nfl-gb-jonnusmith",
@@ -5303,10 +5303,10 @@
           "team": "GB",
           "teamName": "Green Bay Packers",
           "player": "Kamal Hadden",
-          "status": "Questionable",
-          "injury": "Hamstring",
-          "updated": "2026-12-18T22:02Z",
-          "updatedCt": "Fri 4:02 PM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T16:39Z",
+          "updatedCt": "Sun 10:39 AM CT"
         },
         {
           "id": "injury-nfl-gb-karlbrooks",
@@ -5327,6 +5327,16 @@
           "injury": null,
           "updated": "2026-12-19T01:38Z",
           "updatedCt": "Fri 7:38 PM CT"
+        },
+        {
+          "id": "injury-nfl-gb-marshawnlloyd",
+          "team": "GB",
+          "teamName": "Green Bay Packers",
+          "player": "MarShawn Lloyd",
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:39Z",
+          "updatedCt": "Sun 10:39 AM CT"
         },
         {
           "id": "injury-nfl-gb-markredman",
@@ -5363,20 +5373,20 @@
           "team": "GB",
           "teamName": "Green Bay Packers",
           "player": "Skyy Moore",
-          "status": "Questionable",
-          "injury": "Ribs",
-          "updated": "2026-12-19T01:31Z",
-          "updatedCt": "Fri 7:31 PM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T17:01Z",
+          "updatedCt": "Sun 11:01 AM CT"
         },
         {
           "id": "injury-nfl-gb-tannerarkin",
           "team": "GB",
           "teamName": "Green Bay Packers",
           "player": "Tanner Arkin",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-17T00:28Z",
-          "updatedCt": "Wed 6:28 PM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T17:04Z",
+          "updatedCt": "Sun 11:04 AM CT"
         },
         {
           "id": "injury-nfl-gb-treysmack",
@@ -5413,10 +5423,10 @@
           "team": "HOU",
           "teamName": "Houston Texans",
           "player": "Aireontae Ersery",
-          "status": "Questionable",
-          "injury": "Groin Strain",
-          "updated": "2026-12-19T02:34Z",
-          "updatedCt": "Fri 8:34 PM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T16:34Z",
+          "updatedCt": "Sun 10:34 AM CT"
         },
         {
           "id": "injury-nfl-hou-blakefisher",
@@ -5453,10 +5463,10 @@
           "team": "HOU",
           "teamName": "Houston Texans",
           "player": "Christian Barmore",
-          "status": "Questionable",
-          "injury": "Knee",
-          "updated": "2026-12-20T15:15Z",
-          "updatedCt": "Sun 9:15 AM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T17:22Z",
+          "updatedCt": "Sun 11:22 AM CT"
         },
         {
           "id": "injury-nfl-hou-daltonschultz",
@@ -5475,8 +5485,8 @@
           "player": "Ed Ingram",
           "status": "Out",
           "injury": "Ankle",
-          "updated": "2026-12-19T02:32Z",
-          "updatedCt": "Fri 8:32 PM CT"
+          "updated": "2026-12-20T16:34Z",
+          "updatedCt": "Sun 10:34 AM CT"
         },
         {
           "id": "injury-nfl-hou-emaridemercado",
@@ -5493,20 +5503,20 @@
           "team": "HOU",
           "teamName": "Houston Texans",
           "player": "Henry To'oTo'o",
-          "status": "Questionable",
-          "injury": "Hand",
-          "updated": "2026-12-20T00:15Z",
-          "updatedCt": "Sat 6:15 PM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T17:21Z",
+          "updatedCt": "Sun 11:21 AM CT"
         },
         {
           "id": "injury-nfl-hou-jakehansen",
           "team": "HOU",
           "teamName": "Houston Texans",
           "player": "Jake Hansen",
-          "status": "Questionable",
+          "status": "Out",
           "injury": "Back",
-          "updated": "2026-12-19T01:01Z",
-          "updatedCt": "Fri 7:01 PM CT"
+          "updated": "2026-12-20T16:34Z",
+          "updatedCt": "Sun 10:34 AM CT"
         },
         {
           "id": "injury-nfl-hou-jawharjordan",
@@ -5533,20 +5543,20 @@
           "team": "HOU",
           "teamName": "Houston Texans",
           "player": "Kayshon Boutte",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-17T00:09Z",
-          "updatedCt": "Wed 6:09 PM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:43Z",
+          "updatedCt": "Sun 10:43 AM CT"
         },
         {
           "id": "injury-nfl-hou-loganhall",
           "team": "HOU",
           "teamName": "Houston Texans",
           "player": "Logan Hall",
-          "status": "Questionable",
+          "status": "Out",
           "injury": "Knee",
-          "updated": "2026-12-16T23:10Z",
-          "updatedCt": "Wed 5:10 PM CT"
+          "updated": "2026-12-20T16:34Z",
+          "updatedCt": "Sun 10:34 AM CT"
         },
         {
           "id": "injury-nfl-hou-marlinklein",
@@ -5555,8 +5565,8 @@
           "player": "Marlin Klein",
           "status": "Out",
           "injury": "Concussion",
-          "updated": "2026-12-19T00:48Z",
-          "updatedCt": "Fri 6:48 PM CT"
+          "updated": "2026-12-20T16:34Z",
+          "updatedCt": "Sun 10:34 AM CT"
         },
         {
           "id": "injury-nfl-hou-marvinharrison",
@@ -5623,10 +5633,10 @@
           "team": "HOU",
           "teamName": "Houston Texans",
           "player": "Trent Brown",
-          "status": "Questionable",
-          "injury": "Finger Surgery",
-          "updated": "2026-12-19T02:33Z",
-          "updatedCt": "Fri 8:33 PM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T16:34Z",
+          "updatedCt": "Sun 10:34 AM CT"
         },
         {
           "id": "injury-nfl-hou-woodymarks",
@@ -5643,10 +5653,10 @@
           "team": "HOU",
           "teamName": "Houston Texans",
           "player": "Wyatt Teller",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:34Z",
-          "updatedCt": "Mon 10:34 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:34Z",
+          "updatedCt": "Sun 10:34 AM CT"
         },
         {
           "id": "injury-nfl-hou-xavierhutchinson",
@@ -5679,24 +5689,14 @@
           "updatedCt": "Sun 8:07 PM CT"
         },
         {
-          "id": "injury-nfl-ind-anthonyrichardson",
-          "team": "IND",
-          "teamName": "Indianapolis Colts",
-          "player": "Anthony Richardson Sr.",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-13T21:33Z",
-          "updatedCt": "Sun 3:33 PM CT"
-        },
-        {
           "id": "injury-nfl-ind-ardenkey",
           "team": "IND",
           "teamName": "Indianapolis Colts",
           "player": "Arden Key",
           "status": "Out",
           "injury": "Ankle",
-          "updated": "2026-12-18T22:34Z",
-          "updatedCt": "Fri 4:34 PM CT"
+          "updated": "2026-12-20T16:43Z",
+          "updatedCt": "Sun 10:43 AM CT"
         },
         {
           "id": "injury-nfl-ind-ashtondulin",
@@ -5735,18 +5735,18 @@
           "player": "Drew Ogletree",
           "status": "Out",
           "injury": "Knee",
-          "updated": "2026-12-18T22:28Z",
-          "updatedCt": "Fri 4:28 PM CT"
+          "updated": "2026-12-20T16:43Z",
+          "updatedCt": "Sun 10:43 AM CT"
         },
         {
           "id": "injury-nfl-ind-eastonkilty",
           "team": "IND",
           "teamName": "Indianapolis Colts",
           "player": "Easton Kilty",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:36Z",
-          "updatedCt": "Mon 10:36 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:43Z",
+          "updatedCt": "Sun 10:43 AM CT"
         },
         {
           "id": "injury-nfl-ind-harrisonbryant",
@@ -5763,20 +5763,10 @@
           "team": "IND",
           "teamName": "Indianapolis Colts",
           "player": "Johnathan Edwards",
-          "status": "Questionable",
-          "injury": "Illness",
-          "updated": "2026-12-18T23:43Z",
-          "updatedCt": "Fri 5:43 PM CT"
-        },
-        {
-          "id": "injury-nfl-ind-jonathantaylor",
-          "team": "IND",
-          "teamName": "Indianapolis Colts",
-          "player": "Jonathan Taylor",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-13T21:26Z",
-          "updatedCt": "Sun 3:26 PM CT"
+          "updated": "2026-12-20T16:43Z",
+          "updatedCt": "Sun 10:43 AM CT"
         },
         {
           "id": "injury-nfl-ind-justinwalley",
@@ -5803,10 +5793,10 @@
           "team": "IND",
           "teamName": "Indianapolis Colts",
           "player": "Kenneth Harris",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-20T01:20Z",
-          "updatedCt": "Sat 7:20 PM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:43Z",
+          "updatedCt": "Sun 10:43 AM CT"
         },
         {
           "id": "injury-nfl-ind-laquontreadwell",
@@ -5869,6 +5859,16 @@
           "updatedCt": "Fri 2:39 PM CT"
         },
         {
+          "id": "injury-nfl-ind-shanebuechele",
+          "team": "IND",
+          "teamName": "Indianapolis Colts",
+          "player": "Shane Buechele",
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T17:06Z",
+          "updatedCt": "Sun 11:06 AM CT"
+        },
+        {
           "id": "injury-nfl-ind-spencershrader",
           "team": "IND",
           "teamName": "Indianapolis Colts",
@@ -5877,6 +5877,16 @@
           "injury": null,
           "updated": "2026-12-19T17:05Z",
           "updatedCt": "Sat 11:05 AM CT"
+        },
+        {
+          "id": "injury-nfl-ind-timsmith",
+          "team": "IND",
+          "teamName": "Indianapolis Colts",
+          "player": "Tim Smith",
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:43Z",
+          "updatedCt": "Sun 10:43 AM CT"
         },
         {
           "id": "injury-nfl-ind-tylerwarren",
@@ -5893,10 +5903,10 @@
           "team": "IND",
           "teamName": "Indianapolis Colts",
           "player": "Wanya Morris",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:36Z",
-          "updatedCt": "Mon 10:36 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:43Z",
+          "updatedCt": "Sun 10:43 AM CT"
         },
         {
           "id": "injury-nfl-ind-willmallory",
@@ -5913,10 +5923,10 @@
           "team": "JAX",
           "teamName": "Jacksonville Jaguars",
           "player": "Albert Regis",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-15T12:02Z",
-          "updatedCt": "Tue 6:02 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:39Z",
+          "updatedCt": "Sun 10:39 AM CT"
         },
         {
           "id": "injury-nfl-jax-ameerabdullah",
@@ -5973,20 +5983,20 @@
           "team": "JAX",
           "teamName": "Jacksonville Jaguars",
           "player": "Bryan Thomas Jr.",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-15T12:02Z",
-          "updatedCt": "Tue 6:02 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:39Z",
+          "updatedCt": "Sun 10:39 AM CT"
         },
         {
           "id": "injury-nfl-jax-cjwilliams",
           "team": "JAX",
           "teamName": "Jacksonville Jaguars",
           "player": "CJ Williams",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-15T12:02Z",
-          "updatedCt": "Tue 6:02 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:39Z",
+          "updatedCt": "Sun 10:39 AM CT"
         },
         {
           "id": "injury-nfl-jax-camlittle",
@@ -6053,10 +6063,10 @@
           "team": "JAX",
           "teamName": "Jacksonville Jaguars",
           "player": "Jalen Huskey",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-15T12:02Z",
-          "updatedCt": "Tue 6:02 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:39Z",
+          "updatedCt": "Sun 10:39 AM CT"
         },
         {
           "id": "injury-nfl-jax-jalenmcleod",
@@ -6065,8 +6075,8 @@
           "player": "Jalen McLeod",
           "status": "Out",
           "injury": "Concussion",
-          "updated": "2026-12-18T20:49Z",
-          "updatedCt": "Fri 2:49 PM CT"
+          "updated": "2026-12-20T16:39Z",
+          "updatedCt": "Sun 10:39 AM CT"
         },
         {
           "id": "injury-nfl-jax-joshcameron",
@@ -6083,10 +6093,10 @@
           "team": "JAX",
           "teamName": "Jacksonville Jaguars",
           "player": "Kaevon Merriweather",
-          "status": "Questionable",
+          "status": "Out",
           "injury": "Foot",
-          "updated": "2026-12-18T20:50Z",
-          "updatedCt": "Fri 2:50 PM CT"
+          "updated": "2026-12-20T16:58Z",
+          "updatedCt": "Sun 10:58 AM CT"
         },
         {
           "id": "injury-nfl-jax-lequintallen",
@@ -7169,6 +7179,16 @@
           "updatedCt": "Wed 7:56 PM CT"
         },
         {
+          "id": "injury-nfl-mia-bradycook",
+          "team": "MIA",
+          "teamName": "Miami Dolphins",
+          "player": "Brady Cook",
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T17:13Z",
+          "updatedCt": "Sun 11:13 AM CT"
+        },
+        {
           "id": "injury-nfl-mia-calebdouglas",
           "team": "MIA",
           "teamName": "Miami Dolphins",
@@ -7223,10 +7243,10 @@
           "team": "MIA",
           "teamName": "Miami Dolphins",
           "player": "Christian Haynes",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:41Z",
-          "updatedCt": "Mon 10:41 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:36Z",
+          "updatedCt": "Sun 10:36 AM CT"
         },
         {
           "id": "injury-nfl-mia-chukwuebukagodrick",
@@ -7253,10 +7273,10 @@
           "team": "MIA",
           "teamName": "Miami Dolphins",
           "player": "Dante Trader Jr.",
-          "status": "Doubtful",
+          "status": "Out",
           "injury": "Groin",
-          "updated": "2026-12-19T01:08Z",
-          "updatedCt": "Fri 7:08 PM CT"
+          "updated": "2026-12-20T17:12Z",
+          "updatedCt": "Sun 11:12 AM CT"
         },
         {
           "id": "injury-nfl-mia-gregdulcich",
@@ -7285,8 +7305,8 @@
           "player": "Jaylen Wright",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-14T02:41Z",
-          "updatedCt": "Sun 8:41 PM CT"
+          "updated": "2026-12-20T16:50Z",
+          "updatedCt": "Sun 10:50 AM CT"
         },
         {
           "id": "injury-nfl-mia-jaylinsimpson",
@@ -7325,18 +7345,8 @@
           "player": "Kaytron Allen",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-14T02:46Z",
-          "updatedCt": "Sun 8:46 PM CT"
-        },
-        {
-          "id": "injury-nfl-mia-kevincoleman",
-          "team": "MIA",
-          "teamName": "Miami Dolphins",
-          "player": "Kevin Coleman Jr.",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T01:41Z",
-          "updatedCt": "Sun 7:41 PM CT"
+          "updated": "2026-12-20T16:48Z",
+          "updatedCt": "Sun 10:48 AM CT"
         },
         {
           "id": "injury-nfl-mia-kylemccord",
@@ -7353,30 +7363,30 @@
           "team": "MIA",
           "teamName": "Miami Dolphins",
           "player": "Malik Willis",
-          "status": "Questionable",
-          "injury": "Groin",
-          "updated": "2026-12-19T18:20Z",
-          "updatedCt": "Sat 12:20 PM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T16:46Z",
+          "updatedCt": "Sun 10:46 AM CT"
         },
         {
           "id": "injury-nfl-mia-marcellasdial",
           "team": "MIA",
           "teamName": "Miami Dolphins",
           "player": "Marcellas Dial Jr.",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:41Z",
-          "updatedCt": "Mon 10:41 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:36Z",
+          "updatedCt": "Sun 10:36 AM CT"
         },
         {
           "id": "injury-nfl-mia-olliegordon",
           "team": "MIA",
           "teamName": "Miami Dolphins",
           "player": "Ollie Gordon II",
-          "status": "Questionable",
+          "status": "Out",
           "injury": "Ankle Soreness",
-          "updated": "2026-12-20T12:32Z",
-          "updatedCt": "Sun 6:32 AM CT"
+          "updated": "2026-12-20T16:38Z",
+          "updatedCt": "Sun 10:38 AM CT"
         },
         {
           "id": "injury-nfl-mia-treymoore",
@@ -7403,10 +7413,10 @@
           "team": "MIA",
           "teamName": "Miami Dolphins",
           "player": "Zayne Anderson",
-          "status": "Questionable",
-          "injury": "Neck",
-          "updated": "2026-12-18T21:19Z",
-          "updatedCt": "Fri 3:19 PM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T16:36Z",
+          "updatedCt": "Sun 10:36 AM CT"
         },
         {
           "id": "injury-nfl-min-aaronjones",
@@ -7923,10 +7933,10 @@
           "team": "NO",
           "teamName": "New Orleans Saints",
           "player": "Asim Richards",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:44Z",
-          "updatedCt": "Mon 10:44 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:35Z",
+          "updatedCt": "Sun 10:35 AM CT"
         },
         {
           "id": "injury-nfl-no-audricestime",
@@ -7945,18 +7955,18 @@
           "player": "Barion Brown",
           "status": "Out",
           "injury": "Knee",
-          "updated": "2026-12-19T00:17Z",
-          "updatedCt": "Fri 6:17 PM CT"
+          "updated": "2026-12-20T16:35Z",
+          "updatedCt": "Sun 10:35 AM CT"
         },
         {
           "id": "injury-nfl-no-brycelance",
           "team": "NO",
           "teamName": "New Orleans Saints",
           "player": "Bryce Lance",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-13T17:37Z",
-          "updatedCt": "Sun 11:37 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:56Z",
+          "updatedCt": "Sun 10:56 AM CT"
         },
         {
           "id": "injury-nfl-no-carlgranderson",
@@ -8013,10 +8023,10 @@
           "team": "NO",
           "teamName": "New Orleans Saints",
           "player": "Isaiah Stalbird",
-          "status": "Questionable",
-          "injury": "Illness",
-          "updated": "2026-12-16T23:08Z",
-          "updatedCt": "Wed 5:08 PM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T16:36Z",
+          "updatedCt": "Sun 10:36 AM CT"
         },
         {
           "id": "injury-nfl-no-jalenmorenocropper",
@@ -8053,10 +8063,10 @@
           "team": "NO",
           "teamName": "New Orleans Saints",
           "player": "Kaden Elliss",
-          "status": "Questionable",
-          "injury": "Hamstring",
-          "updated": "2026-12-19T00:22Z",
-          "updatedCt": "Fri 6:22 PM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T16:51Z",
+          "updatedCt": "Sun 10:51 AM CT"
         },
         {
           "id": "injury-nfl-no-kelvinbanks",
@@ -8075,18 +8085,18 @@
           "player": "Martin Emerson Jr.",
           "status": "Out",
           "injury": "Shin",
-          "updated": "2026-12-19T00:31Z",
-          "updatedCt": "Fri 6:31 PM CT"
+          "updated": "2026-12-20T16:35Z",
+          "updatedCt": "Sun 10:35 AM CT"
         },
         {
           "id": "injury-nfl-no-nathanshepherd",
           "team": "NO",
           "teamName": "New Orleans Saints",
           "player": "Nathan Shepherd",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:44Z",
-          "updatedCt": "Mon 10:44 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:35Z",
+          "updatedCt": "Sun 10:35 AM CT"
         },
         {
           "id": "injury-nfl-no-noahfant",
@@ -8105,8 +8115,8 @@
           "player": "Pete Werner",
           "status": "Out",
           "injury": "Hamstring",
-          "updated": "2026-12-19T00:27Z",
-          "updatedCt": "Fri 6:27 PM CT"
+          "updated": "2026-12-20T16:35Z",
+          "updatedCt": "Sun 10:35 AM CT"
         },
         {
           "id": "injury-nfl-no-quincyriley",
@@ -8145,8 +8155,8 @@
           "player": "Tyler Shough",
           "status": "Out",
           "injury": "Shoulder - AC Joint Sprain",
-          "updated": "2026-12-16T18:32Z",
-          "updatedCt": "Wed 12:32 PM CT"
+          "updated": "2026-12-20T16:35Z",
+          "updatedCt": "Sun 10:35 AM CT"
         },
         {
           "id": "injury-nfl-no-zamirwhite",
@@ -8245,18 +8255,18 @@
           "player": "Darnell Mooney",
           "status": "Out",
           "injury": "Knee",
-          "updated": "2026-12-18T21:13Z",
-          "updatedCt": "Fri 3:13 PM CT"
+          "updated": "2026-12-20T16:43Z",
+          "updatedCt": "Sun 10:43 AM CT"
         },
         {
           "id": "injury-nfl-nyg-dominiczvada",
           "team": "NYG",
           "teamName": "New York Giants",
           "player": "Dominic Zvada",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-16T20:33Z",
-          "updatedCt": "Wed 2:33 PM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:48Z",
+          "updatedCt": "Sun 10:48 AM CT"
         },
         {
           "id": "injury-nfl-nyg-francismauigoa",
@@ -8265,8 +8275,8 @@
           "player": "Francis Mauigoa",
           "status": "Out",
           "injury": "Shoulder",
-          "updated": "2026-12-19T02:41Z",
-          "updatedCt": "Fri 8:41 PM CT"
+          "updated": "2026-12-20T16:43Z",
+          "updatedCt": "Sun 10:43 AM CT"
         },
         {
           "id": "injury-nfl-nyg-isaiahlikely",
@@ -8283,10 +8293,10 @@
           "team": "NYG",
           "teamName": "New York Giants",
           "player": "J.C. Davis",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:44Z",
-          "updatedCt": "Mon 10:44 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:43Z",
+          "updatedCt": "Sun 10:43 AM CT"
         },
         {
           "id": "injury-nfl-nyg-jjmccarthy",
@@ -8297,16 +8307,6 @@
           "injury": null,
           "updated": "2026-12-14T02:09Z",
           "updatedCt": "Sun 8:09 PM CT"
-        },
-        {
-          "id": "injury-nfl-nyg-jaxsondart",
-          "team": "NYG",
-          "teamName": "New York Giants",
-          "player": "Jaxson Dart",
-          "status": "IR",
-          "injury": "Knee - Meniscus Surgery",
-          "updated": "2026-12-11T22:03Z",
-          "updatedCt": "Fri 4:03 PM CT"
         },
         {
           "id": "injury-nfl-nyg-jermaineeluemunor",
@@ -8363,10 +8363,10 @@
           "team": "NYG",
           "teamName": "New York Giants",
           "player": "Tavierre Thomas",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:44Z",
-          "updatedCt": "Mon 10:44 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:43Z",
+          "updatedCt": "Sun 10:43 AM CT"
         },
         {
           "id": "injury-nfl-nyg-theojohnson",
@@ -8375,8 +8375,8 @@
           "player": "Theo Johnson",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-13T20:21Z",
-          "updatedCt": "Sun 2:21 PM CT"
+          "updated": "2026-12-20T16:52Z",
+          "updatedCt": "Sun 10:52 AM CT"
         },
         {
           "id": "injury-nfl-nyg-tylernubin",
@@ -8397,6 +8397,16 @@
           "injury": null,
           "updated": "2026-12-14T03:06Z",
           "updatedCt": "Sun 9:06 PM CT"
+        },
+        {
+          "id": "injury-nfl-nyg-vonmiller",
+          "team": "NYG",
+          "teamName": "New York Giants",
+          "player": "Von Miller",
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T17:04Z",
+          "updatedCt": "Sun 11:04 AM CT"
         },
         {
           "id": "injury-nfl-nyg-xaviergipson",
@@ -8973,20 +8983,30 @@
           "team": "PIT",
           "teamName": "Pittsburgh Steelers",
           "player": "Drew Allar",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-15T00:04Z",
-          "updatedCt": "Mon 6:04 PM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:55Z",
+          "updatedCt": "Sun 10:55 AM CT"
         },
         {
           "id": "injury-nfl-pit-eliheidenreich",
           "team": "PIT",
           "teamName": "Pittsburgh Steelers",
           "player": "Eli Heidenreich",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-15T12:02Z",
-          "updatedCt": "Tue 6:02 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:59Z",
+          "updatedCt": "Sun 10:59 AM CT"
+        },
+        {
+          "id": "injury-nfl-pit-eseziotomewo",
+          "team": "PIT",
+          "teamName": "Pittsburgh Steelers",
+          "player": "Esezi Otomewo",
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:40Z",
+          "updatedCt": "Sun 10:40 AM CT"
         },
         {
           "id": "injury-nfl-pit-gabrielrubio",
@@ -9015,28 +9035,18 @@
           "player": "Jack Sawyer",
           "status": "Out",
           "injury": "Knee",
-          "updated": "2026-12-19T02:17Z",
-          "updatedCt": "Fri 8:17 PM CT"
-        },
-        {
-          "id": "injury-nfl-pit-jaylenwarren",
-          "team": "PIT",
-          "teamName": "Pittsburgh Steelers",
-          "player": "Jaylen Warren",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-15T04:33Z",
-          "updatedCt": "Mon 10:33 PM CT"
+          "updated": "2026-12-20T16:40Z",
+          "updatedCt": "Sun 10:40 AM CT"
         },
         {
           "id": "injury-nfl-pit-kadenwetjen",
           "team": "PIT",
           "teamName": "Pittsburgh Steelers",
           "player": "Kaden Wetjen",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-15T12:02Z",
-          "updatedCt": "Tue 6:02 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:57Z",
+          "updatedCt": "Sun 10:57 AM CT"
         },
         {
           "id": "injury-nfl-pit-lewnichols",
@@ -9135,8 +9145,8 @@
           "player": "Sean Murphy-Bunting",
           "status": "Out",
           "injury": "Quadriceps",
-          "updated": "2026-12-19T02:13Z",
-          "updatedCt": "Fri 8:13 PM CT"
+          "updated": "2026-12-20T16:40Z",
+          "updatedCt": "Sun 10:40 AM CT"
         },
         {
           "id": "injury-nfl-pit-travishomer",
@@ -9663,10 +9673,10 @@
           "team": "TB",
           "teamName": "Tampa Bay Buccaneers",
           "player": "Alex Anzalone",
-          "status": "Questionable",
-          "injury": "Ankle Soreness",
-          "updated": "2026-12-19T00:21Z",
-          "updatedCt": "Fri 6:21 PM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T17:15Z",
+          "updatedCt": "Sun 11:15 AM CT"
         },
         {
           "id": "injury-nfl-tb-anthonynelson",
@@ -9685,8 +9695,8 @@
           "player": "Antoine Winfield Jr.",
           "status": "Out",
           "injury": "Ankle",
-          "updated": "2026-12-19T00:18Z",
-          "updatedCt": "Fri 6:18 PM CT"
+          "updated": "2026-12-20T16:44Z",
+          "updatedCt": "Sun 10:44 AM CT"
         },
         {
           "id": "injury-nfl-tb-bakermayfield",
@@ -9725,8 +9735,8 @@
           "player": "Bucky Irving",
           "status": "Out",
           "injury": "Ankle Sprain",
-          "updated": "2026-12-20T14:16Z",
-          "updatedCt": "Sun 8:16 AM CT"
+          "updated": "2026-12-20T16:44Z",
+          "updatedCt": "Sun 10:44 AM CT"
         },
         {
           "id": "injury-nfl-tb-cadeotton",
@@ -9783,20 +9793,20 @@
           "team": "TB",
           "teamName": "Tampa Bay Buccaneers",
           "player": "Easton Stick",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:48Z",
-          "updatedCt": "Mon 10:48 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T17:09Z",
+          "updatedCt": "Sun 11:09 AM CT"
         },
         {
           "id": "injury-nfl-tb-elijahroberts",
           "team": "TB",
           "teamName": "Tampa Bay Buccaneers",
           "player": "Elijah Roberts",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-07T16:47Z",
-          "updatedCt": "Mon 10:47 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:44Z",
+          "updatedCt": "Sun 10:44 AM CT"
         },
         {
           "id": "injury-nfl-tb-emekaegbuka",
@@ -9855,8 +9865,8 @@
           "player": "Justin Skule",
           "status": "Out",
           "injury": "Calf",
-          "updated": "2026-12-19T02:09Z",
-          "updatedCt": "Fri 8:09 PM CT"
+          "updated": "2026-12-20T16:44Z",
+          "updatedCt": "Sun 10:44 AM CT"
         },
         {
           "id": "injury-nfl-tb-kameronjohnson",
@@ -9919,34 +9929,24 @@
           "updatedCt": "Tue 8:22 PM CT"
         },
         {
-          "id": "injury-nfl-ten-camward",
+          "id": "injury-nfl-ten-chandlerzavala",
           "team": "TEN",
           "teamName": "Tennessee Titans",
-          "player": "Cam Ward",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T00:15Z",
-          "updatedCt": "Sun 6:15 PM CT"
-        },
-        {
-          "id": "injury-nfl-ten-carnelltate",
-          "team": "TEN",
-          "teamName": "Tennessee Titans",
-          "player": "Carnell Tate",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-13T22:05Z",
-          "updatedCt": "Sun 4:05 PM CT"
+          "player": "Chandler Zavala",
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:41Z",
+          "updatedCt": "Sun 10:41 AM CT"
         },
         {
           "id": "injury-nfl-ten-coreythornton",
           "team": "TEN",
           "teamName": "Tennessee Titans",
           "player": "Corey Thornton",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:48Z",
-          "updatedCt": "Mon 10:48 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:41Z",
+          "updatedCt": "Sun 10:41 AM CT"
         },
         {
           "id": "injury-nfl-ten-danmoore",
@@ -9973,10 +9973,10 @@
           "team": "TEN",
           "teamName": "Tennessee Titans",
           "player": "DeMonte Capehart",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-16T01:41Z",
-          "updatedCt": "Tue 7:41 PM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:41Z",
+          "updatedCt": "Sun 10:41 AM CT"
         },
         {
           "id": "injury-nfl-ten-dorianmausi",
@@ -10013,10 +10013,10 @@
           "team": "TEN",
           "teamName": "Tennessee Titans",
           "player": "JC Latham",
-          "status": "Questionable",
-          "injury": "Shoulder - AC Joint Sprain",
-          "updated": "2026-12-19T02:22Z",
-          "updatedCt": "Fri 8:22 PM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T16:41Z",
+          "updatedCt": "Sun 10:41 AM CT"
         },
         {
           "id": "injury-nfl-ten-jacksonslater",
@@ -10093,8 +10093,8 @@
           "team": "TEN",
           "teamName": "Tennessee Titans",
           "player": "Peter Skoronski",
-          "status": "Questionable",
-          "injury": "Hamstring",
+          "status": "Active",
+          "injury": null,
           "updated": "2026-12-20T01:40Z",
           "updatedCt": "Sat 7:40 PM CT"
         },
@@ -10107,6 +10107,16 @@
           "injury": null,
           "updated": "2026-12-17T20:54Z",
           "updatedCt": "Thu 2:54 PM CT"
+        },
+        {
+          "id": "injury-nfl-ten-tatumbethune",
+          "team": "TEN",
+          "teamName": "Tennessee Titans",
+          "player": "Tatum Bethune",
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:41Z",
+          "updatedCt": "Sun 10:41 AM CT"
         },
         {
           "id": "injury-nfl-ten-tommytownsend",
@@ -10145,8 +10155,8 @@
           "player": "Truman Jones",
           "status": "Out",
           "injury": "Hamstring",
-          "updated": "2026-12-19T02:20Z",
-          "updatedCt": "Fri 8:20 PM CT"
+          "updated": "2026-12-20T16:41Z",
+          "updatedCt": "Sun 10:41 AM CT"
         },
         {
           "id": "injury-nfl-ten-xavierrestrepo",
@@ -10173,20 +10183,20 @@
           "team": "WSH",
           "teamName": "Washington Commanders",
           "player": "Antonio Williams",
-          "status": "Questionable",
-          "injury": "Knee - Meniscus Surgery",
-          "updated": "2026-12-20T12:49Z",
-          "updatedCt": "Sun 6:49 AM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T16:37Z",
+          "updatedCt": "Sun 10:37 AM CT"
         },
         {
           "id": "injury-nfl-wsh-athankaliakmanis",
           "team": "WSH",
           "teamName": "Washington Commanders",
           "player": "Athan Kaliakmanis",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:50Z",
-          "updatedCt": "Mon 10:50 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T17:08Z",
+          "updatedCt": "Sun 11:08 AM CT"
         },
         {
           "id": "injury-nfl-wsh-austinekeler",
@@ -10215,8 +10225,8 @@
           "player": "Charles Omenihu",
           "status": "Out",
           "injury": "Calf",
-          "updated": "2026-12-19T01:22Z",
-          "updatedCt": "Fri 7:22 PM CT"
+          "updated": "2026-12-20T16:40Z",
+          "updatedCt": "Sun 10:40 AM CT"
         },
         {
           "id": "injury-nfl-wsh-chigokonkwo",
@@ -10263,20 +10273,20 @@
           "team": "WSH",
           "teamName": "Washington Commanders",
           "player": "Esa Pole",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:50Z",
-          "updatedCt": "Mon 10:50 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:40Z",
+          "updatedCt": "Sun 10:40 AM CT"
         },
         {
           "id": "injury-nfl-wsh-fabianmoreau",
           "team": "WSH",
           "teamName": "Washington Commanders",
           "player": "Fabian Moreau",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:50Z",
-          "updatedCt": "Mon 10:50 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:40Z",
+          "updatedCt": "Sun 10:40 AM CT"
         },
         {
           "id": "injury-nfl-wsh-jadenbradley",
@@ -10353,20 +10363,20 @@
           "team": "WSH",
           "teamName": "Washington Commanders",
           "player": "Robert Henry Jr.",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:50Z",
-          "updatedCt": "Mon 10:50 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:40Z",
+          "updatedCt": "Sun 10:40 AM CT"
         },
         {
           "id": "injury-nfl-wsh-samcosmi",
           "team": "WSH",
           "teamName": "Washington Commanders",
           "player": "Sam Cosmi",
-          "status": "Questionable",
-          "injury": "Ankle Soreness",
-          "updated": "2026-12-19T02:38Z",
-          "updatedCt": "Fri 8:38 PM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T16:40Z",
+          "updatedCt": "Sun 10:40 AM CT"
         },
         {
           "id": "injury-nfl-wsh-stefondiggs",
@@ -10383,10 +10393,10 @@
           "team": "WSH",
           "teamName": "Washington Commanders",
           "player": "Tanoa Togiai",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-14T16:50Z",
-          "updatedCt": "Mon 10:50 AM CT"
+          "status": "Out",
+          "injury": "Coach's Decision",
+          "updated": "2026-12-20T16:40Z",
+          "updatedCt": "Sun 10:40 AM CT"
         },
         {
           "id": "injury-nfl-wsh-treylonburks",
@@ -10411,13 +10421,67 @@
       ],
       "headlines": [
         {
+          "id": "headline-50608001",
+          "headline": "A must-listen: KC Concepcion's powerful message on stuttering",
+          "blurb": "There's more to the story for this Browns rookie receiver: \"Me being able to inspire people all over the world, it just means everything.\"",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50608001/cleveland-browns-kc-concepcion-message-stuttering",
+          "published": "2026-12-20T17:15:20Z",
+          "timeCt": "Sun 11:15 AM CT"
+        },
+        {
+          "id": "headline-50780613",
+          "headline": "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
+          "blurb": "Odds, spreads, totals and FPI predictions for every NFL game in Week 15.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals",
+          "published": "2026-12-20T17:12:19Z",
+          "timeCt": "Sun 11:12 AM CT"
+        },
+        {
+          "id": "headline-50830268",
+          "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
+          "blurb": "Check here for top moments and TDs from Week 15.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026",
+          "published": "2026-12-20T17:31:59Z",
+          "timeCt": "Sun 11:31 AM CT"
+        },
+        {
+          "id": "headline-47809892",
+          "headline": "Super Bowl LXI odds: All 32 teams' odds to win the championship",
+          "blurb": "Every NFL team's win total, as well as odds to win the division, the conference and Super Bowl LXI.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs",
+          "published": "2026-12-20T16:59:51Z",
+          "timeCt": "Sun 10:59 AM CT"
+        },
+        {
+          "id": "headline-50809116",
+          "headline": "Fantasy football Week 15 inactives: Who's in and who's out?",
+          "blurb": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active",
+          "published": "2026-12-20T17:16:41Z",
+          "timeCt": "Sun 11:16 AM CT"
+        },
+        {
+          "id": "headline-50813336",
+          "headline": "Giants lineman CJ Okoye brings big coat energy to NFL Week 15 arrivals",
+          "blurb": "NFL players set the tone in Week 15 by arriving in style.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15",
+          "published": "2026-12-20T16:41:44Z",
+          "timeCt": "Sun 10:41 AM CT"
+        },
+        {
           "id": "headline-50838112",
           "headline": "Steelers downgrade kicker Chris Boswell to out, heightening red zone concerns",
           "blurb": "The Steelers have downgraded kicker Chris Boswell (back) to out for Sunday's game against the Ravens.",
           "source": "ESPN",
           "url": "https://www.espn.com/nfl/story/_/id/50838112/steelers-downgrade-kicker-chris-boswell-due-back",
-          "published": "2026-12-20T16:28:42Z",
-          "timeCt": "Sun 10:28 AM CT"
+          "published": "2026-12-20T16:52:19Z",
+          "timeCt": "Sun 10:52 AM CT"
         },
         {
           "id": "headline-50838005",
@@ -10438,6 +10502,15 @@
           "timeCt": "Sun 10:13 AM CT"
         },
         {
+          "id": "headline-50837661",
+          "headline": "KC Concepción: Beyond the words",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50837661/words",
+          "published": "2026-12-20T17:05:59Z",
+          "timeCt": "Sun 11:05 AM CT"
+        },
+        {
           "id": "headline-50837310",
           "headline": "Bo Nix surprises Broncos teammates with holiday reunions",
           "blurb": null,
@@ -10454,77 +10527,14 @@
           "url": "https://www.espn.com/fantasy/football/story/_/id/50790074/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
           "published": "2026-12-20T13:45:44Z",
           "timeCt": "Sun 7:45 AM CT"
-        },
-        {
-          "id": "headline-49797082",
-          "headline": "Fantasy football rankings Week 15: PPR and superflex",
-          "blurb": "Weekly composite ranks for each position in PPR and IDP formats, as well as Eric Karabell's superflex ranks.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26main-49797082/fantasy-football-rankings-2026-qb-rb-wr-te-dst",
-          "published": "2026-12-20T13:46:20Z",
-          "timeCt": "Sun 7:46 AM CT"
-        },
-        {
-          "id": "headline-50785259",
-          "headline": "Fantasy football rankings for Week 15: Running back",
-          "blurb": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785259/nfl-fantasy-football-rankings-2026-rb-running-back",
-          "published": "2026-12-20T13:37:24Z",
-          "timeCt": "Sun 7:37 AM CT"
-        },
-        {
-          "id": "headline-50785050",
-          "headline": "Fantasy football rankings for Week 15: Quarterback",
-          "blurb": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785050/nfl-fantasy-football-rankings-2026-qb-quarterback",
-          "published": "2026-12-20T13:36:27Z",
-          "timeCt": "Sun 7:36 AM CT"
-        },
-        {
-          "id": "headline-50785709",
-          "headline": "Fantasy football rankings for Week 15: Tight end",
-          "blurb": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785709/nfl-fantasy-football-rankings-2026-te-tight-end",
-          "published": "2026-12-20T13:36:47Z",
-          "timeCt": "Sun 7:36 AM CT"
-        },
-        {
-          "id": "headline-50785565",
-          "headline": "Fantasy football rankings for Week 15: Wide receiver",
-          "blurb": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785565/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
-          "published": "2026-12-20T13:37:05Z",
-          "timeCt": "Sun 7:37 AM CT"
-        },
-        {
-          "id": "headline-50785986",
-          "headline": "Fantasy football rankings for Week 15: D/ST",
-          "blurb": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785986/nfl-fantasy-football-rankings-2026-dst-defense",
-          "published": "2026-12-20T13:36:08Z",
-          "timeCt": "Sun 7:36 AM CT"
-        },
-        {
-          "id": "headline-50786086",
-          "headline": "Fantasy football rankings for Week 15: Kicker",
-          "blurb": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50786086/nfl-fantasy-football-rankings-2026-k-kicker",
-          "published": "2026-12-20T13:35:51Z",
-          "timeCt": "Sun 7:35 AM CT"
         }
       ]
     },
     "CFB": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-20T16:32:39Z",
-      "updatedAtCt": "Dec 20, 10:32 AM CT",
+      "updatedAt": "2026-12-20T17:34:40Z",
+      "updatedAtCt": "Dec 20, 11:34 AM CT",
       "note": null,
       "injuries": [
         {
@@ -10559,6 +10569,33 @@
         }
       ],
       "headlines": [
+        {
+          "id": "headline-49868647",
+          "headline": "2026 college football SP+ rankings for all 138 FBS teams",
+          "blurb": "The updated SP+ rankings, plus strength of schedule and résumé SP+, after this weekend's results.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/49868647/2026-college-football-sp+-rankings-all-138-fbs-teams",
+          "published": "2026-12-20T17:26:36Z",
+          "timeCt": "Sun 11:26 AM CT"
+        },
+        {
+          "id": "headline-50831941",
+          "headline": "Despite loss, Curt Cignetti and Indiana are here to stay",
+          "blurb": "The Hoosiers have come a long way for 11 wins and back-to-back Big Ten titles to be a disappointment.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50831941/indiana-hoosiers-curt-cignetti-cfp",
+          "published": "2026-12-20T16:58:49Z",
+          "timeCt": "Sun 10:58 AM CT"
+        },
+        {
+          "id": "headline-50838316",
+          "headline": "Georgia, Notre Dame, Texas, Miami favored in CFP quarterfinals",
+          "blurb": "Georgia, Notre Dame favored in CFP quarterfinals along with lower-seeded Texas and Miami, who won first-round matchups on Saturday.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50838316/georgia-notre-dame-texas-miami-favored-cfp-quarters",
+          "published": "2026-12-20T17:14:30Z",
+          "timeCt": "Sun 11:14 AM CT"
+        },
         {
           "id": "headline-50820581",
           "headline": "So, what does the Protect College Sports Act actually do?",
@@ -10637,35 +10674,8 @@
           "blurb": "With a 3.3% chance to win in the final minute of regulation, Miami rallied behind Darian Mensah to beat Texas Tech 35-33 and set up a CFP quarterfinal with Utah.",
           "source": "ESPN",
           "url": "https://www.espn.com/college-football/story/_/id/50835070/mensah-miami-complete-comeback-stun-texas-tech-2ot",
-          "published": "2026-12-20T08:25:39Z",
-          "timeCt": "Sun 2:25 AM CT"
-        },
-        {
-          "id": "headline-50835066",
-          "headline": "Inside the Miami comebacks: How the Hurricanes pulled off a CFP win over Texas Tech",
-          "blurb": "Miami had to erase three deficits in the fourth quarter and overtime to keep its season alive Saturday night in the opening round of the College Football Playoff.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/ncf/recap?gameId=401874298",
-          "published": "2026-12-20T06:26:32Z",
-          "timeCt": "Sun 12:26 AM CT"
-        },
-        {
-          "id": "headline-50822557",
-          "headline": "2026 College Football Playoff first round: What's next for each eliminated team?",
-          "blurb": "Our college football experts take a look at what's next for every team that was eliminated in the first round.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50822557/2026-college-football-playoff-first-round-elimination-teams",
-          "published": "2026-12-20T06:42:49Z",
-          "timeCt": "Sun 12:42 AM CT"
-        },
-        {
-          "id": "headline-50834878",
-          "headline": "Adam Jones has 100 yards rushing and 2 TDs, Montana State beats Stephen F Austin in FCS semis",
-          "blurb": "Adam Jones had 100 yards rushing and two touchdowns on 22 carries to help No. 1 seed Montana State beat fifth-seeded Stephen F. Austin 32-20 on Saturday night in the semifinals…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/ncf/recap?gameId=401935635",
-          "published": "2026-12-20T04:45:34Z",
-          "timeCt": "Sat 10:45 PM CT"
+          "published": "2026-12-20T17:11:38Z",
+          "timeCt": "Sun 11:11 AM CT"
         }
       ]
     }

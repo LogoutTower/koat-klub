@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T16:32:39Z",
-  "updatedAtCt": "Dec 20, 10:32 AM CT",
+  "updatedAt": "2026-12-20T17:34:40Z",
+  "updatedAtCt": "Dec 20, 11:34 AM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -470,17 +470,17 @@
               "stat": "receptions"
             },
             {
-              "id": "hot-2026-12-20|NFL|4430737|rush_yds|UNDER|56.5|main",
-              "text": "Kyren Williams has cleared 56.5 Rushing Yards in 6 straight counted games (W6). Bot 71% at that line.",
+              "id": "hot-2026-12-20|NFL|3117256|rec_yds|UNDER|32.5|main",
+              "text": "Dalton Schultz has cleared 32.5 Receiving Yards in 5 straight counted games (W5). Bot 74% at that line.",
               "facts": [
-                "W6",
-                "Bot 71%"
+                "W5",
+                "Bot 74%"
               ],
-              "pickId": "2026-12-20|NFL|4430737|rush_yds|UNDER|56.5|main",
-              "playerId": "4430737",
-              "gameId": "401873136",
+              "pickId": "2026-12-20|NFL|3117256|rec_yds|UNDER|32.5|main",
+              "playerId": "3117256",
+              "gameId": "401873132",
               "sport": "NFL",
-              "stat": "rush_yds"
+              "stat": "rec_yds"
             },
             {
               "id": "story-story-nfl-3925357-birthday",
@@ -516,11 +516,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-20|NFL|4038441|receptions|OVER|2.5|main",
-              "text": "PIT allows 4.8 receptions per game to RBs, +1.1 versus the 3.7 league average, rank 2 of the teams with 12 games. Justice Hill is a RB.",
+              "text": "PIT allows 4.8 receptions per game to RBs, +1.2 versus the 3.6 league average, rank 2 of the teams with 12 games. Justice Hill is a RB.",
               "facts": [
                 "rank 2",
                 "4.8 allowed",
-                "+1.1 vs avg"
+                "+1.2 vs avg"
               ],
               "pickId": "2026-12-20|NFL|4038441|receptions|OVER|2.5|main",
               "playerId": "4038441",
@@ -530,17 +530,31 @@
             },
             {
               "id": "dvp-2026-12-20|NFL|4360939|receptions|UNDER|2.5|main",
-              "text": "PIT allows 12.2 receptions per game to WRs, +2.1 versus the 10.1 league average, rank 4 of the teams with 13 games. Rashod Bateman is a WR.",
+              "text": "PIT allows 11.8 receptions per game to WRs, +1.9 versus the 9.9 league average, rank 4 of the teams with 13 games. Rashod Bateman is a WR.",
               "facts": [
                 "rank 4",
-                "12.2 allowed",
-                "+2.1 vs avg"
+                "11.8 allowed",
+                "+1.9 vs avg"
               ],
               "pickId": "2026-12-20|NFL|4360939|receptions|UNDER|2.5|main",
               "playerId": "4360939",
               "gameId": "401873128",
               "sport": "NFL",
               "stat": "receptions"
+            },
+            {
+              "id": "dvp-2026-12-20|NFL|3916433|rec_yds|OVER|59.5|main",
+              "text": "HOU allows 154.5 receiving yards per game to WRs, +21.9 versus the 132.6 league average, rank 5 of the teams with 13 games. Jakobi Meyers is a WR.",
+              "facts": [
+                "rank 5",
+                "154.5 allowed",
+                "+21.9 vs avg"
+              ],
+              "pickId": "2026-12-20|NFL|3916433|rec_yds|OVER|59.5|main",
+              "playerId": "3916433",
+              "gameId": "401873132",
+              "sport": "NFL",
+              "stat": "rec_yds"
             },
             {
               "id": "usage-2026-12-19|NFL|4431611|pass_tds|OVER|1.5|main",
@@ -556,17 +570,17 @@
               "stat": "pass_tds"
             },
             {
-              "id": "usage-2026-12-20|NFL|3916433|rec_yds|OVER|58.5|main",
-              "text": "Trevor Lawrence listed out for JAX. Their combined season rate on the absence model is 243.6 points per game. Jakobi Meyers OVER 58.5 Receiving Yards is on the board.",
+              "id": "usage-2026-12-20|NFL|4426348|pass_tds|UNDER|1.5|main",
+              "text": "Robert Henry Jr., Athan Kaliakmanis listed out for WSH. Their combined season rate on the absence model is 186.0 points per game. Jayden Daniels UNDER 1.5 Passing TDs is on the board.",
               "facts": [
-                "243.6 ppg out",
-                "Trevor Lawrence"
+                "186.0 ppg out",
+                "Robert Henry Jr., Athan Kaliakmanis"
               ],
-              "pickId": "2026-12-20|NFL|3916433|rec_yds|OVER|58.5|main",
-              "playerId": "3916433",
-              "gameId": "401873132",
+              "pickId": "2026-12-20|NFL|4426348|pass_tds|UNDER|1.5|main",
+              "playerId": "4426348",
+              "gameId": "401873127",
               "sport": "NFL",
-              "stat": "rec_yds"
+              "stat": "pass_tds"
             },
             {
               "id": "pace-401873124",
