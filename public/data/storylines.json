@@ -3405,6 +3405,25 @@
       "text": "Austin Ekeler has 4,976 career rushing yards and averages 21.1 per game. Needs 24 more for 5,000. That is inside 1.5× the average (31.65)."
     },
     {
+      "id": "story-nfl-4430807-career-receptions-250",
+      "kind": "career",
+      "sport": "NFL",
+      "slateDate": "2026-12-20",
+      "playerId": "4430807",
+      "player": "Bijan Robinson",
+      "team": "ATL",
+      "opponent": "WSH",
+      "gameId": "401873127",
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 247,
+      "need": 3,
+      "target": 250,
+      "average": 3.5,
+      "source": "ESPN season rows summed",
+      "text": "Bijan Robinson has 247 career receptions and averages 3.5 per game. Needs 3 more for 250. That is inside 1.5× the average (5.25)."
+    },
+    {
       "id": "story-nfl-4243331-career-receptions-250",
       "kind": "career",
       "sport": "NFL",
@@ -3422,6 +3441,25 @@
       "average": 3.23,
       "source": "ESPN season rows summed",
       "text": "Cade Otton has 249 career receptions and averages 3.23 per game. Needs 1 more for 250. That is inside 1.5× the average (4.84)."
+    },
+    {
+      "id": "story-nfl-4871023-career-rec_yds-1000",
+      "kind": "career",
+      "sport": "NFL",
+      "slateDate": "2026-12-20",
+      "playerId": "4871023",
+      "player": "Carnell Tate",
+      "team": "TEN",
+      "opponent": "IND",
+      "gameId": "401873131",
+      "stat": "rec_yds",
+      "statLabel": "receiving yards",
+      "have": 911,
+      "need": 89,
+      "target": 1000,
+      "average": 82.82,
+      "source": "ESPN season rows summed",
+      "text": "Carnell Tate has 911 career receiving yards and averages 82.82 per game. Needs 89 more for 1,000. That is inside 1.5× the average (124.23)."
     },
     {
       "id": "story-nfl-4361370-career-rec_yds-5000",
@@ -3576,44 +3614,6 @@
       "text": "Keon Coleman has 97 career receptions and averages 2.31 per game. Needs 3 more for 100. That is inside 1.5× the average (3.46)."
     },
     {
-      "id": "story-nfl-4701936-career-receptions-100",
-      "kind": "career",
-      "sport": "NFL",
-      "slateDate": "2026-12-20",
-      "playerId": "4701936",
-      "player": "Matthew Golden",
-      "team": "GB",
-      "opponent": "MIA",
-      "gameId": "401873133",
-      "stat": "receptions",
-      "statLabel": "receptions",
-      "have": 98,
-      "need": 2,
-      "target": 100,
-      "average": 5.31,
-      "source": "ESPN season rows summed",
-      "text": "Matthew Golden has 98 career receptions and averages 5.31 per game. Needs 2 more for 100. That is inside 1.5× the average (7.96)."
-    },
-    {
-      "id": "story-nfl-2976212-career-receptions-1000",
-      "kind": "career",
-      "sport": "NFL",
-      "slateDate": "2026-12-20",
-      "playerId": "2976212",
-      "player": "Stefon Diggs",
-      "team": "WSH",
-      "opponent": "ATL",
-      "gameId": "401873127",
-      "stat": "receptions",
-      "statLabel": "receptions",
-      "have": 996,
-      "need": 4,
-      "target": 1000,
-      "average": 4.5,
-      "source": "ESPN season rows summed",
-      "text": "Stefon Diggs has 996 career receptions and averages 4.5 per game. Needs 4 more for 1,000. That is inside 1.5× the average (6.75)."
-    },
-    {
       "id": "story-nfl-4686422-career-receptions-100",
       "kind": "career",
       "sport": "NFL",
@@ -3643,10 +3643,10 @@
       "opponent": "ATL",
       "gameId": "401873127",
       "source": "ESPN bio",
-      "text": "Antonio Williams is in a first season. ESPN lists 11 games played.",
-      "have": 11,
+      "text": "Antonio Williams is in a first season. ESPN lists 12 games played.",
+      "have": 12,
       "need": 0,
-      "target": 11
+      "target": 12
     },
     {
       "id": "story-nfl-4869645-debut",
@@ -3659,10 +3659,26 @@
       "opponent": "GB",
       "gameId": "401873133",
       "source": "ESPN bio",
-      "text": "Caleb Douglas is in a first season. ESPN lists 10 games played.",
-      "have": 10,
+      "text": "Caleb Douglas is in a first season. ESPN lists 11 games played.",
+      "have": 11,
       "need": 0,
-      "target": 10
+      "target": 11
+    },
+    {
+      "id": "story-nfl-4871023-debut",
+      "kind": "debut",
+      "sport": "NFL",
+      "slateDate": "2026-12-20",
+      "playerId": "4871023",
+      "player": "Carnell Tate",
+      "team": "TEN",
+      "opponent": "IND",
+      "gameId": "401873131",
+      "source": "ESPN bio",
+      "text": "Carnell Tate is in a first season. ESPN lists 11 games played.",
+      "have": 11,
+      "need": 0,
+      "target": 11
     },
     {
       "id": "story-nfl-4869961-debut",
@@ -3675,10 +3691,10 @@
       "opponent": "GB",
       "gameId": "401873133",
       "source": "ESPN bio",
-      "text": "Chris Bell is in a first season. ESPN lists 12 games played.",
-      "have": 12,
+      "text": "Chris Bell is in a first season. ESPN lists 13 games played.",
+      "have": 13,
       "need": 0,
-      "target": 12
+      "target": 13
     },
     {
       "id": "story-nfl-4912218-debut",
@@ -3707,10 +3723,10 @@
       "opponent": "NYG",
       "gameId": "401873130",
       "source": "ESPN bio",
-      "text": "Denzel Boston is in a first season. ESPN lists 12 games played.",
-      "have": 12,
+      "text": "Denzel Boston is in a first season. ESPN lists 13 games played.",
+      "have": 13,
       "need": 0,
-      "target": 12
+      "target": 13
     },
     {
       "id": "story-nfl-4384852-debut",
@@ -3867,10 +3883,10 @@
       "opponent": "NYG",
       "gameId": "401873130",
       "source": "ESPN bio",
-      "text": "KC Concepcion is in a first season. ESPN lists 13 games played.",
-      "have": 13,
+      "text": "KC Concepcion is in a first season. ESPN lists 14 games played.",
+      "have": 14,
       "need": 0,
-      "target": 13
+      "target": 14
     },
     {
       "id": "story-nfl-4696044-debut",
@@ -3931,10 +3947,10 @@
       "opponent": "CLE",
       "gameId": "401873130",
       "source": "ESPN bio",
-      "text": "Malachi Fields is in a first season. ESPN lists 13 games played.",
-      "have": 13,
+      "text": "Malachi Fields is in a first season. ESPN lists 14 games played.",
+      "have": 14,
       "need": 0,
-      "target": 13
+      "target": 14
     },
     {
       "id": "story-nfl-4432260-debut",
@@ -4036,7 +4052,7 @@
       "text": "Amon-Ra St. Brown has 93 season receptions and averages 7.15 per game. Needs 7 more for 100. That is inside 1.5× the average (10.73)."
     },
     {
-      "id": "story-nfl-5081432-season-rec_yds-500",
+      "id": "story-nfl-5081432-season-receptions-50",
       "kind": "season",
       "sport": "NFL",
       "slateDate": "2026-12-20",
@@ -4045,14 +4061,14 @@
       "team": "WSH",
       "opponent": "ATL",
       "gameId": "401873127",
-      "stat": "rec_yds",
-      "statLabel": "receiving yards",
-      "have": 480,
-      "need": 20,
-      "target": 500,
-      "average": 43.64,
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 45,
+      "need": 5,
+      "target": 50,
+      "average": 3.75,
       "source": "ESPN season totals",
-      "text": "Antonio Williams has 480 season receiving yards and averages 43.64 per game. Needs 20 more for 500. That is inside 1.5× the average (65.46)."
+      "text": "Antonio Williams has 45 season receptions and averages 3.75 per game. Needs 5 more for 50. That is inside 1.5× the average (5.62)."
     },
     {
       "id": "story-nfl-4569682-season-rush_yds-250",
@@ -4142,12 +4158,12 @@
       "gameId": "401873127",
       "stat": "receptions",
       "statLabel": "receptions",
-      "have": 46,
-      "need": 4,
+      "have": 49,
+      "need": 1,
       "target": 50,
-      "average": 3.54,
+      "average": 3.5,
       "source": "ESPN season totals",
-      "text": "Bijan Robinson has 46 season receptions and averages 3.54 per game. Needs 4 more for 50. That is inside 1.5× the average (5.31)."
+      "text": "Bijan Robinson has 49 season receptions and averages 3.5 per game. Needs 1 more for 50. That is inside 1.5× the average (5.25)."
     },
     {
       "id": "story-nfl-4429096-season-rush_yds-1000",
@@ -4256,12 +4272,12 @@
       "gameId": "401873127",
       "stat": "rush_yds",
       "statLabel": "rushing yards",
-      "have": 211,
-      "need": 39,
+      "have": 247,
+      "need": 3,
       "target": 250,
-      "average": 35.17,
+      "average": 35.29,
       "source": "ESPN season totals",
-      "text": "Brian Robinson Jr. has 211 season rushing yards and averages 35.17 per game. Needs 39 more for 250. That is inside 1.5× the average (52.76)."
+      "text": "Brian Robinson Jr. has 247 season rushing yards and averages 35.29 per game. Needs 3 more for 250. That is inside 1.5× the average (52.94)."
     },
     {
       "id": "story-nfl-4361741-season-completions-300",
@@ -4416,6 +4432,25 @@
       "text": "Cam Ward has 237 season rushing yards and averages 18.23 per game. Needs 13 more for 250. That is inside 1.5× the average (27.34)."
     },
     {
+      "id": "story-nfl-4871023-season-rec_yds-1000",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-20",
+      "playerId": "4871023",
+      "player": "Carnell Tate",
+      "team": "TEN",
+      "opponent": "IND",
+      "gameId": "401873131",
+      "stat": "rec_yds",
+      "statLabel": "receiving yards",
+      "have": 911,
+      "need": 89,
+      "target": 1000,
+      "average": 82.82,
+      "source": "ESPN season totals",
+      "text": "Carnell Tate has 911 season receiving yards and averages 82.82 per game. Needs 89 more for 1,000. That is inside 1.5× the average (124.23)."
+    },
+    {
       "id": "story-nfl-4431268-season-rec_yds-250",
       "kind": "season",
       "sport": "NFL",
@@ -4435,7 +4470,7 @@
       "text": "Chimere Dike has 236 season receiving yards and averages 21.45 per game. Needs 14 more for 250. That is inside 1.5× the average (32.17)."
     },
     {
-      "id": "story-nfl-4869961-season-rec_yds-250",
+      "id": "story-nfl-4869961-season-receptions-25",
       "kind": "season",
       "sport": "NFL",
       "slateDate": "2026-12-20",
@@ -4444,14 +4479,33 @@
       "team": "MIA",
       "opponent": "GB",
       "gameId": "401873133",
-      "stat": "rec_yds",
-      "statLabel": "receiving yards",
-      "have": 249,
-      "need": 1,
-      "target": 250,
-      "average": 20.75,
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 23,
+      "need": 2,
+      "target": 25,
+      "average": 1.77,
       "source": "ESPN season totals",
-      "text": "Chris Bell has 249 season receiving yards and averages 20.75 per game. Needs 1 more for 250. That is inside 1.5× the average (31.12)."
+      "text": "Chris Bell has 23 season receptions and averages 1.77 per game. Needs 2 more for 25. That is inside 1.5× the average (2.66)."
+    },
+    {
+      "id": "story-nfl-4248528-season-receptions-75",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-20",
+      "playerId": "4248528",
+      "player": "Christian Watson",
+      "team": "GB",
+      "opponent": "MIA",
+      "gameId": "401873133",
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 72,
+      "need": 3,
+      "target": 75,
+      "average": 5.14,
+      "source": "ESPN season totals",
+      "text": "Christian Watson has 72 season receptions and averages 5.14 per game. Needs 3 more for 75. That is inside 1.5× the average (7.71)."
     },
     {
       "id": "story-nfl-4047650-season-receptions-50",
@@ -4568,6 +4622,25 @@
       "text": "Dohnte Meyers has 23 season receptions and averages 1.77 per game. Needs 2 more for 25. That is inside 1.5× the average (2.66)."
     },
     {
+      "id": "story-nfl-4426502-season-receptions-75",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-20",
+      "playerId": "4426502",
+      "player": "Drake London",
+      "team": "ATL",
+      "opponent": "WSH",
+      "gameId": "401873127",
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 72,
+      "need": 3,
+      "target": 75,
+      "average": 5.54,
+      "source": "ESPN season totals",
+      "text": "Drake London has 72 season receptions and averages 5.54 per game. Needs 3 more for 75. That is inside 1.5× the average (8.31)."
+    },
+    {
       "id": "story-nfl-5081397-season-rec_yds-250",
       "kind": "season",
       "sport": "NFL",
@@ -4579,12 +4652,12 @@
       "gameId": "401873130",
       "stat": "rec_yds",
       "statLabel": "receiving yards",
-      "have": 234,
-      "need": 16,
+      "have": 248,
+      "need": 2,
       "target": 250,
-      "average": 29.25,
+      "average": 27.56,
       "source": "ESPN season totals",
-      "text": "Dylan Sampson has 234 season receiving yards and averages 29.25 per game. Needs 16 more for 250. That is inside 1.5× the average (43.88)."
+      "text": "Dylan Sampson has 248 season receiving yards and averages 27.56 per game. Needs 2 more for 250. That is inside 1.5× the average (41.34)."
     },
     {
       "id": "story-nfl-4567750-season-rec_yds-500",
@@ -4644,6 +4717,25 @@
       "text": "Geno Smith has 2,816 season passing yards and averages 216.62 per game. Needs 184 more for 3,000. That is inside 1.5× the average (324.93)."
     },
     {
+      "id": "story-nfl-5083076-season-receptions-75",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-20",
+      "playerId": "5083076",
+      "player": "Harold Fannin Jr.",
+      "team": "CLE",
+      "opponent": "NYG",
+      "gameId": "401873130",
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 68,
+      "need": 7,
+      "target": 75,
+      "average": 4.86,
+      "source": "ESPN season totals",
+      "text": "Harold Fannin Jr. has 68 season receptions and averages 4.86 per game. Needs 7 more for 75. That is inside 1.5× the average (7.29)."
+    },
+    {
       "id": "story-nfl-3046439-season-rec_yds-500",
       "kind": "season",
       "sport": "NFL",
@@ -4674,12 +4766,12 @@
       "gameId": "401873130",
       "stat": "receptions",
       "statLabel": "receptions",
-      "have": 71,
-      "need": 4,
+      "have": 73,
+      "need": 2,
       "target": 75,
-      "average": 5.46,
+      "average": 5.21,
       "source": "ESPN season totals",
-      "text": "Isaiah Likely has 71 season receptions and averages 5.46 per game. Needs 4 more for 75. That is inside 1.5× the average (8.19)."
+      "text": "Isaiah Likely has 73 season receptions and averages 5.21 per game. Needs 2 more for 75. That is inside 1.5× the average (7.81)."
     },
     {
       "id": "story-nfl-4433970-season-pass_yds-2000",
@@ -4758,23 +4850,23 @@
       "text": "Jacoby Brissett has 282 season completions and averages 35.25 per game. Needs 18 more for 300. That is inside 1.5× the average (52.88)."
     },
     {
-      "id": "story-nfl-4575131-season-rush_yds-500",
+      "id": "story-nfl-4361409-season-receptions-25",
       "kind": "season",
       "sport": "NFL",
       "slateDate": "2026-12-20",
-      "playerId": "4575131",
-      "player": "Jacory Croskey-Merritt",
-      "team": "WSH",
-      "opponent": "ATL",
+      "playerId": "4361409",
+      "player": "Jahan Dotson",
+      "team": "ATL",
+      "opponent": "WSH",
       "gameId": "401873127",
-      "stat": "rush_yds",
-      "statLabel": "rushing yards",
-      "have": 482,
-      "need": 18,
-      "target": 500,
-      "average": 53.56,
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 24,
+      "need": 1,
+      "target": 25,
+      "average": 2.0,
       "source": "ESPN season totals",
-      "text": "Jacory Croskey-Merritt has 482 season rushing yards and averages 53.56 per game. Needs 18 more for 500. That is inside 1.5× the average (80.34)."
+      "text": "Jahan Dotson has 24 season receptions and averages 2.0 per game. Needs 1 more for 25. That is inside 1.5× the average (3.0)."
     },
     {
       "id": "story-nfl-4429795-season-rush_yds-1500",
@@ -4872,25 +4964,6 @@
       "text": "Jared Goff has 293 season completions and averages 22.54 per game. Needs 7 more for 300. That is inside 1.5× the average (33.81)."
     },
     {
-      "id": "story-nfl-4426348-season-completions-200",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-20",
-      "playerId": "4426348",
-      "player": "Jayden Daniels",
-      "team": "WSH",
-      "opponent": "ATL",
-      "gameId": "401873127",
-      "stat": "completions",
-      "statLabel": "completions",
-      "have": 194,
-      "need": 6,
-      "target": 200,
-      "average": 17.64,
-      "source": "ESPN season totals",
-      "text": "Jayden Daniels has 194 season completions and averages 17.64 per game. Needs 6 more for 200. That is inside 1.5× the average (26.46)."
-    },
-    {
       "id": "story-nfl-4426348-season-rush_yds-500",
       "kind": "season",
       "sport": "NFL",
@@ -4902,12 +4975,12 @@
       "gameId": "401873127",
       "stat": "rush_yds",
       "statLabel": "rushing yards",
-      "have": 441,
-      "need": 59,
+      "have": 462,
+      "need": 38,
       "target": 500,
-      "average": 40.09,
+      "average": 38.5,
       "source": "ESPN season totals",
-      "text": "Jayden Daniels has 441 season rushing yards and averages 40.09 per game. Needs 59 more for 500. That is inside 1.5× the average (60.14)."
+      "text": "Jayden Daniels has 462 season rushing yards and averages 38.5 per game. Needs 38 more for 500. That is inside 1.5× the average (57.75)."
     },
     {
       "id": "story-nfl-4372016-season-receptions-50",
@@ -4997,12 +5070,12 @@
       "gameId": "401873133",
       "stat": "pass_yds",
       "statLabel": "passing yards",
-      "have": 3662,
-      "need": 338,
+      "have": 3877,
+      "need": 123,
       "target": 4000,
-      "average": 281.69,
+      "average": 276.93,
       "source": "ESPN season totals",
-      "text": "Jordan Love has 3,662 season passing yards and averages 281.69 per game. Needs 338 more for 4,000. That is inside 1.5× the average (422.53)."
+      "text": "Jordan Love has 3,877 season passing yards and averages 276.93 per game. Needs 123 more for 4,000. That is inside 1.5× the average (415.39)."
     },
     {
       "id": "story-nfl-4036378-season-pass_tds-30",
@@ -5016,31 +5089,12 @@
       "gameId": "401873133",
       "stat": "pass_tds",
       "statLabel": "passing touchdowns",
-      "have": 27,
-      "need": 3,
+      "have": 29,
+      "need": 1,
       "target": 30,
-      "average": 2.08,
+      "average": 2.07,
       "source": "ESPN season totals",
-      "text": "Jordan Love has 27 season passing touchdowns and averages 2.08 per game. Needs 3 more for 30. That is inside 1.5× the average (3.12)."
-    },
-    {
-      "id": "story-nfl-4036378-season-completions-300",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-20",
-      "playerId": "4036378",
-      "player": "Jordan Love",
-      "team": "GB",
-      "opponent": "MIA",
-      "gameId": "401873133",
-      "stat": "completions",
-      "statLabel": "completions",
-      "have": 293,
-      "need": 7,
-      "target": 300,
-      "average": 22.54,
-      "source": "ESPN season totals",
-      "text": "Jordan Love has 293 season completions and averages 22.54 per game. Needs 7 more for 300. That is inside 1.5× the average (33.81)."
+      "text": "Jordan Love has 29 season passing touchdowns and averages 2.07 per game. Needs 1 more for 30. That is inside 1.5× the average (3.1)."
     },
     {
       "id": "story-nfl-4360569-season-rush_yds-500",
@@ -5187,12 +5241,12 @@
       "gameId": "401873133",
       "stat": "rush_yds",
       "statLabel": "rushing yards",
-      "have": 239,
-      "need": 11,
+      "have": 242,
+      "need": 8,
       "target": 250,
-      "average": 21.73,
+      "average": 20.17,
       "source": "ESPN season totals",
-      "text": "Kaleb Johnson has 239 season rushing yards and averages 21.73 per game. Needs 11 more for 250. That is inside 1.5× the average (32.59)."
+      "text": "Kaleb Johnson has 242 season rushing yards and averages 20.17 per game. Needs 8 more for 250. That is inside 1.5× the average (30.26)."
     },
     {
       "id": "story-nfl-4567048-season-rush_yds-1000",
@@ -5290,25 +5344,6 @@
       "text": "Malik Nabers has 917 season receiving yards and averages 70.54 per game. Needs 83 more for 1,000. That is inside 1.5× the average (105.81)."
     },
     {
-      "id": "story-nfl-4242512-season-rush_yds-250",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-20",
-      "playerId": "4242512",
-      "player": "Malik Willis",
-      "team": "MIA",
-      "opponent": "GB",
-      "gameId": "401873133",
-      "stat": "rush_yds",
-      "statLabel": "rushing yards",
-      "have": 232,
-      "need": 18,
-      "target": 250,
-      "average": 29.0,
-      "source": "ESPN season totals",
-      "text": "Malik Willis has 232 season rushing yards and averages 29.0 per game. Needs 18 more for 250. That is inside 1.5× the average (43.5)."
-    },
-    {
       "id": "story-nfl-3116365-season-receptions-50",
       "kind": "season",
       "sport": "NFL",
@@ -5358,12 +5393,12 @@
       "gameId": "401873133",
       "stat": "receptions",
       "statLabel": "receptions",
-      "have": 69,
-      "need": 6,
+      "have": 73,
+      "need": 2,
       "target": 75,
-      "average": 5.31,
+      "average": 5.21,
       "source": "ESPN season totals",
-      "text": "Matthew Golden has 69 season receptions and averages 5.31 per game. Needs 6 more for 75. That is inside 1.5× the average (7.96)."
+      "text": "Matthew Golden has 73 season receptions and averages 5.21 per game. Needs 2 more for 75. That is inside 1.5× the average (7.81)."
     },
     {
       "id": "story-nfl-12483-season-completions-300",
@@ -5518,6 +5553,25 @@
       "text": "Patrick Mahomes has 289 season completions and averages 22.23 per game. Needs 11 more for 300. That is inside 1.5× the average (33.34)."
     },
     {
+      "id": "story-nfl-4697815-season-receptions-25",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-20",
+      "playerId": "4697815",
+      "player": "Rachaad White",
+      "team": "WSH",
+      "opponent": "ATL",
+      "gameId": "401873127",
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 23,
+      "need": 2,
+      "target": 25,
+      "average": 1.77,
+      "source": "ESPN season totals",
+      "text": "Rachaad White has 23 season receptions and averages 1.77 per game. Needs 2 more for 25. That is inside 1.5× the average (2.66)."
+    },
+    {
       "id": "story-nfl-4428331-season-receptions-50",
       "kind": "season",
       "sport": "NFL",
@@ -5630,6 +5684,25 @@
       "average": 3.77,
       "source": "ESPN season totals",
       "text": "Sam LaPorta has 49 season receptions and averages 3.77 per game. Needs 1 more for 50. That is inside 1.5× the average (5.66)."
+    },
+    {
+      "id": "story-nfl-4431487-season-receptions-25",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-20",
+      "playerId": "4431487",
+      "player": "Savion Williams",
+      "team": "GB",
+      "opponent": "MIA",
+      "gameId": "401873133",
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 23,
+      "need": 2,
+      "target": 25,
+      "average": 2.56,
+      "source": "ESPN season totals",
+      "text": "Savion Williams has 23 season receptions and averages 2.56 per game. Needs 2 more for 25. That is inside 1.5× the average (3.84)."
     },
     {
       "id": "story-nfl-4366031-season-receptions-25",
@@ -5875,6 +5948,42 @@
       "target": 5,
       "average": 270.92,
       "text": "Bryce Young has 250 passing yards in 4 straight counted games and averages 270.92 per game. One more makes it 5."
+    },
+    {
+      "id": "story-nfl-4426502-streak-rec_yds-5",
+      "kind": "streak",
+      "sport": "NFL",
+      "slateDate": "2026-12-20",
+      "playerId": "4426502",
+      "player": "Drake London",
+      "team": "ATL",
+      "opponent": "WSH",
+      "gameId": "401873127",
+      "stat": "rec_yds",
+      "source": "player game log",
+      "have": 4,
+      "need": 1,
+      "target": 5,
+      "average": 86.38,
+      "text": "Drake London has 80 receiving yards in 4 straight counted games and averages 86.38 per game. One more makes it 5."
+    },
+    {
+      "id": "story-nfl-4426502-streak-receptions-5",
+      "kind": "streak",
+      "sport": "NFL",
+      "slateDate": "2026-12-20",
+      "playerId": "4426502",
+      "player": "Drake London",
+      "team": "ATL",
+      "opponent": "WSH",
+      "gameId": "401873127",
+      "stat": "receptions",
+      "source": "player game log",
+      "have": 4,
+      "need": 1,
+      "target": 5,
+      "average": 5.54,
+      "text": "Drake London has 6 receptions in 4 straight counted games and averages 5.54 per game. One more makes it 5."
     },
     {
       "id": "story-nfl-2578570-streak-pass_yds-5",
@@ -7570,25 +7679,6 @@
       "text": "Darren Raddysh has 97 season shots and averages 2.62 per game. Needs 3 more for 100. That is inside 1.5× the average (3.93)."
     },
     {
-      "id": "story-nhl-8482142-season-sog-50",
-      "kind": "season",
-      "sport": "NHL",
-      "slateDate": "2026-12-21",
-      "playerId": "8482142",
-      "player": "Jamie Drysdale",
-      "team": "PHI",
-      "opponent": "CBJ",
-      "gameId": "2026020587",
-      "stat": "sog",
-      "statLabel": "shots",
-      "have": 49,
-      "need": 1,
-      "target": 50,
-      "average": 1.32,
-      "source": "player game log",
-      "text": "Jamie Drysdale has 49 season shots and averages 1.32 per game. Needs 1 more for 50. That is inside 1.5× the average (1.98)."
-    },
-    {
       "id": "story-nhl-8477951-season-points-25",
       "kind": "season",
       "sport": "NHL",
@@ -7703,6 +7793,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2026-12-20T20:57:44Z",
-  "updatedAtCt": "Dec 20, 2:57 PM CT"
+  "updatedAt": "2026-12-20T21:27:43Z",
+  "updatedAtCt": "Dec 20, 3:27 PM CT"
 }
