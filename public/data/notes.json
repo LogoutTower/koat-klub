@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T22:44:07Z",
-  "updatedAtCt": "Dec 19, 4:44 PM CT",
+  "updatedAt": "2026-12-20T01:39:08Z",
+  "updatedAtCt": "Dec 19, 7:39 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -374,11 +374,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-19|NHL|8486103|points|OVER|0.5|main",
-              "text": "VAN allows 6.09 points per game to Fs, +2.1 versus the 3.96 league average, rank 1 of the teams with 33 games. Ivar Stenberg is a L.",
+              "text": "VAN allows 6.09 points per game to Fs, +2.1 versus the 3.94 league average, rank 1 of the teams with 33 games. Ivar Stenberg is a L.",
               "facts": [
                 "rank 1",
                 "6.09 allowed",
-                "+2.13 vs avg"
+                "+2.15 vs avg"
               ],
               "pickId": "2026-12-19|NHL|8486103|points|OVER|0.5|main",
               "playerId": "8486103",
@@ -402,11 +402,11 @@
             },
             {
               "id": "dvp-2026-12-19|NHL|8484227|points|OVER|0.5|main",
-              "text": "VAN allows 6.09 points per game to Fs, +2.1 versus the 3.96 league average, rank 1 of the teams with 33 games. Will Smith is a C.",
+              "text": "VAN allows 6.09 points per game to Fs, +2.1 versus the 3.94 league average, rank 1 of the teams with 33 games. Will Smith is a C.",
               "facts": [
                 "rank 1",
                 "6.09 allowed",
-                "+2.13 vs avg"
+                "+2.15 vs avg"
               ],
               "pickId": "2026-12-19|NHL|8484227|points|OVER|0.5|main",
               "playerId": "8484227",
@@ -416,10 +416,10 @@
             },
             {
               "id": "dvp-2026-12-19|NHL|8482055|sog|OVER|1.5|main",
-              "text": "SJS allows 12.9 shots on goal per game to Fs, +1.5 versus the 11.4 league average, rank 3 of the teams with 34 games. Drew O'Connor is a L.",
+              "text": "SJS allows 12.8 shots on goal per game to Fs, +1.5 versus the 11.3 league average, rank 3 of the teams with 34 games. Drew O'Connor is a L.",
               "facts": [
                 "rank 3",
-                "12.9 allowed",
+                "12.8 allowed",
                 "+1.5 vs avg"
               ],
               "pickId": "2026-12-19|NHL|8482055|sog|OVER|1.5|main",
@@ -666,15 +666,15 @@
               "stat": null
             },
             {
-              "id": "pace-401873125",
-              "text": "SEA pace 40.7 and PHI pace 45.0 differ by 4.3. Pace is goals scored plus goals allowed per game.",
+              "id": "pace-401873133",
+              "text": "MIA pace 41.9 and GB pace 47.4 differ by 5.5. Pace is goals scored plus goals allowed per game.",
               "facts": [
-                "40.7",
-                "45.0"
+                "41.9",
+                "47.4"
               ],
               "pickId": null,
               "playerId": null,
-              "gameId": "401873125",
+              "gameId": "401873133",
               "sport": "NFL",
               "stat": null
             }
@@ -1090,11 +1090,11 @@
             },
             {
               "id": "edge-2026-12-20|NHL|8477934|goals|OVER|0.5|longshot",
-              "text": "Leon Draisaitl OVER 1+ Anytime Goal. Projection 58%, Bot 58%, L10 7/10, edge 90.",
+              "text": "Leon Draisaitl OVER 1+ Anytime Goal. Projection 55%, Bot 55%, L10 6/10, edge 86.",
               "facts": [
-                "Bot 58%",
-                "L10 7/10",
-                "edge 90"
+                "Bot 55%",
+                "L10 6/10",
+                "edge 86"
               ],
               "pickId": "2026-12-20|NHL|8477934|goals|OVER|0.5|longshot",
               "playerId": "8477934",
@@ -1117,10 +1117,10 @@
             },
             {
               "id": "hot-2026-12-20|NHL|8475218|sog|OVER|1.5|main",
-              "text": "Mattias Ekholm has cleared 1.5 Shots on Goal in 9 straight counted games (W9). Bot 81% at that line.",
+              "text": "Mattias Ekholm has cleared 1.5 Shots on Goal in 10 straight counted games (W10). Bot 75% at that line.",
               "facts": [
-                "W9",
-                "Bot 81%"
+                "W10",
+                "Bot 75%"
               ],
               "pickId": "2026-12-20|NHL|8475218|sog|OVER|1.5|main",
               "playerId": "8475218",
@@ -1193,6 +1193,45 @@
           "title": "Caution",
           "notes": [
             {
+              "id": "b2b-2026-12-20|NHL|8475218|sog|OVER|1.5|main",
+              "text": "Mattias Ekholm is on a back-to-back, 0 days between games. The shots on goal projection is 2.1 against 1.5.",
+              "facts": [
+                "0 days rest",
+                "2.1"
+              ],
+              "pickId": "2026-12-20|NHL|8475218|sog|OVER|1.5|main",
+              "playerId": "8475218",
+              "gameId": "2026020583",
+              "sport": "NHL",
+              "stat": "sog"
+            },
+            {
+              "id": "b2b-2026-12-20|NHL|8478402|goals|OVER|0.5|main",
+              "text": "Connor McDavid is on a back-to-back, 0 days between games. The goals projection is 1.05 against 0.5.",
+              "facts": [
+                "0 days rest",
+                "1.05"
+              ],
+              "pickId": "2026-12-20|NHL|8478402|goals|OVER|0.5|main",
+              "playerId": "8478402",
+              "gameId": "2026020583",
+              "sport": "NHL",
+              "stat": "goals"
+            },
+            {
+              "id": "b2b-2026-12-20|NHL|8477934|assists|OVER|0.5|main",
+              "text": "Leon Draisaitl is on a back-to-back, 0 days between games. The assists projection is 1.08 against 0.5.",
+              "facts": [
+                "0 days rest",
+                "1.08"
+              ],
+              "pickId": "2026-12-20|NHL|8477934|assists|OVER|0.5|main",
+              "playerId": "8477934",
+              "gameId": "2026020583",
+              "sport": "NHL",
+              "stat": "assists"
+            },
+            {
               "id": "b2b-2026-12-20|NHL|8478414|sog|UNDER|3.5|main",
               "text": "Timo Meier is on a back-to-back, 0 days between games. The shots on goal projection is 2.5 against 3.5.",
               "facts": [
@@ -1204,6 +1243,19 @@
               "gameId": "2026020581",
               "sport": "NHL",
               "stat": "sog"
+            },
+            {
+              "id": "b2b-2026-12-20|NHL|8477934|goals|OVER|0.5|longshot",
+              "text": "Leon Draisaitl is on a back-to-back, 0 days between games. The anytime goal projection is 55% against 1+.",
+              "facts": [
+                "0 days rest",
+                "55%"
+              ],
+              "pickId": "2026-12-20|NHL|8477934|goals|OVER|0.5|longshot",
+              "playerId": "8477934",
+              "gameId": "2026020583",
+              "sport": "NHL",
+              "stat": "goals"
             },
             {
               "id": "b2b-2026-12-20|NHL|8480002|goals|OVER|0.5|longshot",

@@ -2862,25 +2862,6 @@
       "text": "Grant Williams has 23 season threes and averages 1.77 per game. Needs 2 more for 25. That is inside 1.5× the average (2.66)."
     },
     {
-      "id": "story-nba-4397189-season-threes-50",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-19",
-      "playerId": "4397189",
-      "player": "Jalen Smith",
-      "team": "CHI",
-      "opponent": "DAL",
-      "gameId": "401910147",
-      "stat": "threes",
-      "statLabel": "threes",
-      "have": 48,
-      "need": 2,
-      "target": 50,
-      "average": 2.0,
-      "source": "ESPN season totals",
-      "text": "Jalen Smith has 48 season threes and averages 2.0 per game. Needs 2 more for 50. That is inside 1.5× the average (3.0)."
-    },
-    {
       "id": "story-nba-4432165-season-rebounds-100",
       "kind": "season",
       "sport": "NBA",
@@ -3835,10 +3816,10 @@
       "opponent": "SEA",
       "gameId": "401873125",
       "source": "ESPN bio",
-      "text": "Makai Lemon is in a first season. ESPN lists 13 games played.",
-      "have": 13,
+      "text": "Makai Lemon is in a first season. ESPN lists 14 games played.",
+      "have": 14,
       "need": 0,
-      "target": 13
+      "target": 14
     },
     {
       "id": "story-nfl-4682648-debut",
@@ -4393,25 +4374,6 @@
       "text": "Daniel Jones has 1,974 season passing yards and averages 179.45 per game. Needs 26 more for 2,000. That is inside 1.5× the average (269.17)."
     },
     {
-      "id": "story-nfl-4241478-season-receptions-50",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-19",
-      "playerId": "4241478",
-      "player": "DeVonta Smith",
-      "team": "PHI",
-      "opponent": "SEA",
-      "gameId": "401873125",
-      "stat": "receptions",
-      "statLabel": "receptions",
-      "have": 46,
-      "need": 4,
-      "target": 50,
-      "average": 5.75,
-      "source": "ESPN season totals",
-      "text": "DeVonta Smith has 46 season receptions and averages 5.75 per game. Needs 4 more for 50. That is inside 1.5× the average (8.62)."
-    },
-    {
       "id": "story-nfl-3126486-season-rec_yds-500",
       "kind": "season",
       "sport": "NFL",
@@ -4771,25 +4733,6 @@
       "average": 22.54,
       "source": "ESPN season totals",
       "text": "Jared Goff has 293 season completions and averages 22.54 per game. Needs 7 more for 300. That is inside 1.5× the average (33.81)."
-    },
-    {
-      "id": "story-nfl-4430878-season-receptions-100",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-19",
-      "playerId": "4430878",
-      "player": "Jaxon Smith-Njigba",
-      "team": "SEA",
-      "opponent": "PHI",
-      "gameId": "401873125",
-      "stat": "receptions",
-      "statLabel": "receptions",
-      "have": 95,
-      "need": 5,
-      "target": 100,
-      "average": 7.31,
-      "source": "ESPN season totals",
-      "text": "Jaxon Smith-Njigba has 95 season receptions and averages 7.31 per game. Needs 5 more for 100. That is inside 1.5× the average (10.96)."
     },
     {
       "id": "story-nfl-4426348-season-completions-200",
@@ -5172,6 +5115,25 @@
       "text": "Kyle Monangai has 494 season rushing yards and averages 61.75 per game. Needs 6 more for 500. That is inside 1.5× the average (92.62)."
     },
     {
+      "id": "story-nfl-4870795-season-rec_yds-500",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-19",
+      "playerId": "4870795",
+      "player": "Makai Lemon",
+      "team": "PHI",
+      "opponent": "SEA",
+      "gameId": "401873125",
+      "stat": "rec_yds",
+      "statLabel": "receiving yards",
+      "have": 498,
+      "need": 2,
+      "target": 500,
+      "average": 35.57,
+      "source": "ESPN season totals",
+      "text": "Makai Lemon has 498 season receiving yards and averages 35.57 per game. Needs 2 more for 500. That is inside 1.5× the average (53.36)."
+    },
+    {
       "id": "story-nfl-4595348-season-rec_yds-1000",
       "kind": "season",
       "sport": "NFL",
@@ -5438,6 +5400,44 @@
       "text": "Rico Dowdle has 24 season receptions and averages 2.4 per game. Needs 1 more for 25. That is inside 1.5× the average (3.6)."
     },
     {
+      "id": "story-nfl-3912547-season-pass_tds-20",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-19",
+      "playerId": "3912547",
+      "player": "Sam Darnold",
+      "team": "SEA",
+      "opponent": "PHI",
+      "gameId": "401873125",
+      "stat": "pass_tds",
+      "statLabel": "passing touchdowns",
+      "have": 19,
+      "need": 1,
+      "target": 20,
+      "average": 1.73,
+      "source": "ESPN season totals",
+      "text": "Sam Darnold has 19 season passing touchdowns and averages 1.73 per game. Needs 1 more for 20. That is inside 1.5× the average (2.59)."
+    },
+    {
+      "id": "story-nfl-3912547-season-completions-200",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-19",
+      "playerId": "3912547",
+      "player": "Sam Darnold",
+      "team": "SEA",
+      "opponent": "PHI",
+      "gameId": "401873125",
+      "stat": "completions",
+      "statLabel": "completions",
+      "have": 191,
+      "need": 9,
+      "target": 200,
+      "average": 17.36,
+      "source": "ESPN season totals",
+      "text": "Sam Darnold has 191 season completions and averages 17.36 per game. Needs 9 more for 200. That is inside 1.5× the average (26.04)."
+    },
+    {
       "id": "story-nfl-4430027-season-receptions-50",
       "kind": "season",
       "sport": "NFL",
@@ -5639,12 +5639,12 @@
       "gameId": "401873125",
       "stat": "rush_yds",
       "statLabel": "rushing yards",
-      "have": 428,
-      "need": 72,
+      "have": 488,
+      "need": 12,
       "target": 500,
-      "average": 71.33,
+      "average": 69.71,
       "source": "ESPN season totals",
-      "text": "Zach Charbonnet has 428 season rushing yards and averages 71.33 per game. Needs 72 more for 500. That is inside 1.5× the average (107.0)."
+      "text": "Zach Charbonnet has 488 season rushing yards and averages 69.71 per game. Needs 12 more for 500. That is inside 1.5× the average (104.56)."
     },
     {
       "id": "story-nfl-4429615-season-rec_yds-1000",
@@ -6363,25 +6363,6 @@
       "text": "Ace Bailey has 49 season threes and averages 1.69 per game. Needs 1 more for 50. That is inside 1.5× the average (2.54)."
     },
     {
-      "id": "story-nba-2991350-season-steals-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-20",
-      "playerId": "2991350",
-      "player": "Alex Caruso",
-      "team": "OKC",
-      "opponent": "ATL",
-      "gameId": "401910154",
-      "stat": "steals",
-      "statLabel": "steals",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 1.2,
-      "source": "ESPN season totals",
-      "text": "Alex Caruso has 24 season steals and averages 1.2 per game. Needs 1 more for 25. That is inside 1.5× the average (1.8)."
-    },
-    {
       "id": "story-nba-5149115-season-threes-25",
       "kind": "season",
       "sport": "NBA",
@@ -6532,25 +6513,6 @@
       "average": 3.39,
       "source": "ESPN season totals",
       "text": "Cedric Coward has 95 season assists and averages 3.39 per game. Needs 5 more for 100. That is inside 1.5× the average (5.08)."
-    },
-    {
-      "id": "story-nba-4278585-season-assists-100",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-20",
-      "playerId": "4278585",
-      "player": "Collin Gillespie",
-      "team": "PHX",
-      "opponent": "MEM",
-      "gameId": "401910151",
-      "stat": "assists",
-      "statLabel": "assists",
-      "have": 98,
-      "need": 2,
-      "target": 100,
-      "average": 3.92,
-      "source": "ESPN season totals",
-      "text": "Collin Gillespie has 98 season assists and averages 3.92 per game. Needs 2 more for 100. That is inside 1.5× the average (5.88)."
     },
     {
       "id": "story-nba-5107173-season-assists-50",
@@ -7510,6 +7472,25 @@
       "text": "David Pastrnak has 96 season shots and averages 3.31 per game. Needs 4 more for 100. That is inside 1.5× the average (4.96)."
     },
     {
+      "id": "story-nhl-8480803-season-sog-100",
+      "kind": "season",
+      "sport": "NHL",
+      "slateDate": "2026-12-20",
+      "playerId": "8480803",
+      "player": "Evan Bouchard",
+      "team": "EDM",
+      "opponent": "ANA",
+      "gameId": "2026020583",
+      "stat": "sog",
+      "statLabel": "shots",
+      "have": 98,
+      "need": 2,
+      "target": 100,
+      "average": 2.58,
+      "source": "player game log",
+      "text": "Evan Bouchard has 98 season shots and averages 2.58 per game. Needs 2 more for 100. That is inside 1.5× the average (3.87)."
+    },
+    {
       "id": "story-nhl-8481559-season-points-50",
       "kind": "season",
       "sport": "NHL",
@@ -7527,25 +7508,6 @@
       "average": 1.36,
       "source": "player game log",
       "text": "Jack Hughes has 49 season points and averages 1.36 per game. Needs 1 more for 50. That is inside 1.5× the average (2.04)."
-    },
-    {
-      "id": "story-nhl-8478013-season-sog-25",
-      "kind": "season",
-      "sport": "NHL",
-      "slateDate": "2026-12-20",
-      "playerId": "8478013",
-      "player": "Jake Walman",
-      "team": "EDM",
-      "opponent": "ANA",
-      "gameId": "2026020583",
-      "stat": "sog",
-      "statLabel": "shots",
-      "have": 23,
-      "need": 2,
-      "target": 25,
-      "average": 1.44,
-      "source": "player game log",
-      "text": "Jake Walman has 23 season shots and averages 1.44 per game. Needs 2 more for 25. That is inside 1.5× the average (2.16)."
     },
     {
       "id": "story-nhl-8482142-season-sog-50",
@@ -7776,6 +7738,6 @@
       "text": "Tony DeAngelo has 49 season shots and averages 1.48 per game. Needs 1 more for 50. That is inside 1.5× the average (2.22)."
     }
   ],
-  "updatedAt": "2026-12-19T22:44:07Z",
-  "updatedAtCt": "Dec 19, 4:44 PM CT"
+  "updatedAt": "2026-12-20T01:39:08Z",
+  "updatedAtCt": "Dec 19, 7:39 PM CT"
 }
