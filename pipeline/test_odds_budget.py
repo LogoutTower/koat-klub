@@ -19,30 +19,29 @@ def event(event_id: str, markets: list[tuple[str, int, list[str]]]) -> dict:
 
 
 class BudgetTests(unittest.TestCase):
-    def test_before_two_pm_requests_nothing(self):
-        plan = select_calls(
-            [event("g1", [("player_points", 0, ["bot"])])],
-            remaining=500,
-            local_used=0,
-            day=17,
-            days_in_month=31,
-            hour=13,
-            already_pulled=False,
-        )
-        self.assertEqual(plan["calls"], [])
-        self.assertIn("2:00 PM", plan["note"])
+    def test_pull_timing_rule(self):
+        from pipeline.odds_budget import pull_start_minute
+        self.assertEqual(pull_start_minute(6, 7 * 60)[0], 10 * 60)      # Sunday, 7 AM game
+        self.assertEqual(pull_start_minute(6, 12 * 60)[0], 10 * 60)     # Sunday, noon kickoff
+        self.assertEqual(pull_start_minute(5, 13 * 60)[0], 11 * 60)     # Saturday, 1 PM
+        self.assertEqual(pull_start_minute(5, None)[0], 11 * 60)        # Saturday, unknown
+        self.assertEqual(pull_start_minute(0, None)[0], 14 * 60)        # Monday evening
+        self.assertEqual(pull_start_minute(3, 19 * 60)[0], 14 * 60)     # Thursday evening
+        self.assertEqual(pull_start_minute(2, 12 * 60 + 30)[0], 10 * 60 + 30)  # weekday early game
 
-    def test_a_saved_pull_is_not_repeated(self):
-        plan = select_calls(
-            [event("g1", [("player_points", 0, ["bot"])])],
-            remaining=500,
-            local_used=0,
-            day=17,
-            days_in_month=31,
-            hour=16,
-            already_pulled=True,
-        )
-        self.assertEqual(plan["credits"], 0)
+    def test_daily_cap_scales_and_never_exceeds_30(self):
+        from pipeline.odds_budget import daily_cap
+        self.assertEqual(daily_cap(432, 20, 31), 30)
+        self.assertEqual(daily_cap(500, 1, 31), 14)
+        self.assertEqual(daily_cap(45, 28, 31), 1)
+        self.assertEqual(daily_cap(40, 20, 31), 0)
+
+    def test_top_up_respects_spend_already_made_today(self):
+        grouped = [event("g1", [("player_points", 0, ["bot"]), ("player_rebounds", 1, ["koat"]), ("player_assists", 2, ["alt"])])]
+        plan = select_calls(grouped, remaining=432, local_used=68, day=20, days_in_month=31, spent_today=15)
+        self.assertEqual(plan["credits"], 3)
+        plan = select_calls(grouped, remaining=432, local_used=68, day=20, days_in_month=31, spent_today=30)
+        self.assertEqual(plan["queried"], ["bot"])  # cap used: only the floor can stop Bot
 
     def test_pacing_skips_koat_and_alt_lines_and_keeps_bot(self):
         plan = select_calls(

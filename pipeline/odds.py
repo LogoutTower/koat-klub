@@ -1,7 +1,9 @@
 """Book lines for the lists that are allowed to spend Odds API credits.
 
 When ODDS_API_KEY is unset this module returns no offers and the board keeps
-model estimates. A set key pulls once per Central day, after 2:00 PM CT, and
+model estimates. A set key pulls from the day's pull time (see pipeline/odds_budget.py: 2:00 PM CT
+on weekday evenings, 11:00 AM CT or earlier on weekends and early slates), can
+top up later the same day within the daily cap, and
 only for Bot's Top 10, then Koat's Top 10, then Top Alt Lines. The request is
 the us region with includeLinks and includeSids. Those flags do not add a
 region or a market, so they do not change the published credit cost. The
@@ -17,7 +19,7 @@ from datetime import date, datetime
 from urllib.error import HTTPError
 
 from pipeline.model import american_to_implied, counting_logs
-from pipeline.odds_budget import CREDIT_FLOOR, select_calls
+from pipeline.odds_budget import CREDIT_FLOOR, _clock, daily_cap, pull_start_minute, select_calls
 from pipeline.player_file import stat_value
 from pipeline.util import CT, UTC, HttpClient, fold_name, iso_z, now_ct, parse_dt
 
@@ -68,40 +70,125 @@ def book_label(key: str | None) -> str:
     return BOOKS.get(key, key)
 
 
+def _team_key(sport: str, home: str, away: str) -> str:
+    names = sorted((fold_name(home or ""), fold_name(away or "")))
+    return f"{sport}|{names[0]}|{names[1]}"
+
+
+STAT_TO_MARKET = {stat: market for market, stat in MARKET_STAT.items()}
+
+
+def _already_pulled(state: dict, grouped: list[dict], events: list[dict]) -> set[tuple[str, str]]:
+    """(event_id, market) pairs already requested today, so a top-up never pays twice."""
+    done: set[tuple[str, str]] = {(item[0], item[1]) for item in state.get("pulledCalls") or [] if len(item) == 2}
+    by_team = {_team_key(SPORT_BY_KEY.get(e["sport_key"], ""), e.get("home"), e.get("away")): e["id"] for e in events}
+    queried = set(state.get("queried") or [])
+    for bucket in grouped:
+        for item in bucket["markets"]:
+            if any(pid in queried for pid in item["pick_ids"]):
+                done.add((bucket["event_id"], item["market"]))
+    for offer in state.get("offers") or []:
+        event_id = by_team.get(_team_key(offer.get("sport") or "", offer.get("home") or "", offer.get("away") or ""))
+        market = STAT_TO_MARKET.get(offer.get("stat") or "")
+        if event_id and market:
+            done.add((event_id, market))
+    return done
+
+
+def _earliest_today(events: list[dict], slate: date) -> int | None:
+    starts = []
+    for event in events:
+        start = event.get("start")
+        if start is None:
+            continue
+        local = start.astimezone(CT)
+        if local.date() == slate:
+            starts.append(local.hour * 60 + local.minute)
+    return min(starts) if starts else None
+
+
 def fetch_targeted_odds(client: HttpClient, slate: date, wants: list[dict], state_path, *, now: datetime | None = None) -> dict:
-    """One afternoon pull for the wanted props, or the saved pull from earlier today."""
+    """Pull book lines for the wanted props once the day's pull time arrives, then top up later the same day."""
     moment = now or now_ct()
     state = _read_state(state_path)
     _roll_state(state, moment)
     if not odds_key():
         return _result([], [], "No odds key. Cards use Model Odds.", False, state)
-    if state.get("pulled") and state.get("slateDate") == slate.isoformat() and state.get("day") == moment.date().isoformat():
-        return _result(
-            state.get("offers") or [],
-            state.get("queried") or [],
-            state.get("note") or "Using this afternoon's saved book lines.",
-            True,
-            state,
-        )
-    if moment.hour < 14:
-        payload = _result([], [], "Book lines are pulled once, after 2:00 PM CT. Until then every card is Model Odds.", False, state)
-        return payload
+    saved_offers = list(state.get("offers") or [])
+    saved_queried = list(state.get("queried") or [])
+    pulled_today = bool(state.get("pulled")) and state.get("slateDate") == slate.isoformat() and state.get("day") == moment.date().isoformat()
+
+    def saved(note: str) -> dict:
+        print(f"odds: {note}")
+        return _result(saved_offers, saved_queried, note, bool(saved_offers), state)
+
     key = odds_key()
     events, errors = _list_events(client, key, slate, wants)
     grouped, unmatched = group_wants(wants, events)
     days = calendar.monthrange(moment.year, moment.month)[1]
+    remaining = state.get("remaining")
+    cap = daily_cap(remaining, moment.day, days)
+    spent_today = int(state.get("creditsToday") or 0) if pulled_today or state.get("day") == moment.date().isoformat() else 0
+
+    earliest = _earliest_today(events, slate)
+    start_minute, why = pull_start_minute(slate.weekday(), earliest)
+    now_minute = moment.hour * 60 + moment.minute
+    first = "unknown" if earliest is None else _clock(earliest)
+    print(
+        f"odds timing: slate {slate.isoformat()} ({slate.strftime('%A')}), earliest game today {first} CT, "
+        f"rule: {why}; now {moment.strftime('%-I:%M %p')} CT; daily cap {cap}, spent today {spent_today}, "
+        f"remaining {remaining}, floor {CREDIT_FLOOR}"
+    )
+    if now_minute < start_minute:
+        return saved(
+            f"Book lines are pulled from {_clock(start_minute)} CT today ({why.split(',')[0]}). "
+            + ("Saved lines stay up." if saved_offers else "Until then every card is Model Odds.")
+        )
+
+    # Only games that have not started are worth credits.
+    starts = {event["id"]: event.get("start") for event in events}
+    live = [bucket for bucket in grouped if starts.get(bucket["event_id"]) is None or starts[bucket["event_id"]] > moment]
+    done = _already_pulled(state, grouped, events) if pulled_today else set()
+    far = moment.timestamp() + 36 * 3600
+    def soon(bucket):
+        start = starts.get(bucket["event_id"])
+        return 0 if start is None or start.timestamp() <= far else 1
+    live.sort(key=soon)  # today's and tomorrow's games before later NFL/CFB games
+    fresh = []
+    for bucket in live:
+        markets = [item for item in bucket["markets"] if (bucket["event_id"], item["market"]) not in done]
+        if markets:
+            fresh.append({**bucket, "markets": markets})
+
+    if pulled_today and spent_today >= cap and not any(m["priority"] == 0 for b in fresh for m in b["markets"]):
+        return saved(f"Using today's saved book lines. Today's {cap}-credit budget is used ({spent_today} spent).")
+    if not fresh:
+        if pulled_today:
+            return saved("Using today's saved book lines. Every upcoming game with a listed prop was already checked today.")
+        return saved("No upcoming games with listed props to check right now.")
+
     plan = select_calls(
-        grouped,
-        remaining=state.get("remaining"),
+        fresh,
+        remaining=remaining,
         local_used=int(state.get("used") or 0),
         day=moment.day,
         days_in_month=days,
-        hour=moment.hour,
-        already_pulled=False,
+        spent_today=spent_today,
+        cap=cap,
     )
-    offers: list[dict] = []
-    queried = list(plan["queried"])
-    remaining = state.get("remaining")
+    kind = "top-up" if pulled_today else "pull"
+    print(f"odds {kind}: {len(plan['calls'])} event calls planned, {plan['credits']} credits planned")
+    if not plan["calls"]:
+        if pulled_today:
+            return saved("Using today's saved book lines. " + plan["note"])
+        return saved(plan["note"])
+
+    offers: list[dict] = list(saved_offers) if pulled_today else []
+    queried = list(saved_queried) if pulled_today else []
+    for pick_id in plan["queried"]:
+        if pick_id not in queried:
+            queried.append(pick_id)
+    pulled_calls = [list(item) for item in done]
     spent = 0
     networked = False
     for call in plan["calls"]:
@@ -112,9 +199,14 @@ def fetch_targeted_odds(client: HttpClient, slate: date, wants: list[dict], stat
             errors.append(_public_error(error))
             continue
         networked = True
+        for market in call["markets"]:
+            if [call["event_id"], market] not in pulled_calls:
+                pulled_calls.append([call["event_id"], market])
         cost = meta.get("cost")
         if not isinstance(cost, int) or cost <= 0:
             cost = len(call["markets"])
+        if meta.get("cached"):
+            cost = 0
         spent += cost
         if meta.get("remaining") is not None:
             remaining = meta["remaining"]
@@ -131,21 +223,41 @@ def fetch_targeted_odds(client: HttpClient, slate: date, wants: list[dict], stat
             errors.append("Stopped the odds pull so at least 40 credits stay on the free plan.")
             break
     if networked:
+        offers = _dedupe_offers(offers)
         state["pulled"] = True
         state["slateDate"] = slate.isoformat()
-        state["creditsToday"] = spent
+        state["creditsToday"] = spent_today + spent
         state["used"] = int(state.get("used") or 0) + spent
         state["remaining"] = remaining if remaining is not None else state.get("remaining")
         state["offers"] = offers
         state["queried"] = queried
-        state["note"] = plan["note"]
+        state["pulledCalls"] = pulled_calls
+        state["dailyCap"] = cap
+        state["pullTimeCt"] = _clock(start_minute)
+        state["note"] = (
+            f"{kind.capitalize()} today used {spent} credits ({state['creditsToday']} today, daily cap {cap}). "
+            f"{remaining} credits remain. The floor is {CREDIT_FLOOR}."
+        )
         _write_state(state_path, state)
+        print(f"odds {kind}: spent {spent}, today {state['creditsToday']}, remaining {remaining}, offers {len(offers)}")
     elif not errors:
         state["note"] = plan["note"]
     note = state.get("note") or plan["note"]
     if unmatched:
         errors.append(f"{len(unmatched)} props had no matching event on the slate.")
-    return _result(offers, queried, note, bool(offers), state, errors)
+    return _result(offers if networked else (saved_offers or offers), queried, note, bool(offers or saved_offers), state, errors)
+
+
+def _dedupe_offers(offers: list[dict]) -> list[dict]:
+    seen = set()
+    rows = []
+    for offer in offers:
+        key = (offer.get("sport"), offer.get("book"), offer.get("home"), offer.get("away"), offer.get("nameKey"), offer.get("stat"), offer.get("point"))
+        if key in seen:
+            continue
+        seen.add(key)
+        rows.append(offer)
+    return rows
 
 
 def _event_odds(client: HttpClient, sport_key: str, event_id: str, markets: str, key: str, allow_network: bool):
@@ -636,6 +748,7 @@ def _list_events(client: HttpClient, key: str, slate: date, wants: list[dict] | 
                     "sport_key": sport_key,
                     "home": event.get("home_team") or "",
                     "away": event.get("away_team") or "",
+                    "start": start,
                 }
             )
     return found, errors
@@ -669,6 +782,7 @@ def _roll_state(state: dict, moment: datetime) -> None:
         state["creditsToday"] = 0
         state["offers"] = []
         state["queried"] = []
+        state["pulledCalls"] = []
 
 
 def _read_state(path) -> dict:

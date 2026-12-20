@@ -42,7 +42,7 @@ export function Guide({ onClose }: { onClose: () => void }) {
           </li>
           <li>
             <strong>Real book lines vs Model Odds</strong>
-            <p>After 2:00 PM CT, one pull can attach FanDuel, DraftKings, or BetMGM numbers to Bot's Top 10, then Koat's Top 10, then Top Alt Lines. Everything else stays a fair Model Odds estimate.</p>
+            <p>From 2:00 PM CT on weekday evenings, or from 11:00 AM CT (as early as 10:00 AM CT before early games) on weekends, book pulls can attach FanDuel, DraftKings, or BetMGM numbers to Bot's Top 10, then Koat's Top 10, then Top Alt Lines. Everything else stays a fair Model Odds estimate.</p>
           </li>
           <li>
             <strong>Tabs and search</strong>

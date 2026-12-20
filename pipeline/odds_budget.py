@@ -4,30 +4,67 @@ The free plan is 500 credits a month. A credit is one market returned in one
 region. includeLinks and includeSids ride on that same request; the published
 cost is markets times regions, and this pull uses the us region only.
 
-One session per Central day, at or after 2:00 PM CT:
+Pull timing (Central Time), decided once the free events list is known:
 
-- Bot's Top 10 is first. The monthly pacing guard does not skip it. The hard
-  floor (stop if a call would leave fewer than 40 credits) is the only stop.
-- Koat's Top 10 is next, then Top Alt Lines, sharing whatever is left of a
-  15-credit day and of the credits kept for later Bot lists.
-- Later days keep 9 credits each for Bot's Top 10. That reserve is not spent
-  on Koat or alt lines.
+- Weekends (Saturday/Sunday), or any weekday whose slate has a game before
+  4:00 PM CT: 11:00 AM CT, or 2 hours before the earliest game of the day if
+  that is earlier, but never before 10:00 AM CT.
+- Regular weekday evening slates: 2:00 PM CT.
 
-A 30-day month at the 15-credit cap is 450 credits, leaving 50 above the floor.
-A 31-day month at that cap is 465, so the floor stops the last extra calls and
-the month still ends above 40. Expected use is lower: Bot is often under 10
-credits once markets are deduped per game, and the other lists only fill the
-gap up to 15.
+Budget for the free 500-credit month:
+
+- Daily cap = min(30, (remaining - 40) // days left in the month, today
+  included). The cap grows when credits are spare and shrinks near the end.
+- Bot's Top 10 is first and always allowed, even past the daily cap. The hard
+  floor (never leave fewer than 40 credits) is its only stop.
+- Koat's Top 10 is next, then Top Alt Lines, sharing what is left of today's
+  cap (minus credits already spent today) and of the credits kept for later
+  Bot lists (9 per future day).
+- Same-day top-up: later runs the same day may spend the rest of today's cap
+  on upcoming games, but only on event/market pairs not already pulled today.
 """
 
 from __future__ import annotations
 
 CREDIT_FLOOR = 40
-DAILY_TARGET = 15
+DAILY_MAX = 30
+DAILY_TARGET = DAILY_MAX
 BOT_RESERVE = 9
-PACING_PER_DAY = 16
 MONTHLY_GRANT = 500
 PULL_HOUR = 14
+EARLIEST_PULL_MINUTE = 10 * 60
+EARLY_PULL_MINUTE = 11 * 60
+WEEKDAY_PULL_MINUTE = 14 * 60
+EVENING_START_MINUTE = 16 * 60
+
+
+def daily_cap(remaining: int | None, day: int, days_in_month: int) -> int:
+    """Today's credit cap: spare credits above the floor spread over the days left, at most 30."""
+    left = MONTHLY_GRANT if remaining is None else int(remaining)
+    days_left = max(1, days_in_month - day + 1)
+    return max(0, min(DAILY_MAX, (left - CREDIT_FLOOR) // days_left))
+
+
+def pull_start_minute(weekday: int, earliest_minute: int | None) -> tuple[int, str]:
+    """Minutes after midnight CT when book lines may be pulled, and why."""
+    weekend = weekday >= 5
+    early = earliest_minute is not None and earliest_minute < EVENING_START_MINUTE
+    if not weekend and not early:
+        return WEEKDAY_PULL_MINUTE, "weekday evening slate, pull at 2:00 PM CT"
+    base = EARLY_PULL_MINUTE if weekend else WEEKDAY_PULL_MINUTE
+    target = base
+    if earliest_minute is not None:
+        target = min(base, earliest_minute - 120)
+    target = max(EARLIEST_PULL_MINUTE, target)
+    why = "weekend" if weekend else "weekday with an early game"
+    return target, f"{why}, pull at {_clock(target)} CT (11:00 AM or 2 h before the first game, never before 10:00 AM)"
+
+
+def _clock(minute: int) -> str:
+    hour, mins = divmod(int(minute), 60)
+    suffix = "AM" if hour < 12 else "PM"
+    shown = hour if 1 <= hour <= 12 else (hour - 12 if hour > 12 else 12)
+    return f"{shown}:{mins:02d} {suffix}"
 
 
 def month_used(local_used: int, remaining: int | None) -> int:
@@ -45,19 +82,19 @@ def select_calls(
     local_used: int,
     day: int,
     days_in_month: int,
-    hour: int,
-    already_pulled: bool,
+    hour: int = 15,
+    already_pulled: bool = False,
+    spent_today: int = 0,
+    cap: int | None = None,
 ) -> dict:
     """Choose event calls. `grouped` items have event_id, sport_key, markets.
 
-    markets is a list of {market, priority, pick_ids}. priority 0 is Bot.
+    markets is a list of {market, priority, pick_ids}. priority 0 is Bot,
+    1 is Koat, 2 is Top Alt Lines. `spent_today` is credits already used today.
     """
-    if already_pulled:
-        return _empty("This Central day already used its one book pull. Saved lines stay up.")
-    if hour < PULL_HOUR:
-        return _empty("Book lines are pulled once, after 2:00 PM CT. Until then every card is Model Odds.")
+    if cap is None:
+        cap = daily_cap(remaining, day, days_in_month)
     credits_left = MONTHLY_GRANT if remaining is None else int(remaining)
-    used = month_used(local_used, remaining)
     future_days = max(0, days_in_month - day)
     reserve = future_days * BOT_RESERVE
     calls: list[dict] = []
@@ -93,35 +130,44 @@ def select_calls(
         skipped_floor.extend(pick_id for item in bot[room:] for pick_id in item["pick_ids"])
         take(event, chosen)
 
-    over_pace = used > day * PACING_PER_DAY
-    others_cap = 0 if over_pace else max(0, DAILY_TARGET - spent)
+    day_left = cap - int(spent_today) - spent
+    over_pace = day_left <= 0
+    others_cap = max(0, day_left)
     headroom = credits_left - spent - CREDIT_FLOOR - reserve
     others_cap = min(others_cap, max(0, headroom))
-    for event in grouped:
-        extra = [item for item in event["markets"] if item["priority"] > 0]
-        extra.sort(key=lambda item: (item["priority"], item["market"]))
-        chosen = []
-        for item in extra:
-            if others_cap <= 0 or credits_left - spent - len(chosen) - 1 < CREDIT_FLOOR:
-                if over_pace:
-                    skipped_pace.extend(item["pick_ids"])
-                elif credits_left - spent - len(chosen) - 1 < CREDIT_FLOOR:
-                    skipped_floor.extend(item["pick_ids"])
-                else:
-                    skipped_pace.extend(item["pick_ids"])
-                continue
-            chosen.append(item)
-            others_cap -= 1
-        take(event, chosen)
+    extras = sorted(
+        (
+            (item["priority"], event_index, m_index, item)
+            for event_index, event in enumerate(grouped)
+            for m_index, item in enumerate(event["markets"])
+            if item["priority"] > 0
+        ),
+        key=lambda row: (row[0], row[1], row[2]),
+    )
+    chosen_by_event: dict[int, list[dict]] = {}
+    taken_extra = 0
+    for _prio, event_index, _m, item in extras:
+        if credits_left - spent - taken_extra - 1 < CREDIT_FLOOR:
+            skipped_floor.extend(item["pick_ids"])
+            continue
+        if others_cap <= 0:
+            skipped_pace.extend(item["pick_ids"])
+            continue
+        chosen_by_event.setdefault(event_index, []).append(item)
+        others_cap -= 1
+        taken_extra += 1
+    for event_index, event in enumerate(grouped):
+        take(event, chosen_by_event.get(event_index, []))
 
     calls = _merge_calls(calls)
-    note = _note(spent, credits_left - spent, over_pace, bool(calls))
+    note = _note(spent, credits_left - spent, over_pace and bool(skipped_pace), bool(calls), cap)
     return {
         "calls": calls,
         "queried": queried,
         "skipped_floor": skipped_floor,
         "skipped_pace": skipped_pace,
         "credits": spent,
+        "cap": cap,
         "note": note,
     }
 
@@ -153,13 +199,13 @@ def _empty(note: str) -> dict:
     return {"calls": [], "queried": [], "skipped_floor": [], "skipped_pace": [], "credits": 0, "note": note}
 
 
-def _note(spent: int, remaining_after: int, over_pace: bool, called: bool) -> str:
+def _note(spent: int, remaining_after: int, capped: bool, called: bool, cap: int) -> str:
     if not called:
-        if over_pace:
-            return "Bot's Top 10 had no book markets to request. Koat and alt lines wait because this month is ahead of the credit pace."
+        if capped:
+            return f"Bot's Top 10 had no new book markets to request. Koat and alt lines wait: today's {cap}-credit budget is used."
         return "No book markets were requested. Cards stay on Model Odds."
-    pace = " Koat and alt lines were held back because this month is ahead of the credit pace." if over_pace else ""
+    pace = f" Some Koat or alt lines were held back by today's {cap}-credit budget." if capped else ""
     return (
-        f"One us-region pull for the listed props, {spent} credits if every market is returned. "
+        f"Book pull for the listed props, {spent} credits if every market is returned. "
         f"About {remaining_after} credits would remain. The floor is {CREDIT_FLOOR}.{pace}"
     )
