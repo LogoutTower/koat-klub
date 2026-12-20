@@ -2287,10 +2287,10 @@
       "opponent": "OKC",
       "gameId": "401910154",
       "source": "ESPN bio",
-      "text": "Kingston Flemings is in a first season. ESPN lists 22 games played.",
-      "have": 22,
+      "text": "Kingston Flemings is in a first season. ESPN lists 23 games played.",
+      "have": 23,
       "need": 0,
-      "target": 22
+      "target": 23
     },
     {
       "id": "story-nba-5041951-debut",
@@ -3036,25 +3036,6 @@
       "average": 2.13,
       "source": "ESPN season totals",
       "text": "Mikel Brown Jr. has 49 season rebounds and averages 2.13 per game. Needs 1 more for 50. That is inside 1.5× the average (3.19)."
-    },
-    {
-      "id": "story-nba-4431680-season-threes-50",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-20",
-      "playerId": "4431680",
-      "player": "Onyeka Okongwu",
-      "team": "ATL",
-      "opponent": "OKC",
-      "gameId": "401910154",
-      "stat": "threes",
-      "statLabel": "threes",
-      "have": 49,
-      "need": 1,
-      "target": 50,
-      "average": 1.88,
-      "source": "ESPN season totals",
-      "text": "Onyeka Okongwu has 49 season threes and averages 1.88 per game. Needs 1 more for 50. That is inside 1.5× the average (2.82)."
     },
     {
       "id": "story-nba-3149673-season-threes-50",
@@ -6433,9 +6414,9 @@
       "have": 249,
       "need": 1,
       "target": 250,
-      "average": 1.68,
+      "average": 1.61,
       "source": "ESPN career totals",
-      "text": "Anthony Black has 249 career steals and averages 1.68 per game. Needs 1 more for 250. That is inside 1.5× the average (2.52)."
+      "text": "Anthony Black has 249 career steals and averages 1.61 per game. Needs 1 more for 250. That is inside 1.5× the average (2.42)."
     },
     {
       "id": "story-nba-5142620-career-rebounds-100",
@@ -6493,6 +6474,25 @@
       "average": 4.57,
       "source": "ESPN career totals",
       "text": "Javon Small has 247 career assists and averages 4.57 per game. Needs 3 more for 250. That is inside 1.5× the average (6.86)."
+    },
+    {
+      "id": "story-nba-4703889-career-points-100",
+      "kind": "career",
+      "sport": "NBA",
+      "slateDate": "2026-12-21",
+      "playerId": "4703889",
+      "player": "Jayson Kent",
+      "team": "POR",
+      "opponent": "BKN",
+      "gameId": "401910162",
+      "stat": "points",
+      "statLabel": "points",
+      "have": 97,
+      "need": 3,
+      "target": 100,
+      "average": 5.12,
+      "source": "ESPN career totals",
+      "text": "Jayson Kent has 97 career points and averages 5.12 per game. Needs 3 more for 100. That is inside 1.5× the average (7.68)."
     },
     {
       "id": "story-nba-5082206-debut",
@@ -6607,6 +6607,25 @@
       "target": 25
     },
     {
+      "id": "story-nba-4066457-season-steals-25",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-21",
+      "playerId": "4066457",
+      "player": "Austin Reaves",
+      "team": "LAL",
+      "opponent": "IND",
+      "gameId": "401910167",
+      "stat": "steals",
+      "statLabel": "steals",
+      "have": 24,
+      "need": 1,
+      "target": 25,
+      "average": 1.09,
+      "source": "ESPN season totals",
+      "text": "Austin Reaves has 24 season steals and averages 1.09 per game. Needs 1 more for 25. That is inside 1.5× the average (1.64)."
+    },
+    {
       "id": "story-nba-4592492-season-assists-100",
       "kind": "season",
       "sport": "NBA",
@@ -6681,6 +6700,25 @@
       "average": 3.39,
       "source": "ESPN season totals",
       "text": "Cedric Coward has 95 season assists and averages 3.39 per game. Needs 5 more for 100. That is inside 1.5× the average (5.08)."
+    },
+    {
+      "id": "story-nba-4395651-season-threes-50",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-21",
+      "playerId": "4395651",
+      "player": "Coby White",
+      "team": "CHA",
+      "opponent": "PHI",
+      "gameId": "401910159",
+      "stat": "threes",
+      "statLabel": "threes",
+      "have": 49,
+      "need": 1,
+      "target": 50,
+      "average": 2.58,
+      "source": "ESPN season totals",
+      "text": "Coby White has 49 season threes and averages 2.58 per game. Needs 1 more for 50. That is inside 1.5× the average (3.87)."
     },
     {
       "id": "story-nba-5107173-season-assists-50",
@@ -6884,12 +6922,12 @@
       "gameId": "401910159",
       "stat": "threes",
       "statLabel": "threes",
-      "have": 23,
-      "need": 2,
+      "have": 24,
+      "need": 1,
       "target": 25,
-      "average": 1.77,
+      "average": 1.71,
       "source": "ESPN season totals",
-      "text": "Grant Williams has 23 season threes and averages 1.77 per game. Needs 2 more for 25. That is inside 1.5× the average (2.66)."
+      "text": "Grant Williams has 24 season threes and averages 1.71 per game. Needs 1 more for 25. That is inside 1.5× the average (2.56)."
     },
     {
       "id": "story-nba-4432810-season-rebounds-100",
@@ -6930,23 +6968,23 @@
       "text": "Isaiah Stewart has 24 season blocks and averages 1.04 per game. Needs 1 more for 25. That is inside 1.5× the average (1.56)."
     },
     {
-      "id": "story-nba-4432165-season-rebounds-100",
+      "id": "story-nba-4279888-season-threes-25",
       "kind": "season",
       "sport": "NBA",
       "slateDate": "2026-12-21",
-      "playerId": "4432165",
-      "player": "Jalen Suggs",
-      "team": "ORL",
-      "opponent": "SAC",
-      "gameId": "401910161",
-      "stat": "rebounds",
-      "statLabel": "rebounds",
-      "have": 99,
-      "need": 1,
-      "target": 100,
-      "average": 5.5,
+      "playerId": "4279888",
+      "player": "Ja Morant",
+      "team": "POR",
+      "opponent": "BKN",
+      "gameId": "401910162",
+      "stat": "threes",
+      "statLabel": "threes",
+      "have": 23,
+      "need": 2,
+      "target": 25,
+      "average": 1.77,
       "source": "ESPN season totals",
-      "text": "Jalen Suggs has 99 season rebounds and averages 5.5 per game. Needs 1 more for 100. That is inside 1.5× the average (8.25)."
+      "text": "Ja Morant has 23 season threes and averages 1.77 per game. Needs 2 more for 25. That is inside 1.5× the average (2.66)."
     },
     {
       "id": "story-nba-3936299-season-blocks-25",
@@ -6963,9 +7001,9 @@
       "have": 24,
       "need": 1,
       "target": 25,
-      "average": 1.0,
+      "average": 0.96,
       "source": "ESPN season totals",
-      "text": "Jamal Murray has 24 season blocks and averages 1.0 per game. Needs 1 more for 25. That is inside 1.5× the average (1.5)."
+      "text": "Jamal Murray has 24 season blocks and averages 0.96 per game. Needs 1 more for 25. That is inside 1.5× the average (1.44)."
     },
     {
       "id": "story-nba-3992-season-steals-25",
@@ -7044,6 +7082,25 @@
       "text": "Jaylen Wells has 98 season rebounds and averages 3.38 per game. Needs 2 more for 100. That is inside 1.5× the average (5.07)."
     },
     {
+      "id": "story-nba-4703889-season-threes-25",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-21",
+      "playerId": "4703889",
+      "player": "Jayson Kent",
+      "team": "POR",
+      "opponent": "BKN",
+      "gameId": "401910162",
+      "stat": "threes",
+      "statLabel": "threes",
+      "have": 23,
+      "need": 2,
+      "target": 25,
+      "average": 1.35,
+      "source": "ESPN season totals",
+      "text": "Jayson Kent has 23 season threes and averages 1.35 per game. Needs 2 more for 25. That is inside 1.5× the average (2.03)."
+    },
+    {
       "id": "story-nba-4433247-season-threes-50",
       "kind": "season",
       "sport": "NBA",
@@ -7101,6 +7158,25 @@
       "text": "Kelly Oubre Jr. has 24 season steals and averages 0.96 per game. Needs 1 more for 25. That is inside 1.5× the average (1.44)."
     },
     {
+      "id": "story-nba-4397140-season-points-100",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-21",
+      "playerId": "4397140",
+      "player": "Kevin Porter Jr.",
+      "team": "ORL",
+      "opponent": "SAC",
+      "gameId": "401910161",
+      "stat": "points",
+      "statLabel": "points",
+      "have": 85,
+      "need": 15,
+      "target": 100,
+      "average": 10.62,
+      "source": "ESPN season totals",
+      "text": "Kevin Porter Jr. has 85 season points and averages 10.62 per game. Needs 15 more for 100. That is inside 1.5× the average (15.93)."
+    },
+    {
       "id": "story-nba-2991139-season-rebounds-100",
       "kind": "season",
       "sport": "NBA",
@@ -7112,12 +7188,12 @@
       "gameId": "401910168",
       "stat": "rebounds",
       "statLabel": "rebounds",
-      "have": 96,
-      "need": 4,
+      "have": 97,
+      "need": 3,
       "target": 100,
-      "average": 3.84,
+      "average": 3.73,
       "source": "ESPN season totals",
-      "text": "Kris Dunn has 96 season rebounds and averages 3.84 per game. Needs 4 more for 100. That is inside 1.5× the average (5.76)."
+      "text": "Kris Dunn has 97 season rebounds and averages 3.73 per game. Needs 3 more for 100. That is inside 1.5× the average (5.59)."
     },
     {
       "id": "story-nba-4432816-season-rebounds-100",
@@ -7158,42 +7234,23 @@
       "text": "Mikel Brown Jr. has 49 season rebounds and averages 2.13 per game. Needs 1 more for 50. That is inside 1.5× the average (3.19)."
     },
     {
-      "id": "story-nba-4433249-season-assists-50",
+      "id": "story-nba-2595516-season-rebounds-50",
       "kind": "season",
       "sport": "NBA",
       "slateDate": "2026-12-21",
-      "playerId": "4433249",
-      "player": "Moussa Diabate",
-      "team": "CHA",
-      "opponent": "PHI",
-      "gameId": "401910159",
-      "stat": "assists",
-      "statLabel": "assists",
+      "playerId": "2595516",
+      "player": "Norman Powell",
+      "team": "CHI",
+      "opponent": "MIA",
+      "gameId": "401910163",
+      "stat": "rebounds",
+      "statLabel": "rebounds",
       "have": 48,
       "need": 2,
       "target": 50,
-      "average": 2.09,
+      "average": 2.67,
       "source": "ESPN season totals",
-      "text": "Moussa Diabate has 48 season assists and averages 2.09 per game. Needs 2 more for 50. That is inside 1.5× the average (3.13)."
-    },
-    {
-      "id": "story-nba-6478-season-points-100",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-21",
-      "playerId": "6478",
-      "player": "Nikola Vucevic",
-      "team": "ORL",
-      "opponent": "SAC",
-      "gameId": "401910161",
-      "stat": "points",
-      "statLabel": "points",
-      "have": 99,
-      "need": 1,
-      "target": 100,
-      "average": 4.3,
-      "source": "ESPN season totals",
-      "text": "Nikola Vucevic has 99 season points and averages 4.3 per game. Needs 1 more for 100. That is inside 1.5× the average (6.45)."
+      "text": "Norman Powell has 48 season rebounds and averages 2.67 per game. Needs 2 more for 50. That is inside 1.5× the average (4.0)."
     },
     {
       "id": "story-nba-3934719-season-assists-50",
@@ -7310,44 +7367,6 @@
       "text": "Sam Merrill has 47 season assists and averages 2.14 per game. Needs 3 more for 50. That is inside 1.5× the average (3.21)."
     },
     {
-      "id": "story-nba-5081727-season-assists-50",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-21",
-      "playerId": "5081727",
-      "player": "Sidy Cissoko",
-      "team": "POR",
-      "opponent": "BKN",
-      "gameId": "401910162",
-      "stat": "assists",
-      "statLabel": "assists",
-      "have": 49,
-      "need": 1,
-      "target": 50,
-      "average": 1.81,
-      "source": "ESPN season totals",
-      "text": "Sidy Cissoko has 49 season assists and averages 1.81 per game. Needs 1 more for 50. That is inside 1.5× the average (2.71)."
-    },
-    {
-      "id": "story-nba-4431736-season-steals-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-21",
-      "playerId": "4431736",
-      "player": "Toumani Camara",
-      "team": "POR",
-      "opponent": "BKN",
-      "gameId": "401910162",
-      "stat": "steals",
-      "statLabel": "steals",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 0.89,
-      "source": "ESPN season totals",
-      "text": "Toumani Camara has 24 season steals and averages 0.89 per game. Needs 1 more for 25. That is inside 1.5× the average (1.33)."
-    },
-    {
       "id": "story-nba-4397688-season-threes-50",
       "kind": "season",
       "sport": "NBA",
@@ -7365,25 +7384,6 @@
       "average": 2.58,
       "source": "ESPN season totals",
       "text": "Trey Murphy III has 49 season threes and averages 2.58 per game. Needs 1 more for 50. That is inside 1.5× the average (3.87)."
-    },
-    {
-      "id": "story-nba-4277847-season-threes-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-21",
-      "playerId": "4277847",
-      "player": "Wendell Carter Jr.",
-      "team": "ORL",
-      "opponent": "SAC",
-      "gameId": "401910161",
-      "stat": "threes",
-      "statLabel": "threes",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 0.96,
-      "source": "ESPN season totals",
-      "text": "Wendell Carter Jr. has 24 season threes and averages 0.96 per game. Needs 1 more for 25. That is inside 1.5× the average (1.44)."
     },
     {
       "id": "story-nba-3064440-season-assists-50",
@@ -7809,6 +7809,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2026-12-20T06:14:42Z",
-  "updatedAtCt": "Dec 20, 12:14 AM CT"
+  "updatedAt": "2026-12-20T12:43:44Z",
+  "updatedAtCt": "Dec 20, 6:43 AM CT"
 }
