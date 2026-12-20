@@ -81,14 +81,14 @@ STAT_TO_MARKET = {stat: market for market, stat in MARKET_STAT.items()}
 def _already_pulled(state: dict, grouped: list[dict], events: list[dict]) -> set[tuple[str, str]]:
     """(event_id, market) pairs already requested today, so a top-up never pays twice."""
     done: set[tuple[str, str]] = {(item[0], item[1]) for item in state.get("pulledCalls") or [] if len(item) == 2}
-    by_team = {_team_key(SPORT_BY_KEY.get(e["sport_key"], ""), e.get("home"), e.get("away")): e["id"] for e in events}
+    by_team = {_team_key(SPORT_BY_KEY.get(e["sport_key"], ""), team_key(e.get("home")), team_key(e.get("away"))): e["id"] for e in events}
     queried = set(state.get("queried") or [])
     for bucket in grouped:
         for item in bucket["markets"]:
             if any(pid in queried for pid in item["pick_ids"]):
                 done.add((bucket["event_id"], item["market"]))
     for offer in state.get("offers") or []:
-        event_id = by_team.get(_team_key(offer.get("sport") or "", offer.get("home") or "", offer.get("away") or ""))
+        event_id = by_team.get(_team_key(offer.get("sport") or "", team_key(offer.get("home")), team_key(offer.get("away"))))
         market = STAT_TO_MARKET.get(offer.get("stat") or "")
         if event_id and market:
             done.add((event_id, market))
@@ -124,7 +124,7 @@ def fetch_targeted_odds(client: HttpClient, slate: date, wants: list[dict], stat
 
     key = odds_key()
     events, errors = _list_events(client, key, slate, wants)
-    grouped, unmatched = group_wants(wants, events)
+    grouped, unmatched = group_wants(wants, events, moment)
     days = calendar.monthrange(moment.year, moment.month)[1]
     remaining = state.get("remaining")
     cap = daily_cap(remaining, moment.day, days)
@@ -245,6 +245,7 @@ def fetch_targeted_odds(client: HttpClient, slate: date, wants: list[dict], stat
     note = state.get("note") or plan["note"]
     if unmatched:
         errors.append(f"{len(unmatched)} props had no matching event on the slate.")
+        print("odds unmatched upcoming props: " + ", ".join(unmatched), flush=True)
     return _result(offers if networked else (saved_offers or offers), queried, note, bool(offers or saved_offers), state, errors)
 
 
@@ -532,7 +533,7 @@ def event_sports(wants: list[dict]) -> list[tuple[str, str]]:
     return rows
 
 
-def collect_wants(picks: list[dict], koat_file: dict | None, ladders: list[dict], slate_date: str) -> list[dict]:
+def collect_wants(picks: list[dict], koat_file: dict | None, ladders: list[dict], slate_date: str, games: list[dict] | None = None) -> list[dict]:
     """Bot's Top 10, then today's Koat list, then today's Top Alt Lines."""
     ranked: list[tuple[int, dict]] = []
     for pick in picks:
@@ -549,6 +550,7 @@ def collect_wants(picks: list[dict], koat_file: dict | None, ladders: list[dict]
             ranked.append((2, row))
     wants = []
     seen: set[tuple] = set()
+    games_by_id = {str(game.get("id")): game for game in games or []}
     for priority, pick in ranked:
         market = STAT_MARKET.get(lookup_stat(pick))
         pick_id = pick.get("id")
@@ -558,8 +560,11 @@ def collect_wants(picks: list[dict], koat_file: dict | None, ladders: list[dict]
         home, away = _matchup_names(pick)
         if not home or not away:
             continue
+        game = games_by_id.get(str(pick.get("gameId") or ""), {})
         wants.append(
             {
+                "start": pick.get("startTimeUtc") or game.get("startTimeUtc"),
+                "status": game.get("status"),
                 "priority": priority,
                 "sport": pick.get("sport"),
                 "sport_key": SPORT_KEY.get(pick.get("sport") or "", ""),
@@ -572,19 +577,73 @@ def collect_wants(picks: list[dict], koat_file: dict | None, ladders: list[dict]
     return wants
 
 
-def group_wants(wants: list[dict], events: list[dict]) -> tuple[list[dict], list[str]]:
-    index = {
-        (event.get("sport_key"), tuple(sorted((fold_name(event.get("home") or ""), fold_name(event.get("away") or ""))))): event
-        for event in events
-        if event.get("id")
-    }
+TEAM_ALIASES = {
+    # ESPN short names -> the names The Odds API uses.
+    "laclippers": "losangelesclippers",
+    "appstatemountaineers": "appalachianstatemountaineers",
+    "utahhockeyclub": "utahmammoth",
+    "samhoustonbearkats": "samhoustonstatebearkats",
+    "ulmonroewarhawks": "louisianamonroewarhawks",
+    "connecticuthuskies": "uconnhuskies",
+}
+
+
+def team_key(name: str | None) -> str:
+    """Fold a team name and map known ESPN/Odds API naming differences to one key."""
+    key = fold_name(name or "")
+    return TEAM_ALIASES.get(key, key)
+
+
+def _want_start(want: dict):
+    value = want.get("start")
+    if not value:
+        return None
+    if isinstance(value, datetime):
+        return value
+    try:
+        return parse_dt(str(value))
+    except ValueError:
+        return None
+
+
+def _pick_event(want: dict, candidates: list[dict]) -> dict | None:
+    """Pick the event for a want. With several meetings of the same teams, use the one nearest the pick's start."""
+    if not candidates:
+        return None
+    if len(candidates) == 1:
+        return candidates[0]
+    start = _want_start(want)
+    dated = [event for event in candidates if event.get("start") is not None]
+    if start is None or not dated:
+        return candidates[0]
+    best = min(dated, key=lambda event: abs((event["start"] - start).total_seconds()))
+    if abs((best["start"] - start).total_seconds()) > 36 * 3600:
+        return None
+    return best
+
+
+def group_wants(wants: list[dict], events: list[dict], now: datetime | None = None) -> tuple[list[dict], list[str]]:
+    """Match wants to Odds API events by sport and both teams (alias-aware, date-aware).
+
+    unmatched lists only props whose game has not started. A started or finished
+    game drops out of the free events list, so it is not a matching failure.
+    """
+    index: dict[tuple, list[dict]] = {}
+    for event in events:
+        if not event.get("id"):
+            continue
+        key = (event.get("sport_key"), tuple(sorted((team_key(event.get("home")), team_key(event.get("away"))))))
+        index.setdefault(key, []).append(event)
     grouped: dict[str, dict] = {}
     unmatched: list[str] = []
     for want in wants:
-        names = tuple(sorted((fold_name(want.get("home") or ""), fold_name(want.get("away") or ""))))
-        event = index.get((want.get("sport_key"), names))
+        names = tuple(sorted((team_key(want.get("home")), team_key(want.get("away")))))
+        event = _pick_event(want, index.get((want.get("sport_key"), names), []))
         if not event:
-            unmatched.append(want["pick_id"])
+            start = _want_start(want)
+            started = want.get("status") in {"in_progress", "final"} or (now is not None and start is not None and start <= now)
+            if not started:
+                unmatched.append(want["pick_id"])
             continue
         bucket = grouped.setdefault(
             event["id"],

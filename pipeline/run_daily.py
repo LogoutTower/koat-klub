@@ -302,6 +302,7 @@ def main(argv: list[str] | None = None) -> int:
                 _read_json(data_dir / "koat_picks.json"),
                 milestone_file["ladders"],
                 slate.isoformat(),
+                games,
             )
             payload = fetch_targeted_odds(client, slate, wants, data_dir / "odds_state.json", now=moment)
             offers = payload.get("offers") or []
