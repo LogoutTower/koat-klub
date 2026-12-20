@@ -4334,6 +4334,25 @@
       "text": "Breece Hall has 23 season receptions and averages 2.88 per game. Needs 2 more for 25. That is inside 1.5× the average (4.32)."
     },
     {
+      "id": "story-nfl-4241474-season-rush_yds-250",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-20",
+      "playerId": "4241474",
+      "player": "Brian Robinson Jr.",
+      "team": "ATL",
+      "opponent": "WSH",
+      "gameId": "401873127",
+      "stat": "rush_yds",
+      "statLabel": "rushing yards",
+      "have": 211,
+      "need": 39,
+      "target": 250,
+      "average": 35.17,
+      "source": "ESPN season totals",
+      "text": "Brian Robinson Jr. has 211 season rushing yards and averages 35.17 per game. Needs 39 more for 250. That is inside 1.5× the average (52.76)."
+    },
+    {
       "id": "story-nfl-4361741-season-completions-300",
       "kind": "season",
       "sport": "NFL",
@@ -5396,6 +5415,25 @@
       "average": 70.54,
       "source": "ESPN season totals",
       "text": "Malik Nabers has 917 season receiving yards and averages 70.54 per game. Needs 83 more for 1,000. That is inside 1.5× the average (105.81)."
+    },
+    {
+      "id": "story-nfl-4242512-season-rush_yds-250",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-20",
+      "playerId": "4242512",
+      "player": "Malik Willis",
+      "team": "MIA",
+      "opponent": "GB",
+      "gameId": "401873133",
+      "stat": "rush_yds",
+      "statLabel": "rushing yards",
+      "have": 232,
+      "need": 18,
+      "target": 250,
+      "average": 29.0,
+      "source": "ESPN season totals",
+      "text": "Malik Willis has 232 season rushing yards and averages 29.0 per game. Needs 18 more for 250. That is inside 1.5× the average (43.5)."
     },
     {
       "id": "story-nfl-3116365-season-receptions-50",
@@ -6607,6 +6645,22 @@
       "target": 25
     },
     {
+      "id": "story-nba-4698719-debut",
+      "kind": "debut",
+      "sport": "NBA",
+      "slateDate": "2026-12-21",
+      "playerId": "4698719",
+      "player": "Trevon Brazile",
+      "team": "DEN",
+      "opponent": "LAC",
+      "gameId": "401910168",
+      "source": "ESPN bio",
+      "text": "Trevon Brazile is in a first season. ESPN lists 25 games played.",
+      "have": 25,
+      "need": 0,
+      "target": 25
+    },
+    {
       "id": "story-nba-4066457-season-steals-25",
       "kind": "season",
       "sport": "NBA",
@@ -6985,6 +7039,25 @@
       "average": 1.77,
       "source": "ESPN season totals",
       "text": "Ja Morant has 23 season threes and averages 1.77 per game. Needs 2 more for 25. That is inside 1.5× the average (2.66)."
+    },
+    {
+      "id": "story-nba-4397189-season-threes-50",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-21",
+      "playerId": "4397189",
+      "player": "Jalen Smith",
+      "team": "CHI",
+      "opponent": "MIA",
+      "gameId": "401910163",
+      "stat": "threes",
+      "statLabel": "threes",
+      "have": 48,
+      "need": 2,
+      "target": 50,
+      "average": 2.0,
+      "source": "ESPN season totals",
+      "text": "Jalen Smith has 48 season threes and averages 2.0 per game. Needs 2 more for 50. That is inside 1.5× the average (3.0)."
     },
     {
       "id": "story-nba-3936299-season-blocks-25",
@@ -7809,6 +7882,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2026-12-20T12:43:44Z",
-  "updatedAtCt": "Dec 20, 6:43 AM CT"
+  "updatedAt": "2026-12-20T16:32:39Z",
+  "updatedAtCt": "Dec 20, 10:32 AM CT"
 }
