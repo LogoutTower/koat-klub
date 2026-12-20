@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T17:34:40Z",
-  "updatedAtCt": "Dec 20, 11:34 AM CT",
+  "updatedAt": "2026-12-20T20:57:44Z",
+  "updatedAtCt": "Dec 20, 2:57 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -195,10 +195,10 @@
           "notes": [
             {
               "id": "edge-2026-12-20|NHL|8476460|points|UNDER|1.5|main",
-              "text": "Mark Scheifele UNDER 1.5 Points. Projection 0.83, Bot 84%, L10 9/10, edge 90.",
+              "text": "Mark Scheifele UNDER 0.5 Points. Projection 0.83, Bot 84%, L10 4/10, edge 90.",
               "facts": [
                 "Bot 84%",
-                "L10 9/10",
+                "L10 4/10",
                 "edge 90"
               ],
               "pickId": "2026-12-20|NHL|8476460|points|UNDER|1.5|main",
@@ -223,10 +223,10 @@
             },
             {
               "id": "edge-2026-12-20|NHL|8477404|points|UNDER|1.5|main",
-              "text": "Jake Guentzel UNDER 1.5 Points. Projection 0.88, Bot 82%, L10 9/10, edge 87.",
+              "text": "Jake Guentzel UNDER 0.5 Points. Projection 0.88, Bot 82%, L10 4/10, edge 87.",
               "facts": [
                 "Bot 82%",
-                "L10 9/10",
+                "L10 4/10",
                 "edge 87"
               ],
               "pickId": "2026-12-20|NHL|8477404|points|UNDER|1.5|main",
@@ -249,6 +249,19 @@
               "stat": "sog"
             },
             {
+              "id": "hot-2026-12-20|NHL|8477492|sog|UNDER|4.5|main",
+              "text": "Nathan MacKinnon has cleared 4.5 Shots on Goal in 6 straight counted games (W6). Bot 78% at that line.",
+              "facts": [
+                "W6",
+                "Bot 78%"
+              ],
+              "pickId": "2026-12-20|NHL|8477492|sog|UNDER|4.5|main",
+              "playerId": "8477492",
+              "gameId": "2026020584",
+              "sport": "NHL",
+              "stat": "sog"
+            },
+            {
               "id": "hot-2026-12-20|NHL|8480839|assists|OVER|0.5|main",
               "text": "Rasmus Dahlin has cleared 0.5 Assists in 5 straight counted games (W5). Bot 81% at that line.",
               "facts": [
@@ -260,19 +273,6 @@
               "gameId": "2026020579",
               "sport": "NHL",
               "stat": "assists"
-            },
-            {
-              "id": "hot-2026-12-20|NHL|8478414|sog|UNDER|3.5|main",
-              "text": "Timo Meier has cleared 3.5 Shots on Goal in 5 straight counted games (W5). Bot 78% at that line.",
-              "facts": [
-                "W5",
-                "Bot 78%"
-              ],
-              "pickId": "2026-12-20|NHL|8478414|sog|UNDER|3.5|main",
-              "playerId": "8478414",
-              "gameId": "2026020581",
-              "sport": "NHL",
-              "stat": "sog"
             },
             {
               "id": "story-story-nhl-8477960-season-sog-100",
@@ -305,7 +305,36 @@
         {
           "id": "attack",
           "title": "Weaknesses to attack",
-          "notes": []
+          "notes": [
+            {
+              "id": "dvp-2026-12-20|NHL|8477492|sog|UNDER|4.5|main",
+              "text": "SEA allows 13.2 shots on goal per game to Fs, +1.8 versus the 11.4 league average, rank 4 of the teams with 26 games. Nathan MacKinnon is a C.",
+              "facts": [
+                "rank 4",
+                "13.2 allowed",
+                "+1.8 vs avg"
+              ],
+              "pickId": "2026-12-20|NHL|8477492|sog|UNDER|4.5|main",
+              "playerId": "8477492",
+              "gameId": "2026020584",
+              "sport": "NHL",
+              "stat": "sog"
+            },
+            {
+              "id": "dvp-2026-12-20|NHL|8477492|points|OVER|1.5|longshot",
+              "text": "SEA allows 4.92 2+ points per game to Fs, +0.8 versus the 4.09 league average, rank 3 of the teams with 26 games. Nathan MacKinnon is a C.",
+              "facts": [
+                "rank 3",
+                "4.92 allowed",
+                "+0.83 vs avg"
+              ],
+              "pickId": "2026-12-20|NHL|8477492|points|OVER|1.5|longshot",
+              "playerId": "8477492",
+              "gameId": "2026020584",
+              "sport": "NHL",
+              "stat": "points"
+            }
+          ]
         },
         {
           "id": "caution",
@@ -313,7 +342,7 @@
           "notes": [
             {
               "id": "b2b-2026-12-20|NHL|8476460|points|UNDER|1.5|main",
-              "text": "Mark Scheifele is on a back-to-back, 0 days between games. The points projection is 0.83 against 1.5.",
+              "text": "Mark Scheifele is on a back-to-back, 0 days between games. The points projection is 0.83 against 0.5.",
               "facts": [
                 "0 days rest",
                 "0.83"
@@ -339,7 +368,7 @@
             },
             {
               "id": "b2b-2026-12-20|NHL|8477404|points|UNDER|1.5|main",
-              "text": "Jake Guentzel is on a back-to-back, 0 days between games. The points projection is 0.88 against 1.5.",
+              "text": "Jake Guentzel is on a back-to-back, 0 days between games. The points projection is 0.88 against 0.5.",
               "facts": [
                 "0 days rest",
                 "0.88"
@@ -417,9 +446,9 @@
             },
             {
               "id": "edge-2026-12-20|NFL|4882093|anytime_td|OVER|0.5|longshot",
-              "text": "Bhayshul Tuten OVER Yes Anytime TD. Projection 61%, Bot 61%, L10 7/10, edge 90.",
+              "text": "Bhayshul Tuten OVER Yes Anytime TD. Projection 62%, Bot 62%, L10 7/10, edge 90.",
               "facts": [
-                "Bot 61%",
+                "Bot 62%",
                 "L10 7/10",
                 "edge 90"
               ],
@@ -445,10 +474,10 @@
             },
             {
               "id": "hot-2026-12-20|NFL|4688380|pass_tds|OVER|0.5|main",
-              "text": "Cam Ward has cleared 0.5 Passing TDs in 6 straight counted games (W6). Bot 85% at that line.",
+              "text": "Cam Ward has cleared 0.5 Passing TDs in 6 straight counted games (W6). Bot 86% at that line.",
               "facts": [
                 "W6",
-                "Bot 85%"
+                "Bot 86%"
               ],
               "pickId": "2026-12-20|NFL|4688380|pass_tds|OVER|0.5|main",
               "playerId": "4688380",
@@ -470,17 +499,17 @@
               "stat": "receptions"
             },
             {
-              "id": "hot-2026-12-20|NFL|3117256|rec_yds|UNDER|32.5|main",
-              "text": "Dalton Schultz has cleared 32.5 Receiving Yards in 5 straight counted games (W5). Bot 74% at that line.",
+              "id": "hot-2026-12-20|NFL|4430737|rush_yds|UNDER|57.5|main",
+              "text": "Kyren Williams has cleared 57.5 Rushing Yards in 6 straight counted games (W6). Bot 72% at that line.",
               "facts": [
-                "W5",
-                "Bot 74%"
+                "W6",
+                "Bot 72%"
               ],
-              "pickId": "2026-12-20|NFL|3117256|rec_yds|UNDER|32.5|main",
-              "playerId": "3117256",
-              "gameId": "401873132",
+              "pickId": "2026-12-20|NFL|4430737|rush_yds|UNDER|57.5|main",
+              "playerId": "4430737",
+              "gameId": "401873136",
               "sport": "NFL",
-              "stat": "rec_yds"
+              "stat": "rush_yds"
             },
             {
               "id": "story-story-nfl-3925357-birthday",
@@ -530,11 +559,11 @@
             },
             {
               "id": "dvp-2026-12-20|NFL|4360939|receptions|UNDER|2.5|main",
-              "text": "PIT allows 11.8 receptions per game to WRs, +1.9 versus the 9.9 league average, rank 4 of the teams with 13 games. Rashod Bateman is a WR.",
+              "text": "PIT allows 11.7 receptions per game to WRs, +2.1 versus the 9.6 league average, rank 4 of the teams with 13 games. Rashod Bateman is a WR.",
               "facts": [
                 "rank 4",
-                "11.8 allowed",
-                "+1.9 vs avg"
+                "11.7 allowed",
+                "+2.1 vs avg"
               ],
               "pickId": "2026-12-20|NFL|4360939|receptions|UNDER|2.5|main",
               "playerId": "4360939",
@@ -543,18 +572,31 @@
               "stat": "receptions"
             },
             {
-              "id": "dvp-2026-12-20|NFL|3916433|rec_yds|OVER|59.5|main",
-              "text": "HOU allows 154.5 receiving yards per game to WRs, +21.9 versus the 132.6 league average, rank 5 of the teams with 13 games. Jakobi Meyers is a WR.",
+              "id": "dvp-2026-12-20|NFL|3916433|rec_yds|OVER|60.5|main",
+              "text": "HOU allows 154.0 receiving yards per game to WRs, +26.7 versus the 127.3 league average, rank 5 of the teams with 13 games. Jakobi Meyers is a WR.",
               "facts": [
                 "rank 5",
-                "154.5 allowed",
-                "+21.9 vs avg"
+                "154.0 allowed",
+                "+26.7 vs avg"
               ],
-              "pickId": "2026-12-20|NFL|3916433|rec_yds|OVER|59.5|main",
+              "pickId": "2026-12-20|NFL|3916433|rec_yds|OVER|60.5|main",
               "playerId": "3916433",
               "gameId": "401873132",
               "sport": "NFL",
               "stat": "rec_yds"
+            },
+            {
+              "id": "usage-2026-12-20|NFL|4688380|pass_tds|OVER|0.5|main",
+              "text": "Carnell Tate listed out for TEN. Their combined season rate on the absence model is 82.8 points per game. Cam Ward OVER 0.5 Passing TDs is on the board.",
+              "facts": [
+                "82.8 ppg out",
+                "Carnell Tate"
+              ],
+              "pickId": "2026-12-20|NFL|4688380|pass_tds|OVER|0.5|main",
+              "playerId": "4688380",
+              "gameId": "401873131",
+              "sport": "NFL",
+              "stat": "pass_tds"
             },
             {
               "id": "usage-2026-12-19|NFL|4431611|pass_tds|OVER|1.5|main",
@@ -566,19 +608,6 @@
               "pickId": "2026-12-19|NFL|4431611|pass_tds|OVER|1.5|main",
               "playerId": "4431611",
               "gameId": "401873126",
-              "sport": "NFL",
-              "stat": "pass_tds"
-            },
-            {
-              "id": "usage-2026-12-20|NFL|4426348|pass_tds|UNDER|1.5|main",
-              "text": "Robert Henry Jr., Athan Kaliakmanis listed out for WSH. Their combined season rate on the absence model is 186.0 points per game. Jayden Daniels UNDER 1.5 Passing TDs is on the board.",
-              "facts": [
-                "186.0 ppg out",
-                "Robert Henry Jr., Athan Kaliakmanis"
-              ],
-              "pickId": "2026-12-20|NFL|4426348|pass_tds|UNDER|1.5|main",
-              "playerId": "4426348",
-              "gameId": "401873127",
               "sport": "NFL",
               "stat": "pass_tds"
             },
@@ -596,15 +625,15 @@
               "stat": null
             },
             {
-              "id": "pace-401873133",
-              "text": "MIA pace 41.9 and GB pace 47.4 differ by 5.5. Pace is goals scored plus goals allowed per game.",
+              "id": "pace-401873130",
+              "text": "CLE pace 39.5 and NYG pace 46.8 differ by 7.2. Pace is goals scored plus goals allowed per game.",
               "facts": [
-                "41.9",
-                "47.4"
+                "39.5",
+                "46.8"
               ],
               "pickId": null,
               "playerId": null,
-              "gameId": "401873133",
+              "gameId": "401873130",
               "sport": "NFL",
               "stat": null
             }
@@ -936,11 +965,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-21|NBA|3934672|threes|UNDER|2.5|main",
-              "text": "CLE allows 6.7 3-pointers per game to Gs, +0.6 versus the 6.1 league average, rank 5 of the teams with 27 games. Jalen Brunson is a G.",
+              "text": "CLE allows 6.7 3-pointers per game to Gs, +0.7 versus the 6.0 league average, rank 4 of the teams with 27 games. Jalen Brunson is a G.",
               "facts": [
-                "rank 5",
+                "rank 4",
                 "6.7 allowed",
-                "+0.6 vs avg"
+                "+0.7 vs avg"
               ],
               "pickId": "2026-12-21|NBA|3934672|threes|UNDER|2.5|main",
               "playerId": "3934672",
@@ -962,17 +991,17 @@
               "stat": "points"
             },
             {
-              "id": "usage-2026-12-21|NBA|4348700|rebounds|OVER|5.5|main",
-              "text": "Franz Wagner listed out for ORL. Their combined season rate on the absence model is 24.7 points per game. Goga Bitadze OVER 5.5 Rebounds is on the board.",
+              "id": "usage-2026-12-21|NBA|4017837|double_double|OVER|0.5|longshot",
+              "text": "Tyrese Haliburton listed out for IND. Their combined season rate on the absence model is 19.9 points per game. Ivica Zubac OVER Yes Double-Double is on the board.",
               "facts": [
-                "24.7 ppg out",
-                "Franz Wagner"
+                "19.9 ppg out",
+                "Tyrese Haliburton"
               ],
-              "pickId": "2026-12-21|NBA|4348700|rebounds|OVER|5.5|main",
-              "playerId": "4348700",
-              "gameId": "401910161",
+              "pickId": "2026-12-21|NBA|4017837|double_double|OVER|0.5|longshot",
+              "playerId": "4017837",
+              "gameId": "401910167",
               "sport": "NBA",
-              "stat": "rebounds"
+              "stat": "double_double"
             },
             {
               "id": "pace-401910159",
