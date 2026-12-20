@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T21:27:43Z",
-  "updatedAtCt": "Dec 20, 3:27 PM CT",
+  "updatedAt": "2026-12-20T21:58:45Z",
+  "updatedAtCt": "Dec 20, 3:58 PM CT",
   "source": "ESPN public injury and news feeds",
   "sports": {
     "NBA": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-20T21:27:43Z",
-      "updatedAtCt": "Dec 20, 3:27 PM CT",
+      "updatedAt": "2026-12-20T21:58:45Z",
+      "updatedAtCt": "Dec 20, 3:58 PM CT",
       "note": null,
       "injuries": [
         {
@@ -329,6 +329,16 @@
           "injury": "Elbow",
           "updated": "2026-12-19T22:59Z",
           "updatedCt": "Sat 4:59 PM CT"
+        },
+        {
+          "id": "injury-nba-hou-jabarismith",
+          "team": "HOU",
+          "teamName": "Houston Rockets",
+          "player": "Jabari Smith Jr.",
+          "status": "Day-to-day",
+          "injury": "Ankle",
+          "updated": "2026-12-20T21:30Z",
+          "updatedCt": "Sun 3:30 PM CT"
         },
         {
           "id": "injury-nba-hou-stevenadams",
@@ -1245,8 +1255,8 @@
     "NHL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-20T21:27:43Z",
-      "updatedAtCt": "Dec 20, 3:27 PM CT",
+      "updatedAt": "2026-12-20T21:58:45Z",
+      "updatedAtCt": "Dec 20, 3:58 PM CT",
       "note": null,
       "injuries": [
         {
@@ -1495,7 +1505,7 @@
           "teamName": "Dallas Stars",
           "player": "Nils Lundkvist",
           "status": "Day-to-day",
-          "injury": "Illness",
+          "injury": null,
           "updated": "2026-12-20T04:04Z",
           "updatedCt": "Sat 10:04 PM CT"
         },
@@ -2334,20 +2344,10 @@
           "team": "WPG",
           "teamName": "Winnipeg Jets",
           "player": "Nico Daws",
-          "status": "Day-to-day",
+          "status": "Out",
           "injury": "Illness",
-          "updated": "2026-12-20T04:11Z",
-          "updatedCt": "Sat 10:11 PM CT"
-        },
-        {
-          "id": "injury-nhl-wpg-stuartskinner",
-          "team": "WPG",
-          "teamName": "Winnipeg Jets",
-          "player": "Stuart Skinner",
-          "status": "Day-to-day",
-          "injury": "Illness",
-          "updated": "2026-12-20T04:07Z",
-          "updatedCt": "Sat 10:07 PM CT"
+          "updated": "2026-12-20T21:35Z",
+          "updatedCt": "Sun 3:35 PM CT"
         }
       ],
       "headlines": [
@@ -2464,8 +2464,8 @@
     "NFL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-20T21:27:43Z",
-      "updatedAtCt": "Dec 20, 3:27 PM CT",
+      "updatedAt": "2026-12-20T21:58:45Z",
+      "updatedAtCt": "Dec 20, 3:58 PM CT",
       "note": null,
       "injuries": [
         {
@@ -2565,8 +2565,8 @@
           "player": "Hjalte Froholdt",
           "status": "Questionable",
           "injury": "Knee",
-          "updated": "2026-12-20T21:25Z",
-          "updatedCt": "Sun 3:25 PM CT"
+          "updated": "2026-12-20T21:29Z",
+          "updatedCt": "Sun 3:29 PM CT"
         },
         {
           "id": "injury-nfl-ari-jaredharrisonhunte",
@@ -3083,10 +3083,10 @@
           "team": "BAL",
           "teamName": "Baltimore Ravens",
           "player": "Justice Hill",
-          "status": "Questionable",
-          "injury": "Concussion",
-          "updated": "2026-12-20T21:08Z",
-          "updatedCt": "Sun 3:08 PM CT"
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-20T21:15Z",
+          "updatedCt": "Sun 3:15 PM CT"
         },
         {
           "id": "injury-nfl-bal-keyonmartin",
@@ -3843,7 +3843,7 @@
           "team": "CHI",
           "teamName": "Chicago Bears",
           "player": "Elijah Hicks",
-          "status": "Questionable",
+          "status": "Doubtful",
           "injury": "Toe",
           "updated": "2026-12-20T03:16Z",
           "updatedCt": "Sat 9:16 PM CT"
@@ -3893,7 +3893,7 @@
           "team": "CHI",
           "teamName": "Chicago Bears",
           "player": "Kyler Gordon",
-          "status": "Questionable",
+          "status": "Doubtful",
           "injury": "Hamstring",
           "updated": "2026-12-20T21:09Z",
           "updatedCt": "Sun 3:09 PM CT"
@@ -5255,8 +5255,8 @@
           "player": "Christian Watson",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-17T21:34Z",
-          "updatedCt": "Thu 3:34 PM CT"
+          "updated": "2026-12-20T21:28Z",
+          "updatedCt": "Sun 3:28 PM CT"
         },
         {
           "id": "injury-nfl-gb-collinoliver",
@@ -5323,10 +5323,10 @@
           "team": "GB",
           "teamName": "Green Bay Packers",
           "player": "Josh Jacobs",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-18T21:19Z",
-          "updatedCt": "Fri 3:19 PM CT"
+          "status": "Questionable",
+          "injury": "Illness",
+          "updated": "2026-12-20T21:54Z",
+          "updatedCt": "Sun 3:54 PM CT"
         },
         {
           "id": "injury-nfl-gb-joshwhyle",
@@ -6713,8 +6713,8 @@
           "team": "LV",
           "teamName": "Las Vegas Raiders",
           "player": "Trey Zuhn III",
-          "status": "Active",
-          "injury": null,
+          "status": "Questionable",
+          "injury": "Illness",
           "updated": "2026-12-20T20:24Z",
           "updatedCt": "Sun 2:24 PM CT"
         },
@@ -8479,16 +8479,6 @@
           "updatedCt": "Thu 4:33 PM CT"
         },
         {
-          "id": "injury-nfl-nyj-anezcooper",
-          "team": "NYJ",
-          "teamName": "New York Jets",
-          "player": "Anez Cooper",
-          "status": "IR",
-          "injury": "Shoulder",
-          "updated": "2026-12-13T00:41Z",
-          "updatedCt": "Sat 6:41 PM CT"
-        },
-        {
           "id": "injury-nfl-nyj-blakefreeland",
           "team": "NYJ",
           "teamName": "New York Jets",
@@ -8517,6 +8507,16 @@
           "injury": null,
           "updated": "2026-12-13T22:28Z",
           "updatedCt": "Sun 4:28 PM CT"
+        },
+        {
+          "id": "injury-nfl-nyj-dylanparham",
+          "team": "NYJ",
+          "teamName": "New York Jets",
+          "player": "Dylan Parham",
+          "status": "Questionable",
+          "injury": "Knee",
+          "updated": "2026-12-20T21:51Z",
+          "updatedCt": "Sun 3:51 PM CT"
         },
         {
           "id": "injury-nfl-nyj-garrettwilson",
@@ -9923,10 +9923,10 @@
           "team": "TB",
           "teamName": "Tampa Bay Buccaneers",
           "player": "Kameron Johnson",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-16T14:58Z",
-          "updatedCt": "Wed 8:58 AM CT"
+          "status": "Questionable",
+          "injury": "Ankle",
+          "updated": "2026-12-20T21:43Z",
+          "updatedCt": "Sun 3:43 PM CT"
         },
         {
           "id": "injury-nfl-tb-seantucker",
@@ -9984,9 +9984,9 @@
           "teamName": "Tennessee Titans",
           "player": "Carnell Tate",
           "status": "Questionable",
-          "injury": "Ankle",
-          "updated": "2026-12-20T19:54Z",
-          "updatedCt": "Sun 1:54 PM CT"
+          "injury": "Ankle Sprain",
+          "updated": "2026-12-20T21:38Z",
+          "updatedCt": "Sun 3:38 PM CT"
         },
         {
           "id": "injury-nfl-ten-chandlerzavala",
@@ -10471,13 +10471,31 @@
       ],
       "headlines": [
         {
-          "id": "headline-50840721",
-          "headline": "Panthers put on a show in home win over the Bengals",
+          "id": "headline-49545945",
+          "headline": "How active NFL players continue to redefine all-time sack list",
+          "blurb": "Myles Garrett's torrid pace up the all-time sack list paces active players making their moves among the greats.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/49545945/all-sack-list-tracker-myles-garrett-von-miller-aaron-donald",
+          "published": "2026-12-20T21:53:38Z",
+          "timeCt": "Sun 3:53 PM CT"
+        },
+        {
+          "id": "headline-50841200",
+          "headline": "Ravens, Steelers end in a 13-13 tie",
           "blurb": null,
           "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50840721/panthers-put-show-home-win-bengals",
-          "published": "2026-12-20T21:22:00Z",
-          "timeCt": "Sun 3:22 PM CT"
+          "url": "https://www.espn.com/video/clip/_/id/50841200/ravens-steelers-end-13-13-tie",
+          "published": "2026-12-20T21:53:20Z",
+          "timeCt": "Sun 3:53 PM CT"
+        },
+        {
+          "id": "headline-50841174",
+          "headline": "Titans hold off a late Colts rally for a 20-14 win and rare AFC South sweep of division rival",
+          "blurb": "Cam Ward threw for 249 yards and two touchdowns and the Tennessee Titans held off the Indianapolis Colts 20-14 Sunday for a rare sweep of...",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/recap?gameId=401873131",
+          "published": "2026-12-20T21:48:33Z",
+          "timeCt": "Sun 3:48 PM CT"
         },
         {
           "id": "headline-50812331",
@@ -10485,106 +10503,88 @@
           "blurb": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
           "source": "ESPN",
           "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
-          "published": "2026-12-20T21:22:38Z",
-          "timeCt": "Sun 3:22 PM CT"
+          "published": "2026-12-20T21:46:12Z",
+          "timeCt": "Sun 3:46 PM CT"
         },
         {
-          "id": "headline-50840607",
-          "headline": "Abdul Carter and Malik Nabers take over as the Giants rally to beat the Browns 21-13",
-          "blurb": "Abdul Carter forced a fumble and had 10 tackles as part of a monster effort, Malik Nabers made six catches for 91 yards and a touchdown, and the New York Giants rallied from a…",
+          "id": "headline-50841140",
+          "headline": "Bears expected to bring back C.J. Gardner-Johnson, coach Ben Johnson says",
+          "blurb": "The injury-plagued Bears are expected to bring back veteran defensive back C.J. Gardner-Johnson, coach Ben Johnson said Sunday.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/recap?gameId=401873130",
-          "published": "2026-12-20T21:19:33Z",
-          "timeCt": "Sun 3:19 PM CT"
+          "url": "https://www.espn.com/nfl/story/_/id/50841140/bears-expected-bring-back-cj-gardner-johnson",
+          "published": "2026-12-20T21:52:58Z",
+          "timeCt": "Sun 3:52 PM CT"
         },
         {
-          "id": "headline-50840581",
-          "headline": "Jordan Love accounts for 3 TDs as the Packers beat the Dolphins 28-7",
-          "blurb": "Jordan Love threw two touchdown passes and ran for a 12-yard score and the Green Bay Packers rushed for a season-high 163 yards in a 28-7 victory over the Miami Dolphins on Sunday.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/recap?gameId=401873133",
-          "published": "2026-12-20T21:04:36Z",
-          "timeCt": "Sun 3:04 PM CT"
-        },
-        {
-          "id": "headline-50830268",
-          "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
-          "blurb": "Check here for top moments and TDs from Week 15.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026",
-          "published": "2026-12-20T20:48:03Z",
-          "timeCt": "Sun 2:48 PM CT"
-        },
-        {
-          "id": "headline-50840229",
-          "headline": "Why Adam Rank is starting Tetairoa McMillan no matter the matchup",
+          "id": "headline-50841112",
+          "headline": "Indianapolis Colts vs. Tennessee Titans: Game Highlight",
           "blurb": null,
           "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50840229/why-adam-rank-starting-tetairoa-mcmillan-no-matter-matchup",
-          "published": "2026-12-20T21:26:09Z",
-          "timeCt": "Sun 3:26 PM CT"
+          "url": "https://www.espn.com/video/clip/_/id/50841112/game-highlight",
+          "published": "2026-12-20T21:49:35Z",
+          "timeCt": "Sun 3:49 PM CT"
         },
         {
-          "id": "headline-50809116",
-          "headline": "Fantasy football Week 15 inactives: Who's in and who's out?",
-          "blurb": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active",
-          "published": "2026-12-20T20:06:36Z",
-          "timeCt": "Sun 2:06 PM CT"
-        },
-        {
-          "id": "headline-50839573",
-          "headline": "Titans star rookie WR Carnell Tate leaves victory with ankle injury",
-          "blurb": "Titans rookie receiver Carnell Tate was ruled out for the remainder of Sunday's game because of an ankle injury.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50839573/titans-star-rookie-wr-carnell-tate-leaves-ankle-injury",
-          "published": "2026-12-20T21:20:06Z",
-          "timeCt": "Sun 3:20 PM CT"
-        },
-        {
-          "id": "headline-50839522",
-          "headline": "Why Caleb Williams has to be started in fantasy vs. the Packers",
+          "id": "headline-50841109",
+          "headline": "Miami Dolphins vs. Green Bay Packers: Game Highlight",
           "blurb": null,
           "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50839522/why-caleb-williams-started-fantasy-vs-packers",
-          "published": "2026-12-20T20:25:09Z",
-          "timeCt": "Sun 2:25 PM CT"
+          "url": "https://www.espn.com/video/clip/_/id/50841109/game-highlight",
+          "published": "2026-12-20T21:49:03Z",
+          "timeCt": "Sun 3:49 PM CT"
         },
         {
-          "id": "headline-50813336",
-          "headline": "Giants lineman CJ Okoye brings big coat energy to NFL Week 15 arrivals",
-          "blurb": "NFL players set the tone in Week 15 by arriving in style.",
+          "id": "headline-50811595",
+          "headline": "Washington Commanders thrilled with rookie LB Sonny Styles after 13 NFL games",
+          "blurb": "Washington is thrilled so far with Styles -- by his play, work ethic, demeanor and desire to improve.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50813336/nfl-fashion-arrivals-week-15",
-          "published": "2026-12-20T19:41:52Z",
-          "timeCt": "Sun 1:41 PM CT"
+          "url": "https://www.espn.com/nfl/story/_/id/50811595/commanders-thrilled-sonny-styles-rookie-roy-nfl-draft",
+          "published": "2026-12-20T21:47:44Z",
+          "timeCt": "Sun 3:47 PM CT"
         },
         {
-          "id": "headline-50839338",
-          "headline": "Is JSN worthy of consideration for the top overall fantasy pick in 2027?",
+          "id": "headline-50841103",
+          "headline": "Saints steal double-digit win in Tampa",
           "blurb": null,
           "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50839338/is-jsn-worthy-consideration-top-overall-fantasy-pick-2027",
-          "published": "2026-12-20T19:30:00Z",
-          "timeCt": "Sun 1:30 PM CT"
+          "url": "https://www.espn.com/video/clip/_/id/50841103/saints-steal-double-digit-win-tampa",
+          "published": "2026-12-20T21:48:54Z",
+          "timeCt": "Sun 3:48 PM CT"
         },
         {
-          "id": "headline-50839267",
-          "headline": "Eric Moody: DJ Moore a WR2 with WR1 upside",
+          "id": "headline-50841101",
+          "headline": "Cleveland Browns vs. New York Giants: Game Highlights",
           "blurb": null,
           "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50839267/dj-moore-wr2-wr1-upside",
-          "published": "2026-12-20T19:26:07Z",
-          "timeCt": "Sun 1:26 PM CT"
+          "url": "https://www.espn.com/video/clip/_/id/50841101/game-highlights",
+          "published": "2026-12-20T21:45:16Z",
+          "timeCt": "Sun 3:45 PM CT"
+        },
+        {
+          "id": "headline-50840921",
+          "headline": "Jaguars grind out a gritty 16-10 win over the Texans to clinch a second straight AFC South title",
+          "blurb": "Bhayshul Tuten had a touchdown run and Jacksonville’s defense made some big plays to help the Jaguars clinch a second straight AFC South title with a 16-10 victory over the…",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/recap?gameId=401873132",
+          "published": "2026-12-20T21:35:34Z",
+          "timeCt": "Sun 3:35 PM CT"
+        },
+        {
+          "id": "headline-50840912",
+          "headline": "Atlanta Falcons vs. Washington Commanders: Game Highlight",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50840912/game-highlight",
+          "published": "2026-12-20T21:38:26Z",
+          "timeCt": "Sun 3:38 PM CT"
         }
       ]
     },
     "CFB": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-20T21:27:43Z",
-      "updatedAtCt": "Dec 20, 3:27 PM CT",
+      "updatedAt": "2026-12-20T21:58:45Z",
+      "updatedAtCt": "Dec 20, 3:58 PM CT",
       "note": null,
       "injuries": [
         {
