@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "used": 104,
-  "remaining": 396,
+  "used": 105,
+  "remaining": 395,
   "day": "2026-12-21",
   "pulled": true,
-  "creditsToday": 28,
+  "creditsToday": 29,
   "offers": [
     {
       "sport": "NBA",
@@ -16084,6 +16084,144 @@
       "underLink": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636000231&selectionId=66778187",
       "underSid": "66778187",
       "underMarketSid": null
+    },
+    {
+      "sport": "NFL",
+      "stat": "pass_tds",
+      "player": "Patrick Mahomes",
+      "nameKey": "patrickmahomes",
+      "point": 1.5,
+      "overPrice": -103,
+      "underPrice": -124,
+      "yesPrice": null,
+      "home": "Kansas City Chiefs",
+      "away": "New England Patriots",
+      "start": "2026-12-22T01:15:00Z",
+      "book": "draftkings",
+      "bookLabel": "DraftKings",
+      "eventSid": "34118257",
+      "eventLink": "https://sportsbook.draftkings.com/event/34118257",
+      "overLink": "https://sportsbook.draftkings.com/?outcomes=0QA397615214%232404436335_13L88808Q1-23661583Q20",
+      "overSid": "0QA397615214#2404436335_13L88808Q1-23661583Q20",
+      "overMarketSid": null,
+      "underLink": "https://sportsbook.draftkings.com/?outcomes=0QA397615214%232404436352_13L88808Q1-1720642580Q20",
+      "underSid": "0QA397615214#2404436352_13L88808Q1-1720642580Q20",
+      "underMarketSid": null
+    },
+    {
+      "sport": "NFL",
+      "stat": "pass_tds",
+      "player": "Tommy DeVito",
+      "nameKey": "tommydevito",
+      "point": 0.5,
+      "overPrice": -116,
+      "underPrice": -110,
+      "yesPrice": null,
+      "home": "Kansas City Chiefs",
+      "away": "New England Patriots",
+      "start": "2026-12-22T01:15:00Z",
+      "book": "draftkings",
+      "bookLabel": "DraftKings",
+      "eventSid": "34118257",
+      "eventLink": "https://sportsbook.draftkings.com/event/34118257",
+      "overLink": "https://sportsbook.draftkings.com/?outcomes=0QA397625034%232404506424_13L88808Q11250436440Q20",
+      "overSid": "0QA397625034#2404506424_13L88808Q11250436440Q20",
+      "overMarketSid": null,
+      "underLink": "https://sportsbook.draftkings.com/?outcomes=0QA397625034%232404506425_13L88808Q1262864673Q20",
+      "underSid": "0QA397625034#2404506425_13L88808Q1262864673Q20",
+      "underMarketSid": null
+    },
+    {
+      "sport": "NFL",
+      "stat": "pass_tds",
+      "player": "Patrick Mahomes",
+      "nameKey": "patrickmahomes",
+      "point": 1.5,
+      "overPrice": -106,
+      "underPrice": -122,
+      "yesPrice": null,
+      "home": "Kansas City Chiefs",
+      "away": "New England Patriots",
+      "start": "2026-12-22T01:15:00Z",
+      "book": "fanduel",
+      "bookLabel": "FanDuel",
+      "eventSid": "36416023",
+      "eventLink": "https://sportsbook.fanduel.com/football/nfl/new-england-patriots-%40-kansas-city-chiefs-36416023",
+      "overLink": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634041039&selectionId=16593717",
+      "overSid": "16593717",
+      "overMarketSid": null,
+      "underLink": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634041039&selectionId=16593718",
+      "underSid": "16593718",
+      "underMarketSid": null
+    },
+    {
+      "sport": "NFL",
+      "stat": "pass_tds",
+      "player": "Tommy DeVito",
+      "nameKey": "tommydevito",
+      "point": 0.5,
+      "overPrice": -115,
+      "underPrice": -113,
+      "yesPrice": null,
+      "home": "Kansas City Chiefs",
+      "away": "New England Patriots",
+      "start": "2026-12-22T01:15:00Z",
+      "book": "fanduel",
+      "bookLabel": "FanDuel",
+      "eventSid": "36416023",
+      "eventLink": "https://sportsbook.fanduel.com/football/nfl/new-england-patriots-%40-kansas-city-chiefs-36416023",
+      "overLink": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634041040&selectionId=41072017",
+      "overSid": "41072017",
+      "overMarketSid": null,
+      "underLink": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.634041040&selectionId=41072016",
+      "underSid": "41072016",
+      "underMarketSid": null
+    },
+    {
+      "sport": "NFL",
+      "stat": "pass_tds",
+      "player": "Tommy DeVito",
+      "nameKey": "tommydevito",
+      "point": 0.5,
+      "overPrice": -115,
+      "underPrice": -115,
+      "yesPrice": null,
+      "home": "Kansas City Chiefs",
+      "away": "New England Patriots",
+      "start": "2026-12-22T01:15:00Z",
+      "book": "betmgm",
+      "bookLabel": "BetMGM",
+      "eventSid": "6:44115",
+      "eventLink": "https://sports.{state}.betmgm.com/en/sports/events/new-england-patriots-@-kansas-city-chiefs-6%3A44115",
+      "overLink": "https://sports.{state}.betmgm.com/en/sports?options=6:44115-5057935-8559147&type=Single",
+      "overSid": "8559147",
+      "overMarketSid": null,
+      "underLink": "https://sports.{state}.betmgm.com/en/sports?options=6:44115-5057935-8559148&type=Single",
+      "underSid": "8559148",
+      "underMarketSid": null
+    },
+    {
+      "sport": "NFL",
+      "stat": "pass_tds",
+      "player": "Patrick Mahomes",
+      "nameKey": "patrickmahomes",
+      "point": 1.5,
+      "overPrice": -105,
+      "underPrice": -125,
+      "yesPrice": null,
+      "home": "Kansas City Chiefs",
+      "away": "New England Patriots",
+      "start": "2026-12-22T01:15:00Z",
+      "book": "betmgm",
+      "bookLabel": "BetMGM",
+      "eventSid": "6:44115",
+      "eventLink": "https://sports.{state}.betmgm.com/en/sports/events/new-england-patriots-@-kansas-city-chiefs-6%3A44115",
+      "overLink": "https://sports.{state}.betmgm.com/en/sports?options=6:44115-5057941-8559159&type=Single",
+      "overSid": "8559159",
+      "overMarketSid": null,
+      "underLink": "https://sports.{state}.betmgm.com/en/sports?options=6:44115-5057941-8559160&type=Single",
+      "underSid": "8559160",
+      "underMarketSid": null
     }
   ],
   "queried": [
@@ -16127,77 +16265,18 @@
     "2026-12-21|NHL|8481533|sog|2|milestone",
     "2026-12-21|NHL|8479410|sog|2|milestone",
     "2026-12-21|NHL|8482055|sog|2|milestone",
-    "2026-12-21|NHL|8480336|sog|2|milestone"
+    "2026-12-21|NHL|8480336|sog|2|milestone",
+    "2026-12-21|NFL|3139477|pass_tds|2|milestone"
   ],
-  "note": "Pull today used 28 credits (28 today, daily cap 30). 396 credits remain. The floor is 40.",
+  "note": "Top-up today used 1 credits (29 today, daily cap 30). 395 credits remain. The floor is 40.",
   "slateDate": "2026-12-21",
   "pulledCalls": [
     [
-      "1e66036661055475504803371bc82ec3",
-      "player_points"
-    ],
-    [
-      "1e66036661055475504803371bc82ec3",
-      "player_threes"
-    ],
-    [
-      "1e66036661055475504803371bc82ec3",
-      "player_double_double"
-    ],
-    [
-      "1e66036661055475504803371bc82ec3",
+      "5de6d12180d75fba9029f84a5651b836",
       "player_assists"
-    ],
-    [
-      "f8ea204f50d5bb3fef7bea4eed6acd37",
-      "player_double_double"
     ],
     [
       "f5a5219eab1cc44727004fe2bbc4ea22",
-      "player_threes"
-    ],
-    [
-      "cb8922b3ac0e004b0dbf29e5bf98509e",
-      "player_assists"
-    ],
-    [
-      "cb8922b3ac0e004b0dbf29e5bf98509e",
-      "player_points"
-    ],
-    [
-      "5a32e711737a0a8e2e2e1882a3d375b9",
-      "player_threes"
-    ],
-    [
-      "5a32e711737a0a8e2e2e1882a3d375b9",
-      "player_rebounds"
-    ],
-    [
-      "5de6d12180d75fba9029f84a5651b836",
-      "player_points"
-    ],
-    [
-      "5de6d12180d75fba9029f84a5651b836",
-      "player_assists"
-    ],
-    [
-      "5de6d12180d75fba9029f84a5651b836",
-      "player_shots_on_goal"
-    ],
-    [
-      "be5b68d6fff3371df67b57000711f8ea",
-      "player_rush_yds"
-    ],
-    [
-      "be5b68d6fff3371df67b57000711f8ea",
-      "player_receptions"
-    ],
-    [
-      "be5b68d6fff3371df67b57000711f8ea",
-      "player_pass_tds"
-    ],
-    [
-      "dd9fa39a6ba8816678764ec93ef67b8b",
       "player_threes"
     ],
     [
@@ -16205,15 +16284,39 @@
       "player_threes"
     ],
     [
+      "1e66036661055475504803371bc82ec3",
+      "player_points"
+    ],
+    [
+      "b2759105c27a25289ea1938f290c50fd",
+      "player_reception_yds"
+    ],
+    [
+      "9536629c7d2edf902f2dd7eac0729c35",
+      "player_assists"
+    ],
+    [
+      "5a32e711737a0a8e2e2e1882a3d375b9",
+      "player_threes"
+    ],
+    [
+      "5de6d12180d75fba9029f84a5651b836",
+      "player_points"
+    ],
+    [
+      "b2759105c27a25289ea1938f290c50fd",
+      "player_pass_completions"
+    ],
+    [
       "ed4c5282f50add2243a234ceedcd6f90",
       "player_threes"
     ],
     [
-      "483be8704eeb3002663fd426b539bc84",
-      "player_threes"
+      "5a32e711737a0a8e2e2e1882a3d375b9",
+      "player_rebounds"
     ],
     [
-      "9536629c7d2edf902f2dd7eac0729c35",
+      "cb8922b3ac0e004b0dbf29e5bf98509e",
       "player_assists"
     ],
     [
@@ -16221,30 +16324,70 @@
       "player_receptions"
     ],
     [
-      "b2759105c27a25289ea1938f290c50fd",
-      "player_pass_completions"
-    ],
-    [
-      "b2759105c27a25289ea1938f290c50fd",
-      "player_reception_yds"
-    ],
-    [
-      "b2759105c27a25289ea1938f290c50fd",
-      "player_rush_yds"
+      "1e66036661055475504803371bc82ec3",
+      "player_threes"
     ],
     [
       "6c5e8b60a463205d64e3a5db96319c13",
       "player_shots_on_goal"
     ],
     [
-      "257f833b542bd4b78849f950d094b363",
-      "player_shots_on_goal"
+      "cb8922b3ac0e004b0dbf29e5bf98509e",
+      "player_points"
+    ],
+    [
+      "1e66036661055475504803371bc82ec3",
+      "player_double_double"
+    ],
+    [
+      "f8ea204f50d5bb3fef7bea4eed6acd37",
+      "player_double_double"
     ],
     [
       "a4acec2883d676fc6147a7c30b805a95",
       "player_shots_on_goal"
+    ],
+    [
+      "be5b68d6fff3371df67b57000711f8ea",
+      "player_receptions"
+    ],
+    [
+      "257f833b542bd4b78849f950d094b363",
+      "player_shots_on_goal"
+    ],
+    [
+      "b2759105c27a25289ea1938f290c50fd",
+      "player_rush_yds"
+    ],
+    [
+      "be5b68d6fff3371df67b57000711f8ea",
+      "player_pass_tds"
+    ],
+    [
+      "1e66036661055475504803371bc82ec3",
+      "player_assists"
+    ],
+    [
+      "dd9fa39a6ba8816678764ec93ef67b8b",
+      "player_threes"
+    ],
+    [
+      "be5b68d6fff3371df67b57000711f8ea",
+      "player_rush_yds"
+    ],
+    [
+      "5de6d12180d75fba9029f84a5651b836",
+      "player_shots_on_goal"
+    ],
+    [
+      "483be8704eeb3002663fd426b539bc84",
+      "player_threes"
+    ],
+    [
+      "b2759105c27a25289ea1938f290c50fd",
+      "player_pass_tds"
     ]
   ],
   "dailyCap": 30,
-  "pullTimeCt": "10:00 AM"
+  "pullTimeCt": "11:32 AM"
 }

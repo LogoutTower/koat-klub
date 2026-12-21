@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T19:12:06Z",
-  "updatedAtCt": "Dec 21, 1:12 PM CT",
+  "updatedAt": "2026-12-21T22:20:15Z",
+  "updatedAtCt": "Dec 21, 4:20 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -126,11 +126,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-21|NBA|3155942|assists|UNDER|4.5|main",
-              "text": "ORL allows 7.8 assists per game to Fs, +1.2 versus the 6.6 league average, rank 3 of the teams with 20 games. Domantas Sabonis is a F.",
+              "text": "ORL allows 7.8 assists per game to Fs, +1.3 versus the 6.5 league average, rank 2 of the teams with 20 games. Domantas Sabonis is a F.",
               "facts": [
-                "rank 3",
+                "rank 2",
                 "7.8 allowed",
-                "+1.2 vs avg"
+                "+1.3 vs avg"
               ],
               "pickId": "2026-12-21|NBA|3155942|assists|UNDER|4.5|main",
               "playerId": "3155942",
@@ -262,7 +262,7 @@
           "notes": [
             {
               "id": "edge-2026-12-21|NHL|8479318|points|UNDER|1.5|main",
-              "text": "Auston Matthews UNDER 1.5 Points. Projection 0.51, Bot 92%, L10 9/10, edge 95.",
+              "text": "Auston Matthews UNDER 1.5 Points. Projection 0.50, Bot 92%, L10 9/10, edge 95.",
               "facts": [
                 "Bot 92%",
                 "L10 9/10",
@@ -375,10 +375,10 @@
           "notes": [
             {
               "id": "dvp-2026-12-21|NHL|8479318|points|UNDER|1.5|main",
-              "text": "WSH allows 4.5 points per game to Fs, +0.6 versus the 3.9 league average, rank 5 of the teams with 30 games. Auston Matthews is a C.",
+              "text": "WSH allows 4.47 points per game to Fs, +0.6 versus the 3.87 league average, rank 5 of the teams with 30 games. Auston Matthews is a C.",
               "facts": [
                 "rank 5",
-                "4.5 allowed",
+                "4.47 allowed",
                 "+0.6 vs avg"
               ],
               "pickId": "2026-12-21|NHL|8479318|points|UNDER|1.5|main",
@@ -963,20 +963,6 @@
           "title": "Weaknesses to attack",
           "notes": [
             {
-              "id": "dvp-2026-12-22|NBA|5041939|assists|OVER|7.5|main",
-              "text": "GS allows 7.5 assists per game to Fs, +0.9 versus the 6.6 league average, rank 4 of the teams with 23 games. Cooper Flagg is a F.",
-              "facts": [
-                "rank 4",
-                "7.5 allowed",
-                "+0.9 vs avg"
-              ],
-              "pickId": "2026-12-22|NBA|5041939|assists|OVER|7.5|main",
-              "playerId": "5041939",
-              "gameId": "401910171",
-              "sport": "NBA",
-              "stat": "assists"
-            },
-            {
               "id": "usage-2026-12-22|NBA|5041939|points|OVER|25.5|main",
               "text": "Kyrie Irving listed out for DAL. Their combined season rate on the absence model is 19.4 points per game. Cooper Flagg OVER 25.5 Points is on the board.",
               "facts": [
@@ -1048,9 +1034,9 @@
             },
             {
               "id": "edge-2026-12-22|NHL|8479318|points|UNDER|1.5|main",
-              "text": "Auston Matthews UNDER 1.5 Points. Projection 0.52, Bot 92%, L10 9/10, edge 95.",
+              "text": "Auston Matthews UNDER 1.5 Points. Projection 0.45, Bot 93%, L10 9/10, edge 95.",
               "facts": [
-                "Bot 92%",
+                "Bot 93%",
                 "L10 9/10",
                 "edge 95"
               ],
@@ -1089,10 +1075,10 @@
             },
             {
               "id": "hot-2026-12-22|NHL|8479318|points|UNDER|1.5|main",
-              "text": "Auston Matthews has cleared 1.5 Points in 8 straight counted games (W8). Bot 92% at that line.",
+              "text": "Auston Matthews has cleared 1.5 Points in 9 straight counted games (W9). Bot 93% at that line.",
               "facts": [
-                "W8",
-                "Bot 92%"
+                "W9",
+                "Bot 93%"
               ],
               "pickId": "2026-12-22|NHL|8479318|points|UNDER|1.5|main",
               "playerId": "8479318",
@@ -1128,7 +1114,7 @@
             },
             {
               "id": "story-story-nhl-8478178-season-sog-100",
-              "text": "Darren Raddysh has 97 season shots and averages 2.62 per game. Needs 3 more for 100. That is inside 1.5× the average (3.93).",
+              "text": "Darren Raddysh has 99 season shots and averages 2.61 per game. Needs 1 more for 100. That is inside 1.5× the average (3.92).",
               "facts": [
                 "player game log"
               ],
@@ -1147,11 +1133,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-22|NHL|8486103|points|OVER|0.5|main",
-              "text": "SEA allows 4.97 points per game to Fs, +1.1 versus the 3.9 league average, rank 2 of the teams with 30 games. Ivar Stenberg is a L.",
+              "text": "SEA allows 4.97 points per game to Fs, +1.1 versus the 3.87 league average, rank 2 of the teams with 30 games. Ivar Stenberg is a L.",
               "facts": [
                 "rank 2",
                 "4.97 allowed",
-                "+1.07 vs avg"
+                "+1.1 vs avg"
               ],
               "pickId": "2026-12-22|NHL|8486103|points|OVER|0.5|main",
               "playerId": "8486103",
@@ -1160,25 +1146,11 @@
               "stat": "points"
             },
             {
-              "id": "dvp-2026-12-22|NHL|8484801|sog|UNDER|4.5|main",
-              "text": "SEA allows 13.1 shots on goal per game to Fs, +1.8 versus the 11.3 league average, rank 2 of the teams with 30 games. Macklin Celebrini is a C.",
-              "facts": [
-                "rank 2",
-                "13.1 allowed",
-                "+1.8 vs avg"
-              ],
-              "pickId": "2026-12-22|NHL|8484801|sog|UNDER|4.5|main",
-              "playerId": "8484801",
-              "gameId": "2026020599",
-              "sport": "NHL",
-              "stat": "sog"
-            },
-            {
               "id": "dvp-2026-12-22|NHL|8480027|sog|OVER|3.5|main",
-              "text": "CGY allows 13.0 shots on goal per game to Fs, +1.7 versus the 11.3 league average, rank 3 of the teams with 32 games. Jason Robertson is a L.",
+              "text": "CGY allows 12.9 shots on goal per game to Fs, +1.7 versus the 11.2 league average, rank 3 of the teams with 32 games. Jason Robertson is a L.",
               "facts": [
                 "rank 3",
-                "13.0 allowed",
+                "12.9 allowed",
                 "+1.7 vs avg"
               ],
               "pickId": "2026-12-22|NHL|8480027|sog|OVER|3.5|main",
@@ -1189,15 +1161,29 @@
             },
             {
               "id": "dvp-2026-12-22|NHL|8484801|points|OVER|1.5|longshot",
-              "text": "SEA allows 4.97 2+ points per game to Fs, +1.1 versus the 3.9 league average, rank 2 of the teams with 30 games. Macklin Celebrini is a C.",
+              "text": "SEA allows 4.97 2+ points per game to Fs, +1.1 versus the 3.87 league average, rank 2 of the teams with 30 games. Macklin Celebrini is a C.",
               "facts": [
                 "rank 2",
                 "4.97 allowed",
-                "+1.07 vs avg"
+                "+1.1 vs avg"
               ],
               "pickId": "2026-12-22|NHL|8484801|points|OVER|1.5|longshot",
               "playerId": "8484801",
               "gameId": "2026020599",
+              "sport": "NHL",
+              "stat": "points"
+            },
+            {
+              "id": "dvp-2026-12-22|NHL|8480018|points|OVER|1.5|longshot",
+              "text": "CBJ allows 4.66 2+ points per game to Fs, +0.8 versus the 3.87 league average, rank 4 of the teams with 32 games. Nick Suzuki is a C.",
+              "facts": [
+                "rank 4",
+                "4.66 allowed",
+                "+0.79 vs avg"
+              ],
+              "pickId": "2026-12-22|NHL|8480018|points|OVER|1.5|longshot",
+              "playerId": "8480018",
+              "gameId": "2026020594",
               "sport": "NHL",
               "stat": "points"
             },
@@ -1232,7 +1218,34 @@
         {
           "id": "caution",
           "title": "Caution",
-          "notes": []
+          "notes": [
+            {
+              "id": "b2b-2026-12-22|NHL|8479318|points|UNDER|1.5|main",
+              "text": "Auston Matthews is on a back-to-back, 0 days between games. The points projection is 0.45 against 1.5.",
+              "facts": [
+                "0 days rest",
+                "0.45"
+              ],
+              "pickId": "2026-12-22|NHL|8479318|points|UNDER|1.5|main",
+              "playerId": "8479318",
+              "gameId": "2026020595",
+              "sport": "NHL",
+              "stat": "points"
+            },
+            {
+              "id": "b2b-2026-12-22|NHL|8480893|sog|UNDER|2.5|main",
+              "text": "Kirill Marchenko is on a back-to-back, 0 days between games. The shots on goal projection is 1.6 against 2.5.",
+              "facts": [
+                "0 days rest",
+                "1.6"
+              ],
+              "pickId": "2026-12-22|NHL|8480893|sog|UNDER|2.5|main",
+              "playerId": "8480893",
+              "gameId": "2026020595",
+              "sport": "NHL",
+              "stat": "sog"
+            }
+          ]
         }
       ]
     }

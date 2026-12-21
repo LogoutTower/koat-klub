@@ -2511,6 +2511,22 @@
       "target": 24
     },
     {
+      "id": "story-nba-5164559-debut",
+      "kind": "debut",
+      "sport": "NBA",
+      "slateDate": "2026-12-21",
+      "playerId": "5164559",
+      "player": "Nate Ament",
+      "team": "MIL",
+      "opponent": "SA",
+      "gameId": "401910166",
+      "source": "ESPN bio",
+      "text": "Nate Ament is in a first season. ESPN lists 25 games played.",
+      "have": 25,
+      "need": 0,
+      "target": 25
+    },
+    {
       "id": "story-nba-5107157-debut",
       "kind": "debut",
       "sport": "NBA",
@@ -6650,12 +6666,12 @@
       "gameId": "2026020595",
       "stat": "sog",
       "statLabel": "shots",
-      "have": 97,
-      "need": 3,
+      "have": 99,
+      "need": 1,
       "target": 100,
-      "average": 2.62,
+      "average": 2.61,
       "source": "player game log",
-      "text": "Darren Raddysh has 97 season shots and averages 2.62 per game. Needs 3 more for 100. That is inside 1.5× the average (3.93)."
+      "text": "Darren Raddysh has 99 season shots and averages 2.61 per game. Needs 1 more for 100. That is inside 1.5× the average (3.92)."
     },
     {
       "id": "story-nhl-8477956-season-assists-25",
@@ -6905,6 +6921,6 @@
       "text": "Wyatt Johnston has 99 season shots and averages 3.0 per game. Needs 1 more for 100. That is inside 1.5× the average (4.5)."
     }
   ],
-  "updatedAt": "2026-12-21T19:12:06Z",
-  "updatedAtCt": "Dec 21, 1:12 PM CT"
+  "updatedAt": "2026-12-21T22:20:15Z",
+  "updatedAtCt": "Dec 21, 4:20 PM CT"
 }
