@@ -127,6 +127,39 @@ def build_milestone_file(slates: list[SportSlate], previous: dict | None, failed
     }
 
 
+_WEEKDAYS = ("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun")
+
+
+def game_day_ct(row: dict) -> str | None:
+    """Central Time date of the row's game, from startTimeUtc or the weekday in startTimeCt."""
+    from datetime import date, timedelta
+
+    from pipeline.util import CT, parse_dt
+
+    value = row.get("startTimeUtc")
+    if value:
+        try:
+            return parse_dt(str(value)).astimezone(CT).date().isoformat()
+        except ValueError:
+            pass
+    text = str(row.get("startTimeCt") or "")
+    slate = row.get("slateDate")
+    if not slate or text[:3] not in _WEEKDAYS:
+        return None
+    try:
+        base = date.fromisoformat(str(slate))
+    except ValueError:
+        return None
+    delta = (_WEEKDAYS.index(text[:3]) - base.weekday() + 3) % 7 - 3
+    return (base + timedelta(days=delta)).isoformat()
+
+
+def is_same_day(row: dict) -> bool:
+    """True when the game is played on the row's slate date (Central Time)."""
+    day = game_day_ct(row)
+    return day is None or day == row.get("slateDate")
+
+
 def rank_top(rows: list[dict], cap: int = TOP_CAP) -> list[dict]:
     """One rung per player: the tightest one that still clears, then rank those."""
     for row in rows:
@@ -134,6 +167,8 @@ def rank_top(rows: list[dict], cap: int = TOP_CAP) -> list[dict]:
         row.pop("valueScore", None)
     best: dict[tuple, tuple[float, int, dict]] = {}
     for row in rows:
+        if not is_same_day(row):
+            continue  # Top Alt Lines only list games played on the slate date.
         played = int(row.get("l10N") or 0)
         hits = int(row.get("l10Hits") or 0)
         if played < MIN_GAMES:

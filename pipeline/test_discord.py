@@ -114,14 +114,14 @@ class DiscordDeliveryTests(unittest.TestCase):
         (data / "picks.json").write_text(json.dumps(board_with(*rows)))
         (data / "odds_state.json").write_text(json.dumps({"pulled": False, "day": "2026-12-17"}))
         (data / "koat_picks.json").write_text(json.dumps({"date": None, "picks": []}))
-        graded = pick(status="WIN", botRank=1, slateDate="2026-12-16")
-        lost = pick(status="LOSS", botRank=None, slateDate="2026-12-16", player="Other")
+        graded = pick(status="WIN", botRank=1, slateDate="2026-12-19")
+        lost = pick(status="LOSS", botRank=None, slateDate="2026-12-19", player="Other")
         (data / "receipts.json").write_text(
             json.dumps(
                 {
                     "record": {"wins": 1, "losses": 1, "pushes": 0, "roi": 0.1},
                     "picks": [graded, lost],
-                    "altLinePicks": [pick(status="WIN", slateDate="2026-12-16", player="Alt")],
+                    "altLinePicks": [pick(status="WIN", slateDate="2026-12-19", player="Alt")],
                     "koatPicks": [],
                 }
             )
@@ -153,7 +153,7 @@ class DiscordDeliveryTests(unittest.TestCase):
         self.assertNotIn(WEBHOOK, first.getvalue())
         state = json.loads((self.root / "public" / "data" / "discord_state.json").read_text())
         self.assertEqual(state["bot_top10"]["slateDate"], "2026-12-17")
-        self.assertEqual(state["receipts"]["dates"], ["2026-12-16"])
+        self.assertEqual(state["receipts"]["dates"], ["2026-12-19"])
         self.assertNotIn("webhook", json.dumps(state))
         self.sent.clear()
         with redirect_stdout(io.StringIO()):

@@ -22,7 +22,7 @@ from pipeline.board import annotate_bot_top10, build_catalog, build_picks, publi
 from pipeline.dvp import build_dvp
 from pipeline.team_model import project_game
 from pipeline.grader import bucket, grade_koat_file, grade_picks, parser_check, summarize_receipts
-from pipeline.milestones import build_milestone_file, public_ladder, rank_top
+from pipeline.milestones import is_same_day, build_milestone_file, public_ladder, rank_top
 from pipeline.news import apply_injury_flags, build_news
 from pipeline.notes import build_notes
 from pipeline.leaders import apply_posted_lines, build_leaders
@@ -369,7 +369,7 @@ def main(argv: list[str] | None = None) -> int:
     active_alt = [
         row
         for row in milestone_file["ladders"]
-        if row.get("topRank") and on_listed_slate(row, slate.isoformat())
+        if row.get("topRank") and row.get("slateDate") == slate.isoformat() and is_same_day(row)
     ]
     receipts = _receipts(data_dir / "receipts.json", picks, client, moment, active_alt)
     _write_checked(data_dir / "picks.json", board, compact=True)

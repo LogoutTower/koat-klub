@@ -248,12 +248,32 @@ def _rows_for(receipts: dict, key: str, day: str) -> list[dict]:
     return [row for row in receipts.get(key) or [] if row.get("slateDate") == day]
 
 
+RECEIPTS_FROM = "2026-12-19"  # Discord Receipts start with Dec 19; older days are not posted.
+
+
+def _same_day_alt(row: dict, day: str) -> bool:
+    """Alt lines count for a slate only when the game is played that Central day."""
+    from pipeline.milestones import game_day_ct
+
+    game_day = game_day_ct({**row, "slateDate": row.get("slateDate") or day})
+    return game_day is None or game_day == day
+
+
+def _alt_rows_for(receipts: dict, day: str) -> list[dict]:
+    return [row for row in _rows_for(receipts, "altLinePicks", day) if _same_day_alt(row, day)]
+
+
 def completed_days(receipts: dict) -> list[str]:
-    """A slate is ready once every row for that date has left PENDING."""
+    """A slate is ready once its board props, Koat's picks and same-day alt lines have left PENDING.
+
+    Alt lines from other days (later NFL/CFB games logged under an earlier slate) never hold a day back.
+    """
     days = sorted({str(row.get("slateDate")) for key in ("picks", "altLinePicks", "koatPicks") for row in receipts.get(key) or [] if row.get("slateDate")})
     ready = []
     for day in days:
-        rows = _rows_for(receipts, "picks", day) + _rows_for(receipts, "altLinePicks", day) + _rows_for(receipts, "koatPicks", day)
+        if day < RECEIPTS_FROM:
+            continue
+        rows = _rows_for(receipts, "picks", day) + _alt_rows_for(receipts, day) + _rows_for(receipts, "koatPicks", day)
         if not rows or any(row.get("status") in {None, "PENDING"} for row in rows):
             continue
         if any(row.get("status") in {"WIN", "LOSS", "PUSH", "VOID"} for row in rows):
@@ -271,7 +291,7 @@ def receipts_message(receipts: dict, day: str) -> dict:
     board_rows = _rows_for(receipts, "picks", day)
     bot_rows = [row for row in board_rows if isinstance(row.get("botRank"), int)]
     koat_rows = _rows_for(receipts, "koatPicks", day)
-    alt_rows = _rows_for(receipts, "altLinePicks", day)
+    alt_rows = _alt_rows_for(receipts, day)
     fields = [
         {"name": "Overall board", "value": _record(receipts.get("record"))},
         {"name": f"Slate {day}", "value": _record(_bucket(board_rows))},
