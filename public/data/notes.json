@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T07:37:17Z",
-  "updatedAtCt": "Dec 21, 1:37 AM CT",
+  "updatedAt": "2026-12-21T14:42:43Z",
+  "updatedAtCt": "Dec 21, 8:42 AM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -107,7 +107,7 @@
             },
             {
               "id": "story-story-nba-5142620-career-rebounds-100",
-              "text": "Darius Acuff Jr. has 95 career rebounds and averages 3.65 per game. Needs 5 more for 100. That is inside 1.5× the average (5.47).",
+              "text": "Darius Acuff Jr. has 98 career rebounds and averages 3.63 per game. Needs 2 more for 100. That is inside 1.5× the average (5.45).",
               "facts": [
                 "ESPN career totals"
               ],
@@ -933,30 +933,30 @@
               "stat": "rebounds"
             },
             {
-              "id": "story-story-nba-5174983-career-points-250",
-              "text": "Aday Mara has 240 career points and averages 10.91 per game. Needs 10 more for 250. That is inside 1.5× the average (16.37).",
+              "id": "story-story-nba-5241364-career-points-250",
+              "text": "Bennett Stirtz has 246 career points and averages 8.79 per game. Needs 4 more for 250. That is inside 1.5× the average (13.18).",
               "facts": [
                 "ESPN career totals"
               ],
               "pickId": null,
-              "playerId": "5174983",
+              "playerId": "5241364",
               "gameId": "401910170",
               "sport": "NBA",
               "stat": "points",
-              "storyId": "story-nba-5174983-career-points-250"
+              "storyId": "story-nba-5241364-career-points-250"
             },
             {
-              "id": "story-story-nba-6583-career-points-20000",
-              "text": "Anthony Davis has 19,979 career points and averages 24.75 per game. Needs 21 more for 20,000. That is inside 1.5× the average (37.12).",
+              "id": "story-story-nba-5149115-season-threes-25",
+              "text": "Allen Graves has 24 season threes and averages 0.86 per game. Needs 1 more for 25. That is inside 1.5× the average (1.29).",
               "facts": [
-                "ESPN career totals"
+                "ESPN season totals"
               ],
               "pickId": null,
-              "playerId": "6583",
+              "playerId": "5149115",
               "gameId": "401910169",
               "sport": "NBA",
-              "stat": "points",
-              "storyId": "story-nba-6583-career-points-20000"
+              "stat": "threes",
+              "storyId": "story-nba-5149115-season-threes-25"
             }
           ]
         },

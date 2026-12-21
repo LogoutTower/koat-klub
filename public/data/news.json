@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-21T07:37:17Z",
-  "updatedAtCt": "Dec 21, 1:37 AM CT",
+  "updatedAt": "2026-12-21T14:42:43Z",
+  "updatedAtCt": "Dec 21, 8:42 AM CT",
   "source": "ESPN public injury and news feeds",
   "sports": {
     "NBA": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-21T07:37:17Z",
-      "updatedAtCt": "Dec 21, 1:37 AM CT",
+      "updatedAt": "2026-12-21T14:42:43Z",
+      "updatedAtCt": "Dec 21, 8:42 AM CT",
       "note": null,
       "injuries": [
         {
@@ -1103,6 +1103,24 @@
       ],
       "headlines": [
         {
+          "id": "headline-50844076",
+          "headline": "The biggest lesson from the Bucks' Gary Trent Jr. salary cap scandal",
+          "blurb": "After years of increasing desperation in trying to keep Giannis Antetokounmpo in Milwaukee, the Bucks made one final promise they simply couldn't keep.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50844076/milwaukee-bucks-gary-trent-jr-cap-circumvention-nba",
+          "published": "2026-12-21T14:04:34Z",
+          "timeCt": "Mon 8:04 AM CT"
+        },
+        {
+          "id": "headline-50819571",
+          "headline": "The seven most intriguing NBA players ahead of trade deadline, 2027 playoffs",
+          "blurb": "As the calendar turns to the new year, we spotlight players who can push their teams over the edge with improved play -- and those who can improve themselves by changing addresses.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50819571/players-impact-title-race-edwards-davis-irving",
+          "published": "2026-12-21T14:09:01Z",
+          "timeCt": "Mon 8:09 AM CT"
+        },
+        {
           "id": "headline-50846167",
           "headline": "Los Angeles plays Indiana, seeks 5th straight win",
           "blurb": "Indiana Pacers (12-16, 10th in the Eastern Conference) vs. Los Angeles Lakers (22-6, second in the Western Conference)",
@@ -1191,32 +1209,14 @@
           "url": "https://www.espn.com/nba/preview?gameId=401910170",
           "published": "2026-12-21T07:03:35Z",
           "timeCt": "Mon 1:03 AM CT"
-        },
-        {
-          "id": "headline-50846157",
-          "headline": "Phoenix faces Minnesota on 4-game win streak",
-          "blurb": "Phoenix Suns (14-14, 11th in the Western Conference) vs. Minnesota Timberwolves (20-9, fourth in the Western Conference)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/preview?gameId=401910164",
-          "published": "2026-12-21T07:03:33Z",
-          "timeCt": "Mon 1:03 AM CT"
-        },
-        {
-          "id": "headline-50846156",
-          "headline": "Quickley, Raptors take on the Wizards",
-          "blurb": "Toronto Raptors (12-16, eighth in the Eastern Conference) vs. Washington Wizards (10-19, 13th in the Eastern Conference)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/preview?gameId=401910169",
-          "published": "2026-12-21T07:03:32Z",
-          "timeCt": "Mon 1:03 AM CT"
         }
       ]
     },
     "NHL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-21T07:37:17Z",
-      "updatedAtCt": "Dec 21, 1:37 AM CT",
+      "updatedAt": "2026-12-21T14:42:43Z",
+      "updatedAtCt": "Dec 21, 8:42 AM CT",
       "note": null,
       "injuries": [
         {
@@ -2150,6 +2150,16 @@
           "updatedCt": "Tue 1:06 PM CT"
         },
         {
+          "id": "injury-nhl-vgk-victorolofsson",
+          "team": "VGK",
+          "teamName": "Vegas Golden Knights",
+          "player": "Victor Olofsson",
+          "status": "Day-to-day",
+          "injury": "Undisclosed",
+          "updated": "2026-12-21T14:19Z",
+          "updatedCt": "Mon 8:19 AM CT"
+        },
+        {
           "id": "injury-nhl-wsh-boonejenner",
           "team": "WSH",
           "teamName": "Washington Capitals",
@@ -2212,6 +2222,96 @@
       ],
       "headlines": [
         {
+          "id": "headline-50836914",
+          "headline": "NHL Tonight: Canes-Knights Cup Final rematch highlights five-game Monday schedule",
+          "blurb": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50836914/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting",
+          "published": "2026-12-21T11:07:53Z",
+          "timeCt": "Mon 5:07 AM CT"
+        },
+        {
+          "id": "headline-50502384",
+          "headline": "The Connor McDavid Scoring Tracker: Can the Oilers' superstar break 200 points?",
+          "blurb": "Follow along game by game as No. 97 looks to break a benchmark that only No. 99 has done in NHL history.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50502384/nhl-2026-27-connor-mcdavid-scoring-200-points-stats-record-wayne-gretzky",
+          "published": "2026-12-21T11:16:49Z",
+          "timeCt": "Mon 5:16 AM CT"
+        },
+        {
+          "id": "headline-50846709",
+          "headline": "Boston brings losing streak into matchup with New York",
+          "blurb": "Boston Bruins (19-16-1, in the Atlantic Division) vs. New York Islanders (17-12-7, in the Metropolitan Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401892984",
+          "published": "2026-12-21T09:11:40Z",
+          "timeCt": "Mon 3:11 AM CT"
+        },
+        {
+          "id": "headline-50846708",
+          "headline": "Predators host the Jets in division play",
+          "blurb": "Winnipeg Jets (18-15-5, in the Central Division) vs. Nashville Predators (19-10-7, in the Central Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401892989",
+          "published": "2026-12-21T09:11:39Z",
+          "timeCt": "Mon 3:11 AM CT"
+        },
+        {
+          "id": "headline-50846707",
+          "headline": "Minnesota takes on Los Angeles following Kaprizov's 2-goal performance",
+          "blurb": "Los Angeles Kings (14-17-3, in the Pacific Division) vs. Minnesota Wild (24-7-7, in the Central Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401892991",
+          "published": "2026-12-21T09:11:38Z",
+          "timeCt": "Mon 3:11 AM CT"
+        },
+        {
+          "id": "headline-50846706",
+          "headline": "New Jersey visits New York after Meier's 2-goal game",
+          "blurb": "New Jersey Devils (27-10, in the Metropolitan Division) vs. New York Rangers (18-16-3, in the Metropolitan Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401892985",
+          "published": "2026-12-21T09:11:37Z",
+          "timeCt": "Mon 3:11 AM CT"
+        },
+        {
+          "id": "headline-50846705",
+          "headline": "Flames bring losing streak into matchup with the Stars",
+          "blurb": "Calgary Flames (14-19-4, in the Pacific Division) vs. Dallas Stars (21-12-2, in the Central Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401892990",
+          "published": "2026-12-21T09:11:36Z",
+          "timeCt": "Mon 3:11 AM CT"
+        },
+        {
+          "id": "headline-50846704",
+          "headline": "Penguins host the Sabres following Karlsson's 2-goal performance",
+          "blurb": "Buffalo Sabres (18-13-5, in the Atlantic Division) vs. Pittsburgh Penguins (15-18-3, in the Metropolitan Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401892986",
+          "published": "2026-12-21T09:11:34Z",
+          "timeCt": "Mon 3:11 AM CT"
+        },
+        {
+          "id": "headline-50846703",
+          "headline": "Columbus visits Philadelphia after shootout win",
+          "blurb": "Columbus Blue Jackets (16-17-1, in the Metropolitan Division) vs. Philadelphia Flyers (15-17-6, in the Metropolitan Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401892980",
+          "published": "2026-12-21T09:11:33Z",
+          "timeCt": "Mon 3:11 AM CT"
+        },
+        {
+          "id": "headline-50846702",
+          "headline": "Kraken bring 3-game losing streak into matchup with the Sharks",
+          "blurb": "San Jose Sharks (18-18-3, in the Pacific Division) vs. Seattle Kraken (15-13-7, in the Pacific Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401892992",
+          "published": "2026-12-21T09:11:32Z",
+          "timeCt": "Mon 3:11 AM CT"
+        },
+        {
           "id": "headline-47539505",
           "headline": "Most consecutive games played in MLB, NFL, NBA, NHL",
           "blurb": "Brent Burns has 1,000+ consecutive games played. Find out who else has played the most games in a row across other major leagues.",
@@ -2228,104 +2328,14 @@
           "url": "https://www.espn.com/nhl/story/_/id/48431082/which-nhl-coaches-most-wins-history",
           "published": "2026-12-21T04:26:35Z",
           "timeCt": "Sun 10:26 PM CT"
-        },
-        {
-          "id": "headline-50845238",
-          "headline": "Seattle Kraken vs. Colorado Avalanche: Game Highlights",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50845238/game-highlights",
-          "published": "2026-12-21T04:16:21Z",
-          "timeCt": "Sun 10:16 PM CT"
-        },
-        {
-          "id": "headline-50845226",
-          "headline": "MacKinnon has 2 goals in his return, Kadri scores in OT, and Avalanche beat Kraken 5-4",
-          "blurb": "Nathan MacKinnon scored the tying goal with 22.6 seconds left in regulation in his return from a 16-game injury absence and Nazem Kadri scored 2:03 into overtime to lift the…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/recap?gameId=401892977",
-          "published": "2026-12-21T04:12:32Z",
-          "timeCt": "Sun 10:12 PM CT"
-        },
-        {
-          "id": "headline-50845191",
-          "headline": "Rangers coach Mike Sullivan angered by missed OT calls in loss to Islanders",
-          "blurb": "Rangers coach Mike Sullivan said he lacked the words to express his disappointment with the officiating during his team's 4-3 overtime loss to the rival Islanders on Sunday night.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/story/_/id/50845191/rangers-coach-mike-sullivan-angered-missed-ot-calls-loss-islanders",
-          "published": "2026-12-21T04:47:50Z",
-          "timeCt": "Sun 10:47 PM CT"
-        },
-        {
-          "id": "headline-50844885",
-          "headline": "McDavid, Draisaitl roll on as Oilers beat Ducks to take NHL points lead",
-          "blurb": "Connor McDavid and Leon Draisaitl each had a goal and an assist and the Edmonton Oilers took the NHL points lead, beating the Anaheim Ducks 3-2 on Sunday night for their third…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/recap?gameId=401892976",
-          "published": "2026-12-21T03:18:33Z",
-          "timeCt": "Sun 9:18 PM CT"
-        },
-        {
-          "id": "headline-50844777",
-          "headline": "New York Rangers vs. New York Islanders: Game Highlights",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50844777/game-highlights",
-          "published": "2026-12-21T03:04:49Z",
-          "timeCt": "Sun 9:04 PM CT"
-        },
-        {
-          "id": "headline-50844761",
-          "headline": "Matthew Schaefer scores twice, lifts Islanders past Rangers 4-3 in overtime",
-          "blurb": "Matthew Schaefer scored his second goal of the game at 1:47 of overtime and the New York Islanders rallied to beat the New York Rangers 4-3 on Sunday bight.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/recap?gameId=401892975",
-          "published": "2026-12-21T03:01:33Z",
-          "timeCt": "Sun 9:01 PM CT"
-        },
-        {
-          "id": "headline-50844711",
-          "headline": "Shane Wright scores a third-period goal to lift the Predators to a 3-2 win over the Devils",
-          "blurb": "Shane Wright and Nils Hoglander scored third-period goals and backup Justus Annunen made 19 saves as the Nashville Predators rallied to beat the New Jersey Devils 3-2 on Sunday…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/recap?gameId=401892974",
-          "published": "2026-12-21T03:00:33Z",
-          "timeCt": "Sun 9:00 PM CT"
-        },
-        {
-          "id": "headline-50844669",
-          "headline": "Anaheim Ducks vs. Edmonton Oilers: Game Highlights",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50844669/game-highlights",
-          "published": "2026-12-21T02:55:49Z",
-          "timeCt": "Sun 8:55 PM CT"
-        },
-        {
-          "id": "headline-50844647",
-          "headline": "Nashville Predators vs. New Jersey Devils: Game Highlights",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50844647/game-highlights",
-          "published": "2026-12-21T02:54:49Z",
-          "timeCt": "Sun 8:54 PM CT"
-        },
-        {
-          "id": "headline-50844270",
-          "headline": "Sabres beat the Kings 5-2 for their 5th straight victory",
-          "blurb": "Zach Benson had two goals and an assist, Josh Doan also scored twice and the Buffalo Sabres beat the Los Angeles Kings 5-2 on Sunday night for their fifth straight victory.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/recap?gameId=401892972",
-          "published": "2026-12-21T01:59:48Z",
-          "timeCt": "Sun 7:59 PM CT"
         }
       ]
     },
     "NFL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-21T07:37:17Z",
-      "updatedAtCt": "Dec 21, 1:37 AM CT",
+      "updatedAt": "2026-12-21T14:42:43Z",
+      "updatedAtCt": "Dec 21, 8:42 AM CT",
       "note": null,
       "injuries": [
         {
@@ -7805,8 +7815,8 @@
           "player": "Tommy DeVito",
           "status": "Questionable",
           "injury": "Chest",
-          "updated": "2026-12-19T18:15Z",
-          "updatedCt": "Sat 12:15 PM CT"
+          "updated": "2026-12-21T14:02Z",
+          "updatedCt": "Mon 8:02 AM CT"
         },
         {
           "id": "injury-nfl-ne-treveyonhenderson",
@@ -8139,16 +8149,6 @@
           "updatedCt": "Sun 2:00 PM CT"
         },
         {
-          "id": "injury-nfl-nyg-coltonhood",
-          "team": "NYG",
-          "teamName": "New York Giants",
-          "player": "Colton Hood",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-12T04:35Z",
-          "updatedCt": "Fri 10:35 PM CT"
-        },
-        {
           "id": "injury-nfl-nyg-darnellmooney",
           "team": "NYG",
           "teamName": "New York Giants",
@@ -8247,6 +8247,16 @@
           "injury": null,
           "updated": "2026-12-20T20:30Z",
           "updatedCt": "Sun 2:30 PM CT"
+        },
+        {
+          "id": "injury-nfl-nyg-jonrunyan",
+          "team": "NYG",
+          "teamName": "New York Giants",
+          "player": "Jon Runyan",
+          "status": "Questionable",
+          "injury": "Lower Leg",
+          "updated": "2026-12-21T14:39Z",
+          "updatedCt": "Mon 8:39 AM CT"
         },
         {
           "id": "injury-nfl-nyg-korieblack",
@@ -10331,6 +10341,87 @@
       ],
       "headlines": [
         {
+          "id": "headline-50848505",
+          "headline": "Are the Vikings Super Bowl contenders or pretenders with Kirk Cousins?",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50848505/are-vikings-super-bowl-contenders-pretenders-kirk-cousins",
+          "published": "2026-12-21T14:41:31Z",
+          "timeCt": "Mon 8:41 AM CT"
+        },
+        {
+          "id": "headline-40699880",
+          "headline": "Who got the ball in Week 15? Usage trends to help you set your fantasy lineups",
+          "blurb": "Eric Moody outlines all of the Week 15 usage trends to help fantasy managers decide who to start in Week 16.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+          "published": "2026-12-21T14:09:06Z",
+          "timeCt": "Mon 8:09 AM CT"
+        },
+        {
+          "id": "headline-50848291",
+          "headline": "Rex Ryan: Cowboys are the most undisciplined team in the league",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50848291/cowboys-most-undisciplined-team-league",
+          "published": "2026-12-21T14:34:49Z",
+          "timeCt": "Mon 8:34 AM CT"
+        },
+        {
+          "id": "headline-50838870",
+          "headline": "Can any NFL team beat the 49ers in the playoffs? Sizing up 12 contenders",
+          "blurb": "Are the 13-1 Niners inevitable Super Bowl champs? Are the Bills, Lions, Jaguars or Bears legit threats? Would the Steelers, Giants or Panthers have a chance?",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50838870/week-15-playoffs-beat-49ers-super-bowl-contenders-barnwell",
+          "published": "2026-12-21T13:48:22Z",
+          "timeCt": "Mon 7:48 AM CT"
+        },
+        {
+          "id": "headline-50848084",
+          "headline": "Rex slams Mike McCarthy for OT clock management in Steelers tie",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50848084/rex-slams-mike-mccarthy-ot-clock-management-steelers-tie",
+          "published": "2026-12-21T14:38:26Z",
+          "timeCt": "Mon 8:38 AM CT"
+        },
+        {
+          "id": "headline-50675992",
+          "headline": "Patriots-Chiefs betting preview: Tips, analysis and our top prop plays",
+          "blurb": "Odds, analysis and recommended plays to help you bet Monday night's Patriots-Chiefs game.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/espn/betting/story/_/id/50675992/nfl-week-15-odds-patriots-chiefs-betting-preview-props",
+          "published": "2026-12-21T11:42:26Z",
+          "timeCt": "Mon 5:42 AM CT"
+        },
+        {
+          "id": "headline-49794361",
+          "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 15",
+          "blurb": "It looks like Dolphins vs. Chargers for the No. 1 pick. And ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 15.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+          "published": "2026-12-21T11:00:17Z",
+          "timeCt": "Mon 5:00 AM CT"
+        },
+        {
+          "id": "headline-50838948",
+          "headline": "How Patrick Mahomes became the Chiefs' best retriever, and why teammates love it",
+          "blurb": "Over his 10 NFL seasons, Mahomes is known for having developed an innate instinct to collect the ball after the milestone moments of teammates.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates",
+          "published": "2026-12-21T11:00:20Z",
+          "timeCt": "Mon 5:00 AM CT"
+        },
+        {
+          "id": "headline-49745176",
+          "headline": "2026 NFL playoff picture: Chances to make it, risers and fallers for Week 15",
+          "blurb": "With Week 15 nearly complete, we're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+          "published": "2026-12-21T13:24:16Z",
+          "timeCt": "Mon 7:24 AM CT"
+        },
+        {
           "id": "headline-50846041",
           "headline": "Kirk Cousins shoulders blame for interception on Vikings' final offensive play",
           "blurb": "Pressured most of the night, Vikings quarterback Kirk Cousins shouldered nearly all the blame for a disastrous final offensive play in Sunday's 27-24 loss to the Lions, an effort…",
@@ -10349,15 +10440,6 @@
           "timeCt": "Mon 12:19 AM CT"
         },
         {
-          "id": "headline-40699880",
-          "headline": "Fantasy football: Leading scorers through \"Sunday Night Football\"",
-          "blurb": "A closer look at the leading scorers in fantasy football through \"Sunday Night Football.\"",
-          "source": "ESPN",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
-          "published": "2026-12-21T05:28:55Z",
-          "timeCt": "Sun 11:28 PM CT"
-        },
-        {
           "id": "headline-50812331",
           "headline": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
           "blurb": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday and Sunday.",
@@ -10365,86 +10447,14 @@
           "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
           "published": "2026-12-21T05:40:18Z",
           "timeCt": "Sun 11:40 PM CT"
-        },
-        {
-          "id": "headline-50664996",
-          "headline": "Tracking Ann Michael Maye's 'Bakemas' recipes -- and Drake Maye's grades",
-          "blurb": "Here's every recipe Ann Michael Maye posted during her annual 'Bakemas' tradition.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50664996/ann-michael-maye-drake-maye-bakemas",
-          "published": "2026-12-21T04:55:25Z",
-          "timeCt": "Sun 10:55 PM CT"
-        },
-        {
-          "id": "headline-50845520",
-          "headline": "Detroit Lions vs. Minnesota Vikings: Game Highlights",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50845520/game-highlights",
-          "published": "2026-12-21T07:00:38Z",
-          "timeCt": "Mon 1:00 AM CT"
-        },
-        {
-          "id": "headline-50845483",
-          "headline": "Lions defense delivers a 27-24 victory over the Vikings to force a tie for first with the Bears",
-          "blurb": "The Detroit Lions got yet another gritty win under coach Dan Campbell.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/recap?gameId=401873138",
-          "published": "2026-12-21T05:58:38Z",
-          "timeCt": "Sun 11:58 PM CT"
-        },
-        {
-          "id": "headline-50830268",
-          "headline": "Week 15 NFL highlights: Best plays, moments, touchdowns, more",
-          "blurb": "Check here for top moments and TDs from Week 15.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50830268/week-15-sunday-highlights-best-plays-touchdowns-2026",
-          "published": "2026-12-21T04:34:50Z",
-          "timeCt": "Sun 10:34 PM CT"
-        },
-        {
-          "id": "headline-50845031",
-          "headline": "Lions' Amon-Ra St. Brown to have rib injury reevaluated Monday",
-          "blurb": "Lions wide receiver Amon-Ra St. Brown was ruled out of Sunday night's win over the Vikings because of a rib injury.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50845031/lions-amon-ra-st-brown-ribs-ruled-vs-vikings",
-          "published": "2026-12-21T06:43:25Z",
-          "timeCt": "Mon 12:43 AM CT"
-        },
-        {
-          "id": "headline-50844796",
-          "headline": "Prescott 'frustrated' after Cowboys clinch another losing record",
-          "blurb": "Dak Prescott reflected on a \"very, very frustrating\" year that began with him putting Super Bowl expectations on the team and ended with a losing record.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50844796/qb-prescott-frustrated-cowboys-clinch-losing-record",
-          "published": "2026-12-21T04:05:13Z",
-          "timeCt": "Sun 10:05 PM CT"
-        },
-        {
-          "id": "headline-50844783",
-          "headline": "Broncos grasp for answers to tackling woes as issue sours close call vs. Raiders",
-          "blurb": "Against the Raiders, the Broncos missed 10 more tackles, upping their league-worst total to 95, 17 more than the next-worst team, the Dolphins, after Sunday's play.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50844783/broncos-grasp-answers-tackling-woes",
-          "published": "2026-12-21T03:55:00Z",
-          "timeCt": "Sun 9:55 PM CT"
-        },
-        {
-          "id": "headline-50043976",
-          "headline": "Tracking Jaguars CB/WR Travis Hunter's 2026 season: Snaps on offense, defense",
-          "blurb": "Every week, we will look at how many snaps the two-way corner/receiver plays on offense and defense. Is there a trend in his usage?",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50043976/jacksonville-jaguars-travis-hunter-stats-snaps-tracker",
-          "published": "2026-12-21T03:07:53Z",
-          "timeCt": "Sun 9:07 PM CT"
         }
       ]
     },
     "CFB": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-21T07:37:17Z",
-      "updatedAtCt": "Dec 21, 1:37 AM CT",
+      "updatedAt": "2026-12-21T14:42:43Z",
+      "updatedAtCt": "Dec 21, 8:42 AM CT",
       "note": null,
       "injuries": [
         {
@@ -10479,6 +10489,42 @@
         }
       ],
       "headlines": [
+        {
+          "id": "headline-50848195",
+          "headline": "Mario Cristobal expects Miami's Mark Fletcher Jr., Javian Mallory to play vs. Utah",
+          "blurb": "Miami coach Mario Cristobal said he expects running backs Mark Fletcher Jr. and Javian Mallory to play against Utah in the College Football Playoff quarterfinals.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50848195/miami-mark-fletcher-jr-javian-mallory-expected-play-vs-utah",
+          "published": "2026-12-21T14:05:59Z",
+          "timeCt": "Mon 8:05 AM CT"
+        },
+        {
+          "id": "headline-50820621",
+          "headline": "Tracking the best available players planning to transfer",
+          "blurb": "The transfer portal opens in two weeks. We're tracking those that have announced their plans.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50820621/transfer-portal-best-available-players",
+          "published": "2026-12-21T13:06:49Z",
+          "timeCt": "Mon 7:06 AM CT"
+        },
+        {
+          "id": "headline-50842814",
+          "headline": "Wetzel: Does college sports need protecting? This year's CFP says otherwise",
+          "blurb": "It was hard to ignore the juxtaposition of thrilling CFP games and transient QBs with the need to \"protect\" college sports.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50842814/protect-college-sports-playoff-fun-games",
+          "published": "2026-12-21T12:34:50Z",
+          "timeCt": "Mon 6:34 AM CT"
+        },
+        {
+          "id": "headline-50839495",
+          "headline": "Connelly's alternative awards for the 2026 college football season",
+          "blurb": "The major awards have been distributed, but Bill Connelly has his own hardware to hand out.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50839495/connelly-alternative-awards-2026-college-football",
+          "published": "2026-12-21T12:17:55Z",
+          "timeCt": "Mon 6:17 AM CT"
+        },
         {
           "id": "headline-50358611",
           "headline": "2026 college football coaching carousel: Tracking every open job",
@@ -10550,42 +10596,6 @@
           "url": "https://www.espn.com/college-football/story/_/id/50836154/thomas-castellanos-texas-tech-suffer-heartbreak-cfp-loss-miami",
           "published": "2026-12-20T14:19:21Z",
           "timeCt": "Sun 8:19 AM CT"
-        },
-        {
-          "id": "headline-50835734",
-          "headline": "Senate passes Protect College Sports Act; NCAA calls it 'huge win' for athletes",
-          "blurb": "The U.S. Senate voted 71-27 early Sunday morning to approve the Protect College Sports Act, sending the bill to President Donald Trump in a move the NCAA hailed as \"a huge win\"…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-sports/story/_/id/50835734/senate-passes-protect-college-sports-act-ncaa-calls-huge-win",
-          "published": "2026-12-20T14:40:38Z",
-          "timeCt": "Sun 8:40 AM CT"
-        },
-        {
-          "id": "headline-50823476",
-          "headline": "Connelly: How each CFP first-round game was won",
-          "blurb": "The first round is in the books, and we have the key plays and projections for each game.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50823476/connelly-cfp-first-round-analysis",
-          "published": "2026-12-20T07:01:41Z",
-          "timeCt": "Sun 1:01 AM CT"
-        },
-        {
-          "id": "headline-50835236",
-          "headline": "Patrick Mahomes leads top reactions to wild Texas Tech-Miami finish",
-          "blurb": "The Red Raider alum and diehard fan expressed his disappointment via emoji after his squad came up short in an instant classic.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50835236/texas-tech-miami-social-reaction-patrick-mahomes",
-          "published": "2026-12-20T06:42:26Z",
-          "timeCt": "Sun 12:42 AM CT"
-        },
-        {
-          "id": "headline-50822341",
-          "headline": "College Football Playoff 2026: Previewing every quarterfinal matchup",
-          "blurb": "Previewing every quarterfinal matchup, including players to watch and how every team can win.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50822341/2026-playoff-quarterfinal-first-look-preview",
-          "published": "2026-12-20T08:20:41Z",
-          "timeCt": "Sun 2:20 AM CT"
         }
       ]
     }
