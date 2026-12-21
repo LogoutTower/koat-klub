@@ -2511,22 +2511,6 @@
       "target": 24
     },
     {
-      "id": "story-nba-5101761-debut",
-      "kind": "debut",
-      "sport": "NBA",
-      "slateDate": "2026-12-21",
-      "playerId": "5101761",
-      "player": "Mikel Brown Jr.",
-      "team": "BKN",
-      "opponent": "POR",
-      "gameId": "401910162",
-      "source": "ESPN bio",
-      "text": "Mikel Brown Jr. is in a first season. ESPN lists 24 games played.",
-      "have": 24,
-      "need": 0,
-      "target": 24
-    },
-    {
       "id": "story-nba-5107157-debut",
       "kind": "debut",
       "sport": "NBA",
@@ -2579,44 +2563,6 @@
       "average": 3.43,
       "source": "ESPN season totals",
       "text": "Bam Adebayo has 96 season assists and averages 3.43 per game. Needs 4 more for 100. That is inside 1.5× the average (5.15)."
-    },
-    {
-      "id": "story-nba-4592492-season-assists-100",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-21",
-      "playerId": "4592492",
-      "player": "Bones Hyland",
-      "team": "MIN",
-      "opponent": "PHX",
-      "gameId": "401910164",
-      "stat": "assists",
-      "statLabel": "assists",
-      "have": 98,
-      "need": 2,
-      "target": 100,
-      "average": 3.5,
-      "source": "ESPN season totals",
-      "text": "Bones Hyland has 98 season assists and averages 3.5 per game. Needs 2 more for 100. That is inside 1.5× the average (5.25)."
-    },
-    {
-      "id": "story-nba-4592492-season-steals-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-21",
-      "playerId": "4592492",
-      "player": "Bones Hyland",
-      "team": "MIN",
-      "opponent": "PHX",
-      "gameId": "401910164",
-      "stat": "steals",
-      "statLabel": "steals",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 0.86,
-      "source": "ESPN season totals",
-      "text": "Bones Hyland has 24 season steals and averages 0.86 per game. Needs 1 more for 25. That is inside 1.5× the average (1.29)."
     },
     {
       "id": "story-nba-3913176-season-assists-50",
@@ -2750,25 +2696,6 @@
       "average": 3.63,
       "source": "ESPN season totals",
       "text": "Darius Acuff Jr. has 98 season rebounds and averages 3.63 per game. Needs 2 more for 100. That is inside 1.5× the average (5.45)."
-    },
-    {
-      "id": "story-nba-4395630-season-steals-50",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-21",
-      "playerId": "4395630",
-      "player": "Devin Vassell",
-      "team": "SA",
-      "opponent": "MIL",
-      "gameId": "401910166",
-      "stat": "steals",
-      "statLabel": "steals",
-      "have": 48,
-      "need": 2,
-      "target": 50,
-      "average": 1.71,
-      "source": "ESPN season totals",
-      "text": "Devin Vassell has 48 season steals and averages 1.71 per game. Needs 2 more for 50. That is inside 1.5× the average (2.56)."
     },
     {
       "id": "story-nba-4870562-season-points-100",
@@ -3659,24 +3586,6 @@
       "text": "Sam Merrill has a three in 4 straight counted games and averages 1.83 per game. One more makes it 5."
     },
     {
-      "id": "story-nba-4397688-streak-points-10",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-21",
-      "playerId": "4397688",
-      "player": "Trey Murphy III",
-      "team": "BKN",
-      "opponent": "POR",
-      "gameId": "401910162",
-      "stat": "points",
-      "source": "player game log",
-      "have": 9,
-      "need": 1,
-      "target": 10,
-      "average": 17.1,
-      "text": "Trey Murphy III has 10 points in 9 straight counted games and averages 17.1 per game. One more makes it 10."
-    },
-    {
       "id": "story-nfl-4430807-career-receptions-250",
       "kind": "career",
       "sport": "NFL",
@@ -3808,6 +3717,25 @@
       "average": 3.38,
       "source": "ESPN season rows summed",
       "text": "Hunter Henry has 499 career receptions and averages 3.38 per game. Needs 1 more for 500. That is inside 1.5× the average (5.07)."
+    },
+    {
+      "id": "story-nfl-4429022-career-receptions-100",
+      "kind": "career",
+      "sport": "NFL",
+      "slateDate": "2026-12-21",
+      "playerId": "4429022",
+      "player": "Kayshon Boutte",
+      "team": "HOU",
+      "opponent": "JAX",
+      "gameId": "401873132",
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 99,
+      "need": 1,
+      "target": 100,
+      "average": 2.1,
+      "source": "ESPN season rows summed",
+      "text": "Kayshon Boutte has 99 career receptions and averages 2.1 per game. Needs 1 more for 100. That is inside 1.5× the average (3.15)."
     },
     {
       "id": "story-nfl-4635008-career-receptions-100",
@@ -6410,6 +6338,25 @@
       "target": 28
     },
     {
+      "id": "story-nba-2991350-season-steals-25",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-22",
+      "playerId": "2991350",
+      "player": "Alex Caruso",
+      "team": "OKC",
+      "opponent": "DET",
+      "gameId": "401910170",
+      "stat": "steals",
+      "statLabel": "steals",
+      "have": 24,
+      "need": 1,
+      "target": 25,
+      "average": 1.2,
+      "source": "ESPN season totals",
+      "text": "Alex Caruso has 24 season steals and averages 1.2 per game. Needs 1 more for 25. That is inside 1.5× the average (1.8)."
+    },
+    {
       "id": "story-nba-5149115-season-threes-25",
       "kind": "season",
       "sport": "NBA",
@@ -6446,6 +6393,25 @@
       "average": 1.2,
       "source": "ESPN season totals",
       "text": "Caleb Martin has 24 season threes and averages 1.2 per game. Needs 1 more for 25. That is inside 1.5× the average (1.8)."
+    },
+    {
+      "id": "story-nba-6589-season-rebounds-100",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-22",
+      "playerId": "6589",
+      "player": "Draymond Green",
+      "team": "GS",
+      "opponent": "DAL",
+      "gameId": "401910171",
+      "stat": "rebounds",
+      "statLabel": "rebounds",
+      "have": 97,
+      "need": 3,
+      "target": 100,
+      "average": 4.62,
+      "source": "ESPN season totals",
+      "text": "Draymond Green has 97 season rebounds and averages 4.62 per game. Needs 3 more for 100. That is inside 1.5× the average (6.93)."
     },
     {
       "id": "story-nba-3157465-season-assists-50",
@@ -6560,25 +6526,6 @@
       "average": 1.71,
       "source": "ESPN season totals",
       "text": "Jared McCain has 48 season assists and averages 1.71 per game. Needs 2 more for 50. That is inside 1.5× the average (2.56)."
-    },
-    {
-      "id": "story-nba-6442-season-assists-100",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-22",
-      "playerId": "6442",
-      "player": "Kyrie Irving",
-      "team": "DAL",
-      "opponent": "GS",
-      "gameId": "401910171",
-      "stat": "assists",
-      "statLabel": "assists",
-      "have": 99,
-      "need": 1,
-      "target": 100,
-      "average": 4.95,
-      "source": "ESPN season totals",
-      "text": "Kyrie Irving has 99 season assists and averages 4.95 per game. Needs 1 more for 100. That is inside 1.5× the average (7.43)."
     },
     {
       "id": "story-nba-4897262-season-threes-25",
@@ -6958,6 +6905,6 @@
       "text": "Wyatt Johnston has 99 season shots and averages 3.0 per game. Needs 1 more for 100. That is inside 1.5× the average (4.5)."
     }
   ],
-  "updatedAt": "2026-12-21T14:42:43Z",
-  "updatedAtCt": "Dec 21, 8:42 AM CT"
+  "updatedAt": "2026-12-21T19:12:06Z",
+  "updatedAtCt": "Dec 21, 1:12 PM CT"
 }

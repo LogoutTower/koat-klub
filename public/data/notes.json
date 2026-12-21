@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T14:42:43Z",
-  "updatedAtCt": "Dec 21, 8:42 AM CT",
+  "updatedAt": "2026-12-21T19:12:06Z",
+  "updatedAtCt": "Dec 21, 1:12 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -26,25 +26,11 @@
               "stat": "double_double"
             },
             {
-              "id": "edge-2026-12-21|NBA|5104157|double_double|OVER|0.5|main",
-              "text": "Victor Wembanyama OVER Yes Double-Double. Projection 88%, Bot 88%, L10 9/10, edge 97.",
-              "facts": [
-                "Bot 88%",
-                "L10 9/10",
-                "edge 97"
-              ],
-              "pickId": "2026-12-21|NBA|5104157|double_double|OVER|0.5|main",
-              "playerId": "5104157",
-              "gameId": "401910166",
-              "sport": "NBA",
-              "stat": "double_double"
-            },
-            {
               "id": "edge-2026-12-21|NBA|4278053|threes|UNDER|2.5|main",
-              "text": "Davion Mitchell UNDER 2.5 3-Pointers. Projection 1.5, Bot 89%, L10 9/10, edge 95.",
+              "text": "Davion Mitchell UNDER 1.5 3-Pointers. Projection 1.5, Bot 89%, L10 7/10, edge 95.",
               "facts": [
                 "Bot 89%",
-                "L10 9/10",
+                "L10 7/10",
                 "edge 95"
               ],
               "pickId": "2026-12-21|NBA|4278053|threes|UNDER|2.5|main",
@@ -54,17 +40,18 @@
               "stat": "threes"
             },
             {
-              "id": "hot-2026-12-21|NBA|4278053|points|UNDER|16.5|main",
-              "text": "Davion Mitchell has cleared 16.5 Points in 10 straight counted games (W10). Bot 77% at that line.",
+              "id": "edge-2026-12-21|NBA|3032977|double_double|OVER|0.5|main",
+              "text": "Giannis Antetokounmpo OVER Yes Double-Double. Projection 78%, Bot 78%, L10 7/10, edge 90.",
               "facts": [
-                "W10",
-                "Bot 77%"
+                "Bot 78%",
+                "L10 7/10",
+                "edge 90"
               ],
-              "pickId": "2026-12-21|NBA|4278053|points|UNDER|16.5|main",
-              "playerId": "4278053",
+              "pickId": "2026-12-21|NBA|3032977|double_double|OVER|0.5|main",
+              "playerId": "3032977",
               "gameId": "401910163",
               "sport": "NBA",
-              "stat": "points"
+              "stat": "double_double"
             },
             {
               "id": "hot-2026-12-21|NBA|4433136|points|UNDER|13.5|main",
@@ -89,6 +76,19 @@
               "pickId": "2026-12-21|NBA|3136195|double_double|OVER|0.5|main",
               "playerId": "3136195",
               "gameId": "401910160",
+              "sport": "NBA",
+              "stat": "double_double"
+            },
+            {
+              "id": "hot-2026-12-21|NBA|3032977|double_double|OVER|0.5|main",
+              "text": "Giannis Antetokounmpo has cleared Yes Double-Double in 5 straight counted games (W5). Bot 78% at that line.",
+              "facts": [
+                "W5",
+                "Bot 78%"
+              ],
+              "pickId": "2026-12-21|NBA|3032977|double_double|OVER|0.5|main",
+              "playerId": "3032977",
+              "gameId": "401910163",
               "sport": "NBA",
               "stat": "double_double"
             },
@@ -125,18 +125,18 @@
           "title": "Weaknesses to attack",
           "notes": [
             {
-              "id": "dvp-2026-12-21|NBA|4278053|points|UNDER|16.5|main",
-              "text": "CHI allows 44.4 points per game to Gs, +3.1 versus the 41.3 league average, rank 5 of the teams with 22 games. Davion Mitchell is a G.",
+              "id": "dvp-2026-12-21|NBA|3155942|assists|UNDER|4.5|main",
+              "text": "ORL allows 7.8 assists per game to Fs, +1.2 versus the 6.6 league average, rank 3 of the teams with 20 games. Domantas Sabonis is a F.",
               "facts": [
-                "rank 5",
-                "44.4 allowed",
-                "+3.1 vs avg"
+                "rank 3",
+                "7.8 allowed",
+                "+1.2 vs avg"
               ],
-              "pickId": "2026-12-21|NBA|4278053|points|UNDER|16.5|main",
-              "playerId": "4278053",
-              "gameId": "401910163",
+              "pickId": "2026-12-21|NBA|3155942|assists|UNDER|4.5|main",
+              "playerId": "3155942",
+              "gameId": "401910161",
               "sport": "NBA",
-              "stat": "points"
+              "stat": "assists"
             },
             {
               "id": "pace-401910159",
@@ -172,7 +172,7 @@
           "notes": [
             {
               "id": "b2b-2026-12-21|NBA|4278053|points|UNDER|16.5|main",
-              "text": "Davion Mitchell is on a back-to-back, 0 days between games. The points projection is 13.5 against 16.5.",
+              "text": "Davion Mitchell is on a back-to-back, 0 days between games. The points projection is 13.5 against 13.5.",
               "facts": [
                 "0 days rest",
                 "13.5"
@@ -197,21 +197,8 @@
               "stat": "points"
             },
             {
-              "id": "b2b-2026-12-21|NBA|5104157|double_double|OVER|0.5|main",
-              "text": "Victor Wembanyama is on a back-to-back, 0 days between games. The double-double projection is 88% against Yes.",
-              "facts": [
-                "0 days rest",
-                "88%"
-              ],
-              "pickId": "2026-12-21|NBA|5104157|double_double|OVER|0.5|main",
-              "playerId": "5104157",
-              "gameId": "401910166",
-              "sport": "NBA",
-              "stat": "double_double"
-            },
-            {
               "id": "b2b-2026-12-21|NBA|4278053|threes|UNDER|2.5|main",
-              "text": "Davion Mitchell is on a back-to-back, 0 days between games. The 3-pointers projection is 1.5 against 2.5.",
+              "text": "Davion Mitchell is on a back-to-back, 0 days between games. The 3-pointers projection is 1.5 against 1.5.",
               "facts": [
                 "0 days rest",
                 "1.5"
@@ -221,6 +208,19 @@
               "gameId": "401910163",
               "sport": "NBA",
               "stat": "threes"
+            },
+            {
+              "id": "b2b-2026-12-21|NBA|3032977|double_double|OVER|0.5|main",
+              "text": "Giannis Antetokounmpo is on a back-to-back, 0 days between games. The double-double projection is 78% against Yes.",
+              "facts": [
+                "0 days rest",
+                "78%"
+              ],
+              "pickId": "2026-12-21|NBA|3032977|double_double|OVER|0.5|main",
+              "playerId": "3032977",
+              "gameId": "401910163",
+              "sport": "NBA",
+              "stat": "double_double"
             },
             {
               "id": "b2b-2026-12-21|NBA|4066383|threes|OVER|1.5|main",
@@ -237,7 +237,7 @@
             },
             {
               "id": "b2b-2026-12-21|NBA|3155942|assists|UNDER|4.5|main",
-              "text": "Domantas Sabonis is on a back-to-back, 0 days between games. The assists projection is 2.9 against 4.5.",
+              "text": "Domantas Sabonis is on a back-to-back, 0 days between games. The assists projection is 2.9 against 3.5.",
               "facts": [
                 "0 days rest",
                 "2.9"
@@ -290,10 +290,10 @@
             },
             {
               "id": "edge-2026-12-21|NHL|8477495|points|UNDER|1.5|main",
-              "text": "Seth Jones UNDER 1.5 Points. Projection 1.02, Bot 80%, L10 9/10, edge 85.",
+              "text": "Seth Jones UNDER 0.5 Points. Projection 1.02, Bot 80%, L10 2/10, edge 85.",
               "facts": [
                 "Bot 80%",
-                "L10 9/10",
+                "L10 2/10",
                 "edge 85"
               ],
               "pickId": "2026-12-21|NHL|8477495|points|UNDER|1.5|main",
@@ -375,11 +375,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-21|NHL|8479318|points|UNDER|1.5|main",
-              "text": "WSH allows 4.5 points per game to Fs, +0.6 versus the 3.87 league average, rank 5 of the teams with 30 games. Auston Matthews is a C.",
+              "text": "WSH allows 4.5 points per game to Fs, +0.6 versus the 3.9 league average, rank 5 of the teams with 30 games. Auston Matthews is a C.",
               "facts": [
                 "rank 5",
                 "4.5 allowed",
-                "+0.63 vs avg"
+                "+0.6 vs avg"
               ],
               "pickId": "2026-12-21|NHL|8479318|points|UNDER|1.5|main",
               "playerId": "8479318",
@@ -393,6 +393,18 @@
           "id": "caution",
           "title": "Caution",
           "notes": [
+            {
+              "id": "l10-2026-12-21|NHL|8477495|points|UNDER|1.5|main",
+              "text": "Seth Jones UNDER 0.5 Points is 2/10 over the last 10 counted games.",
+              "facts": [
+                "L10 2/10"
+              ],
+              "pickId": "2026-12-21|NHL|8477495|points|UNDER|1.5|main",
+              "playerId": "8477495",
+              "gameId": "2026020586",
+              "sport": "NHL",
+              "stat": "points"
+            },
             {
               "id": "l10-2026-12-21|NHL|8479314|points|OVER|1.5|longshot",
               "text": "Matthew Tkachuk OVER 1.5 2+ Points is 3/10 over the last 10 counted games.",
@@ -532,11 +544,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-20|NFL|4038441|receptions|OVER|2.5|main",
-              "text": "PIT allows 4.8 receptions per game to RBs, +1.2 versus the 3.6 league average, rank 2 of the teams with 12 games. Justice Hill is a RB.",
+              "text": "PIT allows 4.8 receptions per game to RBs, +1.1 versus the 3.7 league average, rank 2 of the teams with 12 games. Justice Hill is a RB.",
               "facts": [
                 "rank 2",
                 "4.8 allowed",
-                "+1.2 vs avg"
+                "+1.1 vs avg"
               ],
               "pickId": "2026-12-20|NFL|4038441|receptions|OVER|2.5|main",
               "playerId": "4038441",
@@ -560,11 +572,11 @@
             },
             {
               "id": "dvp-2026-12-20|NFL|4360939|receptions|UNDER|2.5|main",
-              "text": "PIT allows 11.8 receptions per game to WRs, +1.9 versus the 9.9 league average, rank 4 of the teams with 13 games. Rashod Bateman is a WR.",
+              "text": "PIT allows 12.2 receptions per game to WRs, +2.2 versus the 10.0 league average, rank 4 of the teams with 13 games. Rashod Bateman is a WR.",
               "facts": [
                 "rank 4",
-                "11.8 allowed",
-                "+1.9 vs avg"
+                "12.2 allowed",
+                "+2.2 vs avg"
               ],
               "pickId": "2026-12-20|NFL|4360939|receptions|UNDER|2.5|main",
               "playerId": "4360939",
@@ -573,44 +585,30 @@
               "stat": "receptions"
             },
             {
-              "id": "dvp-2026-12-20|NFL|3916433|rec_yds|OVER|58.5|main",
-              "text": "HOU allows 154.5 receiving yards per game to WRs, +22.7 versus the 131.8 league average, rank 5 of the teams with 13 games. Jakobi Meyers is a WR.",
-              "facts": [
-                "rank 5",
-                "154.5 allowed",
-                "+22.7 vs avg"
-              ],
-              "pickId": "2026-12-20|NFL|3916433|rec_yds|OVER|58.5|main",
-              "playerId": "3916433",
-              "gameId": "401873132",
-              "sport": "NFL",
-              "stat": "rec_yds"
-            },
-            {
-              "id": "usage-2026-12-19|NFL|4431611|pass_tds|OVER|1.5|main",
-              "text": "Salvon Ahmed, Case Keenum, Colston Loveland listed out for CHI. Their combined season rate on the absence model is 177.5 points per game. Caleb Williams OVER 1.5 Passing TDs is on the board.",
-              "facts": [
-                "177.5 ppg out",
-                "Salvon Ahmed, Case Keenum, Colston Loveland"
-              ],
-              "pickId": "2026-12-19|NFL|4431611|pass_tds|OVER|1.5|main",
-              "playerId": "4431611",
-              "gameId": "401873126",
-              "sport": "NFL",
-              "stat": "pass_tds"
-            },
-            {
               "id": "usage-2026-12-20|NFL|3917315|pass_tds|OVER|0.5|main",
-              "text": "Max Brosmer, Jeshaun Jones, Carson Wentz listed out for MIN. Their combined season rate on the absence model is 154.5 points per game. Kyler Murray OVER 0.5 Passing TDs is on the board.",
+              "text": "Carson Wentz listed out for MIN. Their combined season rate on the absence model is 96.5 points per game. Kyler Murray OVER 0.5 Passing TDs is on the board.",
               "facts": [
-                "154.5 ppg out",
-                "Max Brosmer, Jeshaun Jones, Carson Wentz"
+                "96.5 ppg out",
+                "Carson Wentz"
               ],
               "pickId": "2026-12-20|NFL|3917315|pass_tds|OVER|0.5|main",
               "playerId": "3917315",
               "gameId": "401873138",
               "sport": "NFL",
               "stat": "pass_tds"
+            },
+            {
+              "id": "usage-2026-12-20|NFL|3916433|rec_yds|OVER|58.5|main",
+              "text": "Trevor Lawrence listed out for JAX. Their combined season rate on the absence model is 243.6 points per game. Jakobi Meyers OVER 58.5 Receiving Yards is on the board.",
+              "facts": [
+                "243.6 ppg out",
+                "Trevor Lawrence"
+              ],
+              "pickId": "2026-12-20|NFL|3916433|rec_yds|OVER|58.5|main",
+              "playerId": "3916433",
+              "gameId": "401873132",
+              "sport": "NFL",
+              "stat": "rec_yds"
             },
             {
               "id": "pace-401873124",
@@ -866,10 +864,24 @@
               "stat": "double_double"
             },
             {
-              "id": "edge-2026-12-22|NBA|5041939|double_double|OVER|0.5|longshot",
-              "text": "Cooper Flagg OVER Yes Double-Double. Projection 49%, Bot 49%, L10 6/10, edge 86.",
+              "id": "edge-2026-12-22|NBA|5041939|assists|OVER|7.5|main",
+              "text": "Cooper Flagg OVER 7.5 Assists. Projection 10.2, Bot 85%, L10 9/10, edge 91.",
               "facts": [
-                "Bot 49%",
+                "Bot 85%",
+                "L10 9/10",
+                "edge 91"
+              ],
+              "pickId": "2026-12-22|NBA|5041939|assists|OVER|7.5|main",
+              "playerId": "5041939",
+              "gameId": "401910171",
+              "sport": "NBA",
+              "stat": "assists"
+            },
+            {
+              "id": "edge-2026-12-22|NBA|5041939|double_double|OVER|0.5|longshot",
+              "text": "Cooper Flagg OVER Yes Double-Double. Projection 52%, Bot 52%, L10 6/10, edge 86.",
+              "facts": [
+                "Bot 52%",
                 "L10 6/10",
                 "edge 86"
               ],
@@ -880,38 +892,11 @@
               "stat": "double_double"
             },
             {
-              "id": "edge-2026-12-22|NBA|4066372|assists|OVER|2.5|main",
-              "text": "Kevin Huerter OVER 2.5 Assists. Projection 3.8, Bot 82%, L10 9/10, edge 85.",
-              "facts": [
-                "Bot 82%",
-                "L10 9/10",
-                "edge 85"
-              ],
-              "pickId": "2026-12-22|NBA|4066372|assists|OVER|2.5|main",
-              "playerId": "4066372",
-              "gameId": "401910170",
-              "sport": "NBA",
-              "stat": "assists"
-            },
-            {
-              "id": "hot-2026-12-22|NBA|6442|points|UNDER|18.5|main",
-              "text": "Kyrie Irving has cleared 18.5 Points in 7 straight counted games (W7). Bot 66% at that line.",
-              "facts": [
-                "W7",
-                "Bot 66%"
-              ],
-              "pickId": "2026-12-22|NBA|6442|points|UNDER|18.5|main",
-              "playerId": "6442",
-              "gameId": "401910171",
-              "sport": "NBA",
-              "stat": "points"
-            },
-            {
               "id": "hot-2026-12-22|NBA|5041939|assists|OVER|7.5|main",
-              "text": "Cooper Flagg has cleared 7.5 Assists in 7 straight counted games (W7). Bot 81% at that line.",
+              "text": "Cooper Flagg has cleared 7.5 Assists in 7 straight counted games (W7). Bot 85% at that line.",
               "facts": [
                 "W7",
-                "Bot 81%"
+                "Bot 85%"
               ],
               "pickId": "2026-12-22|NBA|5041939|assists|OVER|7.5|main",
               "playerId": "5041939",
@@ -946,6 +931,19 @@
               "storyId": "story-nba-5241364-career-points-250"
             },
             {
+              "id": "story-story-nba-2991350-season-steals-25",
+              "text": "Alex Caruso has 24 season steals and averages 1.2 per game. Needs 1 more for 25. That is inside 1.5× the average (1.8).",
+              "facts": [
+                "ESPN season totals"
+              ],
+              "pickId": null,
+              "playerId": "2991350",
+              "gameId": "401910170",
+              "sport": "NBA",
+              "stat": "steals",
+              "storyId": "story-nba-2991350-season-steals-25"
+            },
+            {
               "id": "story-story-nba-5149115-season-threes-25",
               "text": "Allen Graves has 24 season threes and averages 0.86 per game. Needs 1 more for 25. That is inside 1.5× the average (1.29).",
               "facts": [
@@ -966,10 +964,10 @@
           "notes": [
             {
               "id": "dvp-2026-12-22|NBA|5041939|assists|OVER|7.5|main",
-              "text": "GS allows 7.3 assists per game to Fs, +0.9 versus the 6.4 league average, rank 5 of the teams with 23 games. Cooper Flagg is a F.",
+              "text": "GS allows 7.5 assists per game to Fs, +0.9 versus the 6.6 league average, rank 4 of the teams with 23 games. Cooper Flagg is a F.",
               "facts": [
-                "rank 5",
-                "7.3 allowed",
+                "rank 4",
+                "7.5 allowed",
                 "+0.9 vs avg"
               ],
               "pickId": "2026-12-22|NBA|5041939|assists|OVER|7.5|main",
@@ -979,30 +977,30 @@
               "stat": "assists"
             },
             {
-              "id": "usage-2026-12-22|NBA|4066372|assists|OVER|2.5|main",
-              "text": "Cade Cunningham listed out for DET. Their combined season rate on the absence model is 24.2 points per game. Kevin Huerter OVER 2.5 Assists is on the board.",
+              "id": "usage-2026-12-22|NBA|5041939|points|OVER|25.5|main",
+              "text": "Kyrie Irving listed out for DAL. Their combined season rate on the absence model is 19.4 points per game. Cooper Flagg OVER 25.5 Points is on the board.",
               "facts": [
-                "24.2 ppg out",
-                "Cade Cunningham"
+                "19.4 ppg out",
+                "Kyrie Irving"
               ],
-              "pickId": "2026-12-22|NBA|4066372|assists|OVER|2.5|main",
-              "playerId": "4066372",
-              "gameId": "401910170",
+              "pickId": "2026-12-22|NBA|5041939|points|OVER|25.5|main",
+              "playerId": "5041939",
+              "gameId": "401910171",
               "sport": "NBA",
-              "stat": "assists"
+              "stat": "points"
             },
             {
-              "id": "usage-2026-12-22|NBA|4278562|rebounds|UNDER|7.5|main",
-              "text": "Cade Cunningham listed out for DET. Their combined season rate on the absence model is 24.2 points per game. Paul Reed UNDER 7.5 Rebounds is on the board.",
+              "id": "usage-2026-12-22|NBA|5211175|points|OVER|9.5|main",
+              "text": "Kyrie Irving listed out for DAL. Their combined season rate on the absence model is 19.4 points per game. Zaccharie Risacher OVER 9.5 Points is on the board.",
               "facts": [
-                "24.2 ppg out",
-                "Cade Cunningham"
+                "19.4 ppg out",
+                "Kyrie Irving"
               ],
-              "pickId": "2026-12-22|NBA|4278562|rebounds|UNDER|7.5|main",
-              "playerId": "4278562",
-              "gameId": "401910170",
+              "pickId": "2026-12-22|NBA|5211175|points|OVER|9.5|main",
+              "playerId": "5211175",
+              "gameId": "401910171",
               "sport": "NBA",
-              "stat": "rebounds"
+              "stat": "points"
             },
             {
               "id": "pace-401910170",
@@ -1149,11 +1147,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-22|NHL|8486103|points|OVER|0.5|main",
-              "text": "SEA allows 4.97 points per game to Fs, +1.1 versus the 3.87 league average, rank 2 of the teams with 30 games. Ivar Stenberg is a L.",
+              "text": "SEA allows 4.97 points per game to Fs, +1.1 versus the 3.9 league average, rank 2 of the teams with 30 games. Ivar Stenberg is a L.",
               "facts": [
                 "rank 2",
                 "4.97 allowed",
-                "+1.1 vs avg"
+                "+1.07 vs avg"
               ],
               "pickId": "2026-12-22|NHL|8486103|points|OVER|0.5|main",
               "playerId": "8486103",
@@ -1163,11 +1161,11 @@
             },
             {
               "id": "dvp-2026-12-22|NHL|8484801|sog|UNDER|4.5|main",
-              "text": "SEA allows 13.1 shots on goal per game to Fs, +1.9 versus the 11.2 league average, rank 2 of the teams with 30 games. Macklin Celebrini is a C.",
+              "text": "SEA allows 13.1 shots on goal per game to Fs, +1.8 versus the 11.3 league average, rank 2 of the teams with 30 games. Macklin Celebrini is a C.",
               "facts": [
                 "rank 2",
                 "13.1 allowed",
-                "+1.9 vs avg"
+                "+1.8 vs avg"
               ],
               "pickId": "2026-12-22|NHL|8484801|sog|UNDER|4.5|main",
               "playerId": "8484801",
@@ -1177,10 +1175,10 @@
             },
             {
               "id": "dvp-2026-12-22|NHL|8480027|sog|OVER|3.5|main",
-              "text": "CGY allows 12.9 shots on goal per game to Fs, +1.7 versus the 11.2 league average, rank 3 of the teams with 32 games. Jason Robertson is a L.",
+              "text": "CGY allows 13.0 shots on goal per game to Fs, +1.7 versus the 11.3 league average, rank 3 of the teams with 32 games. Jason Robertson is a L.",
               "facts": [
                 "rank 3",
-                "12.9 allowed",
+                "13.0 allowed",
                 "+1.7 vs avg"
               ],
               "pickId": "2026-12-22|NHL|8480027|sog|OVER|3.5|main",
@@ -1191,11 +1189,11 @@
             },
             {
               "id": "dvp-2026-12-22|NHL|8484801|points|OVER|1.5|longshot",
-              "text": "SEA allows 4.97 2+ points per game to Fs, +1.1 versus the 3.87 league average, rank 2 of the teams with 30 games. Macklin Celebrini is a C.",
+              "text": "SEA allows 4.97 2+ points per game to Fs, +1.1 versus the 3.9 league average, rank 2 of the teams with 30 games. Macklin Celebrini is a C.",
               "facts": [
                 "rank 2",
                 "4.97 allowed",
-                "+1.1 vs avg"
+                "+1.07 vs avg"
               ],
               "pickId": "2026-12-22|NHL|8484801|points|OVER|1.5|longshot",
               "playerId": "8484801",
