@@ -3692,10 +3692,10 @@
       "opponent": "BAL",
       "gameId": "401873128",
       "source": "ESPN bio",
-      "text": "Germie Bernard is in a first season. ESPN lists 13 games played.",
-      "have": 13,
+      "text": "Germie Bernard is in a first season. ESPN lists 14 games played.",
+      "have": 14,
       "need": 0,
-      "target": 13
+      "target": 14
     },
     {
       "id": "story-nfl-4870847-debut",
@@ -3708,10 +3708,10 @@
       "opponent": "PIT",
       "gameId": "401873128",
       "source": "ESPN bio",
-      "text": "Ja'Kobi Lane is in a first season. ESPN lists 9 games played.",
-      "have": 9,
+      "text": "Ja'Kobi Lane is in a first season. ESPN lists 10 games played.",
+      "have": 10,
       "need": 0,
-      "target": 9
+      "target": 10
     },
     {
       "id": "story-nfl-4702555-debut",
@@ -3772,10 +3772,10 @@
       "opponent": "PIT",
       "gameId": "401873128",
       "source": "ESPN bio",
-      "text": "Josh Cuevas is in a first season. ESPN lists 13 games played.",
-      "have": 13,
+      "text": "Josh Cuevas is in a first season. ESPN lists 14 games played.",
+      "have": 14,
       "need": 0,
-      "target": 13
+      "target": 14
     },
     {
       "id": "story-nfl-4870653-debut",
@@ -4394,25 +4394,6 @@
       "text": "Christian Watson has 72 season receptions and averages 5.14 per game. Needs 3 more for 75. That is inside 1.5× the average (7.71)."
     },
     {
-      "id": "story-nfl-4047650-season-receptions-50",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-20",
-      "playerId": "4047650",
-      "player": "DK Metcalf",
-      "team": "PIT",
-      "opponent": "BAL",
-      "gameId": "401873128",
-      "stat": "receptions",
-      "statLabel": "receptions",
-      "have": 46,
-      "need": 4,
-      "target": 50,
-      "average": 3.54,
-      "source": "ESPN season totals",
-      "text": "DK Metcalf has 46 season receptions and averages 3.54 per game. Needs 4 more for 50. That is inside 1.5× the average (5.31)."
-    },
-    {
       "id": "story-nfl-2577417-season-pass_tds-30",
       "kind": "season",
       "sport": "NFL",
@@ -4660,6 +4641,44 @@
       "text": "Geno Smith has 2,816 season passing yards and averages 216.62 per game. Needs 184 more for 3,000. That is inside 1.5× the average (324.93)."
     },
     {
+      "id": "story-nfl-4685261-season-rec_yds-500",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-20",
+      "playerId": "4685261",
+      "player": "Germie Bernard",
+      "team": "PIT",
+      "opponent": "BAL",
+      "gameId": "401873128",
+      "stat": "rec_yds",
+      "statLabel": "receiving yards",
+      "have": 461,
+      "need": 39,
+      "target": 500,
+      "average": 32.93,
+      "source": "ESPN season totals",
+      "text": "Germie Bernard has 461 season receiving yards and averages 32.93 per game. Needs 39 more for 500. That is inside 1.5× the average (49.39)."
+    },
+    {
+      "id": "story-nfl-4685261-season-receptions-50",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-20",
+      "playerId": "4685261",
+      "player": "Germie Bernard",
+      "team": "PIT",
+      "opponent": "BAL",
+      "gameId": "401873128",
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 49,
+      "need": 1,
+      "target": 50,
+      "average": 3.5,
+      "source": "ESPN season totals",
+      "text": "Germie Bernard has 49 season receptions and averages 3.5 per game. Needs 1 more for 50. That is inside 1.5× the average (5.25)."
+    },
+    {
       "id": "story-nfl-5083076-season-receptions-75",
       "kind": "season",
       "sport": "NFL",
@@ -4734,25 +4753,6 @@
       "average": 189.3,
       "source": "ESPN season totals",
       "text": "J.J. McCarthy has 1,893 season passing yards and averages 189.3 per game. Needs 107 more for 2,000. That is inside 1.5× the average (283.95)."
-    },
-    {
-      "id": "story-nfl-4870847-season-rec_yds-250",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-20",
-      "playerId": "4870847",
-      "player": "Ja'Kobi Lane",
-      "team": "BAL",
-      "opponent": "PIT",
-      "gameId": "401873128",
-      "stat": "rec_yds",
-      "statLabel": "receiving yards",
-      "have": 230,
-      "need": 20,
-      "target": 250,
-      "average": 25.56,
-      "source": "ESPN season totals",
-      "text": "Ja'Kobi Lane has 230 season receiving yards and averages 25.56 per game. Needs 20 more for 250. That is inside 1.5× the average (38.34)."
     },
     {
       "id": "story-nfl-4362628-season-receptions-100",
@@ -4975,12 +4975,12 @@
       "gameId": "401873128",
       "stat": "rush_yds",
       "statLabel": "rushing yards",
-      "have": 898,
-      "need": 102,
+      "have": 917,
+      "need": 83,
       "target": 1000,
-      "average": 69.08,
+      "average": 65.5,
       "source": "ESPN season totals",
-      "text": "Jaylen Warren has 898 season rushing yards and averages 69.08 per game. Needs 102 more for 1,000. That is inside 1.5× the average (103.62)."
+      "text": "Jaylen Warren has 917 season rushing yards and averages 65.5 per game. Needs 83 more for 1,000. That is inside 1.5× the average (98.25)."
     },
     {
       "id": "story-nfl-4702555-season-rush_yds-500",
@@ -5667,7 +5667,7 @@
       "text": "Zach Charbonnet has 488 season rushing yards and averages 69.71 per game. Needs 12 more for 500. That is inside 1.5× the average (104.56)."
     },
     {
-      "id": "story-nfl-4429615-season-rec_yds-1000",
+      "id": "story-nfl-4429615-season-receptions-75",
       "kind": "season",
       "sport": "NFL",
       "slateDate": "2026-12-20",
@@ -5676,14 +5676,14 @@
       "team": "BAL",
       "opponent": "PIT",
       "gameId": "401873128",
-      "stat": "rec_yds",
-      "statLabel": "receiving yards",
-      "have": 999,
-      "need": 1,
-      "target": 1000,
-      "average": 83.25,
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 72,
+      "need": 3,
+      "target": 75,
+      "average": 5.54,
       "source": "ESPN season totals",
-      "text": "Zay Flowers has 999 season receiving yards and averages 83.25 per game. Needs 1 more for 1,000. That is inside 1.5× the average (124.88)."
+      "text": "Zay Flowers has 72 season receptions and averages 5.54 per game. Needs 3 more for 75. That is inside 1.5× the average (8.31)."
     },
     {
       "id": "story-nfl-4429096-streak-rush_yds-5",
@@ -5812,25 +5812,6 @@
       "average": 1.32,
       "source": "player game log",
       "text": "Alex Killorn has 49 season shots and averages 1.32 per game. Needs 1 more for 50. That is inside 1.5× the average (1.98)."
-    },
-    {
-      "id": "story-nhl-8477500-season-sog-100",
-      "kind": "season",
-      "sport": "NHL",
-      "slateDate": "2026-12-20",
-      "playerId": "8477500",
-      "player": "Bo Horvat",
-      "team": "NYI",
-      "opponent": "NYR",
-      "gameId": "2026020582",
-      "stat": "sog",
-      "statLabel": "shots",
-      "have": 99,
-      "need": 1,
-      "target": 100,
-      "average": 2.83,
-      "source": "player game log",
-      "text": "Bo Horvat has 99 season shots and averages 2.83 per game. Needs 1 more for 100. That is inside 1.5× the average (4.25)."
     },
     {
       "id": "story-nhl-8470613-season-sog-50",
@@ -6743,25 +6724,6 @@
       "text": "Ja Morant has 23 season threes and averages 1.77 per game. Needs 2 more for 25. That is inside 1.5× the average (2.66)."
     },
     {
-      "id": "story-nba-4397189-season-threes-50",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-21",
-      "playerId": "4397189",
-      "player": "Jalen Smith",
-      "team": "CHI",
-      "opponent": "MIA",
-      "gameId": "401910163",
-      "stat": "threes",
-      "statLabel": "threes",
-      "have": 48,
-      "need": 2,
-      "target": 50,
-      "average": 2.0,
-      "source": "ESPN season totals",
-      "text": "Jalen Smith has 48 season threes and averages 2.0 per game. Needs 2 more for 50. That is inside 1.5× the average (3.0)."
-    },
-    {
       "id": "story-nba-3936299-season-blocks-25",
       "kind": "season",
       "sport": "NBA",
@@ -7216,6 +7178,24 @@
       "text": "Brandon Miller has a three in 9 straight counted games and averages 2.6 per game. One more makes it 10."
     },
     {
+      "id": "story-nba-4433083-streak-points-10",
+      "kind": "streak",
+      "sport": "NBA",
+      "slateDate": "2026-12-21",
+      "playerId": "4433083",
+      "player": "Cam Spencer",
+      "team": "MEM",
+      "opponent": "NO",
+      "gameId": "401910165",
+      "stat": "points",
+      "source": "player game log",
+      "have": 9,
+      "need": 1,
+      "target": 10,
+      "average": 13.8,
+      "text": "Cam Spencer has 10 points in 9 straight counted games and averages 13.8 per game. One more makes it 10."
+    },
+    {
       "id": "story-nba-4395651-streak-threes-10",
       "kind": "streak",
       "sport": "NBA",
@@ -7234,6 +7214,24 @@
       "text": "Coby White has a three in 9 straight counted games and averages 2.58 per game. One more makes it 10."
     },
     {
+      "id": "story-nba-3907497-streak-threes-5",
+      "kind": "streak",
+      "sport": "NBA",
+      "slateDate": "2026-12-21",
+      "playerId": "3907497",
+      "player": "Dejounte Murray",
+      "team": "PHX",
+      "opponent": "MIN",
+      "gameId": "401910164",
+      "stat": "threes",
+      "source": "player game log",
+      "have": 4,
+      "need": 1,
+      "target": 5,
+      "average": 0.87,
+      "text": "Dejounte Murray has a three in 4 straight counted games and averages 0.87 per game. One more makes it 5."
+    },
+    {
       "id": "story-nba-4066320-streak-points-10",
       "kind": "streak",
       "sport": "NBA",
@@ -7250,6 +7248,42 @@
       "target": 10,
       "average": 18.77,
       "text": "Desmond Bane has 10 points in 9 straight counted games and averages 18.77 per game. One more makes it 10."
+    },
+    {
+      "id": "story-nba-5175643-streak-threes-5",
+      "kind": "streak",
+      "sport": "NBA",
+      "slateDate": "2026-12-21",
+      "playerId": "5175643",
+      "player": "Egor Demin",
+      "team": "BKN",
+      "opponent": "POR",
+      "gameId": "401910162",
+      "stat": "threes",
+      "source": "player game log",
+      "have": 4,
+      "need": 1,
+      "target": 5,
+      "average": 1.9,
+      "text": "Egor Demin has a three in 4 straight counted games and averages 1.9 per game. One more makes it 5."
+    },
+    {
+      "id": "story-nba-5175643-streak-points-5",
+      "kind": "streak",
+      "sport": "NBA",
+      "slateDate": "2026-12-21",
+      "playerId": "5175643",
+      "player": "Egor Demin",
+      "team": "BKN",
+      "opponent": "POR",
+      "gameId": "401910162",
+      "stat": "points",
+      "source": "player game log",
+      "have": 4,
+      "need": 1,
+      "target": 5,
+      "average": 11.14,
+      "text": "Egor Demin has 10 points in 4 straight counted games and averages 11.14 per game. One more makes it 5."
     },
     {
       "id": "story-nba-4432158-streak-points-5",
@@ -7342,24 +7376,6 @@
       "text": "Jaden McDaniels has 10 points in 4 straight counted games and averages 17.46 per game. One more makes it 5."
     },
     {
-      "id": "story-nba-4781746-streak-points-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-21",
-      "playerId": "4781746",
-      "player": "Javon Small",
-      "team": "MEM",
-      "opponent": "NO",
-      "gameId": "401910165",
-      "stat": "points",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 8.95,
-      "text": "Javon Small has 10 points in 4 straight counted games and averages 8.95 per game. One more makes it 5."
-    },
-    {
       "id": "story-nba-5254165-streak-threes-5",
       "kind": "streak",
       "sport": "NBA",
@@ -7430,6 +7446,24 @@
       "target": 5,
       "average": 1.74,
       "text": "Ryan Rollins has a three in 4 straight counted games and averages 1.74 per game. One more makes it 5."
+    },
+    {
+      "id": "story-nba-4397688-streak-points-10",
+      "kind": "streak",
+      "sport": "NBA",
+      "slateDate": "2026-12-21",
+      "playerId": "4397688",
+      "player": "Trey Murphy III",
+      "team": "BKN",
+      "opponent": "POR",
+      "gameId": "401910162",
+      "stat": "points",
+      "source": "player game log",
+      "have": 9,
+      "need": 1,
+      "target": 10,
+      "average": 17.1,
+      "text": "Trey Murphy III has 10 points in 9 straight counted games and averages 17.1 per game. One more makes it 10."
     },
     {
       "id": "story-nhl-8478178-season-sog-100",
@@ -7565,6 +7599,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2026-12-20T21:58:45Z",
-  "updatedAtCt": "Dec 20, 3:58 PM CT"
+  "updatedAt": "2026-12-21T00:13:39Z",
+  "updatedAtCt": "Dec 20, 6:13 PM CT"
 }
