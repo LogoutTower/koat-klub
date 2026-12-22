@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T16:35:45Z",
-  "updatedAtCt": "Dec 22, 10:35 AM CT",
+  "updatedAt": "2026-12-22T17:48:04Z",
+  "updatedAtCt": "Dec 22, 11:48 AM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -126,11 +126,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-22|NBA|5041939|assists|OVER|7.5|main",
-              "text": "GS allows 7.9 assists per game to Fs, +1.0 versus the 6.9 league average, rank 2 of the teams with 27 games. Cooper Flagg is a F.",
+              "text": "GS allows 7.9 assists per game to Fs, +1.1 versus the 6.8 league average, rank 2 of the teams with 27 games. Cooper Flagg is a F.",
               "facts": [
                 "rank 2",
                 "7.9 allowed",
-                "+1.0 vs avg"
+                "+1.1 vs avg"
               ],
               "pickId": "2026-12-22|NBA|5041939|assists|OVER|7.5|main",
               "playerId": "5041939",
@@ -140,11 +140,11 @@
             },
             {
               "id": "dvp-2026-12-22|NBA|4278562|rebounds|UNDER|7.5|main",
-              "text": "OKC allows 16.3 rebounds per game to Fs, +1.5 versus the 14.8 league average, rank 4 of the teams with 26 games. Paul Reed is a F.",
+              "text": "OKC allows 16.0 rebounds per game to Fs, +1.4 versus the 14.6 league average, rank 5 of the teams with 26 games. Paul Reed is a F.",
               "facts": [
-                "rank 4",
-                "16.3 allowed",
-                "+1.5 vs avg"
+                "rank 5",
+                "16.0 allowed",
+                "+1.4 vs avg"
               ],
               "pickId": "2026-12-22|NBA|4278562|rebounds|UNDER|7.5|main",
               "playerId": "4278562",
