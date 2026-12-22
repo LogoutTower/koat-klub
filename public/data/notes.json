@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T22:20:15Z",
-  "updatedAtCt": "Dec 21, 4:20 PM CT",
+  "updatedAt": "2026-12-22T03:25:44Z",
+  "updatedAtCt": "Dec 21, 9:25 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -126,11 +126,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-21|NBA|3155942|assists|UNDER|4.5|main",
-              "text": "ORL allows 7.8 assists per game to Fs, +1.3 versus the 6.5 league average, rank 2 of the teams with 20 games. Domantas Sabonis is a F.",
+              "text": "ORL allows 7.8 assists per game to Fs, +1.2 versus the 6.6 league average, rank 3 of the teams with 20 games. Domantas Sabonis is a F.",
               "facts": [
-                "rank 2",
+                "rank 3",
                 "7.8 allowed",
-                "+1.3 vs avg"
+                "+1.2 vs avg"
               ],
               "pickId": "2026-12-21|NBA|3155942|assists|UNDER|4.5|main",
               "playerId": "3155942",
@@ -140,10 +140,10 @@
             },
             {
               "id": "pace-401910159",
-              "text": "PHI pace 223.4 and CHA pace 212.7 differ by 10.7. Pace is points scored plus points allowed per game.",
+              "text": "PHI pace 222.7 and CHA pace 212.4 differ by 10.3. Pace is points scored plus points allowed per game.",
               "facts": [
-                "223.4",
-                "212.7"
+                "222.7",
+                "212.4"
               ],
               "pickId": null,
               "playerId": null,
@@ -153,10 +153,10 @@
             },
             {
               "id": "pace-401910160",
-              "text": "NY pace 215.9 and CLE pace 232.9 differ by 16.9. Pace is points scored plus points allowed per game.",
+              "text": "NY pace 215.6 and CLE pace 232.0 differ by 16.4. Pace is points scored plus points allowed per game.",
               "facts": [
-                "215.9",
-                "232.9"
+                "215.6",
+                "232.0"
               ],
               "pickId": null,
               "playerId": null,
@@ -276,7 +276,7 @@
             },
             {
               "id": "edge-2026-12-21|NHL|8478427|goals|OVER|0.5|longshot",
-              "text": "Sebastian Aho OVER 1+ Anytime Goal. Projection 48%, Bot 48%, L10 6/10, edge 86.",
+              "text": "Sebastian Aho OVER 1+ Anytime Goal. Projection 47%, Bot 48%, L10 6/10, edge 86.",
               "facts": [
                 "Bot 48%",
                 "L10 6/10",
@@ -290,11 +290,11 @@
             },
             {
               "id": "edge-2026-12-21|NHL|8477495|points|UNDER|1.5|main",
-              "text": "Seth Jones UNDER 0.5 Points. Projection 1.02, Bot 80%, L10 2/10, edge 85.",
+              "text": "Seth Jones UNDER 0.5 Points. Projection 1.03, Bot 80%, L10 2/10, edge 84.",
               "facts": [
                 "Bot 80%",
                 "L10 2/10",
-                "edge 85"
+                "edge 84"
               ],
               "pickId": "2026-12-21|NHL|8477495|points|UNDER|1.5|main",
               "playerId": "8477495",
@@ -330,10 +330,10 @@
             },
             {
               "id": "hot-2026-12-21|NHL|8482055|sog|OVER|1.5|main",
-              "text": "Drew O'Connor has cleared 1.5 Shots on Goal in 7 straight counted games (W7). Bot 71% at that line.",
+              "text": "Drew O'Connor has cleared 1.5 Shots on Goal in 7 straight counted games (W7). Bot 72% at that line.",
               "facts": [
                 "W7",
-                "Bot 71%"
+                "Bot 72%"
               ],
               "pickId": "2026-12-21|NHL|8482055|sog|OVER|1.5|main",
               "playerId": "8482055",
@@ -375,11 +375,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-21|NHL|8479318|points|UNDER|1.5|main",
-              "text": "WSH allows 4.47 points per game to Fs, +0.6 versus the 3.87 league average, rank 5 of the teams with 30 games. Auston Matthews is a C.",
+              "text": "WSH allows 4.47 points per game to Fs, +0.6 versus the 3.85 league average, rank 5 of the teams with 30 games. Auston Matthews is a C.",
               "facts": [
                 "rank 5",
                 "4.47 allowed",
-                "+0.6 vs avg"
+                "+0.62 vs avg"
               ],
               "pickId": "2026-12-21|NHL|8479318|points|UNDER|1.5|main",
               "playerId": "8479318",
@@ -401,18 +401,6 @@
               ],
               "pickId": "2026-12-21|NHL|8477495|points|UNDER|1.5|main",
               "playerId": "8477495",
-              "gameId": "2026020586",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
-              "id": "l10-2026-12-21|NHL|8479314|points|OVER|1.5|longshot",
-              "text": "Matthew Tkachuk OVER 1.5 2+ Points is 3/10 over the last 10 counted games.",
-              "facts": [
-                "L10 3/10"
-              ],
-              "pickId": "2026-12-21|NHL|8479314|points|OVER|1.5|longshot",
-              "playerId": "8479314",
               "gameId": "2026020586",
               "sport": "NHL",
               "stat": "points"
@@ -558,11 +546,11 @@
             },
             {
               "id": "dvp-2026-12-20|NFL|3917315|pass_tds|OVER|0.5|main",
-              "text": "DET allows 1.9 passing tds per game to QBs, +0.5 versus the 1.4 league average, rank 4 of the teams with 12 games. Kyler Murray is a QB.",
+              "text": "DET allows 1.9 passing tds per game to QBs, +0.4 versus the 1.5 league average, rank 5 of the teams with 12 games. Kyler Murray is a QB.",
               "facts": [
-                "rank 4",
+                "rank 5",
                 "1.9 allowed",
-                "+0.5 vs avg"
+                "+0.4 vs avg"
               ],
               "pickId": "2026-12-20|NFL|3917315|pass_tds|OVER|0.5|main",
               "playerId": "3917315",
@@ -931,19 +919,6 @@
               "storyId": "story-nba-5241364-career-points-250"
             },
             {
-              "id": "story-story-nba-2991350-season-steals-25",
-              "text": "Alex Caruso has 24 season steals and averages 1.2 per game. Needs 1 more for 25. That is inside 1.5× the average (1.8).",
-              "facts": [
-                "ESPN season totals"
-              ],
-              "pickId": null,
-              "playerId": "2991350",
-              "gameId": "401910170",
-              "sport": "NBA",
-              "stat": "steals",
-              "storyId": "story-nba-2991350-season-steals-25"
-            },
-            {
               "id": "story-story-nba-5149115-season-threes-25",
               "text": "Allen Graves has 24 season threes and averages 0.86 per game. Needs 1 more for 25. That is inside 1.5× the average (1.29).",
               "facts": [
@@ -955,6 +930,19 @@
               "sport": "NBA",
               "stat": "threes",
               "storyId": "story-nba-5149115-season-threes-25"
+            },
+            {
+              "id": "story-story-nba-3138160-season-threes-25",
+              "text": "Caleb Martin has 24 season threes and averages 1.2 per game. Needs 1 more for 25. That is inside 1.5× the average (1.8).",
+              "facts": [
+                "ESPN season totals"
+              ],
+              "pickId": null,
+              "playerId": "3138160",
+              "gameId": "401910171",
+              "sport": "NBA",
+              "stat": "threes",
+              "storyId": "story-nba-3138160-season-threes-25"
             }
           ]
         },
@@ -962,6 +950,20 @@
           "id": "attack",
           "title": "Weaknesses to attack",
           "notes": [
+            {
+              "id": "dvp-2026-12-22|NBA|5041939|assists|OVER|7.5|main",
+              "text": "GS allows 7.4 assists per game to Fs, +0.8 versus the 6.6 league average, rank 5 of the teams with 24 games. Cooper Flagg is a F.",
+              "facts": [
+                "rank 5",
+                "7.4 allowed",
+                "+0.8 vs avg"
+              ],
+              "pickId": "2026-12-22|NBA|5041939|assists|OVER|7.5|main",
+              "playerId": "5041939",
+              "gameId": "401910171",
+              "sport": "NBA",
+              "stat": "assists"
+            },
             {
               "id": "usage-2026-12-22|NBA|5041939|points|OVER|25.5|main",
               "text": "Kyrie Irving listed out for DAL. Their combined season rate on the absence model is 19.4 points per game. Cooper Flagg OVER 25.5 Points is on the board.",
@@ -1020,7 +1022,7 @@
           "notes": [
             {
               "id": "edge-2026-12-22|NHL|8486103|points|OVER|0.5|main",
-              "text": "Ivar Stenberg OVER 0.5 Points. Projection 1.59, Bot 98%, L10 10/10, edge 99.",
+              "text": "Ivar Stenberg OVER 0.5 Points. Projection 1.58, Bot 98%, L10 10/10, edge 99.",
               "facts": [
                 "Bot 98%",
                 "L10 10/10",
@@ -1100,6 +1102,19 @@
               "stat": "assists"
             },
             {
+              "id": "story-story-nhl-8484166-season-sog-100",
+              "text": "Adam Fantilli has 98 season shots and averages 2.8 per game. Needs 2 more for 100. That is inside 1.5× the average (4.2).",
+              "facts": [
+                "player game log"
+              ],
+              "pickId": null,
+              "playerId": "8484166",
+              "gameId": "2026020594",
+              "sport": "NHL",
+              "stat": "sog",
+              "storyId": "story-nhl-8484166-season-sog-100"
+            },
+            {
               "id": "story-story-nhl-8477365-season-sog-25",
               "text": "Connor Clifton has 24 season shots and averages 1.09 per game. Needs 1 more for 25. That is inside 1.5× the average (1.64).",
               "facts": [
@@ -1111,19 +1126,6 @@
               "sport": "NHL",
               "stat": "sog",
               "storyId": "story-nhl-8477365-season-sog-25"
-            },
-            {
-              "id": "story-story-nhl-8478178-season-sog-100",
-              "text": "Darren Raddysh has 99 season shots and averages 2.61 per game. Needs 1 more for 100. That is inside 1.5× the average (3.92).",
-              "facts": [
-                "player game log"
-              ],
-              "pickId": null,
-              "playerId": "8478178",
-              "gameId": "2026020595",
-              "sport": "NHL",
-              "stat": "sog",
-              "storyId": "story-nhl-8478178-season-sog-100"
             }
           ]
         },
@@ -1133,11 +1135,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-22|NHL|8486103|points|OVER|0.5|main",
-              "text": "SEA allows 4.97 points per game to Fs, +1.1 versus the 3.87 league average, rank 2 of the teams with 30 games. Ivar Stenberg is a L.",
+              "text": "SEA allows 4.97 points per game to Fs, +1.1 versus the 3.85 league average, rank 2 of the teams with 30 games. Ivar Stenberg is a L.",
               "facts": [
                 "rank 2",
                 "4.97 allowed",
-                "+1.1 vs avg"
+                "+1.12 vs avg"
               ],
               "pickId": "2026-12-22|NHL|8486103|points|OVER|0.5|main",
               "playerId": "8486103",
@@ -1161,11 +1163,11 @@
             },
             {
               "id": "dvp-2026-12-22|NHL|8484801|points|OVER|1.5|longshot",
-              "text": "SEA allows 4.97 2+ points per game to Fs, +1.1 versus the 3.87 league average, rank 2 of the teams with 30 games. Macklin Celebrini is a C.",
+              "text": "SEA allows 4.97 2+ points per game to Fs, +1.1 versus the 3.85 league average, rank 2 of the teams with 30 games. Macklin Celebrini is a C.",
               "facts": [
                 "rank 2",
                 "4.97 allowed",
-                "+1.1 vs avg"
+                "+1.12 vs avg"
               ],
               "pickId": "2026-12-22|NHL|8484801|points|OVER|1.5|longshot",
               "playerId": "8484801",
@@ -1175,11 +1177,11 @@
             },
             {
               "id": "dvp-2026-12-22|NHL|8480018|points|OVER|1.5|longshot",
-              "text": "CBJ allows 4.66 2+ points per game to Fs, +0.8 versus the 3.87 league average, rank 4 of the teams with 32 games. Nick Suzuki is a C.",
+              "text": "CBJ allows 4.66 2+ points per game to Fs, +0.8 versus the 3.85 league average, rank 4 of the teams with 32 games. Nick Suzuki is a C.",
               "facts": [
                 "rank 4",
                 "4.66 allowed",
-                "+0.79 vs avg"
+                "+0.81 vs avg"
               ],
               "pickId": "2026-12-22|NHL|8480018|points|OVER|1.5|longshot",
               "playerId": "8480018",

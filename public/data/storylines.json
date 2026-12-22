@@ -2463,6 +2463,22 @@
       "target": 30
     },
     {
+      "id": "story-nba-5041935-debut",
+      "kind": "debut",
+      "sport": "NBA",
+      "slateDate": "2026-12-21",
+      "playerId": "5041935",
+      "player": "Cameron Boozer",
+      "team": "MEM",
+      "opponent": "NO",
+      "gameId": "401910165",
+      "source": "ESPN bio",
+      "text": "Cameron Boozer is in a first season. ESPN lists 16 games played.",
+      "have": 16,
+      "need": 0,
+      "target": 16
+    },
+    {
       "id": "story-nba-5142620-debut",
       "kind": "debut",
       "sport": "NBA",
@@ -2541,6 +2557,20 @@
       "have": 26,
       "need": 0,
       "target": 26
+    },
+    {
+      "id": "story-nba-5041935-return",
+      "kind": "return",
+      "sport": "NBA",
+      "slateDate": "2026-12-21",
+      "playerId": "5041935",
+      "player": "Cameron Boozer",
+      "team": "MEM",
+      "opponent": "NO",
+      "gameId": "401910165",
+      "url": "https://www.espn.com/nba/story/_/id/50852816/grizzlies-cameron-boozer-back-ankle-sprain-vs-pels",
+      "source": "ESPN",
+      "text": "ESPN headline: Grizzlies' Cameron Boozer back from ankle sprain vs. Pelicans"
     },
     {
       "id": "story-nba-4066457-season-steals-25",
@@ -2788,25 +2818,6 @@
       "average": 1.71,
       "source": "ESPN season totals",
       "text": "Grant Williams has 24 season threes and averages 1.71 per game. Needs 1 more for 25. That is inside 1.5× the average (2.56)."
-    },
-    {
-      "id": "story-nba-4279888-season-threes-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-21",
-      "playerId": "4279888",
-      "player": "Ja Morant",
-      "team": "POR",
-      "opponent": "BKN",
-      "gameId": "401910162",
-      "stat": "threes",
-      "statLabel": "threes",
-      "have": 23,
-      "need": 2,
-      "target": 25,
-      "average": 1.77,
-      "source": "ESPN season totals",
-      "text": "Ja Morant has 23 season threes and averages 1.77 per game. Needs 2 more for 25. That is inside 1.5× the average (2.66)."
     },
     {
       "id": "story-nba-4437244-season-rebounds-100",
@@ -3384,24 +3395,6 @@
       "target": 5,
       "average": 1.71,
       "text": "Grant Williams has a three in 4 straight counted games and averages 1.71 per game. One more makes it 5."
-    },
-    {
-      "id": "story-nba-4279888-streak-threes-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-21",
-      "playerId": "4279888",
-      "player": "Ja Morant",
-      "team": "POR",
-      "opponent": "BKN",
-      "gameId": "401910162",
-      "stat": "threes",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 1.77,
-      "text": "Ja Morant has a three in 4 straight counted games and averages 1.77 per game. One more makes it 5."
     },
     {
       "id": "story-nba-4431671-streak-threes-5",
@@ -4779,25 +4772,6 @@
       "average": 3.5,
       "source": "ESPN season totals",
       "text": "Dalton Schultz has 49 season receptions and averages 3.5 per game. Needs 1 more for 50. That is inside 1.5× the average (5.25)."
-    },
-    {
-      "id": "story-nfl-3917792-season-pass_yds-2000",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-21",
-      "playerId": "3917792",
-      "player": "Daniel Jones",
-      "team": "ATL",
-      "opponent": "WSH",
-      "gameId": "401873127",
-      "stat": "pass_yds",
-      "statLabel": "passing yards",
-      "have": 1974,
-      "need": 26,
-      "target": 2000,
-      "average": 179.45,
-      "source": "ESPN season totals",
-      "text": "Daniel Jones has 1,974 season passing yards and averages 179.45 per game. Needs 26 more for 2,000. That is inside 1.5× the average (269.17)."
     },
     {
       "id": "story-nfl-3126486-season-rec_yds-500",
@@ -6354,25 +6328,6 @@
       "target": 28
     },
     {
-      "id": "story-nba-2991350-season-steals-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-22",
-      "playerId": "2991350",
-      "player": "Alex Caruso",
-      "team": "OKC",
-      "opponent": "DET",
-      "gameId": "401910170",
-      "stat": "steals",
-      "statLabel": "steals",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 1.2,
-      "source": "ESPN season totals",
-      "text": "Alex Caruso has 24 season steals and averages 1.2 per game. Needs 1 more for 25. That is inside 1.5× the average (1.8)."
-    },
-    {
       "id": "story-nba-5149115-season-threes-25",
       "kind": "season",
       "sport": "NBA",
@@ -6634,6 +6589,25 @@
       "target": 5,
       "average": 9.26,
       "text": "Zaccharie Risacher has 10 points in 4 straight counted games and averages 9.26 per game. One more makes it 5."
+    },
+    {
+      "id": "story-nhl-8484166-season-sog-100",
+      "kind": "season",
+      "sport": "NHL",
+      "slateDate": "2026-12-22",
+      "playerId": "8484166",
+      "player": "Adam Fantilli",
+      "team": "CBJ",
+      "opponent": "MTL",
+      "gameId": "2026020594",
+      "stat": "sog",
+      "statLabel": "shots",
+      "have": 98,
+      "need": 2,
+      "target": 100,
+      "average": 2.8,
+      "source": "player game log",
+      "text": "Adam Fantilli has 98 season shots and averages 2.8 per game. Needs 2 more for 100. That is inside 1.5× the average (4.2)."
     },
     {
       "id": "story-nhl-8477365-season-sog-25",
@@ -6919,8 +6893,27 @@
       "average": 3.0,
       "source": "player game log",
       "text": "Wyatt Johnston has 99 season shots and averages 3.0 per game. Needs 1 more for 100. That is inside 1.5× the average (4.5)."
+    },
+    {
+      "id": "story-nhl-8478460-season-assists-25",
+      "kind": "season",
+      "sport": "NHL",
+      "slateDate": "2026-12-22",
+      "playerId": "8478460",
+      "player": "Zach Werenski",
+      "team": "CBJ",
+      "opponent": "MTL",
+      "gameId": "2026020594",
+      "stat": "assists",
+      "statLabel": "assists",
+      "have": 24,
+      "need": 1,
+      "target": 25,
+      "average": 0.69,
+      "source": "player game log",
+      "text": "Zach Werenski has 24 season assists and averages 0.69 per game. Needs 1 more for 25. That is inside 1.5× the average (1.03)."
     }
   ],
-  "updatedAt": "2026-12-21T22:20:15Z",
-  "updatedAtCt": "Dec 21, 4:20 PM CT"
+  "updatedAt": "2026-12-22T03:25:44Z",
+  "updatedAtCt": "Dec 21, 9:25 PM CT"
 }
