@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T10:37:32Z",
-  "updatedAtCt": "Dec 22, 4:37 AM CT",
+  "updatedAt": "2026-12-22T16:30:48Z",
+  "updatedAtCt": "Dec 22, 10:30 AM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -27,10 +27,10 @@
             },
             {
               "id": "edge-2026-12-22|NBA|5041939|assists|OVER|7.5|main",
-              "text": "Cooper Flagg OVER 7.5 Assists. Projection 10.2, Bot 85%, L10 9/10, edge 91.",
+              "text": "Cooper Flagg OVER 8.5 Assists. Projection 10.2, Bot 85%, L10 6/10, edge 91.",
               "facts": [
                 "Bot 85%",
-                "L10 9/10",
+                "L10 6/10",
                 "edge 91"
               ],
               "pickId": "2026-12-22|NBA|5041939|assists|OVER|7.5|main",
@@ -52,32 +52,6 @@
               "gameId": "401910171",
               "sport": "NBA",
               "stat": "double_double"
-            },
-            {
-              "id": "hot-2026-12-22|NBA|5041939|assists|OVER|7.5|main",
-              "text": "Cooper Flagg has cleared 7.5 Assists in 7 straight counted games (W7). Bot 85% at that line.",
-              "facts": [
-                "W7",
-                "Bot 85%"
-              ],
-              "pickId": "2026-12-22|NBA|5041939|assists|OVER|7.5|main",
-              "playerId": "5041939",
-              "gameId": "401910171",
-              "sport": "NBA",
-              "stat": "assists"
-            },
-            {
-              "id": "hot-2026-12-22|NBA|4278562|rebounds|UNDER|7.5|main",
-              "text": "Paul Reed has cleared 7.5 Rebounds in 10 straight counted games (W10). Bot 78% at that line.",
-              "facts": [
-                "W10",
-                "Bot 78%"
-              ],
-              "pickId": "2026-12-22|NBA|4278562|rebounds|UNDER|7.5|main",
-              "playerId": "4278562",
-              "gameId": "401910170",
-              "sport": "NBA",
-              "stat": "rebounds"
             },
             {
               "id": "story-story-nba-5241364-career-points-250",
@@ -117,6 +91,32 @@
               "sport": "NBA",
               "stat": "threes",
               "storyId": "story-nba-3138160-season-threes-25"
+            },
+            {
+              "id": "story-story-nba-6589-season-rebounds-100",
+              "text": "Draymond Green has 97 season rebounds and averages 4.62 per game. Needs 3 more for 100. That is inside 1.5× the average (6.93).",
+              "facts": [
+                "ESPN season totals"
+              ],
+              "pickId": null,
+              "playerId": "6589",
+              "gameId": "401910171",
+              "sport": "NBA",
+              "stat": "rebounds",
+              "storyId": "story-nba-6589-season-rebounds-100"
+            },
+            {
+              "id": "story-story-nba-3157465-season-assists-50",
+              "text": "Duncan Robinson has 49 season assists and averages 2.33 per game. Needs 1 more for 50. That is inside 1.5× the average (3.5).",
+              "facts": [
+                "ESPN season totals"
+              ],
+              "pickId": null,
+              "playerId": "3157465",
+              "gameId": "401910170",
+              "sport": "NBA",
+              "stat": "assists",
+              "storyId": "story-nba-3157465-season-assists-50"
             }
           ]
         },
@@ -126,17 +126,31 @@
           "notes": [
             {
               "id": "dvp-2026-12-22|NBA|5041939|assists|OVER|7.5|main",
-              "text": "GS allows 7.3 assists per game to Fs, +0.8 versus the 6.5 league average, rank 5 of the teams with 27 games. Cooper Flagg is a F.",
+              "text": "GS allows 7.9 assists per game to Fs, +1.0 versus the 6.9 league average, rank 2 of the teams with 27 games. Cooper Flagg is a F.",
               "facts": [
-                "rank 5",
-                "7.3 allowed",
-                "+0.8 vs avg"
+                "rank 2",
+                "7.9 allowed",
+                "+1.0 vs avg"
               ],
               "pickId": "2026-12-22|NBA|5041939|assists|OVER|7.5|main",
               "playerId": "5041939",
               "gameId": "401910171",
               "sport": "NBA",
               "stat": "assists"
+            },
+            {
+              "id": "dvp-2026-12-22|NBA|4278562|rebounds|UNDER|7.5|main",
+              "text": "OKC allows 16.3 rebounds per game to Fs, +1.5 versus the 14.8 league average, rank 4 of the teams with 26 games. Paul Reed is a F.",
+              "facts": [
+                "rank 4",
+                "16.3 allowed",
+                "+1.5 vs avg"
+              ],
+              "pickId": "2026-12-22|NBA|4278562|rebounds|UNDER|7.5|main",
+              "playerId": "4278562",
+              "gameId": "401910170",
+              "sport": "NBA",
+              "stat": "rebounds"
             },
             {
               "id": "usage-2026-12-22|NBA|5041939|points|OVER|25.5|main",
@@ -210,10 +224,10 @@
             },
             {
               "id": "edge-2026-12-22|NHL|8479318|points|UNDER|1.5|main",
-              "text": "Auston Matthews UNDER 1.5 Points. Projection 0.45, Bot 93%, L10 9/10, edge 95.",
+              "text": "Auston Matthews UNDER 0.5 Points. Projection 0.45, Bot 93%, L10 7/10, edge 95.",
               "facts": [
                 "Bot 93%",
-                "L10 9/10",
+                "L10 7/10",
                 "edge 95"
               ],
               "pickId": "2026-12-22|NHL|8479318|points|UNDER|1.5|main",
@@ -224,10 +238,10 @@
             },
             {
               "id": "edge-2026-12-22|NHL|8478483|assists|UNDER|1.5|main",
-              "text": "Mitch Marner UNDER 1.5 Assists. Projection 0.57, Bot 93%, L10 9/10, edge 95.",
+              "text": "Mitch Marner UNDER 0.5 Assists. Projection 0.57, Bot 93%, L10 3/10, edge 95.",
               "facts": [
                 "Bot 93%",
-                "L10 9/10",
+                "L10 3/10",
                 "edge 95"
               ],
               "pickId": "2026-12-22|NHL|8478483|assists|UNDER|1.5|main",
@@ -250,30 +264,30 @@
               "stat": "points"
             },
             {
-              "id": "hot-2026-12-22|NHL|8479318|points|UNDER|1.5|main",
-              "text": "Auston Matthews has cleared 1.5 Points in 9 straight counted games (W9). Bot 93% at that line.",
+              "id": "hot-2026-12-22|NHL|8478414|sog|UNDER|3.5|main",
+              "text": "Timo Meier has cleared 3.5 Shots on Goal in 6 straight counted games (W6). Bot 87% at that line.",
               "facts": [
-                "W9",
-                "Bot 93%"
+                "W6",
+                "Bot 87%"
               ],
-              "pickId": "2026-12-22|NHL|8479318|points|UNDER|1.5|main",
-              "playerId": "8479318",
-              "gameId": "2026020595",
+              "pickId": "2026-12-22|NHL|8478414|sog|UNDER|3.5|main",
+              "playerId": "8478414",
+              "gameId": "2026020592",
               "sport": "NHL",
-              "stat": "points"
+              "stat": "sog"
             },
             {
-              "id": "hot-2026-12-22|NHL|8478483|assists|UNDER|1.5|main",
-              "text": "Mitch Marner has cleared 1.5 Assists in 9 straight counted games (W9). Bot 93% at that line.",
+              "id": "hot-2026-12-22|NHL|8480893|sog|UNDER|2.5|main",
+              "text": "Kirill Marchenko has cleared 2.5 Shots on Goal in 8 straight counted games (W8). Bot 83% at that line.",
               "facts": [
-                "W9",
-                "Bot 93%"
+                "W8",
+                "Bot 83%"
               ],
-              "pickId": "2026-12-22|NHL|8478483|assists|UNDER|1.5|main",
-              "playerId": "8478483",
-              "gameId": "2026020600",
+              "pickId": "2026-12-22|NHL|8480893|sog|UNDER|2.5|main",
+              "playerId": "8480893",
+              "gameId": "2026020595",
               "sport": "NHL",
-              "stat": "assists"
+              "stat": "sog"
             },
             {
               "id": "story-story-nhl-8484166-season-sog-100",
@@ -357,7 +371,7 @@
           "notes": [
             {
               "id": "b2b-2026-12-22|NHL|8479318|points|UNDER|1.5|main",
-              "text": "Auston Matthews is on a back-to-back, 0 days between games. The points projection is 0.45 against 1.5.",
+              "text": "Auston Matthews is on a back-to-back, 0 days between games. The points projection is 0.45 against 0.5.",
               "facts": [
                 "0 days rest",
                 "0.45"
@@ -370,7 +384,7 @@
             },
             {
               "id": "b2b-2026-12-22|NHL|8478483|assists|UNDER|1.5|main",
-              "text": "Mitch Marner is on a back-to-back, 0 days between games. The assists projection is 0.57 against 1.5.",
+              "text": "Mitch Marner is on a back-to-back, 0 days between games. The assists projection is 0.57 against 0.5.",
               "facts": [
                 "0 days rest",
                 "0.57"
@@ -380,6 +394,30 @@
               "gameId": "2026020600",
               "sport": "NHL",
               "stat": "assists"
+            },
+            {
+              "id": "l10-2026-12-22|NHL|8478483|assists|UNDER|1.5|main",
+              "text": "Mitch Marner UNDER 0.5 Assists is 3/10 over the last 10 counted games.",
+              "facts": [
+                "L10 3/10"
+              ],
+              "pickId": "2026-12-22|NHL|8478483|assists|UNDER|1.5|main",
+              "playerId": "8478483",
+              "gameId": "2026020600",
+              "sport": "NHL",
+              "stat": "assists"
+            },
+            {
+              "id": "l10-2026-12-22|NHL|8476460|points|UNDER|1.5|main",
+              "text": "Mark Scheifele UNDER 0.5 Points is 3/10 over the last 10 counted games.",
+              "facts": [
+                "L10 3/10"
+              ],
+              "pickId": "2026-12-22|NHL|8476460|points|UNDER|1.5|main",
+              "playerId": "8476460",
+              "gameId": "2026020596",
+              "sport": "NHL",
+              "stat": "points"
             },
             {
               "id": "b2b-2026-12-22|NHL|8480893|sog|UNDER|2.5|main",
@@ -421,6 +459,20 @@
               "stat": "anytime_td"
             },
             {
+              "id": "edge-2026-12-20|NFL|4596448|anytime_td|OVER|0.5|longshot",
+              "text": "Bucky Irving OVER Yes Anytime TD. Projection 65%, Bot 65%, L10 7/10, edge 90.",
+              "facts": [
+                "Bot 65%",
+                "L10 7/10",
+                "edge 90"
+              ],
+              "pickId": "2026-12-20|NFL|4596448|anytime_td|OVER|0.5|longshot",
+              "playerId": "4596448",
+              "gameId": "401873134",
+              "sport": "NFL",
+              "stat": "anytime_td"
+            },
+            {
               "id": "edge-2026-12-20|NFL|4882093|anytime_td|OVER|0.5|longshot",
               "text": "Bhayshul Tuten OVER Yes Anytime TD. Projection 62%, Bot 62%, L10 7/10, edge 90.",
               "facts": [
@@ -431,20 +483,6 @@
               "pickId": "2026-12-20|NFL|4882093|anytime_td|OVER|0.5|longshot",
               "playerId": "4882093",
               "gameId": "401873132",
-              "sport": "NFL",
-              "stat": "anytime_td"
-            },
-            {
-              "id": "edge-2026-12-20|NFL|4429096|anytime_td|OVER|0.5|longshot",
-              "text": "Blake Corum OVER Yes Anytime TD. Projection 51%, Bot 51%, L10 7/10, edge 90.",
-              "facts": [
-                "Bot 51%",
-                "L10 7/10",
-                "edge 90"
-              ],
-              "pickId": "2026-12-20|NFL|4429096|anytime_td|OVER|0.5|longshot",
-              "playerId": "4429096",
-              "gameId": "401873136",
               "sport": "NFL",
               "stat": "anytime_td"
             },
@@ -488,6 +526,19 @@
               "storyId": "story-nfl-4361370-career-rec_yds-5000"
             },
             {
+              "id": "story-story-nfl-4723086-career-receptions-100",
+              "text": "Colston Loveland has 99 career receptions and averages 3.73 per game. Needs 1 more for 100. That is inside 1.5× the average (5.59).",
+              "facts": [
+                "ESPN season rows summed"
+              ],
+              "pickId": null,
+              "playerId": "4723086",
+              "gameId": "401873126",
+              "sport": "NFL",
+              "stat": "receptions",
+              "storyId": "story-nfl-4723086-career-receptions-100"
+            },
+            {
               "id": "story-story-nfl-2577417-career-pass_yds-40000",
               "text": "Dak Prescott has 39,703 career passing yards and averages 265.29 per game. Needs 297 more for 40,000. That is inside 1.5× the average (397.94).",
               "facts": [
@@ -499,19 +550,6 @@
               "sport": "NFL",
               "stat": "pass_yds",
               "storyId": "story-nfl-2577417-career-pass_yds-40000"
-            },
-            {
-              "id": "story-story-nfl-4430802-career-rec_yds-1000",
-              "text": "Darnell Washington has 976 career receiving yards and averages 25.07 per game. Needs 24 more for 1,000. That is inside 1.5× the average (37.61).",
-              "facts": [
-                "ESPN season rows summed"
-              ],
-              "pickId": null,
-              "playerId": "4430802",
-              "gameId": "401873128",
-              "sport": "NFL",
-              "stat": "rec_yds",
-              "storyId": "story-nfl-4430802-career-rec_yds-1000"
             }
           ]
         },
@@ -521,11 +559,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-20|NFL|4038441|receptions|OVER|2.5|main",
-              "text": "PIT allows 4.8 receptions per game to RBs, +1.1 versus the 3.7 league average, rank 2 of the teams with 12 games. Justice Hill is a RB.",
+              "text": "PIT allows 5.2 receptions per game to RBs, +1.3 versus the 3.9 league average, rank 1 of the teams with 13 games. Justice Hill is a RB.",
               "facts": [
-                "rank 2",
-                "4.8 allowed",
-                "+1.1 vs avg"
+                "rank 1",
+                "5.2 allowed",
+                "+1.3 vs avg"
               ],
               "pickId": "2026-12-20|NFL|4038441|receptions|OVER|2.5|main",
               "playerId": "4038441",
@@ -534,26 +572,12 @@
               "stat": "receptions"
             },
             {
-              "id": "dvp-2026-12-20|NFL|3917315|pass_tds|OVER|0.5|main",
-              "text": "DET allows 1.9 passing tds per game to QBs, +0.4 versus the 1.5 league average, rank 5 of the teams with 12 games. Kyler Murray is a QB.",
-              "facts": [
-                "rank 5",
-                "1.9 allowed",
-                "+0.4 vs avg"
-              ],
-              "pickId": "2026-12-20|NFL|3917315|pass_tds|OVER|0.5|main",
-              "playerId": "3917315",
-              "gameId": "401873138",
-              "sport": "NFL",
-              "stat": "pass_tds"
-            },
-            {
               "id": "dvp-2026-12-20|NFL|4360939|receptions|UNDER|2.5|main",
-              "text": "PIT allows 12.2 receptions per game to WRs, +2.2 versus the 10.0 league average, rank 4 of the teams with 13 games. Rashod Bateman is a WR.",
+              "text": "PIT allows 12.7 receptions per game to WRs, +2.4 versus the 10.3 league average, rank 4 of the teams with 13 games. Rashod Bateman is a WR.",
               "facts": [
                 "rank 4",
-                "12.2 allowed",
-                "+2.2 vs avg"
+                "12.7 allowed",
+                "+2.4 vs avg"
               ],
               "pickId": "2026-12-20|NFL|4360939|receptions|UNDER|2.5|main",
               "playerId": "4360939",
@@ -562,30 +586,18 @@
               "stat": "receptions"
             },
             {
-              "id": "usage-2026-12-20|NFL|3917315|pass_tds|OVER|0.5|main",
-              "text": "Carson Wentz listed out for MIN. Their combined season rate on the absence model is 96.5 points per game. Kyler Murray OVER 0.5 Passing TDs is on the board.",
+              "id": "dvp-2026-12-20|NFL|3917315|pass_tds|OVER|0.5|main",
+              "text": "DET allows 1.9 passing tds per game to QBs, +0.4 versus the 1.5 league average, rank 4 of the teams with 12 games. Kyler Murray is a QB.",
               "facts": [
-                "96.5 ppg out",
-                "Carson Wentz"
+                "rank 4",
+                "1.9 allowed",
+                "+0.4 vs avg"
               ],
               "pickId": "2026-12-20|NFL|3917315|pass_tds|OVER|0.5|main",
               "playerId": "3917315",
               "gameId": "401873138",
               "sport": "NFL",
               "stat": "pass_tds"
-            },
-            {
-              "id": "usage-2026-12-20|NFL|3916433|rec_yds|OVER|58.5|main",
-              "text": "Trevor Lawrence listed out for JAX. Their combined season rate on the absence model is 243.6 points per game. Jakobi Meyers OVER 58.5 Receiving Yards is on the board.",
-              "facts": [
-                "243.6 ppg out",
-                "Trevor Lawrence"
-              ],
-              "pickId": "2026-12-20|NFL|3916433|rec_yds|OVER|58.5|main",
-              "playerId": "3916433",
-              "gameId": "401873132",
-              "sport": "NFL",
-              "stat": "rec_yds"
             },
             {
               "id": "pace-401873124",
@@ -856,15 +868,29 @@
           "notes": [
             {
               "id": "edge-2026-12-23|NBA|3136195|double_double|OVER|0.5|main",
-              "text": "Karl-Anthony Towns OVER Yes Double-Double. Projection 97%, Bot 97%, L10 10/10, edge 100.",
+              "text": "Karl-Anthony Towns OVER Yes Double-Double. Projection 96%, Bot 96%, L10 10/10, edge 100.",
               "facts": [
-                "Bot 97%",
+                "Bot 96%",
                 "L10 10/10",
                 "edge 100"
               ],
               "pickId": "2026-12-23|NBA|3136195|double_double|OVER|0.5|main",
               "playerId": "3136195",
               "gameId": "401910178",
+              "sport": "NBA",
+              "stat": "double_double"
+            },
+            {
+              "id": "edge-2026-12-23|NBA|5104157|double_double|OVER|0.5|main",
+              "text": "Victor Wembanyama OVER Yes Double-Double. Projection 83%, Bot 83%, L10 9/10, edge 97.",
+              "facts": [
+                "Bot 83%",
+                "L10 9/10",
+                "edge 97"
+              ],
+              "pickId": "2026-12-23|NBA|5104157|double_double|OVER|0.5|main",
+              "playerId": "5104157",
+              "gameId": "401910176",
               "sport": "NBA",
               "stat": "double_double"
             },
@@ -883,20 +909,6 @@
               "stat": "threes"
             },
             {
-              "id": "edge-2026-12-23|NBA|4278053|threes|UNDER|2.5|main",
-              "text": "Davion Mitchell UNDER 2.5 3-Pointers. Projection 1.5, Bot 90%, L10 9/10, edge 95.",
-              "facts": [
-                "Bot 90%",
-                "L10 9/10",
-                "edge 95"
-              ],
-              "pickId": "2026-12-23|NBA|4278053|threes|UNDER|2.5|main",
-              "playerId": "4278053",
-              "gameId": "401910177",
-              "sport": "NBA",
-              "stat": "threes"
-            },
-            {
               "id": "hot-2026-12-23|NBA|3136193|points|OVER|26.5|main",
               "text": "Devin Booker has cleared 26.5 Points in 5 straight counted games (W5). Bot 80% at that line.",
               "facts": [
@@ -911,10 +923,10 @@
             },
             {
               "id": "hot-2026-12-23|NBA|3136195|double_double|OVER|0.5|main",
-              "text": "Karl-Anthony Towns has cleared Yes Double-Double in 27 straight counted games (W27). Bot 97% at that line.",
+              "text": "Karl-Anthony Towns has cleared Yes Double-Double in 27 straight counted games (W27). Bot 96% at that line.",
               "facts": [
                 "W27",
-                "Bot 97%"
+                "Bot 96%"
               ],
               "pickId": "2026-12-23|NBA|3136195|double_double|OVER|0.5|main",
               "playerId": "3136195",
@@ -923,21 +935,21 @@
               "stat": "double_double"
             },
             {
-              "id": "hot-2026-12-23|NBA|4396909|threes|OVER|1.5|main",
-              "text": "Aaron Nesmith has cleared 1.5 3-Pointers in 8 straight counted games (W8). Bot 90% at that line.",
+              "id": "hot-2026-12-23|NBA|5104157|double_double|OVER|0.5|main",
+              "text": "Victor Wembanyama has cleared Yes Double-Double in 7 straight counted games (W7). Bot 83% at that line.",
               "facts": [
-                "W8",
-                "Bot 90%"
+                "W7",
+                "Bot 83%"
               ],
-              "pickId": "2026-12-23|NBA|4396909|threes|OVER|1.5|main",
-              "playerId": "4396909",
-              "gameId": "401910183",
+              "pickId": "2026-12-23|NBA|5104157|double_double|OVER|0.5|main",
+              "playerId": "5104157",
+              "gameId": "401910176",
               "sport": "NBA",
-              "stat": "threes"
+              "stat": "double_double"
             },
             {
               "id": "story-story-nba-4712849-career-steals-250",
-              "text": "Anthony Black has 249 career steals and averages 1.61 per game. Needs 1 more for 250. That is inside 1.5× the average (2.42).",
+              "text": "Anthony Black has 249 career steals and averages 1.54 per game. Needs 1 more for 250. That is inside 1.5× the average (2.31).",
               "facts": [
                 "ESPN career totals"
               ],
@@ -949,17 +961,17 @@
               "storyId": "story-nba-4712849-career-steals-250"
             },
             {
-              "id": "story-story-nba-5241364-career-points-250",
-              "text": "Bennett Stirtz has 246 career points and averages 8.79 per game. Needs 4 more for 250. That is inside 1.5× the average (13.18).",
+              "id": "story-story-nba-4397002-career-threes-500",
+              "text": "Ayo Dosunmu has 497 career threes and averages 2.13 per game. Needs 3 more for 500. That is inside 1.5× the average (3.19).",
               "facts": [
                 "ESPN career totals"
               ],
               "pickId": null,
-              "playerId": "5241364",
-              "gameId": "401910182",
+              "playerId": "4397002",
+              "gameId": "401910181",
               "sport": "NBA",
-              "stat": "points",
-              "storyId": "story-nba-5241364-career-points-250"
+              "stat": "threes",
+              "storyId": "story-nba-4397002-career-threes-500"
             }
           ]
         },
@@ -969,15 +981,29 @@
           "notes": [
             {
               "id": "dvp-2026-12-23|NBA|3136193|points|OVER|26.5|main",
-              "text": "IND allows 43.8 points per game to Gs, +3.6 versus the 40.2 league average, rank 2 of the teams with 27 games. Devin Booker is a G.",
+              "text": "IND allows 49.3 points per game to Gs, +5.4 versus the 43.9 league average, rank 3 of the teams with 27 games. Devin Booker is a G.",
               "facts": [
-                "rank 2",
-                "43.8 allowed",
-                "+3.6 vs avg"
+                "rank 3",
+                "49.3 allowed",
+                "+5.4 vs avg"
               ],
               "pickId": "2026-12-23|NBA|3136193|points|OVER|26.5|main",
               "playerId": "3136193",
               "gameId": "401910183",
+              "sport": "NBA",
+              "stat": "points"
+            },
+            {
+              "id": "dvp-2026-12-23|NBA|4683778|points|OVER|16.5|main",
+              "text": "NO allows 47.4 points per game to Gs, +3.5 versus the 43.9 league average, rank 4 of the teams with 31 games. Jared McCain is a G.",
+              "facts": [
+                "rank 4",
+                "47.4 allowed",
+                "+3.5 vs avg"
+              ],
+              "pickId": "2026-12-23|NBA|4683778|points|OVER|16.5|main",
+              "playerId": "4683778",
+              "gameId": "401910182",
               "sport": "NBA",
               "stat": "points"
             },
@@ -995,17 +1021,17 @@
               "stat": "points"
             },
             {
-              "id": "usage-2026-12-23|NBA|3136195|double_double|OVER|0.5|main",
-              "text": "Jalen Brunson listed out for NY. Their combined season rate on the absence model is 25.4 points per game. Karl-Anthony Towns OVER Yes Double-Double is on the board.",
+              "id": "usage-2026-12-23|NBA|4396909|threes|OVER|1.5|main",
+              "text": "Tyrese Haliburton listed out for IND. Their combined season rate on the absence model is 19.9 points per game. Aaron Nesmith OVER 1.5 3-Pointers is on the board.",
               "facts": [
-                "25.4 ppg out",
-                "Jalen Brunson"
+                "19.9 ppg out",
+                "Tyrese Haliburton"
               ],
-              "pickId": "2026-12-23|NBA|3136195|double_double|OVER|0.5|main",
-              "playerId": "3136195",
-              "gameId": "401910178",
+              "pickId": "2026-12-23|NBA|4396909|threes|OVER|1.5|main",
+              "playerId": "4396909",
+              "gameId": "401910183",
               "sport": "NBA",
-              "stat": "double_double"
+              "stat": "threes"
             },
             {
               "id": "pace-401910172",
