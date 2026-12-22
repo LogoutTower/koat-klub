@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T17:48:04Z",
-  "updatedAtCt": "Dec 22, 11:48 AM CT",
+  "updatedAt": "2026-12-22T22:40:40Z",
+  "updatedAtCt": "Dec 22, 4:40 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -93,19 +93,6 @@
               "storyId": "story-nba-3138160-season-threes-25"
             },
             {
-              "id": "story-story-nba-6589-season-rebounds-100",
-              "text": "Draymond Green has 97 season rebounds and averages 4.62 per game. Needs 3 more for 100. That is inside 1.5× the average (6.93).",
-              "facts": [
-                "ESPN season totals"
-              ],
-              "pickId": null,
-              "playerId": "6589",
-              "gameId": "401910171",
-              "sport": "NBA",
-              "stat": "rebounds",
-              "storyId": "story-nba-6589-season-rebounds-100"
-            },
-            {
               "id": "story-story-nba-3157465-season-assists-50",
               "text": "Duncan Robinson has 49 season assists and averages 2.33 per game. Needs 1 more for 50. That is inside 1.5× the average (3.5).",
               "facts": [
@@ -117,6 +104,19 @@
               "sport": "NBA",
               "stat": "assists",
               "storyId": "story-nba-3157465-season-assists-50"
+            },
+            {
+              "id": "story-story-nba-4395702-season-assists-50",
+              "text": "Isaiah Joe has 49 season assists and averages 2.88 per game. Needs 1 more for 50. That is inside 1.5× the average (4.32).",
+              "facts": [
+                "ESPN season totals"
+              ],
+              "pickId": null,
+              "playerId": "4395702",
+              "gameId": "401910170",
+              "sport": "NBA",
+              "stat": "assists",
+              "storyId": "story-nba-4395702-season-assists-50"
             }
           ]
         },
@@ -126,11 +126,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-22|NBA|5041939|assists|OVER|7.5|main",
-              "text": "GS allows 7.9 assists per game to Fs, +1.1 versus the 6.8 league average, rank 2 of the teams with 27 games. Cooper Flagg is a F.",
+              "text": "GS allows 7.9 assists per game to Fs, +1.6 versus the 6.3 league average, rank 1 of the teams with 27 games. Cooper Flagg is a F.",
               "facts": [
-                "rank 2",
+                "rank 1",
                 "7.9 allowed",
-                "+1.1 vs avg"
+                "+1.6 vs avg"
               ],
               "pickId": "2026-12-22|NBA|5041939|assists|OVER|7.5|main",
               "playerId": "5041939",
@@ -140,11 +140,11 @@
             },
             {
               "id": "dvp-2026-12-22|NBA|4278562|rebounds|UNDER|7.5|main",
-              "text": "OKC allows 16.0 rebounds per game to Fs, +1.4 versus the 14.6 league average, rank 5 of the teams with 26 games. Paul Reed is a F.",
+              "text": "OKC allows 15.8 rebounds per game to Fs, +2.0 versus the 13.8 league average, rank 3 of the teams with 26 games. Paul Reed is a F.",
               "facts": [
-                "rank 5",
-                "16.0 allowed",
-                "+1.4 vs avg"
+                "rank 3",
+                "15.8 allowed",
+                "+2.0 vs avg"
               ],
               "pickId": "2026-12-22|NBA|4278562|rebounds|UNDER|7.5|main",
               "playerId": "4278562",
@@ -323,11 +323,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-22|NHL|8486103|points|OVER|0.5|main",
-              "text": "SEA allows 4.95 points per game to Fs, +1.1 versus the 3.88 league average, rank 3 of the teams with 22 games. Ivar Stenberg is a L.",
+              "text": "SEA allows 4.95 points per game to Fs, +1.1 versus the 3.87 league average, rank 3 of the teams with 22 games. Ivar Stenberg is a L.",
               "facts": [
                 "rank 3",
                 "4.95 allowed",
-                "+1.07 vs avg"
+                "+1.08 vs avg"
               ],
               "pickId": "2026-12-22|NHL|8486103|points|OVER|0.5|main",
               "playerId": "8486103",
@@ -336,12 +336,26 @@
               "stat": "points"
             },
             {
-              "id": "dvp-2026-12-22|NHL|8480027|sog|OVER|3.5|main",
-              "text": "CGY allows 12.8 shots on goal per game to Fs, +1.5 versus the 11.3 league average, rank 5 of the teams with 26 games. Jason Robertson is a L.",
+              "id": "dvp-2026-12-22|NHL|8476460|points|UNDER|1.5|main",
+              "text": "NSH allows 4.3 points per game to Fs, +0.4 versus the 3.87 league average, rank 5 of the teams with 27 games. Mark Scheifele is a C.",
               "facts": [
                 "rank 5",
-                "12.8 allowed",
-                "+1.5 vs avg"
+                "4.3 allowed",
+                "+0.43 vs avg"
+              ],
+              "pickId": "2026-12-22|NHL|8476460|points|UNDER|1.5|main",
+              "playerId": "8476460",
+              "gameId": "2026020596",
+              "sport": "NHL",
+              "stat": "points"
+            },
+            {
+              "id": "dvp-2026-12-22|NHL|8480027|sog|OVER|3.5|main",
+              "text": "CGY allows 12.7 shots on goal per game to Fs, +1.4 versus the 11.3 league average, rank 5 of the teams with 26 games. Jason Robertson is a L.",
+              "facts": [
+                "rank 5",
+                "12.7 allowed",
+                "+1.4 vs avg"
               ],
               "pickId": "2026-12-22|NHL|8480027|sog|OVER|3.5|main",
               "playerId": "8480027",
@@ -350,18 +364,18 @@
               "stat": "sog"
             },
             {
-              "id": "dvp-2026-12-22|NHL|8484801|points|OVER|1.5|longshot",
-              "text": "SEA allows 4.95 2+ points per game to Fs, +1.1 versus the 3.88 league average, rank 3 of the teams with 22 games. Macklin Celebrini is a C.",
+              "id": "dvp-2026-12-22|NHL|8474590|sog|OVER|2.5|main",
+              "text": "STL allows 8.0 shots on goal per game to Ds, +1.7 versus the 6.3 league average, rank 1 of the teams with 25 games. John Carlson is a D.",
               "facts": [
-                "rank 3",
-                "4.95 allowed",
-                "+1.07 vs avg"
+                "rank 1",
+                "8.0 allowed",
+                "+1.7 vs avg"
               ],
-              "pickId": "2026-12-22|NHL|8484801|points|OVER|1.5|longshot",
-              "playerId": "8484801",
-              "gameId": "2026020599",
+              "pickId": "2026-12-22|NHL|8474590|sog|OVER|2.5|main",
+              "playerId": "8474590",
+              "gameId": "2026020590",
               "sport": "NHL",
-              "stat": "points"
+              "stat": "sog"
             }
           ]
         },
@@ -967,29 +981,15 @@
           "notes": [
             {
               "id": "dvp-2026-12-23|NBA|3136193|points|OVER|26.5|main",
-              "text": "IND allows 49.3 points per game to Gs, +5.4 versus the 43.9 league average, rank 3 of the teams with 27 games. Devin Booker is a G.",
+              "text": "IND allows 48.5 points per game to Gs, +5.5 versus the 43.0 league average, rank 2 of the teams with 27 games. Devin Booker is a G.",
               "facts": [
-                "rank 3",
-                "49.3 allowed",
-                "+5.4 vs avg"
+                "rank 2",
+                "48.5 allowed",
+                "+5.5 vs avg"
               ],
               "pickId": "2026-12-23|NBA|3136193|points|OVER|26.5|main",
               "playerId": "3136193",
               "gameId": "401910183",
-              "sport": "NBA",
-              "stat": "points"
-            },
-            {
-              "id": "dvp-2026-12-23|NBA|4683778|points|OVER|16.5|main",
-              "text": "NO allows 47.4 points per game to Gs, +3.5 versus the 43.9 league average, rank 4 of the teams with 31 games. Jared McCain is a G.",
-              "facts": [
-                "rank 4",
-                "47.4 allowed",
-                "+3.5 vs avg"
-              ],
-              "pickId": "2026-12-23|NBA|4683778|points|OVER|16.5|main",
-              "playerId": "4683778",
-              "gameId": "401910182",
               "sport": "NBA",
               "stat": "points"
             },

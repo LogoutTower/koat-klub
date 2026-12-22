@@ -2697,25 +2697,6 @@
       "text": "Caleb Martin has 24 season threes and averages 1.2 per game. Needs 1 more for 25. That is inside 1.5× the average (1.8)."
     },
     {
-      "id": "story-nba-6589-season-rebounds-100",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-22",
-      "playerId": "6589",
-      "player": "Draymond Green",
-      "team": "GS",
-      "opponent": "DAL",
-      "gameId": "401910171",
-      "stat": "rebounds",
-      "statLabel": "rebounds",
-      "have": 97,
-      "need": 3,
-      "target": 100,
-      "average": 4.62,
-      "source": "ESPN season totals",
-      "text": "Draymond Green has 97 season rebounds and averages 4.62 per game. Needs 3 more for 100. That is inside 1.5× the average (6.93)."
-    },
-    {
       "id": "story-nba-3157465-season-assists-50",
       "kind": "season",
       "sport": "NBA",
@@ -6702,25 +6683,6 @@
       "text": "Dominick Barlow has 9 season steals and averages 0.82 per game. Needs 1 more for 10. That is inside 1.5× the average (1.23)."
     },
     {
-      "id": "story-nba-6589-season-rebounds-100",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-23",
-      "playerId": "6589",
-      "player": "Draymond Green",
-      "team": "GS",
-      "opponent": "LAC",
-      "gameId": "401910186",
-      "stat": "rebounds",
-      "statLabel": "rebounds",
-      "have": 97,
-      "need": 3,
-      "target": 100,
-      "average": 4.62,
-      "source": "ESPN season totals",
-      "text": "Draymond Green has 97 season rebounds and averages 4.62 per game. Needs 3 more for 100. That is inside 1.5× the average (6.93)."
-    },
-    {
       "id": "story-nba-3157465-season-assists-50",
       "kind": "season",
       "sport": "NBA",
@@ -6852,25 +6814,6 @@
       "average": 1.71,
       "source": "ESPN season totals",
       "text": "Ja Morant has 24 season threes and averages 1.71 per game. Needs 1 more for 25. That is inside 1.5× the average (2.56)."
-    },
-    {
-      "id": "story-nba-4397189-season-threes-50",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-23",
-      "playerId": "4397189",
-      "player": "Jalen Smith",
-      "team": "CHI",
-      "opponent": "MIA",
-      "gameId": "401910177",
-      "stat": "threes",
-      "statLabel": "threes",
-      "have": 48,
-      "need": 2,
-      "target": 50,
-      "average": 2.0,
-      "source": "ESPN season totals",
-      "text": "Jalen Smith has 48 season threes and averages 2.0 per game. Needs 2 more for 50. That is inside 1.5× the average (3.0)."
     },
     {
       "id": "story-nba-4432241-season-rebounds-50",
@@ -7118,25 +7061,6 @@
       "average": 4.3,
       "source": "ESPN season totals",
       "text": "LaMelo Ball has 99 season rebounds and averages 4.3 per game. Needs 1 more for 100. That is inside 1.5× the average (6.45)."
-    },
-    {
-      "id": "story-nba-1966-season-steals-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-23",
-      "playerId": "1966",
-      "player": "LeBron James",
-      "team": "PHI",
-      "opponent": "HOU",
-      "gameId": "401910179",
-      "stat": "steals",
-      "statLabel": "steals",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 1.04,
-      "source": "ESPN season totals",
-      "text": "LeBron James has 24 season steals and averages 1.04 per game. Needs 1 more for 25. That is inside 1.5× the average (1.56)."
     },
     {
       "id": "story-nba-4278039-season-rebounds-100",
@@ -7834,6 +7758,6 @@
       "text": "Ziaire Williams has a three in 4 straight counted games and averages 1.65 per game. One more makes it 5."
     }
   ],
-  "updatedAt": "2026-12-22T17:48:04Z",
-  "updatedAtCt": "Dec 22, 11:48 AM CT"
+  "updatedAt": "2026-12-22T22:40:40Z",
+  "updatedAtCt": "Dec 22, 4:40 PM CT"
 }
