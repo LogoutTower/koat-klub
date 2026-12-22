@@ -2,32 +2,32 @@
   "label": "Walk-forward model check",
   "disclaimer": "Replayed this season's prior games for players on today's slate, using only games already played. Opponent defense and teammate injuries are not applied. Flat 1 unit at -110 is a hypothetical price, not money that was bet. This is not the live receipt record.",
   "overall": {
-    "bets": 3942,
-    "wins": 2354,
-    "losses": 1588,
+    "bets": 3415,
+    "wins": 2022,
+    "losses": 1393,
     "pushes": 0,
-    "hitRate": 0.5972,
-    "unitsProfit": 552.0,
-    "roi": 0.14
+    "hitRate": 0.5921,
+    "unitsProfit": 445.1818,
+    "roi": 0.1304
   },
   "bySport": {
     "NBA": {
-      "bets": 796,
-      "wins": 460,
-      "losses": 336,
+      "bets": 1213,
+      "wins": 701,
+      "losses": 512,
       "pushes": 0,
       "hitRate": 0.5779,
-      "unitsProfit": 82.1818,
-      "roi": 0.1032
+      "unitsProfit": 125.2727,
+      "roi": 0.1033
     },
     "NHL": {
-      "bets": 3083,
-      "wins": 1857,
-      "losses": 1226,
+      "bets": 2139,
+      "wins": 1284,
+      "losses": 855,
       "pushes": 0,
-      "hitRate": 0.6023,
-      "unitsProfit": 462.1818,
-      "roi": 0.1499
+      "hitRate": 0.6003,
+      "unitsProfit": 312.2727,
+      "roi": 0.146
     },
     "NFL": {
       "bets": 63,
@@ -41,40 +41,40 @@
   },
   "byStat": {
     "NBA:assists": {
-      "bets": 161,
-      "wins": 96,
-      "losses": 65,
+      "bets": 266,
+      "wins": 148,
+      "losses": 118,
       "pushes": 0,
-      "hitRate": 0.5963,
-      "unitsProfit": 22.2727,
-      "roi": 0.1383
+      "hitRate": 0.5564,
+      "unitsProfit": 16.5455,
+      "roi": 0.0622
     },
     "NBA:points": {
-      "bets": 199,
-      "wins": 108,
-      "losses": 91,
+      "bets": 284,
+      "wins": 158,
+      "losses": 126,
       "pushes": 0,
-      "hitRate": 0.5427,
-      "unitsProfit": 7.1818,
-      "roi": 0.0361
+      "hitRate": 0.5563,
+      "unitsProfit": 17.6364,
+      "roi": 0.0621
     },
     "NBA:rebounds": {
-      "bets": 179,
-      "wins": 104,
-      "losses": 75,
+      "bets": 266,
+      "wins": 157,
+      "losses": 109,
       "pushes": 0,
-      "hitRate": 0.581,
-      "unitsProfit": 19.5455,
-      "roi": 0.1092
+      "hitRate": 0.5902,
+      "unitsProfit": 33.7273,
+      "roi": 0.1268
     },
     "NBA:threes": {
-      "bets": 257,
-      "wins": 152,
-      "losses": 105,
+      "bets": 397,
+      "wins": 238,
+      "losses": 159,
       "pushes": 0,
-      "hitRate": 0.5914,
-      "unitsProfit": 33.1818,
-      "roi": 0.1291
+      "hitRate": 0.5995,
+      "unitsProfit": 57.3636,
+      "roi": 0.1445
     },
     "NFL:completions": {
       "bets": 3,
@@ -131,41 +131,41 @@
       "roi": 0.1455
     },
     "NHL:assists": {
-      "bets": 538,
-      "wins": 287,
-      "losses": 251,
+      "bets": 373,
+      "wins": 196,
+      "losses": 177,
       "pushes": 0,
-      "hitRate": 0.5335,
-      "unitsProfit": 9.9091,
-      "roi": 0.0184
+      "hitRate": 0.5255,
+      "unitsProfit": 1.1818,
+      "roi": 0.0032
     },
     "NHL:goals": {
-      "bets": 57,
+      "bets": 48,
       "wins": 20,
-      "losses": 37,
+      "losses": 28,
       "pushes": 0,
-      "hitRate": 0.3509,
-      "unitsProfit": -18.8182,
-      "roi": -0.3301
+      "hitRate": 0.4167,
+      "unitsProfit": -9.8182,
+      "roi": -0.2045
     },
     "NHL:points": {
-      "bets": 1481,
-      "wins": 947,
-      "losses": 534,
+      "bets": 998,
+      "wins": 625,
+      "losses": 373,
       "pushes": 0,
-      "hitRate": 0.6394,
-      "unitsProfit": 326.9091,
-      "roi": 0.2207
+      "hitRate": 0.6263,
+      "unitsProfit": 195.1818,
+      "roi": 0.1956
     },
     "NHL:sog": {
-      "bets": 1007,
-      "wins": 603,
-      "losses": 404,
+      "bets": 720,
+      "wins": 443,
+      "losses": 277,
       "pushes": 0,
-      "hitRate": 0.5988,
-      "unitsProfit": 144.1818,
-      "roi": 0.1432
+      "hitRate": 0.6153,
+      "unitsProfit": 125.7273,
+      "roi": 0.1746
     }
   },
-  "generatedAt": "2026-12-22T03:25:44Z"
+  "generatedAt": "2026-12-22T10:37:32Z"
 }
