@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-23T03:01:19Z",
-  "updatedAtCt": "Dec 22, 9:01 PM CT",
+  "updatedAt": "2026-12-23T10:37:11Z",
+  "updatedAtCt": "Dec 23, 4:37 AM CT",
   "source": "ESPN public injury and news feeds",
   "sports": {
     "NBA": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-23T03:01:19Z",
-      "updatedAtCt": "Dec 22, 9:01 PM CT",
+      "updatedAt": "2026-12-23T10:37:11Z",
+      "updatedAtCt": "Dec 23, 4:37 AM CT",
       "note": null,
       "injuries": [
         {
@@ -1183,125 +1183,125 @@
       ],
       "headlines": [
         {
-          "id": "headline-50862454",
-          "headline": "Dunk the Halls with the Spurs and Knicks on Christmas Day",
+          "id": "headline-50865327",
+          "headline": "Los Angeles faces Golden State, aims to break home losing streak",
+          "blurb": "Golden State Warriors (15-14, 10th in the Western Conference) vs. Los Angeles Clippers (5-23, 14th in the Western Conference)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/preview?gameId=401910186",
+          "published": "2026-12-23T07:43:36Z",
+          "timeCt": "Wed 1:43 AM CT"
+        },
+        {
+          "id": "headline-50865326",
+          "headline": "Flagg, Mavericks take on the Kings",
+          "blurb": "Dallas Mavericks (17-11, sixth in the Western Conference) vs. Sacramento Kings (4-24, 15th in the Western Conference)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/preview?gameId=401910185",
+          "published": "2026-12-23T07:43:35Z",
+          "timeCt": "Wed 1:43 AM CT"
+        },
+        {
+          "id": "headline-50865295",
+          "headline": "Cleveland takes on Washington for conference matchup",
+          "blurb": "Cleveland Cavaliers (13-17, eighth in the Eastern Conference) vs. Washington Wizards (11-19, 13th in the Eastern Conference)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/preview?gameId=401910174",
+          "published": "2026-12-23T07:40:36Z",
+          "timeCt": "Wed 1:40 AM CT"
+        },
+        {
+          "id": "headline-50865294",
+          "headline": "Memphis hosts Toronto after Quickley's 40-point game",
+          "blurb": "Toronto Raptors (12-17, ninth in the Eastern Conference) vs. Memphis Grizzlies (20-11, fifth in the Western Conference)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/preview?gameId=401910180",
+          "published": "2026-12-23T07:40:35Z",
+          "timeCt": "Wed 1:40 AM CT"
+        },
+        {
+          "id": "headline-50865293",
+          "headline": "Daniels, Hawks to host Thompson and the Pistons",
+          "blurb": "Detroit Pistons (17-12, fifth in the Eastern Conference) vs. Atlanta Hawks (17-11, fourth in the Eastern Conference)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/preview?gameId=401910172",
+          "published": "2026-12-23T07:40:34Z",
+          "timeCt": "Wed 1:40 AM CT"
+        },
+        {
+          "id": "headline-50865292",
+          "headline": "New Orleans hosts Oklahoma City on 8-game home slide",
+          "blurb": "Oklahoma City Thunder (15-14, ninth in the Western Conference) vs. New Orleans Pelicans (8-23, 12th in the Western Conference)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/preview?gameId=401910182",
+          "published": "2026-12-23T07:40:32Z",
+          "timeCt": "Wed 1:40 AM CT"
+        },
+        {
+          "id": "headline-50865151",
+          "headline": "Cooper Flagg has 29 points to lead Mavericks past Warriors without Curry",
+          "blurb": "Cooper Flagg had 29 points, seven rebounds and seven assists a day after celebrating his 20th birthday, Zaccharie Risacher scored 20, and the Dallas Mavericks beat the…",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401910171",
+          "published": "2026-12-23T06:57:47Z",
+          "timeCt": "Wed 12:57 AM CT"
+        },
+        {
+          "id": "headline-50865072",
+          "headline": "Dallas Mavericks vs. Golden State Warriors: Game Highlights",
           "blurb": null,
           "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50862454/dunk-halls-spurs-knicks-christmas-day",
-          "published": "2026-12-22T23:26:27Z",
-          "timeCt": "Tue 5:26 PM CT"
+          "url": "https://www.espn.com/video/clip/_/id/50865072/game-highlights",
+          "published": "2026-12-23T06:04:10Z",
+          "timeCt": "Wed 12:04 AM CT"
         },
         {
-          "id": "headline-50862295",
-          "headline": "Bucks fire GM Jon Horst in wake of suspension over Gary Trent Jr. deal",
-          "blurb": "The Milwaukee Bucks fired general manager Jon Horst on Tuesday in the wake of his suspension by the NBA for a deal that intended to circumvent the salary cap.",
+          "id": "headline-50864519",
+          "headline": "Pistons beat the Thunder 127-117 in a matchup of short-handed teams",
+          "blurb": "Duncan Robinson scored 22 points, Daniss Jenkins had 21 and the Detroit Pistons beat the Oklahoma City Thunder 127-117 on Tuesday night in a matchup of short-handed teams.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50862295/bucks-fire-gm-horst-wake-suspension-trent-deal",
-          "published": "2026-12-23T02:34:20Z",
-          "timeCt": "Tue 8:34 PM CT"
+          "url": "https://www.espn.com/nba/recap?gameId=401910170",
+          "published": "2026-12-23T04:18:32Z",
+          "timeCt": "Tue 10:18 PM CT"
         },
         {
-          "id": "headline-50862122",
-          "headline": "76ers, already without Joel Embiid, rule LeBron James out Wednesday vs. Rockets",
-          "blurb": "The 76ers, who were already going to be without Joel Embiid, have now ruled LeBron James out for Wednesday night's game against the Rockets.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50862122/76ers-already-embiid-rule-lebron-vs-rockets",
-          "published": "2026-12-22T23:14:31Z",
-          "timeCt": "Tue 5:14 PM CT"
-        },
-        {
-          "id": "headline-50862104",
-          "headline": "NBA owners unanimously approve Las Vegas expansion team",
-          "blurb": "The NBA board of governors voted unanimously to award an expansion team in Las Vegas to Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, for what sources said is…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50862104/nba-owners-unanimously-approve-las-vegas-expansion-team",
-          "published": "2026-12-23T00:26:09Z",
-          "timeCt": "Tue 6:26 PM CT"
-        },
-        {
-          "id": "headline-50801947",
-          "headline": "FAQ: Everything we know about Vegas and Seattle expansion, plus NBA's next steps",
-          "blurb": "The NBA is nearing official expansion into Las Vegas and Seattle. Here's what that means for the league and cities involved.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50801947/expansion-las-vegas-seattle-ownership-updates",
-          "published": "2026-12-22T22:37:37Z",
-          "timeCt": "Tue 4:37 PM CT"
-        },
-        {
-          "id": "headline-50028196",
-          "headline": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-          "blurb": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-          "published": "2026-12-22T22:39:58Z",
-          "timeCt": "Tue 4:39 PM CT"
-        },
-        {
-          "id": "headline-50861798",
-          "headline": "Windy: Bucks facing brutal future after cap circumvention punishment",
+          "id": "headline-50864388",
+          "headline": "Detroit Pistons vs. Oklahoma City Thunder: Game Highlights",
           "blurb": null,
           "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50861798/bucks-facing-brutal-future-cap-circumvention-punishment",
-          "published": "2026-12-22T21:57:04Z",
-          "timeCt": "Tue 3:57 PM CT"
+          "url": "https://www.espn.com/video/clip/_/id/50864388/game-highlights",
+          "published": "2026-12-23T03:53:03Z",
+          "timeCt": "Tue 9:53 PM CT"
         },
         {
-          "id": "headline-50861200",
-          "headline": "Where to watch 2026 NBA 'Dunk the Halls' Christmas game",
-          "blurb": "Here's what to know about the animated showdown between the Knicks and Spurs.",
+          "id": "headline-50864101",
+          "headline": "Dybantsa and George each score 23 points as the Wizards beat the Raptors 109-102",
+          "blurb": "AJ Dybantsa and Kyshawn George each scored 23 points, and the Washington Wizards beat the Toronto Raptors 109-102 on Tuesday night.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50861200/where-watch-2026-nba-dunk-halls-christmas-game",
-          "published": "2026-12-22T21:19:29Z",
-          "timeCt": "Tue 3:19 PM CT"
+          "url": "https://www.espn.com/nba/recap?gameId=401910169",
+          "published": "2026-12-23T03:13:33Z",
+          "timeCt": "Tue 9:13 PM CT"
         },
         {
-          "id": "headline-50861397",
-          "headline": "Warriors to sit Stephen Curry, Draymond Green, Al Horford vs. Mavericks",
-          "blurb": "The Warriors will rest veterans Stephen Curry, Draymond Green and Al Horford against the Mavericks on Tuesday night on the front side of back-to-back games.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50861397/warriors-sit-curry-green-horford-tuesday-vs-mavericks",
-          "published": "2026-12-23T02:29:29Z",
-          "timeCt": "Tue 8:29 PM CT"
-        },
-        {
-          "id": "headline-50861368",
-          "headline": "A declaration of war on this new burgeoning Future's League' - Windy on Nike/KD split 😳",
-          "blurb": "Shams Charania, Brian Windhorst, Tim MacMahon, Chiney Ogwumike and Vince Goodwill join Vanessa Richardson on NBA Today to discuss some of the biggest storylines around the…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50861368/a-declaration-war-new-burgeoning-future-league-windy-nike-kd-split",
-          "published": "2026-12-22T21:35:12Z",
-          "timeCt": "Tue 3:35 PM CT"
-        },
-        {
-          "id": "headline-50860945",
-          "headline": "Brian Windhorst: Derrick Rose will have a lot of traction in HOF discussions",
+          "id": "headline-50864032",
+          "headline": "Toronto Raptors vs. Washington Wizards: Game Highlights",
           "blurb": null,
           "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50860945/derrick-rose-lot-traction-hof-discussions",
-          "published": "2026-12-22T20:23:12Z",
-          "timeCt": "Tue 2:23 PM CT"
-        },
-        {
-          "id": "headline-50860920",
-          "headline": "Diana Taurasi, Derrick Rose among 1st-time Hall of Fame candidates",
-          "blurb": "Former No. 1 overall picks and league MVPs Diana Taurasi and Derrick Rose headline the list of first-time candidates for the Basketball Hall of Fame.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50860920/diana-taurasi-derrick-rose-1st-naismith-hof-candidates",
-          "published": "2026-12-22T22:52:48Z",
-          "timeCt": "Tue 4:52 PM CT"
+          "url": "https://www.espn.com/video/clip/_/id/50864032/game-highlights",
+          "published": "2026-12-23T03:06:11Z",
+          "timeCt": "Tue 9:06 PM CT"
         }
       ]
     },
     "NHL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-23T03:01:19Z",
-      "updatedAtCt": "Dec 22, 9:01 PM CT",
+      "updatedAt": "2026-12-23T10:37:11Z",
+      "updatedAtCt": "Dec 23, 4:37 AM CT",
       "note": null,
       "injuries": [
         {
-          "id": "injury-nhl-ana-jeffmalott",
-          "team": "ANA",
+          "id": "injury-nhl-anaheimducks-jeffmalott",
+          "team": "",
           "teamName": "Anaheim Ducks",
           "player": "Jeff Malott",
           "status": "IR",
@@ -1310,8 +1310,8 @@
           "updatedCt": "Thu 3:16 PM CT"
         },
         {
-          "id": "injury-nhl-ana-timwashe",
-          "team": "ANA",
+          "id": "injury-nhl-anaheimducks-timwashe",
+          "team": "",
           "teamName": "Anaheim Ducks",
           "player": "Tim Washe",
           "status": "IR",
@@ -1320,8 +1320,8 @@
           "updatedCt": "Wed 3:09 PM CT"
         },
         {
-          "id": "injury-nhl-ana-troyterry",
-          "team": "ANA",
+          "id": "injury-nhl-anaheimducks-troyterry",
+          "team": "",
           "teamName": "Anaheim Ducks",
           "player": "Troy Terry",
           "status": "Out",
@@ -1330,8 +1330,8 @@
           "updatedCt": "Thu 1:18 PM CT"
         },
         {
-          "id": "injury-nhl-bos-eliaslindholm",
-          "team": "BOS",
+          "id": "injury-nhl-bostonbruins-eliaslindholm",
+          "team": "",
           "teamName": "Boston Bruins",
           "player": "Elias Lindholm",
           "status": "IR",
@@ -1340,8 +1340,8 @@
           "updatedCt": "Tue 1:48 PM CT"
         },
         {
-          "id": "injury-nhl-bos-hampuslindholm",
-          "team": "BOS",
+          "id": "injury-nhl-bostonbruins-hampuslindholm",
+          "team": "",
           "teamName": "Boston Bruins",
           "player": "Hampus Lindholm",
           "status": "IR",
@@ -1350,8 +1350,8 @@
           "updatedCt": "Thu 1:34 PM CT"
         },
         {
-          "id": "injury-nhl-bos-nikitazadorov",
-          "team": "BOS",
+          "id": "injury-nhl-bostonbruins-nikitazadorov",
+          "team": "",
           "teamName": "Boston Bruins",
           "player": "Nikita Zadorov",
           "status": "IR",
@@ -1360,8 +1360,8 @@
           "updatedCt": "Sat 4:18 PM CT"
         },
         {
-          "id": "injury-nhl-bos-willborgen",
-          "team": "BOS",
+          "id": "injury-nhl-bostonbruins-willborgen",
+          "team": "",
           "teamName": "Boston Bruins",
           "player": "Will Borgen",
           "status": "Out",
@@ -1370,8 +1370,8 @@
           "updatedCt": "Sun 11:06 AM CT"
         },
         {
-          "id": "injury-nhl-buf-jasonzucker",
-          "team": "BUF",
+          "id": "injury-nhl-buffalosabres-jasonzucker",
+          "team": "",
           "teamName": "Buffalo Sabres",
           "player": "Jason Zucker",
           "status": "IR",
@@ -1380,8 +1380,8 @@
           "updatedCt": "Sun 1:35 PM CT"
         },
         {
-          "id": "injury-nhl-buf-jirikulich",
-          "team": "BUF",
+          "id": "injury-nhl-buffalosabres-jirikulich",
+          "team": "",
           "teamName": "Buffalo Sabres",
           "player": "Jiri Kulich",
           "status": "Out",
@@ -1390,18 +1390,8 @@
           "updatedCt": "Tue 11:26 AM CT"
         },
         {
-          "id": "injury-nhl-buf-mattgrzelcyk",
-          "team": "BUF",
-          "teamName": "Buffalo Sabres",
-          "player": "Matt Grzelcyk",
-          "status": "IR",
-          "injury": "Lower Body",
-          "updated": "2026-10-13T20:51Z",
-          "updatedCt": "Tue 3:51 PM CT"
-        },
-        {
-          "id": "injury-nhl-buf-mattiassamuelsson",
-          "team": "BUF",
+          "id": "injury-nhl-buffalosabres-mattiassamuelsson",
+          "team": "",
           "teamName": "Buffalo Sabres",
           "player": "Mattias Samuelsson",
           "status": "IR",
@@ -1410,8 +1400,8 @@
           "updatedCt": "Fri 10:21 AM CT"
         },
         {
-          "id": "injury-nhl-buf-noahostlund",
-          "team": "BUF",
+          "id": "injury-nhl-buffalosabres-noahostlund",
+          "team": "",
           "teamName": "Buffalo Sabres",
           "player": "Noah Ostlund",
           "status": "IR",
@@ -1420,8 +1410,8 @@
           "updatedCt": "Fri 10:20 AM CT"
         },
         {
-          "id": "injury-nhl-buf-ukkopekkaluukkonen",
-          "team": "BUF",
+          "id": "injury-nhl-buffalosabres-ukkopekkaluukkonen",
+          "team": "",
           "teamName": "Buffalo Sabres",
           "player": "Ukko-Pekka Luukkonen",
           "status": "Out",
@@ -1430,8 +1420,8 @@
           "updatedCt": "Tue 11:21 AM CT"
         },
         {
-          "id": "injury-nhl-cgy-brennanothmann",
-          "team": "CGY",
+          "id": "injury-nhl-calgaryflames-brennanothmann",
+          "team": "",
           "teamName": "Calgary Flames",
           "player": "Brennan Othmann",
           "status": "IR",
@@ -1440,8 +1430,8 @@
           "updatedCt": "Mon 1:33 PM CT"
         },
         {
-          "id": "injury-nhl-cgy-kevinbahl",
-          "team": "CGY",
+          "id": "injury-nhl-calgaryflames-kevinbahl",
+          "team": "",
           "teamName": "Calgary Flames",
           "player": "Kevin Bahl",
           "status": "IR",
@@ -1450,8 +1440,8 @@
           "updatedCt": "Sun 10:17 AM CT"
         },
         {
-          "id": "injury-nhl-cgy-zayneparekh",
-          "team": "CGY",
+          "id": "injury-nhl-calgaryflames-zayneparekh",
+          "team": "",
           "teamName": "Calgary Flames",
           "player": "Zayne Parekh",
           "status": "Out",
@@ -1460,8 +1450,8 @@
           "updatedCt": "Tue 12:50 PM CT"
         },
         {
-          "id": "injury-nhl-chi-bowenbyram",
-          "team": "CHI",
+          "id": "injury-nhl-chicagoblackhawks-bowenbyram",
+          "team": "",
           "teamName": "Chicago Blackhawks",
           "player": "Bowen Byram",
           "status": "IR",
@@ -1470,8 +1460,8 @@
           "updatedCt": "Sat 9:03 AM CT"
         },
         {
-          "id": "injury-nhl-chi-connorbedard",
-          "team": "CHI",
+          "id": "injury-nhl-chicagoblackhawks-connorbedard",
+          "team": "",
           "teamName": "Chicago Blackhawks",
           "player": "Connor Bedard",
           "status": "IR",
@@ -1480,8 +1470,8 @@
           "updatedCt": "Mon 8:56 PM CT"
         },
         {
-          "id": "injury-nhl-chi-patrickkane",
-          "team": "CHI",
+          "id": "injury-nhl-chicagoblackhawks-patrickkane",
+          "team": "",
           "teamName": "Chicago Blackhawks",
           "player": "Patrick Kane",
           "status": "IR",
@@ -1490,8 +1480,8 @@
           "updatedCt": "Sat 9:07 AM CT"
         },
         {
-          "id": "injury-nhl-chi-spencerknight",
-          "team": "CHI",
+          "id": "injury-nhl-chicagoblackhawks-spencerknight",
+          "team": "",
           "teamName": "Chicago Blackhawks",
           "player": "Spencer Knight",
           "status": "Out",
@@ -1500,8 +1490,8 @@
           "updatedCt": "Sun 6:13 AM CT"
         },
         {
-          "id": "injury-nhl-col-joshmanson",
-          "team": "COL",
+          "id": "injury-nhl-coloradoavalanche-joshmanson",
+          "team": "",
           "teamName": "Colorado Avalanche",
           "player": "Josh Manson",
           "status": "IR",
@@ -1510,8 +1500,8 @@
           "updatedCt": "Tue 7:59 PM CT"
         },
         {
-          "id": "injury-nhl-col-loganoconnor",
-          "team": "COL",
+          "id": "injury-nhl-coloradoavalanche-loganoconnor",
+          "team": "",
           "teamName": "Colorado Avalanche",
           "player": "Logan O'Connor",
           "status": "Out",
@@ -1520,8 +1510,8 @@
           "updatedCt": "Wed 12:36 PM CT"
         },
         {
-          "id": "injury-nhl-col-mackenzieblackwood",
-          "team": "COL",
+          "id": "injury-nhl-coloradoavalanche-mackenzieblackwood",
+          "team": "",
           "teamName": "Colorado Avalanche",
           "player": "Mackenzie Blackwood",
           "status": "Out",
@@ -1530,8 +1520,8 @@
           "updatedCt": "Fri 12:47 PM CT"
         },
         {
-          "id": "injury-nhl-col-trentminer",
-          "team": "COL",
+          "id": "injury-nhl-coloradoavalanche-trentminer",
+          "team": "",
           "teamName": "Colorado Avalanche",
           "player": "Trent Miner",
           "status": "Out",
@@ -1540,8 +1530,8 @@
           "updatedCt": "Wed 8:01 PM CT"
         },
         {
-          "id": "injury-nhl-cbj-dmitrivoronkov",
-          "team": "CBJ",
+          "id": "injury-nhl-columbusbluejackets-dmitrivoronkov",
+          "team": "",
           "teamName": "Columbus Blue Jackets",
           "player": "Dmitri Voronkov",
           "status": "Day-to-day",
@@ -1550,8 +1540,8 @@
           "updatedCt": "Tue 8:00 PM CT"
         },
         {
-          "id": "injury-nhl-dal-jasonrobertson",
-          "team": "DAL",
+          "id": "injury-nhl-dallasstars-jasonrobertson",
+          "team": "",
           "teamName": "Dallas Stars",
           "player": "Jason Robertson",
           "status": "Day-to-day",
@@ -1560,8 +1550,8 @@
           "updatedCt": "Tue 8:18 PM CT"
         },
         {
-          "id": "injury-nhl-dal-mattduchene",
-          "team": "DAL",
+          "id": "injury-nhl-dallasstars-mattduchene",
+          "team": "",
           "teamName": "Dallas Stars",
           "player": "Matt Duchene",
           "status": "IR",
@@ -1570,8 +1560,8 @@
           "updatedCt": "Mon 12:34 PM CT"
         },
         {
-          "id": "injury-nhl-dal-mikkorantanen",
-          "team": "DAL",
+          "id": "injury-nhl-dallasstars-mikkorantanen",
+          "team": "",
           "teamName": "Dallas Stars",
           "player": "Mikko Rantanen",
           "status": "IR",
@@ -1580,8 +1570,8 @@
           "updatedCt": "Sun 11:25 AM CT"
         },
         {
-          "id": "injury-nhl-dal-radekfaksa",
-          "team": "DAL",
+          "id": "injury-nhl-dallasstars-radekfaksa",
+          "team": "",
           "teamName": "Dallas Stars",
           "player": "Radek Faksa",
           "status": "IR",
@@ -1590,8 +1580,8 @@
           "updatedCt": "Mon 12:34 PM CT"
         },
         {
-          "id": "injury-nhl-dal-tylerseguin",
-          "team": "DAL",
+          "id": "injury-nhl-dallasstars-tylerseguin",
+          "team": "",
           "teamName": "Dallas Stars",
           "player": "Tyler Seguin",
           "status": "IR",
@@ -1600,8 +1590,8 @@
           "updatedCt": "Tue 11:35 AM CT"
         },
         {
-          "id": "injury-nhl-det-benchiarot",
-          "team": "DET",
+          "id": "injury-nhl-detroitredwings-benchiarot",
+          "team": "",
           "teamName": "Detroit Red Wings",
           "player": "Ben Chiarot",
           "status": "Out",
@@ -1610,8 +1600,8 @@
           "updatedCt": "Tue 12:33 PM CT"
         },
         {
-          "id": "injury-nhl-det-masonappleton",
-          "team": "DET",
+          "id": "injury-nhl-detroitredwings-masonappleton",
+          "team": "",
           "teamName": "Detroit Red Wings",
           "player": "Mason Appleton",
           "status": "IR",
@@ -1620,8 +1610,8 @@
           "updatedCt": "Fri 9:26 PM CT"
         },
         {
-          "id": "injury-nhl-det-sammontembeault",
-          "team": "DET",
+          "id": "injury-nhl-detroitredwings-sammontembeault",
+          "team": "",
           "teamName": "Detroit Red Wings",
           "player": "Sam Montembeault",
           "status": "IR",
@@ -1630,8 +1620,8 @@
           "updatedCt": "Thu 8:30 AM CT"
         },
         {
-          "id": "injury-nhl-edm-filiphallander",
-          "team": "EDM",
+          "id": "injury-nhl-edmontonoilers-filiphallander",
+          "team": "",
           "teamName": "Edmonton Oilers",
           "player": "Filip Hallander",
           "status": "IR",
@@ -1640,8 +1630,8 @@
           "updatedCt": "Sat 4:36 PM CT"
         },
         {
-          "id": "injury-nhl-edm-frederikandersen",
-          "team": "EDM",
+          "id": "injury-nhl-edmontonoilers-frederikandersen",
+          "team": "",
           "teamName": "Edmonton Oilers",
           "player": "Frederik Andersen",
           "status": "IR",
@@ -1650,8 +1640,8 @@
           "updatedCt": "Wed 5:07 PM CT"
         },
         {
-          "id": "injury-nhl-edm-shakirmukhamadullin",
-          "team": "EDM",
+          "id": "injury-nhl-edmontonoilers-shakirmukhamadullin",
+          "team": "",
           "teamName": "Edmonton Oilers",
           "player": "Shakir Mukhamadullin",
           "status": "Day-to-day",
@@ -1660,8 +1650,8 @@
           "updatedCt": "Sun 11:17 PM CT"
         },
         {
-          "id": "injury-nhl-edm-trentfrederic",
-          "team": "EDM",
+          "id": "injury-nhl-edmontonoilers-trentfrederic",
+          "team": "",
           "teamName": "Edmonton Oilers",
           "player": "Trent Frederic",
           "status": "IR",
@@ -1670,8 +1660,8 @@
           "updatedCt": "Thu 2:50 PM CT"
         },
         {
-          "id": "injury-nhl-edm-zachhyman",
-          "team": "EDM",
+          "id": "injury-nhl-edmontonoilers-zachhyman",
+          "team": "",
           "teamName": "Edmonton Oilers",
           "player": "Zach Hyman",
           "status": "IR",
@@ -1680,18 +1670,8 @@
           "updatedCt": "Sat 10:23 AM CT"
         },
         {
-          "id": "injury-nhl-fla-jonahgadjovich",
-          "team": "FLA",
-          "teamName": "Florida Panthers",
-          "player": "Jonah Gadjovich",
-          "status": "IR",
-          "injury": "Neck Surgery",
-          "updated": "2026-11-19T16:20Z",
-          "updatedCt": "Thu 10:20 AM CT"
-        },
-        {
-          "id": "injury-nhl-lak-darcykuemper",
-          "team": "LAK",
+          "id": "injury-nhl-losangeleskings-darcykuemper",
+          "team": "",
           "teamName": "Los Angeles Kings",
           "player": "Darcy Kuemper",
           "status": "IR",
@@ -1700,8 +1680,8 @@
           "updatedCt": "Fri 1:06 PM CT"
         },
         {
-          "id": "injury-nhl-lak-kevinfiala",
-          "team": "LAK",
+          "id": "injury-nhl-losangeleskings-kevinfiala",
+          "team": "",
           "teamName": "Los Angeles Kings",
           "player": "Kevin Fiala",
           "status": "Out",
@@ -1710,8 +1690,8 @@
           "updatedCt": "Tue 11:51 AM CT"
         },
         {
-          "id": "injury-nhl-min-yakovtrenin",
-          "team": "MIN",
+          "id": "injury-nhl-minnesotawild-yakovtrenin",
+          "team": "",
           "teamName": "Minnesota Wild",
           "player": "Yakov Trenin",
           "status": "IR",
@@ -1720,9 +1700,9 @@
           "updatedCt": "Sat 2:33 PM CT"
         },
         {
-          "id": "injury-nhl-mtl-ivandemidov",
-          "team": "MTL",
-          "teamName": "Montréal Canadiens",
+          "id": "injury-nhl-montrealcanadiens-ivandemidov",
+          "team": "",
+          "teamName": "Montreal Canadiens",
           "player": "Ivan Demidov",
           "status": "Out",
           "injury": "Undisclosed",
@@ -1730,9 +1710,9 @@
           "updatedCt": "Thu 12:27 PM CT"
         },
         {
-          "id": "injury-nhl-mtl-kaidenguhle",
-          "team": "MTL",
-          "teamName": "Montréal Canadiens",
+          "id": "injury-nhl-montrealcanadiens-kaidenguhle",
+          "team": "",
+          "teamName": "Montreal Canadiens",
           "player": "Kaiden Guhle",
           "status": "IR",
           "injury": "Upper Body",
@@ -1740,8 +1720,8 @@
           "updatedCt": "Thu 11:46 AM CT"
         },
         {
-          "id": "injury-nhl-njd-brettpesce",
-          "team": "NJD",
+          "id": "injury-nhl-newjerseydevils-brettpesce",
+          "team": "",
           "teamName": "New Jersey Devils",
           "player": "Brett Pesce",
           "status": "IR",
@@ -1750,8 +1730,8 @@
           "updatedCt": "Fri 4:30 PM CT"
         },
         {
-          "id": "injury-nhl-njd-johnathankovacevic",
-          "team": "NJD",
+          "id": "injury-nhl-newjerseydevils-johnathankovacevic",
+          "team": "",
           "teamName": "New Jersey Devils",
           "player": "Johnathan Kovacevic",
           "status": "IR",
@@ -1760,18 +1740,8 @@
           "updatedCt": "Fri 11:06 AM CT"
         },
         {
-          "id": "injury-nhl-nyi-alexanderromanov",
-          "team": "NYI",
-          "teamName": "New York Islanders",
-          "player": "Alexander Romanov",
-          "status": "IR",
-          "injury": "Knee Surgery",
-          "updated": "2026-10-19T13:56Z",
-          "updatedCt": "Mon 8:56 AM CT"
-        },
-        {
-          "id": "injury-nhl-nyi-anthonyduclair",
-          "team": "NYI",
+          "id": "injury-nhl-newyorkislanders-anthonyduclair",
+          "team": "",
           "teamName": "New York Islanders",
           "player": "Anthony Duclair",
           "status": "IR",
@@ -1780,8 +1750,8 @@
           "updatedCt": "Sun 6:38 PM CT"
         },
         {
-          "id": "injury-nhl-nyi-bohorvat",
-          "team": "NYI",
+          "id": "injury-nhl-newyorkislanders-bohorvat",
+          "team": "",
           "teamName": "New York Islanders",
           "player": "Bo Horvat",
           "status": "IR",
@@ -1790,8 +1760,8 @@
           "updatedCt": "Mon 10:36 AM CT"
         },
         {
-          "id": "injury-nhl-nyi-ilyasorokin",
-          "team": "NYI",
+          "id": "injury-nhl-newyorkislanders-ilyasorokin",
+          "team": "",
           "teamName": "New York Islanders",
           "player": "Ilya Sorokin",
           "status": "Out",
@@ -1800,8 +1770,8 @@
           "updatedCt": "Tue 10:03 AM CT"
         },
         {
-          "id": "injury-nhl-nyi-kylepalmieri",
-          "team": "NYI",
+          "id": "injury-nhl-newyorkislanders-kylepalmieri",
+          "team": "",
           "teamName": "New York Islanders",
           "player": "Kyle Palmieri",
           "status": "IR",
@@ -1810,8 +1780,8 @@
           "updatedCt": "Fri 9:49 AM CT"
         },
         {
-          "id": "injury-nhl-nyi-mitchellchaffee",
-          "team": "NYI",
+          "id": "injury-nhl-newyorkislanders-mitchellchaffee",
+          "team": "",
           "teamName": "New York Islanders",
           "player": "Mitchell Chaffee",
           "status": "Out",
@@ -1820,8 +1790,8 @@
           "updatedCt": "Sun 6:03 PM CT"
         },
         {
-          "id": "injury-nhl-nyi-ryanpulock",
-          "team": "NYI",
+          "id": "injury-nhl-newyorkislanders-ryanpulock",
+          "team": "",
           "teamName": "New York Islanders",
           "player": "Ryan Pulock",
           "status": "IR",
@@ -1830,8 +1800,8 @@
           "updatedCt": "Sat 12:35 PM CT"
         },
         {
-          "id": "injury-nhl-nyr-aidanthompson",
-          "team": "NYR",
+          "id": "injury-nhl-newyorkrangers-aidanthompson",
+          "team": "",
           "teamName": "New York Rangers",
           "player": "Aidan Thompson",
           "status": "IR",
@@ -1840,8 +1810,8 @@
           "updatedCt": "Tue 11:39 AM CT"
         },
         {
-          "id": "injury-nhl-nyr-albertssmits",
-          "team": "NYR",
+          "id": "injury-nhl-newyorkrangers-albertssmits",
+          "team": "",
           "teamName": "New York Rangers",
           "player": "Alberts Smits",
           "status": "IR",
@@ -1850,8 +1820,8 @@
           "updatedCt": "Sat 10:18 AM CT"
         },
         {
-          "id": "injury-nhl-nyr-eelitolvanen",
-          "team": "NYR",
+          "id": "injury-nhl-newyorkrangers-eelitolvanen",
+          "team": "",
           "teamName": "New York Rangers",
           "player": "Eeli Tolvanen",
           "status": "IR",
@@ -1860,38 +1830,8 @@
           "updatedCt": "Thu 12:18 PM CT"
         },
         {
-          "id": "injury-nhl-nyr-igorshesterkin",
-          "team": "NYR",
-          "teamName": "New York Rangers",
-          "player": "Igor Shesterkin",
-          "status": "IR",
-          "injury": "Knee Surgery",
-          "updated": "2026-10-11T21:06Z",
-          "updatedCt": "Sun 4:06 PM CT"
-        },
-        {
-          "id": "injury-nhl-nyr-joeveleno",
-          "team": "NYR",
-          "teamName": "New York Rangers",
-          "player": "Joe Veleno",
-          "status": "IR",
-          "injury": "Lower Body",
-          "updated": "2026-11-20T16:23Z",
-          "updatedCt": "Fri 10:23 AM CT"
-        },
-        {
-          "id": "injury-nhl-nyr-oliverbjorkstrand",
-          "team": "NYR",
-          "teamName": "New York Rangers",
-          "player": "Oliver Bjorkstrand",
-          "status": "IR",
-          "injury": "Upper Body",
-          "updated": "2026-11-21T16:33Z",
-          "updatedCt": "Sat 10:33 AM CT"
-        },
-        {
-          "id": "injury-nhl-ott-warrenfoegele",
-          "team": "OTT",
+          "id": "injury-nhl-ottawasenators-warrenfoegele",
+          "team": "",
           "teamName": "Ottawa Senators",
           "player": "Warren Foegele",
           "status": "IR",
@@ -1900,8 +1840,8 @@
           "updatedCt": "Mon 4:09 PM CT"
         },
         {
-          "id": "injury-nhl-ott-williameklund",
-          "team": "OTT",
+          "id": "injury-nhl-ottawasenators-williameklund",
+          "team": "",
           "teamName": "Ottawa Senators",
           "player": "William Eklund",
           "status": "IR",
@@ -1910,8 +1850,8 @@
           "updatedCt": "Fri 8:15 AM CT"
         },
         {
-          "id": "injury-nhl-phi-danvladar",
-          "team": "PHI",
+          "id": "injury-nhl-philadelphiaflyers-danvladar",
+          "team": "",
           "teamName": "Philadelphia Flyers",
           "player": "Dan Vladar",
           "status": "IR",
@@ -1920,8 +1860,8 @@
           "updatedCt": "Mon 10:44 AM CT"
         },
         {
-          "id": "injury-nhl-phi-matveimichkov",
-          "team": "PHI",
+          "id": "injury-nhl-philadelphiaflyers-matveimichkov",
+          "team": "",
           "teamName": "Philadelphia Flyers",
           "player": "Matvei Michkov",
           "status": "Day-to-day",
@@ -1930,18 +1870,8 @@
           "updatedCt": "Tue 7:31 AM CT"
         },
         {
-          "id": "injury-nhl-phi-nikitagrebenkin",
-          "team": "PHI",
-          "teamName": "Philadelphia Flyers",
-          "player": "Nikita Grebenkin",
-          "status": "IR",
-          "injury": "Back",
-          "updated": "2026-10-10T16:58Z",
-          "updatedCt": "Sat 11:58 AM CT"
-        },
-        {
-          "id": "injury-nhl-phi-owentippett",
-          "team": "PHI",
+          "id": "injury-nhl-philadelphiaflyers-owentippett",
+          "team": "",
           "teamName": "Philadelphia Flyers",
           "player": "Owen Tippett",
           "status": "IR",
@@ -1950,8 +1880,8 @@
           "updatedCt": "Tue 2:22 PM CT"
         },
         {
-          "id": "injury-nhl-pit-blakelizotte",
-          "team": "PIT",
+          "id": "injury-nhl-pittsburghpenguins-blakelizotte",
+          "team": "",
           "teamName": "Pittsburgh Penguins",
           "player": "Blake Lizotte",
           "status": "IR",
@@ -1960,8 +1890,8 @@
           "updatedCt": "Fri 12:28 PM CT"
         },
         {
-          "id": "injury-nhl-pit-egorchinakhov",
-          "team": "PIT",
+          "id": "injury-nhl-pittsburghpenguins-egorchinakhov",
+          "team": "",
           "teamName": "Pittsburgh Penguins",
           "player": "Egor Chinakhov",
           "status": "IR",
@@ -1970,8 +1900,8 @@
           "updatedCt": "Wed 10:58 AM CT"
         },
         {
-          "id": "injury-nhl-pit-evgenimalkin",
-          "team": "PIT",
+          "id": "injury-nhl-pittsburghpenguins-evgenimalkin",
+          "team": "",
           "teamName": "Pittsburgh Penguins",
           "player": "Evgeni Malkin",
           "status": "Out",
@@ -1980,8 +1910,8 @@
           "updatedCt": "Tue 11:07 AM CT"
         },
         {
-          "id": "injury-nhl-pit-owenpickering",
-          "team": "PIT",
+          "id": "injury-nhl-pittsburghpenguins-owenpickering",
+          "team": "",
           "teamName": "Pittsburgh Penguins",
           "player": "Owen Pickering",
           "status": "Out",
@@ -1990,8 +1920,8 @@
           "updatedCt": "Wed 12:54 PM CT"
         },
         {
-          "id": "injury-nhl-pit-rickardrakell",
-          "team": "PIT",
+          "id": "injury-nhl-pittsburghpenguins-rickardrakell",
+          "team": "",
           "teamName": "Pittsburgh Penguins",
           "player": "Rickard Rakell",
           "status": "IR",
@@ -2000,18 +1930,8 @@
           "updatedCt": "Fri 12:29 PM CT"
         },
         {
-          "id": "injury-nhl-pit-ryangraves",
-          "team": "PIT",
-          "teamName": "Pittsburgh Penguins",
-          "player": "Ryan Graves",
-          "status": "IR",
-          "injury": "Knee",
-          "updated": "2026-09-27T15:21Z",
-          "updatedCt": "Sun 10:21 AM CT"
-        },
-        {
-          "id": "injury-nhl-pit-samuelgirard",
-          "team": "PIT",
+          "id": "injury-nhl-pittsburghpenguins-samuelgirard",
+          "team": "",
           "teamName": "Pittsburgh Penguins",
           "player": "Samuel Girard",
           "status": "Out",
@@ -2020,8 +1940,8 @@
           "updatedCt": "Tue 11:11 AM CT"
         },
         {
-          "id": "injury-nhl-pit-trevorvanriemsdyk",
-          "team": "PIT",
+          "id": "injury-nhl-pittsburghpenguins-trevorvanriemsdyk",
+          "team": "",
           "teamName": "Pittsburgh Penguins",
           "player": "Trevor van Riemsdyk",
           "status": "IR",
@@ -2030,8 +1950,8 @@
           "updatedCt": "Mon 3:58 PM CT"
         },
         {
-          "id": "injury-nhl-sjs-igorchernyshov",
-          "team": "SJS",
+          "id": "injury-nhl-sanjosesharks-igorchernyshov",
+          "team": "",
           "teamName": "San Jose Sharks",
           "player": "Igor Chernyshov",
           "status": "IR",
@@ -2040,8 +1960,8 @@
           "updatedCt": "Mon 1:55 PM CT"
         },
         {
-          "id": "injury-nhl-sjs-ivarstenberg",
-          "team": "SJS",
+          "id": "injury-nhl-sanjosesharks-ivarstenberg",
+          "team": "",
           "teamName": "San Jose Sharks",
           "player": "Ivar Stenberg",
           "status": "Out",
@@ -2050,8 +1970,18 @@
           "updatedCt": "Tue 8:34 PM CT"
         },
         {
-          "id": "injury-nhl-sjs-quentinmusty",
-          "team": "SJS",
+          "id": "injury-nhl-sanjosesharks-michaelmisa",
+          "team": "",
+          "teamName": "San Jose Sharks",
+          "player": "Michael Misa",
+          "status": "Day-to-day",
+          "injury": "Upper Body",
+          "updated": "2026-12-23T03:51Z",
+          "updatedCt": "Tue 9:51 PM CT"
+        },
+        {
+          "id": "injury-nhl-sanjosesharks-quentinmusty",
+          "team": "",
           "teamName": "San Jose Sharks",
           "player": "Quentin Musty",
           "status": "IR",
@@ -2060,8 +1990,8 @@
           "updatedCt": "Sun 5:51 PM CT"
         },
         {
-          "id": "injury-nhl-sjs-yaroslavaskarov",
-          "team": "SJS",
+          "id": "injury-nhl-sanjosesharks-yaroslavaskarov",
+          "team": "",
           "teamName": "San Jose Sharks",
           "player": "Yaroslav Askarov",
           "status": "IR",
@@ -2070,8 +2000,8 @@
           "updatedCt": "Sun 11:52 AM CT"
         },
         {
-          "id": "injury-nhl-sea-berklycatton",
-          "team": "SEA",
+          "id": "injury-nhl-seattlekraken-berklycatton",
+          "team": "",
           "teamName": "Seattle Kraken",
           "player": "Berkly Catton",
           "status": "IR",
@@ -2080,8 +2010,8 @@
           "updatedCt": "Wed 1:01 PM CT"
         },
         {
-          "id": "injury-nhl-sea-mackiesamoskevich",
-          "team": "SEA",
+          "id": "injury-nhl-seattlekraken-mackiesamoskevich",
+          "team": "",
           "teamName": "Seattle Kraken",
           "player": "Mackie Samoskevich",
           "status": "IR",
@@ -2090,8 +2020,18 @@
           "updatedCt": "Thu 11:02 AM CT"
         },
         {
-          "id": "injury-nhl-stl-dillondube",
-          "team": "STL",
+          "id": "injury-nhl-seattlekraken-rykerevans",
+          "team": "",
+          "teamName": "Seattle Kraken",
+          "player": "Ryker Evans",
+          "status": "Day-to-day",
+          "injury": "Upper Body",
+          "updated": "2026-12-23T03:54Z",
+          "updatedCt": "Tue 9:54 PM CT"
+        },
+        {
+          "id": "injury-nhl-stlouisblues-dillondube",
+          "team": "",
           "teamName": "St. Louis Blues",
           "player": "Dillon Dube",
           "status": "IR",
@@ -2100,18 +2040,8 @@
           "updatedCt": "Mon 12:05 PM CT"
         },
         {
-          "id": "injury-nhl-stl-toreykrug",
-          "team": "STL",
-          "teamName": "St. Louis Blues",
-          "player": "Torey Krug",
-          "status": "IR",
-          "injury": "Ankle",
-          "updated": "2026-10-13T01:42Z",
-          "updatedCt": "Mon 8:42 PM CT"
-        },
-        {
-          "id": "injury-nhl-tbl-brandonhagel",
-          "team": "TBL",
+          "id": "injury-nhl-tampabaylightning-brandonhagel",
+          "team": "",
           "teamName": "Tampa Bay Lightning",
           "player": "Brandon Hagel",
           "status": "IR",
@@ -2120,8 +2050,8 @@
           "updatedCt": "Tue 11:32 AM CT"
         },
         {
-          "id": "injury-nhl-tbl-conorgeekie",
-          "team": "TBL",
+          "id": "injury-nhl-tampabaylightning-conorgeekie",
+          "team": "",
           "teamName": "Tampa Bay Lightning",
           "player": "Conor Geekie",
           "status": "IR",
@@ -2130,8 +2060,8 @@
           "updatedCt": "Tue 9:34 AM CT"
         },
         {
-          "id": "injury-nhl-tbl-emillilleberg",
-          "team": "TBL",
+          "id": "injury-nhl-tampabaylightning-emillilleberg",
+          "team": "",
           "teamName": "Tampa Bay Lightning",
           "player": "Emil Lilleberg",
           "status": "IR",
@@ -2140,8 +2070,8 @@
           "updatedCt": "Mon 9:54 AM CT"
         },
         {
-          "id": "injury-nhl-tbl-pontusholmberg",
-          "team": "TBL",
+          "id": "injury-nhl-tampabaylightning-pontusholmberg",
+          "team": "",
           "teamName": "Tampa Bay Lightning",
           "player": "Pontus Holmberg",
           "status": "IR",
@@ -2150,8 +2080,8 @@
           "updatedCt": "Fri 1:34 PM CT"
         },
         {
-          "id": "injury-nhl-tbl-yannigourde",
-          "team": "TBL",
+          "id": "injury-nhl-tampabaylightning-yannigourde",
+          "team": "",
           "teamName": "Tampa Bay Lightning",
           "player": "Yanni Gourde",
           "status": "Out",
@@ -2160,8 +2090,8 @@
           "updatedCt": "Sat 4:18 PM CT"
         },
         {
-          "id": "injury-nhl-tor-cadewebber",
-          "team": "TOR",
+          "id": "injury-nhl-torontomapleleafs-cadewebber",
+          "team": "",
           "teamName": "Toronto Maple Leafs",
           "player": "Cade Webber",
           "status": "IR",
@@ -2170,8 +2100,8 @@
           "updatedCt": "Tue 9:55 AM CT"
         },
         {
-          "id": "injury-nhl-tor-christanev",
-          "team": "TOR",
+          "id": "injury-nhl-torontomapleleafs-christanev",
+          "team": "",
           "teamName": "Toronto Maple Leafs",
           "player": "Chris Tanev",
           "status": "IR",
@@ -2180,8 +2110,8 @@
           "updatedCt": "Sat 9:17 AM CT"
         },
         {
-          "id": "injury-nhl-tor-elvismerzlikins",
-          "team": "TOR",
+          "id": "injury-nhl-torontomapleleafs-elvismerzlikins",
+          "team": "",
           "teamName": "Toronto Maple Leafs",
           "player": "Elvis Merzlikins",
           "status": "IR",
@@ -2190,8 +2120,8 @@
           "updatedCt": "Tue 9:24 AM CT"
         },
         {
-          "id": "injury-nhl-tor-marshallrifai",
-          "team": "TOR",
+          "id": "injury-nhl-torontomapleleafs-marshallrifai",
+          "team": "",
           "teamName": "Toronto Maple Leafs",
           "player": "Marshall Rifai",
           "status": "IR",
@@ -2200,28 +2130,8 @@
           "updatedCt": "Thu 9:22 PM CT"
         },
         {
-          "id": "injury-nhl-tor-maxdomi",
-          "team": "TOR",
-          "teamName": "Toronto Maple Leafs",
-          "player": "Max Domi",
-          "status": "IR",
-          "injury": "Back Surgery",
-          "updated": "2026-09-30T18:51Z",
-          "updatedCt": "Wed 1:51 PM CT"
-        },
-        {
-          "id": "injury-nhl-tor-mileswood",
-          "team": "TOR",
-          "teamName": "Toronto Maple Leafs",
-          "player": "Miles Wood",
-          "status": "IR",
-          "injury": "Undisclosed",
-          "updated": "2026-10-29T00:11Z",
-          "updatedCt": "Wed 7:11 PM CT"
-        },
-        {
-          "id": "injury-nhl-tor-williamvilleneuve",
-          "team": "TOR",
+          "id": "injury-nhl-torontomapleleafs-williamvilleneuve",
+          "team": "",
           "teamName": "Toronto Maple Leafs",
           "player": "William Villeneuve",
           "status": "IR",
@@ -2230,8 +2140,8 @@
           "updatedCt": "Mon 11:30 PM CT"
         },
         {
-          "id": "injury-nhl-uta-mavericlamoureux",
-          "team": "UTA",
+          "id": "injury-nhl-utahmammoth-mavericlamoureux",
+          "team": "",
           "teamName": "Utah Mammoth",
           "player": "Maveric Lamoureux",
           "status": "IR",
@@ -2240,8 +2150,8 @@
           "updatedCt": "Mon 4:02 PM CT"
         },
         {
-          "id": "injury-nhl-uta-michaelcarcone",
-          "team": "UTA",
+          "id": "injury-nhl-utahmammoth-michaelcarcone",
+          "team": "",
           "teamName": "Utah Mammoth",
           "player": "Michael Carcone",
           "status": "IR",
@@ -2250,8 +2160,8 @@
           "updatedCt": "Wed 4:58 PM CT"
         },
         {
-          "id": "injury-nhl-van-eliaspettersson",
-          "team": "VAN",
+          "id": "injury-nhl-vancouvercanucks-eliaspettersson",
+          "team": "",
           "teamName": "Vancouver Canucks",
           "player": "Elias Pettersson",
           "status": "Out",
@@ -2260,8 +2170,8 @@
           "updatedCt": "Mon 11:11 PM CT"
         },
         {
-          "id": "injury-nhl-van-filipchytil",
-          "team": "VAN",
+          "id": "injury-nhl-vancouvercanucks-filipchytil",
+          "team": "",
           "teamName": "Vancouver Canucks",
           "player": "Filip Chytil",
           "status": "IR",
@@ -2270,8 +2180,8 @@
           "updatedCt": "Thu 12:32 PM CT"
         },
         {
-          "id": "injury-nhl-van-guillaumebrisebois",
-          "team": "VAN",
+          "id": "injury-nhl-vancouvercanucks-guillaumebrisebois",
+          "team": "",
           "teamName": "Vancouver Canucks",
           "player": "Guillaume Brisebois",
           "status": "IR",
@@ -2280,8 +2190,8 @@
           "updatedCt": "Fri 4:59 PM CT"
         },
         {
-          "id": "injury-nhl-van-jakedebrusk",
-          "team": "VAN",
+          "id": "injury-nhl-vancouvercanucks-jakedebrusk",
+          "team": "",
           "teamName": "Vancouver Canucks",
           "player": "Jake DeBrusk",
           "status": "IR",
@@ -2290,8 +2200,8 @@
           "updatedCt": "Sat 2:48 PM CT"
         },
         {
-          "id": "injury-nhl-van-mackenziemaceachern",
-          "team": "VAN",
+          "id": "injury-nhl-vancouvercanucks-mackenziemaceachern",
+          "team": "",
           "teamName": "Vancouver Canucks",
           "player": "Mackenzie MacEachern",
           "status": "IR",
@@ -2300,18 +2210,8 @@
           "updatedCt": "Tue 12:03 PM CT"
         },
         {
-          "id": "injury-nhl-van-thatcherdemko",
-          "team": "VAN",
-          "teamName": "Vancouver Canucks",
-          "player": "Thatcher Demko",
-          "status": "IR",
-          "injury": "Hip Surgery",
-          "updated": "2026-09-28T17:58Z",
-          "updatedCt": "Mon 12:58 PM CT"
-        },
-        {
-          "id": "injury-nhl-van-zeevbuium",
-          "team": "VAN",
+          "id": "injury-nhl-vancouvercanucks-zeevbuium",
+          "team": "",
           "teamName": "Vancouver Canucks",
           "player": "Zeev Buium",
           "status": "IR",
@@ -2320,8 +2220,8 @@
           "updatedCt": "Mon 12:39 PM CT"
         },
         {
-          "id": "injury-nhl-vgk-bretthowden",
-          "team": "VGK",
+          "id": "injury-nhl-vegasgoldenknights-bretthowden",
+          "team": "",
           "teamName": "Vegas Golden Knights",
           "player": "Brett Howden",
           "status": "IR",
@@ -2330,8 +2230,8 @@
           "updatedCt": "Tue 1:06 PM CT"
         },
         {
-          "id": "injury-nhl-vgk-victorolofsson",
-          "team": "VGK",
+          "id": "injury-nhl-vegasgoldenknights-victorolofsson",
+          "team": "",
           "teamName": "Vegas Golden Knights",
           "player": "Victor Olofsson",
           "status": "Out",
@@ -2340,8 +2240,8 @@
           "updatedCt": "Tue 8:32 PM CT"
         },
         {
-          "id": "injury-nhl-wsh-boonejenner",
-          "team": "WSH",
+          "id": "injury-nhl-washingtoncapitals-boonejenner",
+          "team": "",
           "teamName": "Washington Capitals",
           "player": "Boone Jenner",
           "status": "IR",
@@ -2350,8 +2250,8 @@
           "updatedCt": "Sat 4:27 PM CT"
         },
         {
-          "id": "injury-nhl-wsh-jakobchychrun",
-          "team": "WSH",
+          "id": "injury-nhl-washingtoncapitals-jakobchychrun",
+          "team": "",
           "teamName": "Washington Capitals",
           "player": "Jakob Chychrun",
           "status": "IR",
@@ -2360,8 +2260,8 @@
           "updatedCt": "Mon 9:11 AM CT"
         },
         {
-          "id": "injury-nhl-wpg-dylandemelo",
-          "team": "WPG",
+          "id": "injury-nhl-winnipegjets-dylandemelo",
+          "team": "",
           "teamName": "Winnipeg Jets",
           "player": "Dylan DeMelo",
           "status": "IR",
@@ -2370,8 +2270,8 @@
           "updatedCt": "Thu 10:38 AM CT"
         },
         {
-          "id": "injury-nhl-wpg-eliassalomonsson",
-          "team": "WPG",
+          "id": "injury-nhl-winnipegjets-eliassalomonsson",
+          "team": "",
           "teamName": "Winnipeg Jets",
           "player": "Elias Salomonsson",
           "status": "Out",
@@ -2380,18 +2280,8 @@
           "updatedCt": "Tue 12:16 PM CT"
         },
         {
-          "id": "injury-nhl-wpg-nickbjugstad",
-          "team": "WPG",
-          "teamName": "Winnipeg Jets",
-          "player": "Nick Bjugstad",
-          "status": "IR",
-          "injury": "Pectoral Surgery",
-          "updated": "2026-10-23T16:48Z",
-          "updatedCt": "Fri 11:48 AM CT"
-        },
-        {
-          "id": "injury-nhl-wpg-nicodaws",
-          "team": "WPG",
+          "id": "injury-nhl-winnipegjets-nicodaws",
+          "team": "",
           "teamName": "Winnipeg Jets",
           "player": "Nico Daws",
           "status": "Out",
@@ -2400,8 +2290,8 @@
           "updatedCt": "Sun 7:41 PM CT"
         },
         {
-          "id": "injury-nhl-wpg-tyrelbauer",
-          "team": "WPG",
+          "id": "injury-nhl-winnipegjets-tyrelbauer",
+          "team": "",
           "teamName": "Winnipeg Jets",
           "player": "Tyrel Bauer",
           "status": "IR",
@@ -2412,120 +2302,120 @@
       ],
       "headlines": [
         {
-          "id": "headline-50863951",
-          "headline": "Stars forward Jason Robertson exits in first period with lower-body injury",
-          "blurb": "Dallas Stars forward Jason Robertson, 27, the team's leading scorer with 19 goals and 45 points, left Tuesday night's game against the Calgary Flames late in the first period…",
+          "id": "headline-50865029",
+          "headline": "Sherwood scores two goals as the Sharks beat the Kraken 5-2",
+          "blurb": "Kiefer Sherwood scored two goals, including the go-ahead score late in the second period, and Macklin Celebrini extended his scoring streak to 13 games as the San Jose Sharks…",
           "source": "ESPN",
-          "url": "https://www.espn.com/nhl/story/_/id/50863951/stars-forward-robertson-exits-first-period-injury",
-          "published": "2026-12-23T02:56:24Z",
-          "timeCt": "Tue 8:56 PM CT"
+          "url": "https://www.espn.com/nhl/recap?gameId=401892992",
+          "published": "2026-12-23T05:52:32Z",
+          "timeCt": "Tue 11:52 PM CT"
         },
         {
-          "id": "headline-50863949",
-          "headline": "Joonas Korpisalo and the Rangers hand the Devils a second consecutive loss",
-          "blurb": "Mika Zibanejad scored a highlight-reel goal on Connor Hellebuyck, Joonas Korpisalo made some big saves among his 24 and the New York Rangers handed the New Jersey Devils a second…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/recap?gameId=401892985",
-          "published": "2026-12-23T02:52:33Z",
-          "timeCt": "Tue 8:52 PM CT"
-        },
-        {
-          "id": "headline-50863932",
-          "headline": "Boston Bruins vs. New York Islanders: Game Highlights",
+          "id": "headline-50865005",
+          "headline": "San Jose Sharks vs. Seattle Kraken: Game Highlights",
           "blurb": null,
           "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50863932/game-highlights",
-          "published": "2026-12-23T02:51:31Z",
-          "timeCt": "Tue 8:51 PM CT"
+          "url": "https://www.espn.com/video/clip/_/id/50865005/game-highlights",
+          "published": "2026-12-23T05:33:41Z",
+          "timeCt": "Tue 11:33 PM CT"
         },
         {
-          "id": "headline-50863912",
-          "headline": "Dach scores his first Detroit goal as Red Wings hand Maple Leafs sixth straight loss, 6-3",
-          "blurb": "Kirby Dach scored his first goal as a Red Wing and added an assist as Detroit handed the Toronto Maple Leafs their sixth straight loss, 6-3 on Tuesday.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/recap?gameId=401892988",
-          "published": "2026-12-23T02:49:35Z",
-          "timeCt": "Tue 8:49 PM CT"
-        },
-        {
-          "id": "headline-50863886",
-          "headline": "Buffalo Sabres vs. Pittsburgh Penguins: Game Highlights",
+          "id": "headline-50864990",
+          "headline": "Vegas Golden Knights vs. Anaheim Ducks: Game Highlights",
           "blurb": null,
           "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50863886/game-highlights",
-          "published": "2026-12-23T02:48:49Z",
-          "timeCt": "Tue 8:48 PM CT"
+          "url": "https://www.espn.com/video/clip/_/id/50864990/game-highlights",
+          "published": "2026-12-23T05:30:42Z",
+          "timeCt": "Tue 11:30 PM CT"
         },
         {
-          "id": "headline-50863841",
-          "headline": "Toronto Maple Leafs vs. Detroit Red Wings: Game Highlights",
+          "id": "headline-50864978",
+          "headline": "Cutter Gauthier scores 2 more goals in Ducks' 3-1 win over Golden Knights",
+          "blurb": "Cutter Gauthier scored the 30th and 31st goals of his spectacular season in the first period, and the Anaheim Ducks hung on for a 3-1 victory over the slumping Vegas Golden…",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/recap?gameId=401892993",
+          "published": "2026-12-23T05:25:32Z",
+          "timeCt": "Tue 11:25 PM CT"
+        },
+        {
+          "id": "headline-50864675",
+          "headline": "Islanders' Matthew Schaefer sets defenseman marks with 2 goals in 2 shifts",
+          "blurb": "Islanders 19-year-old star Matthew Schaefer scored two goals on his first two shifts, setting several records for a defenseman in the process.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50864675/islanders-teen-schaefer-2-goals-2-shifts-sets-records",
+          "published": "2026-12-23T05:30:49Z",
+          "timeCt": "Tue 11:30 PM CT"
+        },
+        {
+          "id": "headline-50864574",
+          "headline": "Scheifele scores shootout winner in 1,000th game with Jets in 3-2 victory over Predators",
+          "blurb": "Mark Scheifele scored the shootout winner in his 1,000th game with Winnipeg, and the Jets beat the Nashville Predators 3-2 on Tuesday night.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/recap?gameId=401892989",
+          "published": "2026-12-23T04:10:32Z",
+          "timeCt": "Tue 10:10 PM CT"
+        },
+        {
+          "id": "headline-50864525",
+          "headline": "Winnipeg Jets vs. Nashville Predators: Game Highlights",
           "blurb": null,
           "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50863841/game-highlights",
-          "published": "2026-12-23T02:46:37Z",
-          "timeCt": "Tue 8:46 PM CT"
+          "url": "https://www.espn.com/video/clip/_/id/50864525/game-highlights",
+          "published": "2026-12-23T04:04:08Z",
+          "timeCt": "Tue 10:04 PM CT"
         },
         {
-          "id": "headline-50861583",
-          "headline": "U.S., Canada to wear generic jerseys at world juniors",
-          "blurb": "The U.S. and Canada are set to wear generic jerseys at the upcoming world juniors because of an ongoing dispute with the International Ice Hockey Federation over commercial rights.",
+          "id": "headline-50864523",
+          "headline": "Stars beat Flames 5-2 but lose top scorer Jason Robertson to injury",
+          "blurb": "Jason Robertson scored his team-high 19th goal for Dallas but left late in the first period with a lower-body injury before the Stars beat the...",
           "source": "ESPN",
-          "url": "https://www.espn.com/olympics/story/_/id/50861583/us-canada-wear-generic-jerseys-world-juniors",
-          "published": "2026-12-22T21:27:46Z",
-          "timeCt": "Tue 3:27 PM CT"
+          "url": "https://www.espn.com/nhl/recap?gameId=401892990",
+          "published": "2026-12-23T04:03:32Z",
+          "timeCt": "Tue 10:03 PM CT"
         },
         {
-          "id": "headline-50859260",
-          "headline": "Oilers defenseman Evan Bouchard rounds out game to Norris Trophy-caliber level",
-          "blurb": "It was mid-October last year, the Edmonton Oilers were on their annual swing through the New York area, and executive Julien BriseBois was in the Islanders' arena scouting for…",
+          "id": "headline-50864497",
+          "headline": "Los Angeles Kings vs. Minnesota Wild: Game Highlights",
+          "blurb": null,
           "source": "ESPN",
-          "url": "https://www.espn.com/nhl/story/_/id/50859260/oilers-evan-bouchard-rounds-game-norris-trophy-caliber",
-          "published": "2026-12-22T17:35:54Z",
-          "timeCt": "Tue 11:35 AM CT"
+          "url": "https://www.espn.com/video/clip/_/id/50864497/game-highlights",
+          "published": "2026-12-23T04:00:05Z",
+          "timeCt": "Tue 10:00 PM CT"
         },
         {
-          "id": "headline-50858473",
-          "headline": "Tye Kartye, among Rangers' leading scorers, agrees to 4-year extension",
-          "blurb": "Tye Kartye, one of the Rangers' leading scorers after being claimed off waivers in February, agreed to a 4-year extension, the team announced Tuesday.",
+          "id": "headline-50864483",
+          "headline": "Adrian Kempe has hat trick, Kings score most goals in over a decade by beating Wild 9-3",
+          "blurb": "Adrian Kempe had a career-high five points, including his second hat trick of the season, Alex Laferriere and Artemi Panarin each had a goal and three assists, and the Los…",
           "source": "ESPN",
-          "url": "https://www.espn.com/nhl/story/_/id/50858473/rangers-forward-tye-kartye-agrees-4-year-extension",
-          "published": "2026-12-22T15:51:07Z",
-          "timeCt": "Tue 9:51 AM CT"
+          "url": "https://www.espn.com/nhl/recap?gameId=401892991",
+          "published": "2026-12-23T04:24:33Z",
+          "timeCt": "Tue 10:24 PM CT"
         },
         {
-          "id": "headline-50850157",
-          "headline": "NHL Tonight: Battle of the Hudson, Knights-Ducks highlight 11-game Tuesday slate",
-          "blurb": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+          "id": "headline-50864429",
+          "headline": "Calgary Flames vs. Dallas Stars: Game Highlights",
+          "blurb": null,
           "source": "ESPN",
-          "url": "https://www.espn.com/nhl/story/_/id/50850157/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting",
-          "published": "2026-12-22T11:09:53Z",
-          "timeCt": "Tue 5:09 AM CT"
+          "url": "https://www.espn.com/video/clip/_/id/50864429/game-highlights",
+          "published": "2026-12-23T03:52:03Z",
+          "timeCt": "Tue 9:52 PM CT"
         },
         {
-          "id": "headline-50856251",
-          "headline": "Vegas visits Anaheim after Marner's 2-goal game",
-          "blurb": "Vegas Golden Knights (20-8-9, in the Pacific Division) vs. Anaheim Ducks (17-18-3, in the Pacific Division)",
+          "id": "headline-50864261",
+          "headline": "Connor McMichael lifts the Blues to a 2-1 win over the Lightning in a shootout",
+          "blurb": "Connor McMichael scored the only goal in a shootout, Joel Hofer stopped 29 shots and the St. Louis Blues beat the Tampa Bay Lightning 2-1 on Tuesday night.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nhl/preview?gameId=401892993",
-          "published": "2026-12-22T09:30:36Z",
-          "timeCt": "Tue 3:30 AM CT"
-        },
-        {
-          "id": "headline-50856250",
-          "headline": "Maple Leafs take losing streak into matchup with the Red Wings",
-          "blurb": "Toronto Maple Leafs (12-20-6, in the Atlantic Division) vs. Detroit Red Wings (13-18-5, in the Atlantic Division)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/preview?gameId=401892988",
-          "published": "2026-12-22T09:30:35Z",
-          "timeCt": "Tue 3:30 AM CT"
+          "url": "https://www.espn.com/nhl/recap?gameId=401892983",
+          "published": "2026-12-23T03:33:32Z",
+          "timeCt": "Tue 9:33 PM CT"
         }
       ]
     },
     "NFL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-23T03:01:19Z",
-      "updatedAtCt": "Dec 22, 9:01 PM CT",
+      "updatedAt": "2026-12-23T10:37:11Z",
+      "updatedAtCt": "Dec 23, 4:37 AM CT",
       "note": null,
       "injuries": [
         {
@@ -3355,8 +3245,8 @@
           "player": "Greg Rousseau",
           "status": "Questionable",
           "injury": "Knee",
-          "updated": "2026-12-22T12:23Z",
-          "updatedCt": "Tue 6:23 AM CT"
+          "updated": "2026-12-23T05:15Z",
+          "updatedCt": "Tue 11:15 PM CT"
         },
         {
           "id": "injury-nfl-buf-jalonkilgore",
@@ -4695,8 +4585,8 @@
           "player": "KaVontae Turpin",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-20T20:14Z",
-          "updatedCt": "Sun 2:14 PM CT"
+          "updated": "2026-12-23T02:46Z",
+          "updatedCt": "Tue 8:46 PM CT"
         },
         {
           "id": "injury-nfl-dal-ltoverton",
@@ -4715,8 +4605,8 @@
           "player": "Luke Schoonmaker",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-09T02:48Z",
-          "updatedCt": "Tue 8:48 PM CT"
+          "updated": "2026-12-23T02:50Z",
+          "updatedCt": "Tue 8:50 PM CT"
         },
         {
           "id": "injury-nfl-dal-otitoogbonnia",
@@ -7275,8 +7165,8 @@
           "player": "Xavier Smith",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-16T03:57Z",
-          "updatedCt": "Tue 9:57 PM CT"
+          "updated": "2026-12-23T02:58Z",
+          "updatedCt": "Tue 8:58 PM CT"
         },
         {
           "id": "injury-nfl-mia-bradycook",
@@ -7549,6 +7439,16 @@
           "updatedCt": "Tue 4:47 PM CT"
         },
         {
+          "id": "injury-nfl-min-benyurosek",
+          "team": "MIN",
+          "teamName": "Minnesota Vikings",
+          "player": "Ben Yurosek",
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-23T02:58Z",
+          "updatedCt": "Tue 8:58 PM CT"
+        },
+        {
           "id": "injury-nfl-min-carsonwentz",
           "team": "MIN",
           "teamName": "Minnesota Vikings",
@@ -7569,6 +7469,16 @@
           "updatedCt": "Tue 4:06 PM CT"
         },
         {
+          "id": "injury-nfl-min-codywhite",
+          "team": "MIN",
+          "teamName": "Minnesota Vikings",
+          "player": "Cody White",
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-23T02:57Z",
+          "updatedCt": "Tue 8:57 PM CT"
+        },
+        {
           "id": "injury-nfl-min-devinculp",
           "team": "MIN",
           "teamName": "Minnesota Vikings",
@@ -7577,16 +7487,6 @@
           "injury": null,
           "updated": "2026-12-17T00:21Z",
           "updatedCt": "Wed 6:21 PM CT"
-        },
-        {
-          "id": "injury-nfl-min-ericwilson",
-          "team": "MIN",
-          "teamName": "Minnesota Vikings",
-          "player": "Eric Wilson",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-12T01:52Z",
-          "updatedCt": "Fri 7:52 PM CT"
         },
         {
           "id": "injury-nfl-min-gavinbartholomew",
@@ -7609,16 +7509,6 @@
           "updatedCt": "Wed 7:30 PM CT"
         },
         {
-          "id": "injury-nfl-min-ivanpace",
-          "team": "MIN",
-          "teamName": "Minnesota Vikings",
-          "player": "Ivan Pace Jr.",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-12T01:48Z",
-          "updatedCt": "Fri 7:48 PM CT"
-        },
-        {
           "id": "injury-nfl-min-jakobethomas",
           "team": "MIN",
           "teamName": "Minnesota Vikings",
@@ -7627,16 +7517,6 @@
           "injury": null,
           "updated": "2026-12-21T17:33Z",
           "updatedCt": "Mon 11:33 AM CT"
-        },
-        {
-          "id": "injury-nfl-min-jalenredmond",
-          "team": "MIN",
-          "teamName": "Minnesota Vikings",
-          "player": "Jalen Redmond",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-12T01:50Z",
-          "updatedCt": "Fri 7:50 PM CT"
         },
         {
           "id": "injury-nfl-min-jamespierre",
@@ -7769,6 +7649,16 @@
           "updatedCt": "Tue 3:57 PM CT"
         },
         {
+          "id": "injury-nfl-min-taifelton",
+          "team": "MIN",
+          "teamName": "Minnesota Vikings",
+          "player": "Tai Felton",
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-23T02:52Z",
+          "updatedCt": "Tue 8:52 PM CT"
+        },
+        {
           "id": "injury-nfl-min-willreichard",
           "team": "MIN",
           "teamName": "Minnesota Vikings",
@@ -7777,16 +7667,6 @@
           "injury": null,
           "updated": "2026-12-22T03:34Z",
           "updatedCt": "Mon 9:34 PM CT"
-        },
-        {
-          "id": "injury-nfl-ne-ajbrown",
-          "team": "NE",
-          "teamName": "New England Patriots",
-          "player": "A.J. Brown",
-          "status": "IR",
-          "injury": "Hamstring",
-          "updated": "2026-12-15T21:18Z",
-          "updatedCt": "Tue 3:18 PM CT"
         },
         {
           "id": "injury-nfl-ne-andyborregales",
@@ -7879,6 +7759,16 @@
           "updatedCt": "Tue 1:42 PM CT"
         },
         {
+          "id": "injury-nfl-ne-eftonchism",
+          "team": "NE",
+          "teamName": "New England Patriots",
+          "player": "Efton Chism III",
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-23T03:12Z",
+          "updatedCt": "Tue 9:12 PM CT"
+        },
+        {
           "id": "injury-nfl-ne-eliraridon",
           "team": "NE",
           "teamName": "New England Patriots",
@@ -7887,16 +7777,6 @@
           "injury": null,
           "updated": "2026-12-22T05:20Z",
           "updatedCt": "Mon 11:20 PM CT"
-        },
-        {
-          "id": "injury-nfl-ne-haroldlandry",
-          "team": "NE",
-          "teamName": "New England Patriots",
-          "player": "Harold Landry III",
-          "status": "Out",
-          "injury": "Knee",
-          "updated": "2026-12-15T19:10Z",
-          "updatedCt": "Tue 1:10 PM CT"
         },
         {
           "id": "injury-nfl-ne-hunterhenry",
@@ -7925,8 +7805,18 @@
           "player": "Kyle Williams",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-22T00:06Z",
-          "updatedCt": "Mon 6:06 PM CT"
+          "updated": "2026-12-23T03:06Z",
+          "updatedCt": "Tue 9:06 PM CT"
+        },
+        {
+          "id": "injury-nfl-ne-lanlarison",
+          "team": "NE",
+          "teamName": "New England Patriots",
+          "player": "Lan Larison",
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-23T03:05Z",
+          "updatedCt": "Tue 9:05 PM CT"
         },
         {
           "id": "injury-nfl-ne-mackhollins",
@@ -10531,6 +10421,15 @@
       ],
       "headlines": [
         {
+          "id": "headline-50865356",
+          "headline": "Chuba Hubbard stars in week 15 with fifth 2+ touchdown game in six",
+          "blurb": "Chuba Hubbard -- a running back with ties to Nigeria through his father's side of the family -- clinched our Africa Player of the Week prize for the second straight week",
+          "source": "ESPN",
+          "url": "https://www.espn.com/espn/story/_/id/50865356/chuba-hubbard-stars-week-15-fifth-2+-touchdown-game-six",
+          "published": "2026-12-23T07:49:57Z",
+          "timeCt": "Wed 1:49 AM CT"
+        },
+        {
           "id": "headline-50860455",
           "headline": "How renting a theater has become a Bengals holiday tradition",
           "blurb": "Offensive tackle Orlando Brown rents a theater and plays holiday classics to bond with his teammates.",
@@ -10581,8 +10480,8 @@
           "blurb": null,
           "source": "ESPN",
           "url": "https://www.espn.com/video/clip/_/id/50862236/why-dolphins-des-great-idp-streaming-options-week-16",
-          "published": "2026-12-22T22:50:22Z",
-          "timeCt": "Tue 4:50 PM CT"
+          "published": "2026-12-23T04:11:25Z",
+          "timeCt": "Tue 10:11 PM CT"
         },
         {
           "id": "headline-50862222",
@@ -10628,23 +10527,14 @@
           "url": "https://www.espn.com/nfl/story/_/id/50860972/mike-vrabel-says-backs-tommy-devito-agent-sean-stellato",
           "published": "2026-12-22T23:09:07Z",
           "timeCt": "Tue 5:09 PM CT"
-        },
-        {
-          "id": "headline-50860783",
-          "headline": "Nick Allegretti, Dalton Risner reflect on memorable gifts from QBs",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50860783/nick-allegretti-dalton-risner-reflect-memorable-gifts-qbs",
-          "published": "2026-12-22T19:51:02Z",
-          "timeCt": "Tue 1:51 PM CT"
         }
       ]
     },
     "CFB": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-23T03:01:19Z",
-      "updatedAtCt": "Dec 22, 9:01 PM CT",
+      "updatedAt": "2026-12-23T10:37:11Z",
+      "updatedAtCt": "Dec 23, 4:37 AM CT",
       "note": null,
       "injuries": [
         {
@@ -10680,13 +10570,85 @@
       ],
       "headlines": [
         {
+          "id": "headline-50864997",
+          "headline": "No. 19 Washington beats former Pac-12 foe Arizona State 41-23 in Independence Bowl",
+          "blurb": "Demond Williams Jr. passed for 275 yards and a touchdown and ran for another score on Tuesday night to lead No. 19 Washington to a 41-23 Independence Bowl win over former Pac-12…",
+          "source": "ESPN",
+          "url": "https://www.espn.com/ncf/recap?gameId=401874411",
+          "published": "2026-12-23T05:57:32Z",
+          "timeCt": "Tue 11:57 PM CT"
+        },
+        {
+          "id": "headline-50667330",
+          "headline": "2026 CFP, bowl game picks: We predicted the score of every game",
+          "blurb": "With the bowl schedule set, we tell you how every game will turn out, including the entire playoff.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
+          "published": "2026-12-23T05:21:46Z",
+          "timeCt": "Tue 11:21 PM CT"
+        },
+        {
+          "id": "headline-48958840",
+          "headline": "2026 College Football Playoff and bowl game schedule: When and where to watch",
+          "blurb": "The official bowl schedule is here! Over the course of six weeks, 37 bowl games and 11 CFP games will be played.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/page/CFPBowls26/2026-college-football-playoff-bowl-schedule-48-games",
+          "published": "2026-12-23T05:20:50Z",
+          "timeCt": "Tue 11:20 PM CT"
+        },
+        {
+          "id": "headline-50864953",
+          "headline": "Arizona State Sun Devils vs. Washington Huskies: Full Highlights",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50864953/full-highlights",
+          "published": "2026-12-23T05:18:07Z",
+          "timeCt": "Tue 11:18 PM CT"
+        },
+        {
           "id": "headline-50755816",
           "headline": "Who are the top players from every bowl game?",
           "blurb": "Our college football experts will pick MVPs from all 37 non-playoff bowl games.",
           "source": "ESPN",
           "url": "https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game",
-          "published": "2026-12-23T03:01:51Z",
-          "timeCt": "Tue 9:01 PM CT"
+          "published": "2026-12-23T05:53:13Z",
+          "timeCt": "Tue 11:53 PM CT"
+        },
+        {
+          "id": "headline-50864642",
+          "headline": "South Dakota AD apologizes for message blasting football players' transfer plans",
+          "blurb": "South Dakota athletic director Jon Schemmel apologized Tuesday for a social media message criticizing star quarterback Austyn Modrzewski and other top Coyotes football players…",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50864642/south-dakota-ad-jon-schemmel-apologizes-message-criticizing-players-transfer-plans",
+          "published": "2026-12-23T05:44:47Z",
+          "timeCt": "Tue 11:44 PM CT"
+        },
+        {
+          "id": "headline-50864607",
+          "headline": "You've heard of Saint Nick, well now introducing Jolly Old Saint Fish!",
+          "blurb": "The SEC Now crew gets festive as SEC Network's Daymeon Fishback becomes \"Saint Fish\" to reveal a few gifts he has for the conference, starting with UGA's third-straight NCAA berth.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50864607/heard-saint-nick-well-now-introducing-jolly-old-saint-fish",
+          "published": "2026-12-23T04:16:49Z",
+          "timeCt": "Tue 10:16 PM CT"
+        },
+        {
+          "id": "headline-50864366",
+          "headline": "Iowa returning TE Vonnahme, other draft-eligible team stars for '27",
+          "blurb": "Iowa is returning several key players for 2027, including All-Big Ten TE DJ Vonnahme, Big Ten LB of the Year Cam Buffington and All-Big Ten DT Bryce Hawthorne.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50864366/iowa-returning-te-vonnahme-others-2027-seasons",
+          "published": "2026-12-23T03:58:24Z",
+          "timeCt": "Tue 9:58 PM CT"
+        },
+        {
+          "id": "headline-50864187",
+          "headline": "Notre Dame's Logan Saldate faces misdemeanor charges following OWI arrest",
+          "blurb": "Notre Dame backup receiver Logan Saldate was arrested Saturday in Whitley County, Indiana, and charged with operating a vehicle while intoxicated, endangering a person.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50864187/notre-dame-receiver-logan-saldate-arrested-charged-owi",
+          "published": "2026-12-23T03:50:08Z",
+          "timeCt": "Tue 9:50 PM CT"
         },
         {
           "id": "headline-50863447",
@@ -10714,78 +10676,6 @@
           "url": "https://www.espn.com/college-football/story/_/id/50863368/wake-forest-add-benedetto-defensive-coordinator",
           "published": "2026-12-23T02:26:53Z",
           "timeCt": "Tue 8:26 PM CT"
-        },
-        {
-          "id": "headline-48958840",
-          "headline": "2026 College Football Playoff and bowl game schedule: When and where to watch",
-          "blurb": "The official bowl schedule is here! Over the course of six weeks, 37 bowl games and 11 CFP games will be played.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/page/CFPBowls26/2026-college-football-playoff-bowl-schedule-48-games",
-          "published": "2026-12-23T01:43:36Z",
-          "timeCt": "Tue 7:43 PM CT"
-        },
-        {
-          "id": "headline-50667330",
-          "headline": "2026 CFP, bowl game picks: We predicted the score of every game",
-          "blurb": "With the bowl schedule set, we tell you how every game will turn out, including the entire playoff.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
-          "published": "2026-12-23T01:41:12Z",
-          "timeCt": "Tue 7:41 PM CT"
-        },
-        {
-          "id": "headline-50862867",
-          "headline": "Maryland DE Zion Elee plans to enter transfer portal, agents say",
-          "blurb": "Maryland defensive end Zion Elee, ESPN's No. 2 overall recruit in the 2026 class, plans to enter the transfer portal, his agents told ESPN.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50862867/maryland-defensive-end-zion-elee-enter-college-football-transfer-portal",
-          "published": "2026-12-23T00:34:53Z",
-          "timeCt": "Tue 6:34 PM CT"
-        },
-        {
-          "id": "headline-50862483",
-          "headline": "Analyzing how Wake Forest's offense may attack Texas' defense",
-          "blurb": "ESPN's Greg McElroy joins SEC Now to explain how the Demon Deacons will try and shake off the rust and get into rhythm early against the nasty Longhorn's defense.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50862483/analyzing-how-wake-forest-offense-attack-texas-defense",
-          "published": "2026-12-22T23:34:27Z",
-          "timeCt": "Tue 5:34 PM CT"
-        },
-        {
-          "id": "headline-50862393",
-          "headline": "NCAA says PCSA clears disputed athletes to play fifth year",
-          "blurb": "Athletes embroiled in lawsuits seeking a fifth season in college sports will be fully cleared to play when the Protect College Sports Act is signed into law.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-sports/story/_/id/50862393/ncaa-says-pcsa-clears-disputed-athletes-play-fifth-year",
-          "published": "2026-12-23T02:28:25Z",
-          "timeCt": "Tue 8:28 PM CT"
-        },
-        {
-          "id": "headline-50862274",
-          "headline": "Rich Rodriguez brings Butch Jones back to West Virginia as associate head coach",
-          "blurb": "West Virginia has hired Butch Jones, who coached the Mountaineers' wide receivers in 2005 and 2006 before leading programs at Arkansas State, Tennessee, Cincinnati and Central…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50862274/butch-jones-returns-west-virginia-associate-head-coach",
-          "published": "2026-12-22T23:07:31Z",
-          "timeCt": "Tue 5:07 PM CT"
-        },
-        {
-          "id": "headline-50862160",
-          "headline": "Montana State hires Northern Arizona's Brian Wright as coach",
-          "blurb": "Brian Wright, who has been head coach at Northern Arizona and previously served as OC at Montana State in 2010 and 2011, will be the Bobcats' next head coach.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50862160/montana-state-hires-northern-arizona-brian-wright-coach",
-          "published": "2026-12-22T22:54:05Z",
-          "timeCt": "Tue 4:54 PM CT"
-        },
-        {
-          "id": "headline-50862100",
-          "headline": "Miami of Ohio uses potent running game to win Puerto Rico Bowl, 28-9 over Delaware",
-          "blurb": "Rodney Nelson ran for 124 yards, Drew Bellisari had 104 yards rushing, and Miami of Ohio defeated Delaware 28-9 in the Puerto Rico Bowl, the second bowl game ever played in…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/ncf/recap?gameId=401874409",
-          "published": "2026-12-22T22:24:32Z",
-          "timeCt": "Tue 4:24 PM CT"
         }
       ]
     }
