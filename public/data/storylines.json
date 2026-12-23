@@ -3409,25 +3409,6 @@
       "text": "Immanuel Quickley has 97 season rebounds and averages 3.73 per game. Needs 3 more for 100. That is inside 1.5× the average (5.59)."
     },
     {
-      "id": "story-nba-4279888-season-threes-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-23",
-      "playerId": "4279888",
-      "player": "Ja Morant",
-      "team": "POR",
-      "opponent": "BOS",
-      "gameId": "401910175",
-      "stat": "threes",
-      "statLabel": "threes",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 1.71,
-      "source": "ESPN season totals",
-      "text": "Ja Morant has 24 season threes and averages 1.71 per game. Needs 1 more for 25. That is inside 1.5× the average (2.56)."
-    },
-    {
       "id": "story-nba-4781746-season-assists-100",
       "kind": "season",
       "sport": "NBA",
@@ -7122,6 +7103,6 @@
       "text": "Zay Flowers has 72 season receptions and averages 5.54 per game. Needs 3 more for 75. That is inside 1.5× the average (8.31)."
     }
   ],
-  "updatedAt": "2026-12-23T17:41:27Z",
-  "updatedAtCt": "Dec 23, 11:41 AM CT"
+  "updatedAt": "2026-12-23T22:27:52Z",
+  "updatedAtCt": "Dec 23, 4:27 PM CT"
 }

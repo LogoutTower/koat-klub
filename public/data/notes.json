@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T17:41:27Z",
-  "updatedAtCt": "Dec 23, 11:41 AM CT",
+  "updatedAt": "2026-12-23T22:27:52Z",
+  "updatedAtCt": "Dec 23, 4:27 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -125,26 +125,12 @@
           "title": "Weaknesses to attack",
           "notes": [
             {
-              "id": "dvp-2026-12-23|NBA|4278073|points|UNDER|32.5|main",
-              "text": "NO allows 46.2 points per game to Gs, +3.5 versus the 42.7 league average, rank 5 of the teams with 31 games. Shai Gilgeous-Alexander is a G.",
-              "facts": [
-                "rank 5",
-                "46.2 allowed",
-                "+3.5 vs avg"
-              ],
-              "pickId": "2026-12-23|NBA|4278073|points|UNDER|32.5|main",
-              "playerId": "4278073",
-              "gameId": "401910182",
-              "sport": "NBA",
-              "stat": "points"
-            },
-            {
               "id": "dvp-2026-12-23|NBA|3136193|points|OVER|26.5|main",
-              "text": "IND allows 47.8 points per game to Gs, +5.1 versus the 42.7 league average, rank 2 of the teams with 27 games. Devin Booker is a G.",
+              "text": "IND allows 47.0 points per game to Gs, +4.6 versus the 42.4 league average, rank 3 of the teams with 27 games. Devin Booker is a G.",
               "facts": [
-                "rank 2",
-                "47.8 allowed",
-                "+5.1 vs avg"
+                "rank 3",
+                "47.0 allowed",
+                "+4.6 vs avg"
               ],
               "pickId": "2026-12-23|NBA|3136193|points|OVER|26.5|main",
               "playerId": "3136193",
@@ -425,11 +411,11 @@
             },
             {
               "id": "dvp-2026-12-25|NFL|4259545|rush_yds|UNDER|60.5|main",
-              "text": "GB allows 109.8 rushing yards per game to RBs, +21.8 versus the 88.0 league average, rank 2 of the teams with 14 games. D'Andre Swift is a RB.",
+              "text": "GB allows 109.8 rushing yards per game to RBs, +22.1 versus the 87.7 league average, rank 2 of the teams with 14 games. D'Andre Swift is a RB.",
               "facts": [
                 "rank 2",
                 "109.8 allowed",
-                "+21.8 vs avg"
+                "+22.1 vs avg"
               ],
               "pickId": "2026-12-25|NFL|4259545|rush_yds|UNDER|60.5|main",
               "playerId": "4259545",

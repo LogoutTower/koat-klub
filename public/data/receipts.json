@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T17:41:27Z",
-  "updatedAtCt": "Dec 23, 11:41 AM CT",
+  "updatedAt": "2026-12-23T22:27:52Z",
+  "updatedAtCt": "Dec 23, 4:27 PM CT",
   "timezone": "America/Chicago",
   "staking": "Flat 1 unit on main plays and 0.5 units on longshots. Hit rate is wins divided by wins plus losses. Pushes, voids, and pending picks are not wins. ROI is profit divided by units risked on settled picks that have a price: a stored book price, or -110 on a model-line main play. That -110 is an assumption for the ledger, not a quoted line. Longshots without a book price stay in the hit rate and out of ROI. Top Alt Lines are a separate record. A settled rung uses its posted model price, not the board record.",
   "notes": [],
@@ -8,8 +8,8 @@
     "wins": 99,
     "losses": 79,
     "pushes": 0,
-    "voids": 4,
-    "pending": 60,
+    "voids": 6,
+    "pending": 58,
     "hitRate": 0.5562,
     "unitsRisked": 111.0,
     "unitsProfit": 18.728,
@@ -53,8 +53,8 @@
       "wins": 3,
       "losses": 4,
       "pushes": 0,
-      "voids": 2,
-      "pending": 20,
+      "voids": 4,
+      "pending": 18,
       "hitRate": 0.4286,
       "unitsRisked": 5.0,
       "unitsProfit": 0.7273,
@@ -66,8 +66,8 @@
       "wins": 72,
       "losses": 42,
       "pushes": 0,
-      "voids": 2,
-      "pending": 36,
+      "voids": 3,
+      "pending": 35,
       "hitRate": 0.6316,
       "unitsRisked": 111.0,
       "unitsProfit": 18.728,
@@ -77,8 +77,8 @@
       "wins": 27,
       "losses": 37,
       "pushes": 0,
-      "voids": 2,
-      "pending": 24,
+      "voids": 3,
+      "pending": 23,
       "hitRate": 0.4219,
       "unitsRisked": 0,
       "unitsProfit": null,
@@ -90,8 +90,8 @@
       "wins": 25,
       "losses": 18,
       "pushes": 0,
-      "voids": 0,
-      "pending": 10,
+      "voids": 1,
+      "pending": 9,
       "hitRate": 0.5814,
       "unitsRisked": 40.0,
       "unitsProfit": 0.0003,
@@ -109,26 +109,26 @@
       "roi": 0.2625
     },
     "topAltLines": {
-      "wins": 148,
-      "losses": 74,
+      "wins": 149,
+      "losses": 75,
       "pushes": 0,
-      "voids": 14,
-      "pending": 34,
-      "hitRate": 0.6667,
-      "unitsRisked": 222.0,
-      "unitsProfit": -2.1316,
-      "roi": -0.0096
+      "voids": 15,
+      "pending": 31,
+      "hitRate": 0.6652,
+      "unitsRisked": 224.0,
+      "unitsProfit": -2.2387,
+      "roi": -0.01
     },
     "topMilestones": {
-      "wins": 148,
-      "losses": 74,
+      "wins": 149,
+      "losses": 75,
       "pushes": 0,
-      "voids": 14,
-      "pending": 34,
-      "hitRate": 0.6667,
-      "unitsRisked": 222.0,
-      "unitsProfit": -2.1316,
-      "roi": -0.0096
+      "voids": 15,
+      "pending": 31,
+      "hitRate": 0.6652,
+      "unitsRisked": 224.0,
+      "unitsProfit": -2.2387,
+      "roi": -0.01
     }
   },
   "byDate": {
@@ -305,23 +305,23 @@
         "wins": 0,
         "losses": 0,
         "pushes": 0,
-        "voids": 0,
-        "pending": 25,
+        "voids": 2,
+        "pending": 23,
         "hitRate": null,
         "unitsRisked": 0,
         "unitsProfit": null,
         "roi": null
       },
       "topAltLines": {
-        "wins": 0,
-        "losses": 0,
+        "wins": 1,
+        "losses": 1,
         "pushes": 0,
-        "voids": 0,
-        "pending": 20,
-        "hitRate": null,
-        "unitsRisked": 0,
-        "unitsProfit": null,
-        "roi": null
+        "voids": 1,
+        "pending": 17,
+        "hitRate": 0.5,
+        "unitsRisked": 2.0,
+        "unitsProfit": -0.1071,
+        "roi": -0.0535
       }
     },
     "2026-12-22": {
@@ -1357,7 +1357,7 @@
       "roiBasis": "hit-rate-only",
       "freshness": "today",
       "injury": {
-        "status": "Active",
+        "status": "Questionable",
         "newsId": "injury-nfl-jax-bhayshultuten",
         "teammatesOut": []
       },
@@ -1423,12 +1423,11 @@
       "sampleGames": 14,
       "rationale": [
         "Projects a 25% chance of 2 or more touchdowns (0.89 expected scores; L5 2/5, L10 2/10).",
-        "Playable up to +415 before the edge is gone, home vs JAX (3rd of 32 in fewest points allowed, 16.6 vs 23.1 league), with 6 days of rest, with Jake Ferguson out."
+        "Playable up to +415 before the edge is gone, home vs JAX (3rd of 32 in fewest points allowed, 16.6 vs 23.1 league), with 6 days of rest."
       ],
       "tags": [
         "Home",
-        "6 days rest",
-        "1 out"
+        "6 days rest"
       ],
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361579.png",
       "units": 0.5,
@@ -1437,9 +1436,7 @@
       "injury": {
         "status": "Active",
         "newsId": "injury-nfl-dal-javontewilliams",
-        "teammatesOut": [
-          "Jake Ferguson"
-        ]
+        "teammatesOut": []
       },
       "status": "PENDING",
       "actual": null,
@@ -1825,7 +1822,7 @@
       "roiBasis": "hit-rate-only",
       "freshness": "today",
       "injury": {
-        "status": "Questionable",
+        "status": "Doubtful",
         "newsId": "injury-nfl-tb-buckyirving",
         "teammatesOut": []
       },
@@ -2525,7 +2522,7 @@
       "direction": "UNDER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 2.5183,
+      "projection": 2.5185,
       "projectionDisplay": "2.5",
       "line": 3.5,
       "lineDisplay": "3.5",
@@ -2539,7 +2536,7 @@
       "book": null,
       "bookLabel": null,
       "bookQuotes": [],
-      "prob": 0.7164,
+      "prob": 0.7163,
       "std": 1.7159,
       "edgeScore": 72,
       "l5": "4/5",
@@ -3223,11 +3220,6 @@
         "H2H 1/1 vs DAL, 4.0 average at the posted line.",
         "Stayed under 4.5 in 5/5 and 9/10, home vs DAL (15th of 30 in fewest points allowed, 111.9 vs 112.6 league)."
       ],
-      "injury": {
-        "status": "Day-to-day",
-        "newsId": "injury-nba-sac-domantassabonis",
-        "teammatesOut": []
-      },
       "streak": {
         "count": 7,
         "kind": "hot",
@@ -3304,11 +3296,6 @@
       "units": 0.5,
       "roiBasis": "hit-rate-only",
       "freshness": "today",
-      "injury": {
-        "status": "Day-to-day",
-        "newsId": "injury-nba-sac-domantassabonis",
-        "teammatesOut": []
-      },
       "status": "PENDING",
       "actual": null,
       "profit": null,
@@ -4434,8 +4421,8 @@
       "direction": "OVER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 4.3378,
-      "projectionDisplay": "4.3",
+      "projection": 4.396,
+      "projectionDisplay": "4.4",
       "line": 2.5,
       "lineDisplay": "2.5",
       "lineSource": "fanduel",
@@ -4485,9 +4472,9 @@
           "eventLink": "https://sportsbook.fanduel.com/basketball/nba/portland-trail-blazers-%40-boston-celtics-36460283"
         }
       ],
-      "prob": 0.7981,
+      "prob": 0.8055,
       "std": 2.201,
-      "edgeScore": 81,
+      "edgeScore": 82,
       "l5": "5/5",
       "l10": "8/10",
       "l5Hits": 5,
@@ -4504,12 +4491,12 @@
       "h2hDisplay": "H2H 2/2 vs BOS · 3.5 avg",
       "sampleGames": 29,
       "rationale": [
-        "Projects 4.3 3-pointers against a 2.5 model line (L5 4.6, L10 3.8, season 2.9).",
-        "Cleared 2.5 in 5/5 and 8/10, away at BOS (1st of 30 in fewest points allowed, 104.5 vs 112.6 league), with Damian Lillard out."
+        "Projects 4.4 3-pointers against a 2.5 model line (L5 4.6, L10 3.8, season 2.9).",
+        "Cleared 2.5 in 5/5 and 8/10, away at BOS (1st of 30 in fewest points allowed, 104.5 vs 112.6 league), with Ja Morant, Damian Lillard out."
       ],
       "tags": [
         "Away",
-        "1 out"
+        "2 out"
       ],
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4431736.png",
       "units": 1.0,
@@ -4693,21 +4680,21 @@
       "direction": "OVER",
       "tier": "longshot",
       "projectionKind": "probability",
-      "projection": 0.4519,
-      "projectionDisplay": "45%",
+      "projection": 0.4576,
+      "projectionDisplay": "46%",
       "line": 0.5,
       "lineDisplay": "Yes",
       "lineSource": "model",
-      "playUpToDisplay": "+155",
+      "playUpToDisplay": "+152",
       "playUpToKind": "odds",
-      "priceAmerican": 112,
+      "priceAmerican": 109,
       "oddsSource": "model",
-      "oddsDisplay": "Est. +112",
+      "oddsDisplay": "Est. +109",
       "lineLabel": "Model Odds",
       "book": null,
       "bookLabel": null,
       "bookQuotes": [],
-      "prob": 0.4519,
+      "prob": 0.4576,
       "std": null,
       "edgeScore": 79,
       "l5": "1/5",
@@ -4726,12 +4713,12 @@
       "h2hDisplay": "H2H 1/2 vs BOS",
       "sampleGames": 29,
       "rationale": [
-        "Projects a 45% chance of a double-double (L5 1/5, L10 4/10, season 45%).",
-        "Playable up to +155 before the edge is gone, away at BOS (1st of 30 in fewest points allowed, 104.5 vs 112.6 league), with Damian Lillard out."
+        "Projects a 46% chance of a double-double (L5 1/5, L10 4/10, season 45%).",
+        "Playable up to +152 before the edge is gone, away at BOS (1st of 30 in fewest points allowed, 104.5 vs 112.6 league), with Ja Morant, Damian Lillard out."
       ],
       "tags": [
         "Away",
-        "1 out"
+        "2 out"
       ],
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/5105565.png",
       "units": 0.5,
@@ -5207,12 +5194,12 @@
       "units": 1.0,
       "roiBasis": "assumed-minus-110",
       "freshness": "today",
-      "status": "PENDING",
+      "status": "VOID",
       "actual": null,
-      "profit": null,
-      "gradedAt": null,
+      "profit": 0.0,
+      "gradedAt": "2026-12-23T22:27:52Z",
       "roiIncluded": false,
-      "note": null
+      "note": "Player was not in the final box score."
     },
     {
       "id": "2026-12-23|CFB|5258999|anytime_td|OVER|0.5|longshot",
@@ -5293,12 +5280,12 @@
       "roiBasis": "hit-rate-only",
       "freshness": "today",
       "botRank": 10,
-      "status": "PENDING",
+      "status": "VOID",
       "actual": null,
-      "profit": null,
-      "gradedAt": null,
+      "profit": 0.0,
+      "gradedAt": "2026-12-23T22:27:52Z",
       "roiIncluded": false,
-      "note": null
+      "note": "Player was not in the final box score."
     },
     {
       "id": "2026-12-22|NBA|5041939|points|OVER|25.5|main",
@@ -41193,11 +41180,11 @@
           "eventLink": "https://sportsbook.fanduel.com/football/ncaa-football-games/louisiana-%40-jacksonville-state-36409278"
         }
       ],
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "LOSS",
+      "actual": 17.0,
+      "profit": -1.0,
+      "gradedAt": "2026-12-23T22:27:52Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -41337,12 +41324,12 @@
       "valueScore": 0.6458,
       "lineLabel": "No book line yet",
       "bookLabel": null,
-      "status": "PENDING",
+      "status": "VOID",
       "actual": null,
-      "profit": null,
-      "gradedAt": null,
+      "profit": 0.0,
+      "gradedAt": "2026-12-23T22:27:52Z",
       "roiIncluded": false,
-      "note": null
+      "note": "Player was not in the final box score."
     },
     {
       "id": "2026-12-23|CFB|5069231|rec_yds|50|milestone",
@@ -41425,11 +41412,11 @@
           "eventLink": "https://sportsbook.fanduel.com/football/ncaa-football-games/louisiana-%40-jacksonville-state-36409278"
         }
       ],
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "WIN",
+      "actual": 81.0,
+      "profit": 0.8929,
+      "gradedAt": "2026-12-23T22:27:52Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -42241,19 +42228,19 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 2.0894,
+      "projection": 2.1174,
       "std": 1.5092,
       "projectionDisplay": "2.1",
       "line": 0.5,
       "lineDisplay": "1+",
       "lineSource": "model",
-      "playUpToDisplay": "-828",
+      "playUpToDisplay": "-868",
       "playUpToKind": "odds",
-      "priceAmerican": -828,
+      "priceAmerican": -868,
       "oddsSource": "model",
       "oddsDisplay": "No book line yet",
       "book": null,
-      "prob": 0.8539,
+      "prob": 0.8581,
       "edgeScore": 0,
       "l5": "4/5",
       "l10": "7/10",
@@ -42267,19 +42254,19 @@
       "h2hDisplay": null,
       "seasonHits": 11,
       "seasonN": 18,
-      "seasonAvg": 2.089,
-      "l5Avg": 2.089,
-      "l10Avg": 2.089,
+      "seasonAvg": 2.117,
+      "l5Avg": 2.117,
+      "l10Avg": 2.117,
       "sampleGames": 18,
       "rationale": [
-        "Projects 2.1 3pm. 1+ is a 85% model chance, last 10 7/10."
+        "Projects 2.1 3pm. 1+ is a 86% model chance, last 10 7/10."
       ],
       "tags": [],
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4703889.png",
       "units": 1.0,
       "roiBasis": "model-price",
       "topRank": 6,
-      "valueScore": 0.7846,
+      "valueScore": 0.787,
       "lineLabel": "No book line yet",
       "bookLabel": null,
       "status": "PENDING",
@@ -64070,11 +64057,11 @@
           "eventLink": "https://sportsbook.fanduel.com/football/ncaa-football-games/louisiana-%40-jacksonville-state-36409278"
         }
       ],
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "LOSS",
+      "actual": 17.0,
+      "profit": -1.0,
+      "gradedAt": "2026-12-23T22:27:52Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -64214,12 +64201,12 @@
       "valueScore": 0.6458,
       "lineLabel": "No book line yet",
       "bookLabel": null,
-      "status": "PENDING",
+      "status": "VOID",
       "actual": null,
-      "profit": null,
-      "gradedAt": null,
+      "profit": 0.0,
+      "gradedAt": "2026-12-23T22:27:52Z",
       "roiIncluded": false,
-      "note": null
+      "note": "Player was not in the final box score."
     },
     {
       "id": "2026-12-23|CFB|5069231|rec_yds|50|milestone",
@@ -64302,11 +64289,11 @@
           "eventLink": "https://sportsbook.fanduel.com/football/ncaa-football-games/louisiana-%40-jacksonville-state-36409278"
         }
       ],
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "WIN",
+      "actual": 81.0,
+      "profit": 0.8929,
+      "gradedAt": "2026-12-23T22:27:52Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -65118,19 +65105,19 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 2.0894,
+      "projection": 2.1174,
       "std": 1.5092,
       "projectionDisplay": "2.1",
       "line": 0.5,
       "lineDisplay": "1+",
       "lineSource": "model",
-      "playUpToDisplay": "-828",
+      "playUpToDisplay": "-868",
       "playUpToKind": "odds",
-      "priceAmerican": -828,
+      "priceAmerican": -868,
       "oddsSource": "model",
       "oddsDisplay": "No book line yet",
       "book": null,
-      "prob": 0.8539,
+      "prob": 0.8581,
       "edgeScore": 0,
       "l5": "4/5",
       "l10": "7/10",
@@ -65144,19 +65131,19 @@
       "h2hDisplay": null,
       "seasonHits": 11,
       "seasonN": 18,
-      "seasonAvg": 2.089,
-      "l5Avg": 2.089,
-      "l10Avg": 2.089,
+      "seasonAvg": 2.117,
+      "l5Avg": 2.117,
+      "l10Avg": 2.117,
       "sampleGames": 18,
       "rationale": [
-        "Projects 2.1 3pm. 1+ is a 85% model chance, last 10 7/10."
+        "Projects 2.1 3pm. 1+ is a 86% model chance, last 10 7/10."
       ],
       "tags": [],
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/4703889.png",
       "units": 1.0,
       "roiBasis": "model-price",
       "topRank": 6,
-      "valueScore": 0.7846,
+      "valueScore": 0.787,
       "lineLabel": "No book line yet",
       "bookLabel": null,
       "status": "PENDING",
@@ -65620,7 +65607,7 @@
       "status": "WIN",
       "actual": 1.0,
       "profit": 0.1087,
-      "gradedAt": "2026-12-23T17:41:27Z",
+      "gradedAt": "2026-12-23T22:27:52Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 1
@@ -65701,7 +65688,7 @@
       "status": "WIN",
       "actual": 25.0,
       "profit": null,
-      "gradedAt": "2026-12-23T17:41:27Z",
+      "gradedAt": "2026-12-23T22:27:52Z",
       "roiIncluded": false,
       "note": null,
       "koatRank": 2
@@ -65787,7 +65774,7 @@
       "status": "LOSS",
       "actual": 0.0,
       "profit": -0.5,
-      "gradedAt": "2026-12-23T17:41:27Z",
+      "gradedAt": "2026-12-23T22:27:52Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 3
@@ -65859,7 +65846,7 @@
       "status": "WIN",
       "actual": 3.0,
       "profit": 0.1111,
-      "gradedAt": "2026-12-23T17:41:27Z",
+      "gradedAt": "2026-12-23T22:27:52Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 4
@@ -65932,7 +65919,7 @@
       "status": "WIN",
       "actual": 2.0,
       "profit": 0.1087,
-      "gradedAt": "2026-12-23T17:41:27Z",
+      "gradedAt": "2026-12-23T22:27:52Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 5
@@ -66004,7 +65991,7 @@
       "status": "WIN",
       "actual": 3.0,
       "profit": 0.1235,
-      "gradedAt": "2026-12-23T17:41:27Z",
+      "gradedAt": "2026-12-23T22:27:52Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 6
@@ -66077,7 +66064,7 @@
       "status": "WIN",
       "actual": 360.0,
       "profit": null,
-      "gradedAt": "2026-12-23T17:41:27Z",
+      "gradedAt": "2026-12-23T22:27:52Z",
       "roiIncluded": false,
       "note": null,
       "koatRank": 7
@@ -66150,7 +66137,7 @@
       "status": "WIN",
       "actual": 105.0,
       "profit": null,
-      "gradedAt": "2026-12-23T17:41:27Z",
+      "gradedAt": "2026-12-23T22:27:52Z",
       "roiIncluded": false,
       "note": null,
       "koatRank": 8
@@ -66223,7 +66210,7 @@
       "status": "WIN",
       "actual": 15.0,
       "profit": 0.9091,
-      "gradedAt": "2026-12-23T17:41:27Z",
+      "gradedAt": "2026-12-23T22:27:52Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 9,
@@ -66296,7 +66283,7 @@
       "status": "WIN",
       "actual": 4.0,
       "profit": 0.1887,
-      "gradedAt": "2026-12-23T17:41:27Z",
+      "gradedAt": "2026-12-23T22:27:52Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 10
