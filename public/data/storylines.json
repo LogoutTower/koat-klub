@@ -2793,6 +2793,25 @@
       "text": "Kenrich Williams has 48 season threes and averages 1.6 per game. Needs 2 more for 50. That is inside 1.5× the average (2.4)."
     },
     {
+      "id": "story-nba-1966-season-steals-25",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-25",
+      "playerId": "1966",
+      "player": "LeBron James",
+      "team": "PHI",
+      "opponent": "LAL",
+      "gameId": "401909099",
+      "stat": "steals",
+      "statLabel": "steals",
+      "have": 24,
+      "need": 1,
+      "target": 25,
+      "average": 1.04,
+      "source": "ESPN season totals",
+      "text": "LeBron James has 24 season steals and averages 1.04 per game. Needs 1 more for 25. That is inside 1.5× the average (1.56)."
+    },
+    {
       "id": "story-nba-5107157-season-rebounds-50",
       "kind": "season",
       "sport": "NBA",
@@ -3682,6 +3701,34 @@
       "have": 14,
       "need": 0,
       "target": 14
+    },
+    {
+      "id": "story-nfl-4723086-return",
+      "kind": "return",
+      "sport": "NFL",
+      "slateDate": "2026-12-25",
+      "playerId": "4723086",
+      "player": "Colston Loveland",
+      "team": "CHI",
+      "opponent": "GB",
+      "gameId": "401873141",
+      "url": "https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers",
+      "source": "ESPN",
+      "text": "ESPN headline: Bears TE Colston Loveland set to return Christmas Day against Packers"
+    },
+    {
+      "id": "story-nfl-4360310-return",
+      "kind": "return",
+      "sport": "NFL",
+      "slateDate": "2026-12-25",
+      "playerId": "4360310",
+      "player": "Trevor Lawrence",
+      "team": "JAX",
+      "opponent": "DAL",
+      "gameId": "401873154",
+      "url": "https://www.espn.com/nfl/story/_/id/50874761/jaguars-trevor-lawrence-clears-concussion-protocol-start",
+      "source": "ESPN",
+      "text": "ESPN headline: Jaguars' Trevor Lawrence clears concussion protocol, to start"
     },
     {
       "id": "story-nfl-4597500-season-rec_yds-500",
@@ -5584,25 +5631,6 @@
       "text": "Xavier Restrepo has 24 season receptions and averages 3.43 per game. Needs 1 more for 25. That is inside 1.5× the average (5.15)."
     },
     {
-      "id": "story-nfl-4426385-season-rush_yds-500",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-25",
-      "playerId": "4426385",
-      "player": "Zach Charbonnet",
-      "team": "SEA",
-      "opponent": "LAR",
-      "gameId": "401873143",
-      "stat": "rush_yds",
-      "statLabel": "rushing yards",
-      "have": 488,
-      "need": 12,
-      "target": 500,
-      "average": 69.71,
-      "source": "ESPN season totals",
-      "text": "Zach Charbonnet has 488 season rushing yards and averages 69.71 per game. Needs 12 more for 500. That is inside 1.5× the average (104.56)."
-    },
-    {
       "id": "story-nfl-4429615-season-receptions-75",
       "kind": "season",
       "sport": "NFL",
@@ -6975,6 +7003,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2026-12-24T16:57:29Z",
-  "updatedAtCt": "Dec 24, 10:57 AM CT"
+  "updatedAt": "2026-12-24T21:50:23Z",
+  "updatedAtCt": "Dec 24, 3:50 PM CT"
 }

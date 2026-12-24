@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T16:57:29Z",
-  "updatedAtCt": "Dec 24, 10:57 AM CT",
+  "updatedAt": "2026-12-24T21:50:23Z",
+  "updatedAtCt": "Dec 24, 3:50 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -126,10 +126,10 @@
           "notes": [
             {
               "id": "dvp-2026-12-25|NBA|3078576|points|OVER|14.5|main",
-              "text": "MIA allows 46.9 points per game to Gs, +5.3 versus the 41.6 league average, rank 1 of the teams with 22 games. Derrick White is a G.",
+              "text": "MIA allows 47.3 points per game to Gs, +5.3 versus the 42.0 league average, rank 1 of the teams with 22 games. Derrick White is a G.",
               "facts": [
                 "rank 1",
-                "46.9 allowed",
+                "47.3 allowed",
                 "+5.3 vs avg"
               ],
               "pickId": "2026-12-25|NBA|3078576|points|OVER|14.5|main",
@@ -154,11 +154,11 @@
             },
             {
               "id": "dvp-2026-12-25|NBA|4066354|threes|UNDER|2.5|main",
-              "text": "MIA allows 7.0 3-pointers per game to Gs, +1.3 versus the 5.7 league average, rank 1 of the teams with 22 games. Payton Pritchard is a G.",
+              "text": "MIA allows 7.0 3-pointers per game to Gs, +1.2 versus the 5.8 league average, rank 1 of the teams with 22 games. Payton Pritchard is a G.",
               "facts": [
                 "rank 1",
                 "7.0 allowed",
-                "+1.3 vs avg"
+                "+1.2 vs avg"
               ],
               "pickId": "2026-12-25|NBA|4066354|threes|UNDER|2.5|main",
               "playerId": "4066354",
@@ -246,9 +246,9 @@
             },
             {
               "id": "edge-2026-12-25|NFL|4430878|anytime_td|OVER|0.5|longshot",
-              "text": "Jaxon Smith-Njigba OVER Yes Anytime TD. Projection 66%, Bot 66%, L10 7/10, edge 90.",
+              "text": "Jaxon Smith-Njigba OVER Yes Anytime TD. Projection 67%, Bot 67%, L10 7/10, edge 90.",
               "facts": [
-                "Bot 66%",
+                "Bot 67%",
                 "L10 7/10",
                 "edge 90"
               ],
@@ -373,11 +373,11 @@
             },
             {
               "id": "dvp-2026-12-25|NFL|4259545|rush_yds|UNDER|60.5|main",
-              "text": "GB allows 109.8 rushing yards per game to RBs, +22.3 versus the 87.5 league average, rank 3 of the teams with 14 games. D'Andre Swift is a RB.",
+              "text": "GB allows 109.8 rushing yards per game to RBs, +22.6 versus the 87.2 league average, rank 2 of the teams with 14 games. D'Andre Swift is a RB.",
               "facts": [
-                "rank 3",
+                "rank 2",
                 "109.8 allowed",
-                "+22.3 vs avg"
+                "+22.6 vs avg"
               ],
               "pickId": "2026-12-25|NFL|4259545|rush_yds|UNDER|60.5|main",
               "playerId": "4259545",
@@ -398,6 +398,19 @@
               "gameId": "401873147",
               "sport": "NFL",
               "stat": "pass_tds"
+            },
+            {
+              "id": "usage-2026-12-25|NFL|4430878|anytime_td|OVER|0.5|longshot",
+              "text": "Zach Charbonnet listed out for SEA. Their combined season rate on the absence model is 80.0 points per game. Jaxon Smith-Njigba OVER Yes Anytime TD is on the board.",
+              "facts": [
+                "80.0 ppg out",
+                "Zach Charbonnet"
+              ],
+              "pickId": "2026-12-25|NFL|4430878|anytime_td|OVER|0.5|longshot",
+              "playerId": "4430878",
+              "gameId": "401873143",
+              "sport": "NFL",
+              "stat": "anytime_td"
             },
             {
               "id": "pace-401873142",
