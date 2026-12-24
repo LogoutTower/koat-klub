@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-24T09:42:23Z",
-  "updatedAtCt": "Dec 24, 3:42 AM CT",
+  "updatedAt": "2026-12-24T16:57:29Z",
+  "updatedAtCt": "Dec 24, 10:57 AM CT",
   "source": "ESPN public injury and news feeds",
   "sports": {
     "NBA": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-24T09:42:23Z",
-      "updatedAtCt": "Dec 24, 3:42 AM CT",
+      "updatedAt": "2026-12-24T16:57:29Z",
+      "updatedAtCt": "Dec 24, 10:57 AM CT",
       "note": null,
       "injuries": [
         {
@@ -401,6 +401,16 @@
           "updatedCt": "Wed 8:03 PM CT"
         },
         {
+          "id": "injury-nba-lac-dariusgarland",
+          "team": "LAC",
+          "teamName": "LA Clippers",
+          "player": "Darius Garland",
+          "status": "Day-to-day",
+          "injury": "Ankle",
+          "updated": "2026-12-24T15:59Z",
+          "updatedCt": "Thu 9:59 AM CT"
+        },
+        {
           "id": "injury-nba-lac-isaiahjackson",
           "team": "LAC",
           "teamName": "LA Clippers",
@@ -559,16 +569,6 @@
           "injury": "Knee Surgery",
           "updated": "2026-12-20T22:56Z",
           "updatedCt": "Sun 4:56 PM CT"
-        },
-        {
-          "id": "injury-nba-min-dontedivincenzo",
-          "team": "MIN",
-          "teamName": "Minnesota Timberwolves",
-          "player": "Donte DiVincenzo",
-          "status": "Out",
-          "injury": "Achilles Surgery",
-          "updated": "2026-12-20T18:24Z",
-          "updatedCt": "Sun 12:24 PM CT"
         },
         {
           "id": "injury-nba-min-joanberinger",
@@ -1093,13 +1093,85 @@
       ],
       "headlines": [
         {
+          "id": "headline-50874003",
+          "headline": "Monica McNutt: Kevin Durant 'deserved a lot better' from Nike",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50874003/kevin-durant-deserved-lot-better-nike",
+          "published": "2026-12-24T16:37:00Z",
+          "timeCt": "Thu 10:37 AM CT"
+        },
+        {
+          "id": "headline-50873371",
+          "headline": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks",
+          "published": "2026-12-24T16:25:41Z",
+          "timeCt": "Thu 10:25 AM CT"
+        },
+        {
+          "id": "headline-50872922",
+          "headline": "Kevin Durant: 'My heart is with Nike at all times'",
+          "blurb": null,
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50872922/my-heart-nike-all-s",
+          "published": "2026-12-24T14:25:47Z",
+          "timeCt": "Thu 8:25 AM CT"
+        },
+        {
+          "id": "headline-50869310",
+          "headline": "NBA on Christmas Day: 2026 schedule, where to watch",
+          "blurb": "Marquee NBA games are taking place on Christmas Day.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50869310/nba-christmas-day-2026-schedule-where-watch",
+          "published": "2026-12-24T13:15:42Z",
+          "timeCt": "Thu 7:15 AM CT"
+        },
+        {
+          "id": "headline-50872572",
+          "headline": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
+          "blurb": "Stephen Curry returned with 32 points but was clearly hampered by a \"mysterious\" injury to his shooting elbow in the Warriors' loss to the Clippers.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
+          "published": "2026-12-24T13:02:16Z",
+          "timeCt": "Thu 7:02 AM CT"
+        },
+        {
+          "id": "headline-50849172",
+          "headline": "NBA on Christmas day: Key storylines, bold predictions, fantasy stats and more",
+          "blurb": "Here's everything you need to know about the five key NBA matchups on Christmas day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
+          "published": "2026-12-24T11:52:11Z",
+          "timeCt": "Thu 5:52 AM CT"
+        },
+        {
+          "id": "headline-50868864",
+          "headline": "Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history",
+          "blurb": "Wolves guard Donte DiVincenzo is set to return only eight months after crumbling to the court because of a torn Achilles. This is the story of how he fast-tracked his recovery --…",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
+          "published": "2026-12-24T13:44:45Z",
+          "timeCt": "Thu 7:44 AM CT"
+        },
+        {
+          "id": "headline-50872471",
+          "headline": "Sources: Timberwolves' Donte DiVincenzo to return on Christmas from torn Achilles",
+          "blurb": "Donte DiVincenzo will return to the Timberwolves' lineup against the Thunder on Christmas Day, eight months after suffering a torn Achilles, sources told ESPN.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas",
+          "published": "2026-12-24T13:43:52Z",
+          "timeCt": "Thu 7:43 AM CT"
+        },
+        {
           "id": "headline-50871633",
           "headline": "Josh Hart calls for Knicks to reflect as New York falls to .500",
           "blurb": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
           "source": "ESPN",
           "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500",
-          "published": "2026-12-24T08:08:43Z",
-          "timeCt": "Thu 2:08 AM CT"
+          "published": "2026-12-24T16:24:02Z",
+          "timeCt": "Thu 10:24 AM CT"
         },
         {
           "id": "headline-50871602",
@@ -1127,86 +1199,14 @@
           "url": "https://www.espn.com/nba/preview?gameId=401909097",
           "published": "2026-12-24T07:03:32Z",
           "timeCt": "Thu 1:03 AM CT"
-        },
-        {
-          "id": "headline-50871598",
-          "headline": "Boston hosts Miami in Christmas day action",
-          "blurb": "Miami Heat (20-10, second in the Eastern Conference) vs. Boston Celtics (22-8, first in the Eastern Conference)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/preview?gameId=401909098",
-          "published": "2026-12-24T07:02:45Z",
-          "timeCt": "Thu 1:02 AM CT"
-        },
-        {
-          "id": "headline-50871597",
-          "headline": "Warriors host the Nuggets in Christmas day action",
-          "blurb": "Denver Nuggets (16-12, seventh in the Western Conference) vs. Golden State Warriors (15-14, 10th in the Western Conference)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/preview?gameId=401909101",
-          "published": "2026-12-24T07:02:44Z",
-          "timeCt": "Thu 1:02 AM CT"
-        },
-        {
-          "id": "headline-50871531",
-          "headline": "Tyrese Maxey puzzled as 76ers blown out again by Rockets",
-          "blurb": "The Sixers have lost six of their past seven games, and the most surprising part for Tyrese Maxey has been the way in which they are losing.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50871531/tyrese-maxey-puzzled-76ers-blown-again-rockets",
-          "published": "2026-12-24T07:09:00Z",
-          "timeCt": "Thu 1:09 AM CT"
-        },
-        {
-          "id": "headline-50871498",
-          "headline": "Golden State Warriors vs. LA Clippers: Game Highlights",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50871498/game-highlights",
-          "published": "2026-12-24T06:23:58Z",
-          "timeCt": "Thu 12:23 AM CT"
-        },
-        {
-          "id": "headline-50871492",
-          "headline": "Lawsuit asks judge to rule Charter has 'no obligation or liability' under Lakers' TV deal",
-          "blurb": "Charter Communications, Spectrum SportsNet and two affiliated companies sued the Lakers in federal court Wednesday.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights",
-          "published": "2026-12-24T08:20:31Z",
-          "timeCt": "Thu 2:20 AM CT"
-        },
-        {
-          "id": "headline-50871477",
-          "headline": "Clippers spoil Stephen Curry's milestone night for their 6th victory of the season",
-          "blurb": "Aaron Gordon scored 19 points in his second game for Los Angeles and the Clippers spoiled Stephen Curry's milestone night for their sixth victory of the season, beating the…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/recap?gameId=401910186",
-          "published": "2026-12-24T06:14:32Z",
-          "timeCt": "Thu 12:14 AM CT"
-        },
-        {
-          "id": "headline-50871472",
-          "headline": "Cooper Flagg's 39 points, career-high 15 assists help Mavericks escape with 117-111 win over Kings",
-          "blurb": "Cooper Flagg put up 39 points, 15 assists and seven rebounds and Caleb Martin had 26 points as the Dallas Mavericks defeated the Sacramento Kings 117-111 on Wednesday.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/recap?gameId=401910185",
-          "published": "2026-12-24T06:11:42Z",
-          "timeCt": "Thu 12:11 AM CT"
-        },
-        {
-          "id": "headline-50871433",
-          "headline": "Dallas Mavericks vs. Sacramento Kings: Game Highlights",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50871433/game-highlights",
-          "published": "2026-12-24T05:55:00Z",
-          "timeCt": "Wed 11:55 PM CT"
         }
       ]
     },
     "NHL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-24T09:42:23Z",
-      "updatedAtCt": "Dec 24, 3:42 AM CT",
+      "updatedAt": "2026-12-24T16:57:29Z",
+      "updatedAtCt": "Dec 24, 10:57 AM CT",
       "note": null,
       "injuries": [
         {
@@ -2464,8 +2464,8 @@
     "NFL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-24T09:42:23Z",
-      "updatedAtCt": "Dec 24, 3:42 AM CT",
+      "updatedAt": "2026-12-24T16:57:29Z",
+      "updatedAtCt": "Dec 24, 10:57 AM CT",
       "note": null,
       "injuries": [
         {
@@ -3045,8 +3045,8 @@
           "player": "Ja'Kobi Lane",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-21T01:41Z",
-          "updatedCt": "Sun 7:41 PM CT"
+          "updated": "2026-12-24T15:32Z",
+          "updatedCt": "Thu 9:32 AM CT"
         },
         {
           "id": "injury-nfl-bal-jacobybrissett",
@@ -4025,8 +4025,8 @@
           "player": "Chase Brown",
           "status": "Questionable",
           "injury": "Ankle Sprain",
-          "updated": "2026-12-23T20:39Z",
-          "updatedCt": "Wed 2:39 PM CT"
+          "updated": "2026-12-23T22:00Z",
+          "updatedCt": "Wed 4:00 PM CT"
         },
         {
           "id": "injury-nfl-cin-colbieyoung",
@@ -4325,8 +4325,8 @@
           "player": "Malachi Corley",
           "status": "Questionable",
           "injury": "Quadriceps",
-          "updated": "2026-12-23T23:03Z",
-          "updatedCt": "Wed 5:03 PM CT"
+          "updated": "2026-12-24T16:22Z",
+          "updatedCt": "Thu 10:22 AM CT"
         },
         {
           "id": "injury-nfl-cle-maliekcollins",
@@ -6214,7 +6214,7 @@
           "teamName": "Jacksonville Jaguars",
           "player": "Zach Durfee",
           "status": "IR",
-          "injury": "Upper Body",
+          "injury": "Oblique",
           "updated": "2026-12-24T00:43Z",
           "updatedCt": "Wed 6:43 PM CT"
         },
@@ -7025,8 +7025,8 @@
           "player": "Colby Parkinson",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-21T03:52Z",
-          "updatedCt": "Sun 9:52 PM CT"
+          "updated": "2026-12-24T15:13Z",
+          "updatedCt": "Thu 9:13 AM CT"
         },
         {
           "id": "injury-nfl-lar-davanteadams",
@@ -7075,8 +7075,8 @@
           "player": "Konata Mumpfield",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-21T02:17Z",
-          "updatedCt": "Sun 8:17 PM CT"
+          "updated": "2026-12-24T15:07Z",
+          "updatedCt": "Thu 9:07 AM CT"
         },
         {
           "id": "injury-nfl-lar-kyrenwilliams",
@@ -7303,10 +7303,10 @@
           "team": "MIA",
           "teamName": "Miami Dolphins",
           "player": "Jalen Reagor",
-          "status": "Questionable",
+          "status": "Doubtful",
           "injury": "Groin",
-          "updated": "2026-12-21T19:59Z",
-          "updatedCt": "Mon 1:59 PM CT"
+          "updated": "2026-12-24T16:07Z",
+          "updatedCt": "Thu 10:07 AM CT"
         },
         {
           "id": "injury-nfl-mia-jalentolbert",
@@ -7325,8 +7325,8 @@
           "player": "Jaylen Wright",
           "status": "Questionable",
           "injury": "Shoulder",
-          "updated": "2026-12-23T16:55Z",
-          "updatedCt": "Wed 10:55 AM CT"
+          "updated": "2026-12-24T15:59Z",
+          "updatedCt": "Thu 9:59 AM CT"
         },
         {
           "id": "injury-nfl-mia-jonahsavaiinaea",
@@ -7435,8 +7435,8 @@
           "player": "Ollie Gordon II",
           "status": "Questionable",
           "injury": "Ankle Soreness",
-          "updated": "2026-12-23T16:46Z",
-          "updatedCt": "Wed 10:46 AM CT"
+          "updated": "2026-12-24T15:46Z",
+          "updatedCt": "Thu 9:46 AM CT"
         },
         {
           "id": "injury-nfl-mia-treymoore",
@@ -7849,6 +7849,16 @@
           "updatedCt": "Mon 11:29 PM CT"
         },
         {
+          "id": "injury-nfl-ne-jackwestover",
+          "team": "NE",
+          "teamName": "New England Patriots",
+          "player": "Jack Westover",
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-24T15:41Z",
+          "updatedCt": "Thu 9:41 AM CT"
+        },
+        {
           "id": "injury-nfl-ne-karonprunty",
           "team": "NE",
           "teamName": "New England Patriots",
@@ -7957,16 +7967,6 @@
           "injury": "Illness",
           "updated": "2026-12-23T19:44Z",
           "updatedCt": "Wed 1:44 PM CT"
-        },
-        {
-          "id": "injury-nfl-ne-willcampbell",
-          "team": "NE",
-          "teamName": "New England Patriots",
-          "player": "Will Campbell",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-19T20:18Z",
-          "updatedCt": "Sat 2:18 PM CT"
         },
         {
           "id": "injury-nfl-no-alvinkamara",
@@ -8515,8 +8515,8 @@
           "player": "David Bailey",
           "status": "Questionable",
           "injury": "Hamstring",
-          "updated": "2026-12-23T23:44Z",
-          "updatedCt": "Wed 5:44 PM CT"
+          "updated": "2026-12-24T15:57Z",
+          "updatedCt": "Thu 9:57 AM CT"
         },
         {
           "id": "injury-nfl-nyj-dylanparham",
@@ -8525,8 +8525,8 @@
           "player": "Dylan Parham",
           "status": "Questionable",
           "injury": "Knee",
-          "updated": "2026-12-20T21:51Z",
-          "updatedCt": "Sun 3:51 PM CT"
+          "updated": "2026-12-24T16:23Z",
+          "updatedCt": "Thu 10:23 AM CT"
         },
         {
           "id": "injury-nfl-nyj-garrettwilson",
@@ -8625,8 +8625,8 @@
           "player": "Jeremy Ruckert",
           "status": "Questionable",
           "injury": "Elbow",
-          "updated": "2026-12-23T01:45Z",
-          "updatedCt": "Tue 7:45 PM CT"
+          "updated": "2026-12-24T16:11Z",
+          "updatedCt": "Thu 10:11 AM CT"
         },
         {
           "id": "injury-nfl-nyj-kenyonsadiq",
@@ -9035,8 +9035,8 @@
           "player": "Drew Allar",
           "status": "Active",
           "injury": null,
-          "updated": "2026-12-22T00:03Z",
-          "updatedCt": "Mon 6:03 PM CT"
+          "updated": "2026-12-24T16:30Z",
+          "updatedCt": "Thu 10:30 AM CT"
         },
         {
           "id": "injury-nfl-pit-eliheidenreich",
@@ -9775,8 +9775,8 @@
           "player": "Bucky Irving",
           "status": "Doubtful",
           "injury": "Personal",
-          "updated": "2026-12-23T17:15Z",
-          "updatedCt": "Wed 11:15 AM CT"
+          "updated": "2026-12-23T20:21Z",
+          "updatedCt": "Wed 2:21 PM CT"
         },
         {
           "id": "injury-nfl-tb-cadeotton",
@@ -10471,120 +10471,120 @@
       ],
       "headlines": [
         {
-          "id": "headline-50870457",
-          "headline": "Shane Day says Chargers 'need to fix' turnover issue",
-          "blurb": "Chargers interim offensive coordinator Shane Day issued a straightforward challenge to the offense after several mishaps in their Week 15 loss to the 49ers.",
+          "id": "headline-50873889",
+          "headline": "Jerome Barkum, whose TD ended Jets' playoff drought in 1981, dies at 76",
+          "blurb": "Jerome Barkum, who played his entire 12-year career with the Jets and scored one of the most memorable TDs in franchise history, has died at the age of 76.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50870457/oc-shane-day-says-chargers-need-fix-turnover-issue",
-          "published": "2026-12-24T02:43:16Z",
-          "timeCt": "Wed 8:43 PM CT"
+          "url": "https://www.espn.com/nfl/story/_/id/50873889/jerome-barkum-td-ended-jets-playoff-drought-dies",
+          "published": "2026-12-24T16:02:11Z",
+          "timeCt": "Thu 10:02 AM CT"
         },
         {
-          "id": "headline-50870060",
-          "headline": "Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning",
-          "blurb": "Steelers QB Will Howard, who will make his first NFL start Sunday, says he's eyeing a playoff run. \"I think we have fantastic team,\" he said.",
+          "id": "headline-50871121",
+          "headline": "Best bets and top prop plays for Packers-Bears on Christmas Day",
+          "blurb": "Odds, analysis and picks to help you bet Friday's Packers-Bears tilt.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50870060/steelers-qb-howard-eyes-real-run-playoffs",
-          "published": "2026-12-24T01:30:08Z",
-          "timeCt": "Wed 7:30 PM CT"
+          "url": "https://www.espn.com/espn/betting/story/_/id/50871121/nfl-week-16-odds-packers-bears-christmas-preview-bets",
+          "published": "2026-12-24T16:29:30Z",
+          "timeCt": "Thu 10:29 AM CT"
         },
         {
-          "id": "headline-50869763",
-          "headline": "Five Broncos hit with illness ahead of Christmas Day game against Bills",
-          "blurb": "As a Christmas Day showdown against the Buffalo Bills approaches, the Denver Broncos have had five players miss practice over the past two days because of illness.",
+          "id": "headline-50873742",
+          "headline": "Why Peter Schrager expects Bears to 'throttle' the Packers",
+          "blurb": null,
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50869763/denver-broncos-illness-ahead-christmas-day-buffalo-bills",
-          "published": "2026-12-24T00:26:37Z",
-          "timeCt": "Wed 6:26 PM CT"
+          "url": "https://www.espn.com/video/clip/_/id/50873742/why-peter-schrager-expects-bears-throttle-packers",
+          "published": "2026-12-24T16:24:49Z",
+          "timeCt": "Thu 10:24 AM CT"
         },
         {
-          "id": "headline-50869470",
-          "headline": "Packers' Micah Parsons on Santa Claus: 'Daddy got you these gifts'",
-          "blurb": "Ahead of the Packers' Christmas Day matchup against the Bears, Parsons explains why he doesn't let his kids believe in Santa Claus.",
+          "id": "headline-50868827",
+          "headline": "Tim Hightower final inductee of the Fantasy Football Hall of Fame class of 2026",
+          "blurb": "Tim Hightower went three years between NFL games but made up for lost time with a historic stretch for the fantasy football playoffs in 2015.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50869470/packers-micah-parsons-santa-christmas-explanation",
-          "published": "2026-12-24T03:26:36Z",
-          "timeCt": "Wed 9:26 PM CT"
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50868827/fantasy-football-hall-fame-tim-hightower",
+          "published": "2026-12-24T15:03:16Z",
+          "timeCt": "Thu 9:03 AM CT"
         },
         {
-          "id": "headline-50869602",
-          "headline": "Eagles host Texans in Christmas Eve matchup of teams eliminated from playoff race",
-          "blurb": "The Philadelphia Eagles' final home game of the regular season is usually one of coronation, celebration and the anticipation of the playoffs ahead.",
+          "id": "headline-50865388",
+          "headline": "Who will win the NFC North? Best bets to take the division",
+          "blurb": "Three weeks remain in the NFL regular season. Who will come out on top in the hotly contested NFC North?",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/preview?gameId=401873140",
-          "published": "2026-12-23T23:35:45Z",
-          "timeCt": "Wed 5:35 PM CT"
+          "url": "https://www.espn.com/espn/betting/story/_/id/50865388/nfl-bets-nfc-north-playoff-race-bears-lions-vikings",
+          "published": "2026-12-24T15:53:50Z",
+          "timeCt": "Thu 9:53 AM CT"
         },
         {
-          "id": "headline-50869068",
-          "headline": "Joe Burrow gives Christmas gift to offensive linemen centuries in the making",
-          "blurb": "The Cincinnati Bengals QB had previously given samurai swords and fossils to his protectors.",
+          "id": "headline-50444161",
+          "headline": "Best bets for Texans-Eagles on Christmas Eve: Tips, analysis and prop plays",
+          "blurb": "Odds, analysis and recommended plays to help you bet Thursday night's game between the Texans and Eagles.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50869068/joe-burrow-crystals-bengals-gift",
-          "published": "2026-12-24T00:01:00Z",
-          "timeCt": "Wed 6:01 PM CT"
+          "url": "https://www.espn.com/espn/betting/story/_/id/50444161/nfl-week-16-odds-texans-eagles-betting-preview-props",
+          "published": "2026-12-24T16:29:32Z",
+          "timeCt": "Thu 10:29 AM CT"
         },
         {
-          "id": "headline-50869338",
-          "headline": "Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks",
-          "blurb": "Rams wide receiver Davante Adams will not be activated from injured reserve this week, sidelining him for Friday's game against the Seahawks.",
+          "id": "headline-50857690",
+          "headline": "Fantasy playbook: Week 16's lineup locks and projected scores for each game",
+          "blurb": "An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
-          "published": "2026-12-24T00:49:27Z",
-          "timeCt": "Wed 6:49 PM CT"
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50857690/fantasy-playbook-projections-lineup-locks-week-16-shadow",
+          "published": "2026-12-24T16:11:00Z",
+          "timeCt": "Thu 10:11 AM CT"
         },
         {
-          "id": "headline-50869139",
-          "headline": "Packers' Ty'Ron Hopper gets new teeth, vows to use mouthguard",
-          "blurb": "Packers linebacker Ty'Ron Hopper, who had his front teeth knocked out in Sunday's win over the Dolphins, said he'll never play without a mouthguard again.",
+          "id": "headline-50872930",
+          "headline": "How Shedeur Sanders can secure Browns' QB job moving forward",
+          "blurb": null,
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50869139/packers-tyron-hopper-gets-new-teeth-vows-use-mouthguard",
-          "published": "2026-12-24T02:29:38Z",
-          "timeCt": "Wed 8:29 PM CT"
+          "url": "https://www.espn.com/video/clip/_/id/50872930/how-shedeur-sanders-secure-browns-qb-job-moving-forward",
+          "published": "2026-12-24T14:30:01Z",
+          "timeCt": "Thu 8:30 AM CT"
         },
         {
-          "id": "headline-50068479",
-          "headline": "2027 NFL draft rankings: Jordan Reid's top 50 prospects, scouting reports",
-          "blurb": "Now that the playoffs and bowl season are in full swing, Jordan Reid is updating his top 50 list. How does the class look heading into the New Year?",
+          "id": "headline-50869839",
+          "headline": "'Mr. Irrelevant': John Tuggle's story delivers as a Giants tear-jerker",
+          "blurb": "Onetime New York Giants fullback and special-teamer John Tuggle is the subject of a new movie being released in theaters nationwide on Christmas Day.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/draft2027/story/_/id/50068479/2027-nfl-draft-rankings-jordan-reid-top-prospects-players-positions",
-          "published": "2026-12-23T23:17:03Z",
-          "timeCt": "Wed 5:17 PM CT"
+          "url": "https://www.espn.com/nfl/story/_/id/50869839/mr-irrelevant-new-york-giants-movie",
+          "published": "2026-12-24T15:06:29Z",
+          "timeCt": "Thu 9:06 AM CT"
         },
         {
-          "id": "headline-50869082",
-          "headline": "Daniel Jones takes reins as Falcons' QB1 with focus on Sunday vs. Bucs, future",
-          "blurb": "Daniel Jones will make his debut as the starting quarterback of the Falcons on Sunday with an eye toward the future.",
+          "id": "headline-50872839",
+          "headline": "Why Louis Riddick expects Bills to represent AFC in the Super Bowl",
+          "blurb": null,
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50869082/daniel-jones-takes-falcons-qb1-eye-future",
-          "published": "2026-12-23T22:48:46Z",
-          "timeCt": "Wed 4:48 PM CT"
+          "url": "https://www.espn.com/video/clip/_/id/50872839/why-louis-riddick-expects-bills-represent-afc-super-bowl",
+          "published": "2026-12-24T15:05:40Z",
+          "timeCt": "Thu 9:05 AM CT"
         },
         {
-          "id": "headline-50868121",
-          "headline": "Chiefs workers reportedly receive holiday bonus from Taylor Swift",
-          "blurb": "The pop superstar was in attendance for the Kansas City Chiefs' loss to the New England Patriots on \"Monday Night Football.\"",
+          "id": "headline-50850544",
+          "headline": "Fantasy football flex and superflex rankings for Week 16",
+          "blurb": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50868121/taylor-swift-100-bills-chiefs",
-          "published": "2026-12-23T22:02:09Z",
-          "timeCt": "Wed 4:02 PM CT"
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50850544/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+          "published": "2026-12-24T12:37:17Z",
+          "timeCt": "Thu 6:37 AM CT"
         },
         {
-          "id": "headline-50868963",
-          "headline": "Giants' Dart works on side with trainers, but return unlikely",
-          "blurb": "Giants quarterback Jaxson Dart worked on the side with trainers Wednesday during his first practice since injuring his knee in Week 2 in his latest step in rehab.",
+          "id": "headline-50850471",
+          "headline": "Fantasy football rankings for Week 16: Wide receiver",
+          "blurb": "Fantasy football rankings from Matt Bowen, Mike Clay, Tristan H. Cockcroft, Daniel Dopp, Eric Karabell, Liz Loza, Eric Moody and Field Yates.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50868963/giants-dart-works-side-trainers-return-unlikely",
-          "published": "2026-12-23T22:45:59Z",
-          "timeCt": "Wed 4:45 PM CT"
+          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50850471/nfl-fantasy-football-rankings-2026-wr-wide-receiver",
+          "published": "2026-12-24T12:34:23Z",
+          "timeCt": "Thu 6:34 AM CT"
         }
       ]
     },
     "CFB": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-24T09:42:23Z",
-      "updatedAtCt": "Dec 24, 3:42 AM CT",
+      "updatedAt": "2026-12-24T16:57:29Z",
+      "updatedAtCt": "Dec 24, 10:57 AM CT",
       "note": null,
       "injuries": [
         {
@@ -10620,6 +10620,33 @@
       ],
       "headlines": [
         {
+          "id": "headline-50848792",
+          "headline": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
+          "blurb": "Odds and FPI predictions for the quarterfinal round of the CFP.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
+          "published": "2026-12-24T16:10:59Z",
+          "timeCt": "Thu 10:10 AM CT"
+        },
+        {
+          "id": "headline-50723578",
+          "headline": "College football betting: One bet to make for every bowl game",
+          "blurb": "Mark Zinno provides one bet to make for every college football bowl game, spanning from Dec. 15 through Jan. 2.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/espn/betting/story/_/id/50723578/college-football-bowl-game-odds-one-bet-make",
+          "published": "2026-12-24T15:22:34Z",
+          "timeCt": "Thu 9:22 AM CT"
+        },
+        {
+          "id": "headline-50867608",
+          "headline": "Connelly: Pros and cons of the Protect College Sports Act",
+          "blurb": "The bill didn't hit the original idea, but there are good things about it. What happens next is tricky.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50867608/pcsa-good-bad-next-bill-connelly",
+          "published": "2026-12-24T13:45:22Z",
+          "timeCt": "Thu 7:45 AM CT"
+        },
+        {
           "id": "headline-50667330",
           "headline": "2026 CFP, bowl game picks: We predicted the score of every game",
           "blurb": "With the bowl schedule set, we tell you how every game will turn out, including the entire playoff.",
@@ -10631,11 +10658,11 @@
         {
           "id": "headline-50871425",
           "headline": "No. 25 New Mexico beats Liberty 34-20 in Frisco Bowl for school-record 12th victory",
-          "blurb": "Kiefer Sibley ran for a career-high 162 yards, highlighted by a 43-yard touchdown run, and No. 25 New Mexico reached a school-record 12 victories, beating Liberty 34-20 in the…",
+          "blurb": "Kiefer Sibley ran for a career-high 162 yards, highlighted by a 43-yard touchdown run, and No. 25 New Mexico reached a school-record 12 victories by beating Liberty 34-20 in the…",
           "source": "ESPN",
           "url": "https://www.espn.com/ncf/recap?gameId=401874414",
-          "published": "2026-12-24T06:55:32Z",
-          "timeCt": "Thu 12:55 AM CT"
+          "published": "2026-12-24T15:54:47Z",
+          "timeCt": "Thu 9:54 AM CT"
         },
         {
           "id": "headline-48958840",
@@ -10699,33 +10726,6 @@
           "url": "https://www.espn.com/video/clip/_/id/50870337/full-highlights",
           "published": "2026-12-24T01:41:09Z",
           "timeCt": "Wed 7:41 PM CT"
-        },
-        {
-          "id": "headline-50869347",
-          "headline": "Lunch Winfield accounts for 3 TDs, Louisiana-Lafayette tops Jacksonville State in New Orleans Bowl",
-          "blurb": "Lunch Winfield had two touchdown runs and a touchdown pass, Louisiana-Lafayette held off a late rally, and the Ragin' Cajuns defeated Jacksonville State 31-25 on Wednesday at the…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/ncf/recap?gameId=401874412",
-          "published": "2026-12-23T22:46:32Z",
-          "timeCt": "Wed 4:46 PM CT"
-        },
-        {
-          "id": "headline-50068479",
-          "headline": "2027 NFL draft rankings: Jordan Reid's top 50 prospects, scouting reports",
-          "blurb": "Now that the playoffs and bowl season are in full swing, Jordan Reid is updating his top 50 list. How does the class look heading into the New Year?",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/draft2027/story/_/id/50068479/2027-nfl-draft-rankings-jordan-reid-top-prospects-players-positions",
-          "published": "2026-12-23T23:17:03Z",
-          "timeCt": "Wed 5:17 PM CT"
-        },
-        {
-          "id": "headline-50868482",
-          "headline": "UNC star Jordan Shipp vows Bill Belichick won't outrun post-win mayonnaise bath",
-          "blurb": "UNC's Jordan Shipp says Bill Belichick won't outrun the traditional postgame mayonnaise bath if the Tar Heels win the Duke's Mayo Bowl.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50868482/unc-star-vows-bill-belichick-outrun-post-win-mayo-bath",
-          "published": "2026-12-23T20:17:40Z",
-          "timeCt": "Wed 2:17 PM CT"
         }
       ]
     }

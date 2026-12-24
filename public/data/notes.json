@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T09:42:23Z",
-  "updatedAtCt": "Dec 24, 3:42 AM CT",
+  "updatedAt": "2026-12-24T16:57:29Z",
+  "updatedAtCt": "Dec 24, 10:57 AM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -41,10 +41,10 @@
             },
             {
               "id": "edge-2026-12-25|NBA|4431767|points|UNDER|13.5|main",
-              "text": "Christian Braun UNDER 13.5 Points. Projection 9.2, Bot 86%, L10 9/10, edge 90.",
+              "text": "Christian Braun UNDER 10.5 Points. Projection 9.2, Bot 86%, L10 8/10, edge 90.",
               "facts": [
                 "Bot 86%",
-                "L10 9/10",
+                "L10 8/10",
                 "edge 90"
               ],
               "pickId": "2026-12-25|NBA|4431767|points|UNDER|13.5|main",
@@ -55,7 +55,7 @@
             },
             {
               "id": "hot-2026-12-25|NBA|4431767|points|UNDER|13.5|main",
-              "text": "Christian Braun has cleared 13.5 Points in 5 straight counted games (W5). Bot 86% at that line.",
+              "text": "Christian Braun has cleared 10.5 Points in 5 straight counted games (W5). Bot 86% at that line.",
               "facts": [
                 "W5",
                 "Bot 86%"
@@ -94,7 +94,7 @@
             },
             {
               "id": "story-story-nba-4397002-career-threes-500",
-              "text": "Ayo Dosunmu has 497 career threes and averages 2.13 per game. Needs 3 more for 500. That is inside 1.5× the average (3.19).",
+              "text": "Ayo Dosunmu has 497 career threes and averages 2.06 per game. Needs 3 more for 500. That is inside 1.5× the average (3.09).",
               "facts": [
                 "ESPN career totals"
               ],
@@ -106,17 +106,17 @@
               "storyId": "story-nba-4397002-career-threes-500"
             },
             {
-              "id": "story-story-nba-4845367-career-threes-250",
-              "text": "Stephon Castle has 248 career threes and averages 2.4 per game. Needs 2 more for 250. That is inside 1.5× the average (3.6).",
+              "id": "story-story-nba-4897262-career-steals-100",
+              "text": "Will Richard has 99 career steals and averages 0.7 per game. Needs 1 more for 100. That is inside 1.5× the average (1.05).",
               "facts": [
                 "ESPN career totals"
               ],
               "pickId": null,
-              "playerId": "4845367",
-              "gameId": "401909097",
+              "playerId": "4897262",
+              "gameId": "401909101",
               "sport": "NBA",
-              "stat": "threes",
-              "storyId": "story-nba-4845367-career-threes-250"
+              "stat": "steals",
+              "storyId": "story-nba-4897262-career-steals-100"
             }
           ]
         },
@@ -732,21 +732,21 @@
               "stat": "rebounds"
             },
             {
-              "id": "story-story-nba-4712849-career-steals-250",
-              "text": "Anthony Black has 249 career steals and averages 1.54 per game. Needs 1 more for 250. That is inside 1.5× the average (2.31).",
+              "id": "story-story-nba-5041935-career-assists-100",
+              "text": "Cameron Boozer has 93 career assists and averages 5.17 per game. Needs 7 more for 100. That is inside 1.5× the average (7.75).",
               "facts": [
                 "ESPN career totals"
               ],
               "pickId": null,
-              "playerId": "4712849",
-              "gameId": "401910191",
+              "playerId": "5041935",
+              "gameId": "401910194",
               "sport": "NBA",
-              "stat": "steals",
-              "storyId": "story-nba-4712849-career-steals-250"
+              "stat": "assists",
+              "storyId": "story-nba-5041935-career-assists-100"
             },
             {
               "id": "story-story-nba-4277813-career-steals-500",
-              "text": "Herbert Jones has 499 career steals and averages 1.24 per game. Needs 1 more for 500. That is inside 1.5× the average (1.86).",
+              "text": "Herbert Jones has 499 career steals and averages 1.2 per game. Needs 1 more for 500. That is inside 1.5× the average (1.8).",
               "facts": [
                 "ESPN career totals"
               ],
