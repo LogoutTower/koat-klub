@@ -2794,22 +2794,6 @@
       "target": 27
     },
     {
-      "id": "story-nba-5164559-debut",
-      "kind": "debut",
-      "sport": "NBA",
-      "slateDate": "2026-12-23",
-      "playerId": "5164559",
-      "player": "Nate Ament",
-      "team": "MIL",
-      "opponent": "MIN",
-      "gameId": "401910181",
-      "source": "ESPN bio",
-      "text": "Nate Ament is in a first season. ESPN lists 26 games played.",
-      "have": 26,
-      "need": 0,
-      "target": 26
-    },
-    {
       "id": "story-nba-5107157-debut",
       "kind": "debut",
       "sport": "NBA",
@@ -6267,25 +6251,6 @@
       "text": "Jaylen Warren has 917 season rushing yards and averages 65.5 per game. Needs 83 more for 1,000. That is inside 1.5× the average (98.25)."
     },
     {
-      "id": "story-nfl-4360698-season-completions-100",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-23",
-      "playerId": "4360698",
-      "player": "Joe Milton III",
-      "team": "PHI",
-      "opponent": "HOU",
-      "gameId": "401873140",
-      "stat": "completions",
-      "statLabel": "completions",
-      "have": 91,
-      "need": 9,
-      "target": 100,
-      "average": 15.17,
-      "source": "ESPN season totals",
-      "text": "Joe Milton III has 91 season completions and averages 15.17 per game. Needs 9 more for 100. That is inside 1.5× the average (22.75)."
-    },
-    {
       "id": "story-nfl-4702555-season-rec_yds-250",
       "kind": "season",
       "sport": "NFL",
@@ -7103,6 +7068,6 @@
       "text": "Zay Flowers has 72 season receptions and averages 5.54 per game. Needs 3 more for 75. That is inside 1.5× the average (8.31)."
     }
   ],
-  "updatedAt": "2026-12-23T22:27:52Z",
-  "updatedAtCt": "Dec 23, 4:27 PM CT"
+  "updatedAt": "2026-12-24T02:52:06Z",
+  "updatedAtCt": "Dec 23, 8:52 PM CT"
 }

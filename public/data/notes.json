@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T22:27:52Z",
-  "updatedAtCt": "Dec 23, 4:27 PM CT",
+  "updatedAt": "2026-12-24T02:52:06Z",
+  "updatedAtCt": "Dec 23, 8:52 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -26,16 +26,16 @@
               "stat": "double_double"
             },
             {
-              "id": "edge-2026-12-23|NBA|6583|double_double|OVER|0.5|main",
-              "text": "Anthony Davis OVER Yes Double-Double. Projection 71%, Bot 71%, L10 9/10, edge 97.",
+              "id": "edge-2026-12-23|NBA|5104157|double_double|OVER|0.5|main",
+              "text": "Victor Wembanyama OVER Yes Double-Double. Projection 83%, Bot 83%, L10 9/10, edge 97.",
               "facts": [
-                "Bot 71%",
+                "Bot 83%",
                 "L10 9/10",
                 "edge 97"
               ],
-              "pickId": "2026-12-23|NBA|6583|double_double|OVER|0.5|main",
-              "playerId": "6583",
-              "gameId": "401910174",
+              "pickId": "2026-12-23|NBA|5104157|double_double|OVER|0.5|main",
+              "playerId": "5104157",
+              "gameId": "401910176",
               "sport": "NBA",
               "stat": "double_double"
             },
@@ -80,17 +80,17 @@
               "stat": "double_double"
             },
             {
-              "id": "hot-2026-12-23|NBA|4396909|threes|OVER|1.5|main",
-              "text": "Aaron Nesmith has cleared 2.5 3-Pointers in 5 straight counted games (W5). Bot 90% at that line.",
+              "id": "hot-2026-12-23|NBA|5104157|double_double|OVER|0.5|main",
+              "text": "Victor Wembanyama has cleared Yes Double-Double in 7 straight counted games (W7). Bot 83% at that line.",
               "facts": [
-                "W5",
-                "Bot 90%"
+                "W7",
+                "Bot 83%"
               ],
-              "pickId": "2026-12-23|NBA|4396909|threes|OVER|1.5|main",
-              "playerId": "4396909",
-              "gameId": "401910183",
+              "pickId": "2026-12-23|NBA|5104157|double_double|OVER|0.5|main",
+              "playerId": "5104157",
+              "gameId": "401910176",
               "sport": "NBA",
-              "stat": "threes"
+              "stat": "double_double"
             },
             {
               "id": "story-story-nba-4712849-career-steals-250",
@@ -140,10 +140,10 @@
             },
             {
               "id": "pace-401910172",
-              "text": "DET pace 219.2 and ATL pace 225.5 differ by 6.3. Pace is points scored plus points allowed per game.",
+              "text": "DET pace 219.6 and ATL pace 225.7 differ by 6.1. Pace is points scored plus points allowed per game.",
               "facts": [
-                "219.2",
-                "225.5"
+                "219.6",
+                "225.7"
               ],
               "pickId": null,
               "playerId": null,
@@ -153,10 +153,10 @@
             },
             {
               "id": "pace-401910173",
-              "text": "CHA pace 212.4 and ORL pace 218.0 differ by 5.6. Pace is points scored plus points allowed per game.",
+              "text": "CHA pace 213.4 and ORL pace 218.8 differ by 5.4. Pace is points scored plus points allowed per game.",
               "facts": [
-                "212.4",
-                "218.0"
+                "213.4",
+                "218.8"
               ],
               "pickId": null,
               "playerId": null,
@@ -184,19 +184,6 @@
               "stat": "points"
             },
             {
-              "id": "b2b-2026-12-23|NBA|6583|double_double|OVER|0.5|main",
-              "text": "Anthony Davis is on a back-to-back, 0 days between games. The double-double projection is 71% against Yes.",
-              "facts": [
-                "0 days rest",
-                "71%"
-              ],
-              "pickId": "2026-12-23|NBA|6583|double_double|OVER|0.5|main",
-              "playerId": "6583",
-              "gameId": "401910174",
-              "sport": "NBA",
-              "stat": "double_double"
-            },
-            {
               "id": "b2b-2026-12-23|NBA|4278562|rebounds|UNDER|7.5|main",
               "text": "Paul Reed is on a back-to-back, 0 days between games. The rebounds projection is 5.5 against 7.5.",
               "facts": [
@@ -211,10 +198,10 @@
             },
             {
               "id": "b2b-2026-12-23|NBA|4277905|double_double|OVER|0.5|longshot",
-              "text": "Trae Young is on a back-to-back, 0 days between games. The double-double projection is 47% against Yes.",
+              "text": "Trae Young is on a back-to-back, 0 days between games. The double-double projection is 50% against Yes.",
               "facts": [
                 "0 days rest",
-                "47%"
+                "50%"
               ],
               "pickId": "2026-12-23|NBA|4277905|double_double|OVER|0.5|longshot",
               "playerId": "4277905",
@@ -411,11 +398,11 @@
             },
             {
               "id": "dvp-2026-12-25|NFL|4259545|rush_yds|UNDER|60.5|main",
-              "text": "GB allows 109.8 rushing yards per game to RBs, +22.1 versus the 87.7 league average, rank 2 of the teams with 14 games. D'Andre Swift is a RB.",
+              "text": "GB allows 109.8 rushing yards per game to RBs, +22.3 versus the 87.5 league average, rank 3 of the teams with 14 games. D'Andre Swift is a RB.",
               "facts": [
-                "rank 2",
+                "rank 3",
                 "109.8 allowed",
-                "+22.1 vs avg"
+                "+22.3 vs avg"
               ],
               "pickId": "2026-12-25|NFL|4259545|rush_yds|UNDER|60.5|main",
               "playerId": "4259545",
