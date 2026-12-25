@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T02:02:01Z",
-  "updatedAtCt": "Dec 24, 8:02 PM CT",
+  "updatedAt": "2026-12-25T09:17:41Z",
+  "updatedAtCt": "Dec 25, 3:17 AM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -41,10 +41,10 @@
             },
             {
               "id": "edge-2026-12-25|NBA|4431767|points|UNDER|13.5|main",
-              "text": "Christian Braun UNDER 10.5 Points. Projection 9.2, Bot 86%, L10 8/10, edge 90.",
+              "text": "Christian Braun UNDER 13.5 Points. Projection 9.2, Bot 86%, L10 9/10, edge 90.",
               "facts": [
                 "Bot 86%",
-                "L10 8/10",
+                "L10 9/10",
                 "edge 90"
               ],
               "pickId": "2026-12-25|NBA|4431767|points|UNDER|13.5|main",
@@ -55,7 +55,7 @@
             },
             {
               "id": "hot-2026-12-25|NBA|4431767|points|UNDER|13.5|main",
-              "text": "Christian Braun has cleared 10.5 Points in 5 straight counted games (W5). Bot 86% at that line.",
+              "text": "Christian Braun has cleared 13.5 Points in 5 straight counted games (W5). Bot 86% at that line.",
               "facts": [
                 "W5",
                 "Bot 86%"

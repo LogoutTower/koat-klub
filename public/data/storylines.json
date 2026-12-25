@@ -3147,9 +3147,9 @@
       "have": 99,
       "need": 1,
       "target": 100,
-      "average": 2.1,
+      "average": 1.91,
       "source": "ESPN season rows summed",
-      "text": "Kayshon Boutte has 99 career receptions and averages 2.1 per game. Needs 1 more for 100. That is inside 1.5× the average (3.15)."
+      "text": "Kayshon Boutte has 99 career receptions and averages 1.91 per game. Needs 1 more for 100. That is inside 1.5× the average (2.86)."
     },
     {
       "id": "story-nfl-4635008-career-receptions-100",
@@ -3347,10 +3347,10 @@
       "opponent": "HOU",
       "gameId": "401873140",
       "source": "ESPN bio",
-      "text": "Eli Stowers is in a first season. ESPN lists 8 games played.",
-      "have": 8,
+      "text": "Eli Stowers is in a first season. ESPN lists 9 games played.",
+      "have": 9,
       "need": 0,
-      "target": 8
+      "target": 9
     },
     {
       "id": "story-nfl-4832955-debut",
@@ -3539,10 +3539,10 @@
       "opponent": "HOU",
       "gameId": "401873140",
       "source": "ESPN bio",
-      "text": "Makai Lemon is in a first season. ESPN lists 14 games played.",
-      "have": 14,
+      "text": "Makai Lemon is in a first season. ESPN lists 15 games played.",
+      "have": 15,
       "need": 0,
-      "target": 14
+      "target": 15
     },
     {
       "id": "story-nfl-4682648-debut",
@@ -3687,20 +3687,6 @@
       "have": 14,
       "need": 0,
       "target": 14
-    },
-    {
-      "id": "story-nfl-4360310-return",
-      "kind": "return",
-      "sport": "NFL",
-      "slateDate": "2026-12-25",
-      "playerId": "4360310",
-      "player": "Trevor Lawrence",
-      "team": "JAX",
-      "opponent": "DAL",
-      "gameId": "401873154",
-      "url": "https://www.espn.com/nfl/preview?gameId=401873154",
-      "source": "ESPN",
-      "text": "ESPN headline: Trevor Lawrence is set to return as Jaguars play rare Sunday night road game at Cowboys"
     },
     {
       "id": "story-nfl-4597500-season-rec_yds-500",
@@ -4018,12 +4004,31 @@
       "gameId": "401873140",
       "stat": "pass_yds",
       "statLabel": "passing yards",
-      "have": 3729,
-      "need": 271,
+      "have": 3843,
+      "need": 157,
       "target": 4000,
-      "average": 266.36,
+      "average": 256.2,
       "source": "ESPN season totals",
-      "text": "C.J. Stroud has 3,729 season passing yards and averages 266.36 per game. Needs 271 more for 4,000. That is inside 1.5× the average (399.54)."
+      "text": "C.J. Stroud has 3,843 season passing yards and averages 256.2 per game. Needs 157 more for 4,000. That is inside 1.5× the average (384.3)."
+    },
+    {
+      "id": "story-nfl-4432577-season-pass_tds-30",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-25",
+      "playerId": "4432577",
+      "player": "C.J. Stroud",
+      "team": "HOU",
+      "opponent": "PHI",
+      "gameId": "401873140",
+      "stat": "pass_tds",
+      "statLabel": "passing touchdowns",
+      "have": 29,
+      "need": 1,
+      "target": 30,
+      "average": 1.93,
+      "source": "ESPN season totals",
+      "text": "C.J. Stroud has 29 season passing touchdowns and averages 1.93 per game. Needs 1 more for 30. That is inside 1.5× the average (2.9)."
     },
     {
       "id": "story-nfl-4431611-season-pass_yds-3000",
@@ -4287,9 +4292,9 @@
       "have": 484,
       "need": 16,
       "target": 500,
-      "average": 34.57,
+      "average": 32.27,
       "source": "ESPN season totals",
-      "text": "Dalton Schultz has 484 season receiving yards and averages 34.57 per game. Needs 16 more for 500. That is inside 1.5× the average (51.86)."
+      "text": "Dalton Schultz has 484 season receiving yards and averages 32.27 per game. Needs 16 more for 500. That is inside 1.5× the average (48.41)."
     },
     {
       "id": "story-nfl-3117256-season-receptions-50",
@@ -4306,9 +4311,9 @@
       "have": 49,
       "need": 1,
       "target": 50,
-      "average": 3.5,
+      "average": 3.27,
       "source": "ESPN season totals",
-      "text": "Dalton Schultz has 49 season receptions and averages 3.5 per game. Needs 1 more for 50. That is inside 1.5× the average (5.25)."
+      "text": "Dalton Schultz has 49 season receptions and averages 3.27 per game. Needs 1 more for 50. That is inside 1.5× the average (4.91)."
     },
     {
       "id": "story-nfl-3126486-season-rec_yds-500",
@@ -5109,25 +5114,6 @@
       "text": "Kyren Williams has 46 season receptions and averages 3.29 per game. Needs 4 more for 50. That is inside 1.5× the average (4.94)."
     },
     {
-      "id": "story-nfl-4870795-season-rec_yds-500",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-25",
-      "playerId": "4870795",
-      "player": "Makai Lemon",
-      "team": "PHI",
-      "opponent": "HOU",
-      "gameId": "401873140",
-      "stat": "rec_yds",
-      "statLabel": "receiving yards",
-      "have": 498,
-      "need": 2,
-      "target": 500,
-      "average": 35.57,
-      "source": "ESPN season totals",
-      "text": "Makai Lemon has 498 season receiving yards and averages 35.57 per game. Needs 2 more for 500. That is inside 1.5× the average (53.36)."
-    },
-    {
       "id": "story-nfl-3116365-season-receptions-50",
       "kind": "season",
       "sport": "NFL",
@@ -5565,23 +5551,23 @@
       "text": "Tyler Warren has 460 season receiving yards and averages 38.33 per game. Needs 40 more for 500. That is inside 1.5× the average (57.49)."
     },
     {
-      "id": "story-nfl-4429059-season-rush_yds-500",
+      "id": "story-nfl-4686422-season-receptions-50",
       "kind": "season",
       "sport": "NFL",
       "slateDate": "2026-12-25",
-      "playerId": "4429059",
-      "player": "Woody Marks",
+      "playerId": "4686422",
+      "player": "Xavier Hutchinson",
       "team": "HOU",
       "opponent": "PHI",
       "gameId": "401873140",
-      "stat": "rush_yds",
-      "statLabel": "rushing yards",
-      "have": 496,
-      "need": 4,
-      "target": 500,
-      "average": 38.15,
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 48,
+      "need": 2,
+      "target": 50,
+      "average": 3.2,
       "source": "ESPN season totals",
-      "text": "Woody Marks has 496 season rushing yards and averages 38.15 per game. Needs 4 more for 500. That is inside 1.5× the average (57.22)."
+      "text": "Xavier Hutchinson has 48 season receptions and averages 3.2 per game. Needs 2 more for 50. That is inside 1.5× the average (4.8)."
     },
     {
       "id": "story-nfl-4431353-season-receptions-25",
@@ -6975,6 +6961,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2026-12-25T02:02:01Z",
-  "updatedAtCt": "Dec 24, 8:02 PM CT"
+  "updatedAt": "2026-12-25T09:17:41Z",
+  "updatedAtCt": "Dec 25, 3:17 AM CT"
 }
