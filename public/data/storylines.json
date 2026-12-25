@@ -5019,25 +5019,6 @@
       "text": "Kaelon Black has 480 season rushing yards and averages 34.29 per game. Needs 20 more for 500. That is inside 1.5× the average (51.44)."
     },
     {
-      "id": "story-nfl-4819231-season-rush_yds-250",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-25",
-      "playerId": "4819231",
-      "player": "Kaleb Johnson",
-      "team": "GB",
-      "opponent": "CHI",
-      "gameId": "401873141",
-      "stat": "rush_yds",
-      "statLabel": "rushing yards",
-      "have": 242,
-      "need": 8,
-      "target": 250,
-      "average": 20.17,
-      "source": "ESPN season totals",
-      "text": "Kaleb Johnson has 242 season rushing yards and averages 20.17 per game. Needs 8 more for 250. That is inside 1.5× the average (30.26)."
-    },
-    {
       "id": "story-nfl-4567048-season-rec_yds-250",
       "kind": "season",
       "sport": "NFL",
@@ -5646,6 +5627,25 @@
       "text": "Herbert Jones has 499 career steals and averages 1.2 per game. Needs 1 more for 500. That is inside 1.5× the average (1.8)."
     },
     {
+      "id": "story-nba-5254165-career-rebounds-100",
+      "kind": "career",
+      "sport": "NBA",
+      "slateDate": "2026-12-26",
+      "playerId": "5254165",
+      "player": "Keaton Wagler",
+      "team": "LAC",
+      "opponent": "MEM",
+      "gameId": "401910194",
+      "stat": "rebounds",
+      "statLabel": "rebounds",
+      "have": 95,
+      "need": 5,
+      "target": 100,
+      "average": 3.39,
+      "source": "ESPN career totals",
+      "text": "Keaton Wagler has 95 career rebounds and averages 3.39 per game. Needs 5 more for 100. That is inside 1.5× the average (5.08)."
+    },
+    {
       "id": "story-nba-5101761-career-assists-100",
       "kind": "career",
       "sport": "NBA",
@@ -5765,6 +5765,22 @@
       "have": 18,
       "need": 0,
       "target": 18
+    },
+    {
+      "id": "story-nba-5254165-debut",
+      "kind": "debut",
+      "sport": "NBA",
+      "slateDate": "2026-12-26",
+      "playerId": "5254165",
+      "player": "Keaton Wagler",
+      "team": "LAC",
+      "opponent": "MEM",
+      "gameId": "401910194",
+      "source": "ESPN bio",
+      "text": "Keaton Wagler is in a first season. ESPN lists 28 games played.",
+      "have": 28,
+      "need": 0,
+      "target": 28
     },
     {
       "id": "story-nba-5149077-debut",
@@ -6005,6 +6021,25 @@
       "text": "Duncan Robinson has 24 season steals and averages 1.04 per game. Needs 1 more for 25. That is inside 1.5× the average (1.56)."
     },
     {
+      "id": "story-nba-4279888-season-threes-25",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-26",
+      "playerId": "4279888",
+      "player": "Ja Morant",
+      "team": "POR",
+      "opponent": "WSH",
+      "gameId": "401910187",
+      "stat": "threes",
+      "statLabel": "threes",
+      "have": 24,
+      "need": 1,
+      "target": 25,
+      "average": 1.71,
+      "source": "ESPN season totals",
+      "text": "Ja Morant has 24 season threes and averages 1.71 per game. Needs 1 more for 25. That is inside 1.5× the average (2.56)."
+    },
+    {
       "id": "story-nba-3995-season-rebounds-100",
       "kind": "season",
       "sport": "NBA",
@@ -6041,6 +6076,25 @@
       "average": 8.0,
       "source": "ESPN season totals",
       "text": "Jusuf Nurkic has 96 season rebounds and averages 8.0 per game. Needs 4 more for 100. That is inside 1.5× the average (12.0)."
+    },
+    {
+      "id": "story-nba-5254165-season-rebounds-100",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-26",
+      "playerId": "5254165",
+      "player": "Keaton Wagler",
+      "team": "LAC",
+      "opponent": "MEM",
+      "gameId": "401910194",
+      "stat": "rebounds",
+      "statLabel": "rebounds",
+      "have": 95,
+      "need": 5,
+      "target": 100,
+      "average": 3.39,
+      "source": "ESPN season totals",
+      "text": "Keaton Wagler has 95 season rebounds and averages 3.39 per game. Needs 5 more for 100. That is inside 1.5× the average (5.08)."
     },
     {
       "id": "story-nba-4702177-season-threes-25",
@@ -6961,6 +7015,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2026-12-25T09:17:41Z",
-  "updatedAtCt": "Dec 25, 3:17 AM CT"
+  "updatedAt": "2026-12-25T16:43:43Z",
+  "updatedAtCt": "Dec 25, 10:43 AM CT"
 }

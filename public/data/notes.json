@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T09:17:41Z",
-  "updatedAtCt": "Dec 25, 3:17 AM CT",
+  "updatedAt": "2026-12-25T16:43:43Z",
+  "updatedAtCt": "Dec 25, 10:43 AM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -41,10 +41,10 @@
             },
             {
               "id": "edge-2026-12-25|NBA|4431767|points|UNDER|13.5|main",
-              "text": "Christian Braun UNDER 13.5 Points. Projection 9.2, Bot 86%, L10 9/10, edge 90.",
+              "text": "Christian Braun UNDER 10.5 Points. Projection 9.2, Bot 86%, L10 8/10, edge 90.",
               "facts": [
                 "Bot 86%",
-                "L10 9/10",
+                "L10 8/10",
                 "edge 90"
               ],
               "pickId": "2026-12-25|NBA|4431767|points|UNDER|13.5|main",
@@ -55,7 +55,7 @@
             },
             {
               "id": "hot-2026-12-25|NBA|4431767|points|UNDER|13.5|main",
-              "text": "Christian Braun has cleared 13.5 Points in 5 straight counted games (W5). Bot 86% at that line.",
+              "text": "Christian Braun has cleared 10.5 Points in 5 straight counted games (W5). Bot 86% at that line.",
               "facts": [
                 "W5",
                 "Bot 86%"
@@ -126,11 +126,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-25|NBA|3078576|points|OVER|14.5|main",
-              "text": "MIA allows 44.8 points per game to Gs, +5.0 versus the 39.8 league average, rank 2 of the teams with 22 games. Derrick White is a G.",
+              "text": "MIA allows 46.2 points per game to Gs, +5.7 versus the 40.5 league average, rank 1 of the teams with 22 games. Derrick White is a G.",
               "facts": [
-                "rank 2",
-                "44.8 allowed",
-                "+5.0 vs avg"
+                "rank 1",
+                "46.2 allowed",
+                "+5.7 vs avg"
               ],
               "pickId": "2026-12-25|NBA|3078576|points|OVER|14.5|main",
               "playerId": "3078576",
@@ -140,10 +140,10 @@
             },
             {
               "id": "dvp-2026-12-25|NBA|3138196|threes|UNDER|2.5|main",
-              "text": "GS allows 4.5 3-pointers per game to Fs, +0.5 versus the 4.0 league average, rank 4 of the teams with 26 games. Cameron Johnson is a F.",
+              "text": "GS allows 4.7 3-pointers per game to Fs, +0.5 versus the 4.2 league average, rank 5 of the teams with 26 games. Cameron Johnson is a F.",
               "facts": [
-                "rank 4",
-                "4.5 allowed",
+                "rank 5",
+                "4.7 allowed",
                 "+0.5 vs avg"
               ],
               "pickId": "2026-12-25|NBA|3138196|threes|UNDER|2.5|main",
@@ -154,11 +154,11 @@
             },
             {
               "id": "dvp-2026-12-25|NBA|4431678|assists|UNDER|5.5|main",
-              "text": "LAL allows 12.7 assists per game to Gs, +1.6 versus the 11.1 league average, rank 3 of the teams with 26 games. Tyrese Maxey is a G.",
+              "text": "LAL allows 13.0 assists per game to Gs, +1.8 versus the 11.2 league average, rank 3 of the teams with 26 games. Tyrese Maxey is a G.",
               "facts": [
                 "rank 3",
-                "12.7 allowed",
-                "+1.6 vs avg"
+                "13.0 allowed",
+                "+1.8 vs avg"
               ],
               "pickId": "2026-12-25|NBA|4431678|assists|UNDER|5.5|main",
               "playerId": "4431678",
@@ -168,11 +168,11 @@
             },
             {
               "id": "dvp-2026-12-25|NBA|4066354|threes|UNDER|2.5|main",
-              "text": "MIA allows 6.6 3-pointers per game to Gs, +1.1 versus the 5.5 league average, rank 1 of the teams with 22 games. Payton Pritchard is a G.",
+              "text": "MIA allows 6.9 3-pointers per game to Gs, +1.3 versus the 5.6 league average, rank 1 of the teams with 22 games. Payton Pritchard is a G.",
               "facts": [
                 "rank 1",
-                "6.6 allowed",
-                "+1.1 vs avg"
+                "6.9 allowed",
+                "+1.3 vs avg"
               ],
               "pickId": "2026-12-25|NBA|4066354|threes|UNDER|2.5|main",
               "playerId": "4066354",
@@ -386,28 +386,14 @@
               "stat": "pass_tds"
             },
             {
-              "id": "dvp-2026-12-25|NFL|4259545|rush_yds|UNDER|60.5|main",
-              "text": "GB allows 109.8 rushing yards per game to RBs, +22.9 versus the 86.9 league average, rank 2 of the teams with 14 games. D'Andre Swift is a RB.",
-              "facts": [
-                "rank 2",
-                "109.8 allowed",
-                "+22.9 vs avg"
-              ],
-              "pickId": "2026-12-25|NFL|4259545|rush_yds|UNDER|60.5|main",
-              "playerId": "4259545",
-              "gameId": "401873141",
-              "sport": "NFL",
-              "stat": "rush_yds"
-            },
-            {
-              "id": "usage-2026-12-24|NFL|4432708|receptions|OVER|2.5|main",
-              "text": "Tank Dell, Marlin Klein listed out for HOU. Their combined season rate on the absence model is 48.1 points per game. Marvin Harrison Jr. OVER 2.5 Receptions is on the board.",
+              "id": "usage-2026-12-24|NFL|3117256|receptions|UNDER|3.5|main",
+              "text": "Tank Dell, Marlin Klein listed out for HOU. Their combined season rate on the absence model is 48.1 points per game. Dalton Schultz UNDER 3.5 Receptions is on the board.",
               "facts": [
                 "48.1 ppg out",
                 "Tank Dell, Marlin Klein"
               ],
-              "pickId": "2026-12-24|NFL|4432708|receptions|OVER|2.5|main",
-              "playerId": "4432708",
+              "pickId": "2026-12-24|NFL|3117256|receptions|UNDER|3.5|main",
+              "playerId": "3117256",
               "gameId": "401873140",
               "sport": "NFL",
               "stat": "receptions"
@@ -677,6 +663,20 @@
           "title": "Highlights",
           "notes": [
             {
+              "id": "edge-2026-12-26|NBA|6583|double_double|OVER|0.5|main",
+              "text": "Anthony Davis OVER Yes Double-Double. Projection 72%, Bot 72%, L10 9/10, edge 97.",
+              "facts": [
+                "Bot 72%",
+                "L10 9/10",
+                "edge 97"
+              ],
+              "pickId": "2026-12-26|NBA|6583|double_double|OVER|0.5|main",
+              "playerId": "6583",
+              "gameId": "401910187",
+              "sport": "NBA",
+              "stat": "double_double"
+            },
+            {
               "id": "edge-2026-12-26|NBA|5041939|double_double|OVER|0.5|longshot",
               "text": "Cooper Flagg OVER Yes Double-Double. Projection 56%, Bot 56%, L10 6/10, edge 86.",
               "facts": [
@@ -692,28 +692,14 @@
             },
             {
               "id": "edge-2026-12-26|NBA|4277905|double_double|OVER|0.5|longshot",
-              "text": "Trae Young OVER Yes Double-Double. Projection 51%, Bot 51%, L10 6/10, edge 86.",
+              "text": "Trae Young OVER Yes Double-Double. Projection 48%, Bot 48%, L10 6/10, edge 86.",
               "facts": [
-                "Bot 51%",
+                "Bot 48%",
                 "L10 6/10",
                 "edge 86"
               ],
               "pickId": "2026-12-26|NBA|4277905|double_double|OVER|0.5|longshot",
               "playerId": "4277905",
-              "gameId": "401910187",
-              "sport": "NBA",
-              "stat": "double_double"
-            },
-            {
-              "id": "edge-2026-12-26|NBA|4683021|double_double|OVER|0.5|longshot",
-              "text": "Deni Avdija OVER Yes Double-Double. Projection 42%, Bot 42%, L10 6/10, edge 86.",
-              "facts": [
-                "Bot 42%",
-                "L10 6/10",
-                "edge 86"
-              ],
-              "pickId": "2026-12-26|NBA|4683021|double_double|OVER|0.5|longshot",
-              "playerId": "4683021",
               "gameId": "401910187",
               "sport": "NBA",
               "stat": "double_double"
@@ -790,40 +776,12 @@
           "title": "Weaknesses to attack",
           "notes": [
             {
-              "id": "dvp-2026-12-26|NBA|4278355|threes|OVER|1.5|main",
-              "text": "UTAH allows 4.5 3-pointers per game to Fs, +0.5 versus the 4.0 league average, rank 4 of the teams with 27 games. Obi Toppin is a F.",
-              "facts": [
-                "rank 4",
-                "4.5 allowed",
-                "+0.5 vs avg"
-              ],
-              "pickId": "2026-12-26|NBA|4278355|threes|OVER|1.5|main",
-              "playerId": "4278355",
-              "gameId": "401910189",
-              "sport": "NBA",
-              "stat": "threes"
-            },
-            {
-              "id": "dvp-2026-12-26|NBA|4431736|threes|OVER|3.5|main",
-              "text": "WSH allows 4.6 3-pointers per game to Fs, +0.6 versus the 4.0 league average, rank 3 of the teams with 25 games. Toumani Camara is a F.",
-              "facts": [
-                "rank 3",
-                "4.6 allowed",
-                "+0.6 vs avg"
-              ],
-              "pickId": "2026-12-26|NBA|4431736|threes|OVER|3.5|main",
-              "playerId": "4431736",
-              "gameId": "401910187",
-              "sport": "NBA",
-              "stat": "threes"
-            },
-            {
               "id": "dvp-2026-12-26|NBA|5041935|rebounds|UNDER|9.5|main",
-              "text": "LAC allows 15.5 rebounds per game to Fs, +3.0 versus the 12.5 league average, rank 2 of the teams with 24 games. Cameron Boozer is a F.",
+              "text": "LAC allows 17.0 rebounds per game to Fs, +3.3 versus the 13.7 league average, rank 1 of the teams with 24 games. Cameron Boozer is a F.",
               "facts": [
-                "rank 2",
-                "15.5 allowed",
-                "+3.0 vs avg"
+                "rank 1",
+                "17.0 allowed",
+                "+3.3 vs avg"
               ],
               "pickId": "2026-12-26|NBA|5041935|rebounds|UNDER|9.5|main",
               "playerId": "5041935",

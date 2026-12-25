@@ -2,23 +2,23 @@
   "label": "Walk-forward model check",
   "disclaimer": "Replayed this season's prior games for players on today's slate, using only games already played. Opponent defense and teammate injuries are not applied. Flat 1 unit at -110 is a hypothetical price, not money that was bet. This is not the live receipt record.",
   "overall": {
-    "bets": 3325,
-    "wins": 2001,
-    "losses": 1324,
+    "bets": 3349,
+    "wins": 2016,
+    "losses": 1333,
     "pushes": 0,
-    "hitRate": 0.6018,
-    "unitsProfit": 495.0909,
-    "roi": 0.1489
+    "hitRate": 0.602,
+    "unitsProfit": 499.7273,
+    "roi": 0.1492
   },
   "bySport": {
     "NBA": {
-      "bets": 984,
-      "wins": 581,
-      "losses": 403,
+      "bets": 1008,
+      "wins": 596,
+      "losses": 412,
       "pushes": 0,
-      "hitRate": 0.5904,
-      "unitsProfit": 125.1818,
-      "roi": 0.1272
+      "hitRate": 0.5913,
+      "unitsProfit": 129.8182,
+      "roi": 0.1288
     },
     "NHL": {
       "bets": 2237,
@@ -41,40 +41,40 @@
   },
   "byStat": {
     "NBA:assists": {
-      "bets": 183,
-      "wins": 99,
-      "losses": 84,
+      "bets": 195,
+      "wins": 108,
+      "losses": 87,
       "pushes": 0,
-      "hitRate": 0.541,
-      "unitsProfit": 6.0,
-      "roi": 0.0328
+      "hitRate": 0.5538,
+      "unitsProfit": 11.1818,
+      "roi": 0.0573
     },
     "NBA:points": {
-      "bets": 245,
-      "wins": 140,
-      "losses": 105,
+      "bets": 251,
+      "wins": 143,
+      "losses": 108,
       "pushes": 0,
-      "hitRate": 0.5714,
-      "unitsProfit": 22.2727,
-      "roi": 0.0909
+      "hitRate": 0.5697,
+      "unitsProfit": 22.0,
+      "roi": 0.0876
     },
     "NBA:rebounds": {
-      "bets": 198,
-      "wins": 120,
-      "losses": 78,
+      "bets": 203,
+      "wins": 123,
+      "losses": 80,
       "pushes": 0,
-      "hitRate": 0.6061,
-      "unitsProfit": 31.0909,
-      "roi": 0.157
+      "hitRate": 0.6059,
+      "unitsProfit": 31.8182,
+      "roi": 0.1567
     },
     "NBA:threes": {
-      "bets": 358,
+      "bets": 359,
       "wins": 222,
-      "losses": 136,
+      "losses": 137,
       "pushes": 0,
-      "hitRate": 0.6201,
-      "unitsProfit": 65.8182,
-      "roi": 0.1838
+      "hitRate": 0.6184,
+      "unitsProfit": 64.8182,
+      "roi": 0.1806
     },
     "NFL:completions": {
       "bets": 6,
@@ -167,5 +167,5 @@
       "roi": 0.1634
     }
   },
-  "generatedAt": "2026-12-25T09:17:41Z"
+  "generatedAt": "2026-12-25T16:43:43Z"
 }
