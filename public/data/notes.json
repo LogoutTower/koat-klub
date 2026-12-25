@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T21:50:23Z",
-  "updatedAtCt": "Dec 24, 3:50 PM CT",
+  "updatedAt": "2026-12-25T02:02:01Z",
+  "updatedAtCt": "Dec 24, 8:02 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -126,11 +126,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-25|NBA|3078576|points|OVER|14.5|main",
-              "text": "MIA allows 47.3 points per game to Gs, +5.3 versus the 42.0 league average, rank 1 of the teams with 22 games. Derrick White is a G.",
+              "text": "MIA allows 44.8 points per game to Gs, +5.0 versus the 39.8 league average, rank 2 of the teams with 22 games. Derrick White is a G.",
               "facts": [
-                "rank 1",
-                "47.3 allowed",
-                "+5.3 vs avg"
+                "rank 2",
+                "44.8 allowed",
+                "+5.0 vs avg"
               ],
               "pickId": "2026-12-25|NBA|3078576|points|OVER|14.5|main",
               "playerId": "3078576",
@@ -139,12 +139,26 @@
               "stat": "points"
             },
             {
+              "id": "dvp-2026-12-25|NBA|3138196|threes|UNDER|2.5|main",
+              "text": "GS allows 4.5 3-pointers per game to Fs, +0.5 versus the 4.0 league average, rank 4 of the teams with 26 games. Cameron Johnson is a F.",
+              "facts": [
+                "rank 4",
+                "4.5 allowed",
+                "+0.5 vs avg"
+              ],
+              "pickId": "2026-12-25|NBA|3138196|threes|UNDER|2.5|main",
+              "playerId": "3138196",
+              "gameId": "401909101",
+              "sport": "NBA",
+              "stat": "threes"
+            },
+            {
               "id": "dvp-2026-12-25|NBA|4431678|assists|UNDER|5.5|main",
-              "text": "LAL allows 12.8 assists per game to Gs, +1.3 versus the 11.5 league average, rank 3 of the teams with 26 games. Tyrese Maxey is a G.",
+              "text": "LAL allows 12.7 assists per game to Gs, +1.6 versus the 11.1 league average, rank 3 of the teams with 26 games. Tyrese Maxey is a G.",
               "facts": [
                 "rank 3",
-                "12.8 allowed",
-                "+1.3 vs avg"
+                "12.7 allowed",
+                "+1.6 vs avg"
               ],
               "pickId": "2026-12-25|NBA|4431678|assists|UNDER|5.5|main",
               "playerId": "4431678",
@@ -154,11 +168,11 @@
             },
             {
               "id": "dvp-2026-12-25|NBA|4066354|threes|UNDER|2.5|main",
-              "text": "MIA allows 7.0 3-pointers per game to Gs, +1.2 versus the 5.8 league average, rank 1 of the teams with 22 games. Payton Pritchard is a G.",
+              "text": "MIA allows 6.6 3-pointers per game to Gs, +1.1 versus the 5.5 league average, rank 1 of the teams with 22 games. Payton Pritchard is a G.",
               "facts": [
                 "rank 1",
-                "7.0 allowed",
-                "+1.2 vs avg"
+                "6.6 allowed",
+                "+1.1 vs avg"
               ],
               "pickId": "2026-12-25|NBA|4066354|threes|UNDER|2.5|main",
               "playerId": "4066354",
@@ -373,11 +387,11 @@
             },
             {
               "id": "dvp-2026-12-25|NFL|4259545|rush_yds|UNDER|60.5|main",
-              "text": "GB allows 109.8 rushing yards per game to RBs, +22.6 versus the 87.2 league average, rank 2 of the teams with 14 games. D'Andre Swift is a RB.",
+              "text": "GB allows 109.8 rushing yards per game to RBs, +22.9 versus the 86.9 league average, rank 2 of the teams with 14 games. D'Andre Swift is a RB.",
               "facts": [
                 "rank 2",
                 "109.8 allowed",
-                "+22.6 vs avg"
+                "+22.9 vs avg"
               ],
               "pickId": "2026-12-25|NFL|4259545|rush_yds|UNDER|60.5|main",
               "playerId": "4259545",
@@ -386,18 +400,17 @@
               "stat": "rush_yds"
             },
             {
-              "id": "dvp-2026-12-26|NFL|3917315|pass_tds|OVER|0.5|main",
-              "text": "WSH allows 2.0 passing tds per game to QBs, +0.5 versus the 1.5 league average, rank 2 of the teams with 12 games. Kyler Murray is a QB.",
+              "id": "usage-2026-12-24|NFL|4432708|receptions|OVER|2.5|main",
+              "text": "Tank Dell, Marlin Klein listed out for HOU. Their combined season rate on the absence model is 48.1 points per game. Marvin Harrison Jr. OVER 2.5 Receptions is on the board.",
               "facts": [
-                "rank 2",
-                "2.0 allowed",
-                "+0.5 vs avg"
+                "48.1 ppg out",
+                "Tank Dell, Marlin Klein"
               ],
-              "pickId": "2026-12-26|NFL|3917315|pass_tds|OVER|0.5|main",
-              "playerId": "3917315",
-              "gameId": "401873147",
+              "pickId": "2026-12-24|NFL|4432708|receptions|OVER|2.5|main",
+              "playerId": "4432708",
+              "gameId": "401873140",
               "sport": "NFL",
-              "stat": "pass_tds"
+              "stat": "receptions"
             },
             {
               "id": "usage-2026-12-25|NFL|4430878|anytime_td|OVER|0.5|longshot",
@@ -778,10 +791,10 @@
           "notes": [
             {
               "id": "dvp-2026-12-26|NBA|4278355|threes|OVER|1.5|main",
-              "text": "UTAH allows 4.6 3-pointers per game to Fs, +0.5 versus the 4.1 league average, rank 3 of the teams with 27 games. Obi Toppin is a F.",
+              "text": "UTAH allows 4.5 3-pointers per game to Fs, +0.5 versus the 4.0 league average, rank 4 of the teams with 27 games. Obi Toppin is a F.",
               "facts": [
-                "rank 3",
-                "4.6 allowed",
+                "rank 4",
+                "4.5 allowed",
                 "+0.5 vs avg"
               ],
               "pickId": "2026-12-26|NBA|4278355|threes|OVER|1.5|main",
@@ -792,11 +805,11 @@
             },
             {
               "id": "dvp-2026-12-26|NBA|4431736|threes|OVER|3.5|main",
-              "text": "WSH allows 4.6 3-pointers per game to Fs, +0.5 versus the 4.1 league average, rank 3 of the teams with 25 games. Toumani Camara is a F.",
+              "text": "WSH allows 4.6 3-pointers per game to Fs, +0.6 versus the 4.0 league average, rank 3 of the teams with 25 games. Toumani Camara is a F.",
               "facts": [
                 "rank 3",
                 "4.6 allowed",
-                "+0.5 vs avg"
+                "+0.6 vs avg"
               ],
               "pickId": "2026-12-26|NBA|4431736|threes|OVER|3.5|main",
               "playerId": "4431736",
@@ -806,11 +819,11 @@
             },
             {
               "id": "dvp-2026-12-26|NBA|5041935|rebounds|UNDER|9.5|main",
-              "text": "LAC allows 15.9 rebounds per game to Fs, +3.3 versus the 12.6 league average, rank 2 of the teams with 24 games. Cameron Boozer is a F.",
+              "text": "LAC allows 15.5 rebounds per game to Fs, +3.0 versus the 12.5 league average, rank 2 of the teams with 24 games. Cameron Boozer is a F.",
               "facts": [
                 "rank 2",
-                "15.9 allowed",
-                "+3.3 vs avg"
+                "15.5 allowed",
+                "+3.0 vs avg"
               ],
               "pickId": "2026-12-26|NBA|5041935|rebounds|UNDER|9.5|main",
               "playerId": "5041935",

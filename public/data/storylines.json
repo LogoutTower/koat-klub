@@ -2551,18 +2551,23 @@
       "target": 30
     },
     {
-      "id": "story-nba-3975-return",
-      "kind": "return",
+      "id": "story-nba-2991350-season-steals-25",
+      "kind": "season",
       "sport": "NBA",
       "slateDate": "2026-12-25",
-      "playerId": "3975",
-      "player": "Stephen Curry",
-      "team": "GS",
-      "opponent": "DEN",
-      "gameId": "401909101",
-      "url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
-      "source": "ESPN",
-      "text": "ESPN headline: Stephen Curry plays through elbow injury as Warriors lose to Clippers"
+      "playerId": "2991350",
+      "player": "Alex Caruso",
+      "team": "OKC",
+      "opponent": "MIN",
+      "gameId": "401909100",
+      "stat": "steals",
+      "statLabel": "steals",
+      "have": 24,
+      "need": 1,
+      "target": 25,
+      "average": 1.2,
+      "source": "ESPN season totals",
+      "text": "Alex Caruso has 24 season steals and averages 1.2 per game. Needs 1 more for 25. That is inside 1.5× the average (1.8)."
     },
     {
       "id": "story-nba-4066457-season-rebounds-100",
@@ -2601,25 +2606,6 @@
       "average": 1.0,
       "source": "ESPN season totals",
       "text": "Austin Reaves has 24 season steals and averages 1.0 per game. Needs 1 more for 25. That is inside 1.5× the average (1.5)."
-    },
-    {
-      "id": "story-nba-4592492-season-assists-100",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-25",
-      "playerId": "4592492",
-      "player": "Bones Hyland",
-      "team": "MIN",
-      "opponent": "OKC",
-      "gameId": "401909100",
-      "stat": "assists",
-      "statLabel": "assists",
-      "have": 99,
-      "need": 1,
-      "target": 100,
-      "average": 3.41,
-      "source": "ESPN season totals",
-      "text": "Bones Hyland has 99 season assists and averages 3.41 per game. Needs 1 more for 100. That is inside 1.5× the average (5.12)."
     },
     {
       "id": "story-nba-3138196-season-threes-50",
@@ -3703,20 +3689,6 @@
       "target": 14
     },
     {
-      "id": "story-nfl-4723086-return",
-      "kind": "return",
-      "sport": "NFL",
-      "slateDate": "2026-12-25",
-      "playerId": "4723086",
-      "player": "Colston Loveland",
-      "team": "CHI",
-      "opponent": "GB",
-      "gameId": "401873141",
-      "url": "https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers",
-      "source": "ESPN",
-      "text": "ESPN headline: Bears TE Colston Loveland set to return Christmas Day against Packers"
-    },
-    {
       "id": "story-nfl-4360310-return",
       "kind": "return",
       "sport": "NFL",
@@ -3726,9 +3698,9 @@
       "team": "JAX",
       "opponent": "DAL",
       "gameId": "401873154",
-      "url": "https://www.espn.com/nfl/story/_/id/50874761/jaguars-trevor-lawrence-clears-concussion-protocol-start",
+      "url": "https://www.espn.com/nfl/preview?gameId=401873154",
       "source": "ESPN",
-      "text": "ESPN headline: Jaguars' Trevor Lawrence clears concussion protocol, to start"
+      "text": "ESPN headline: Trevor Lawrence is set to return as Jaguars play rare Sunday night road game at Cowboys"
     },
     {
       "id": "story-nfl-4597500-season-rec_yds-500",
@@ -7003,6 +6975,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2026-12-24T21:50:23Z",
-  "updatedAtCt": "Dec 24, 3:50 PM CT"
+  "updatedAt": "2026-12-25T02:02:01Z",
+  "updatedAtCt": "Dec 24, 8:02 PM CT"
 }
