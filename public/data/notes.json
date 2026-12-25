@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T16:43:43Z",
-  "updatedAtCt": "Dec 25, 10:43 AM CT",
+  "updatedAt": "2026-12-25T21:47:11Z",
+  "updatedAtCt": "Dec 25, 3:47 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -13,9 +13,9 @@
           "notes": [
             {
               "id": "edge-2026-12-25|NBA|3136195|double_double|OVER|0.5|main",
-              "text": "Karl-Anthony Towns OVER Yes Double-Double. Projection 95%, Bot 95%, L10 10/10, edge 100.",
+              "text": "Karl-Anthony Towns OVER Yes Double-Double. Projection 94%, Bot 94%, L10 10/10, edge 100.",
               "facts": [
-                "Bot 95%",
+                "Bot 94%",
                 "L10 10/10",
                 "edge 100"
               ],
@@ -68,10 +68,10 @@
             },
             {
               "id": "hot-2026-12-25|NBA|3136195|double_double|OVER|0.5|main",
-              "text": "Karl-Anthony Towns has cleared Yes Double-Double in 28 straight counted games (W28). Bot 95% at that line.",
+              "text": "Karl-Anthony Towns has cleared Yes Double-Double in 28 straight counted games (W28). Bot 94% at that line.",
               "facts": [
                 "W28",
-                "Bot 95%"
+                "Bot 94%"
               ],
               "pickId": "2026-12-25|NBA|3136195|double_double|OVER|0.5|main",
               "playerId": "3136195",
@@ -139,20 +139,6 @@
               "stat": "points"
             },
             {
-              "id": "dvp-2026-12-25|NBA|3138196|threes|UNDER|2.5|main",
-              "text": "GS allows 4.7 3-pointers per game to Fs, +0.5 versus the 4.2 league average, rank 5 of the teams with 26 games. Cameron Johnson is a F.",
-              "facts": [
-                "rank 5",
-                "4.7 allowed",
-                "+0.5 vs avg"
-              ],
-              "pickId": "2026-12-25|NBA|3138196|threes|UNDER|2.5|main",
-              "playerId": "3138196",
-              "gameId": "401909101",
-              "sport": "NBA",
-              "stat": "threes"
-            },
-            {
               "id": "dvp-2026-12-25|NBA|4431678|assists|UNDER|5.5|main",
               "text": "LAL allows 13.0 assists per game to Gs, +1.8 versus the 11.2 league average, rank 3 of the teams with 26 games. Tyrese Maxey is a G.",
               "facts": [
@@ -182,10 +168,10 @@
             },
             {
               "id": "pace-401909097",
-              "text": "SA pace 221.2 and NY pace 216.5 differ by 4.8. Pace is points scored plus points allowed per game.",
+              "text": "SA pace 220.1 and NY pace 215.4 differ by 4.7. Pace is points scored plus points allowed per game.",
               "facts": [
-                "221.2",
-                "216.5"
+                "220.1",
+                "215.4"
               ],
               "pickId": null,
               "playerId": null,
@@ -273,16 +259,16 @@
               "stat": "anytime_td"
             },
             {
-              "id": "edge-2026-12-27|NFL|4596448|anytime_td|OVER|0.5|longshot",
-              "text": "Bucky Irving OVER Yes Anytime TD. Projection 66%, Bot 66%, L10 7/10, edge 90.",
+              "id": "edge-2026-12-27|NFL|4882093|anytime_td|OVER|0.5|longshot",
+              "text": "Bhayshul Tuten OVER Yes Anytime TD. Projection 62%, Bot 62%, L10 7/10, edge 90.",
               "facts": [
-                "Bot 66%",
+                "Bot 62%",
                 "L10 7/10",
                 "edge 90"
               ],
-              "pickId": "2026-12-27|NFL|4596448|anytime_td|OVER|0.5|longshot",
-              "playerId": "4596448",
-              "gameId": "401873146",
+              "pickId": "2026-12-27|NFL|4882093|anytime_td|OVER|0.5|longshot",
+              "playerId": "4882093",
+              "gameId": "401873154",
               "sport": "NFL",
               "stat": "anytime_td"
             },
@@ -326,30 +312,30 @@
               "stat": "rush_yds"
             },
             {
-              "id": "story-story-nfl-4430807-career-receptions-250",
-              "text": "Bijan Robinson has 247 career receptions and averages 3.5 per game. Needs 3 more for 250. That is inside 1.5× the average (5.25).",
+              "id": "story-story-nfl-4361370-career-rec_yds-5000",
+              "text": "Chris Olave has 4,982 career receiving yards and averages 89.57 per game. Needs 18 more for 5,000. That is inside 1.5× the average (134.35).",
               "facts": [
                 "ESPN season rows summed"
               ],
               "pickId": null,
-              "playerId": "4430807",
-              "gameId": "401873146",
-              "sport": "NFL",
-              "stat": "receptions",
-              "storyId": "story-nfl-4430807-career-receptions-250"
-            },
-            {
-              "id": "story-story-nfl-4871023-career-rec_yds-1000",
-              "text": "Carnell Tate has 932 career receiving yards and averages 77.67 per game. Needs 68 more for 1,000. That is inside 1.5× the average (116.5).",
-              "facts": [
-                "ESPN season rows summed"
-              ],
-              "pickId": null,
-              "playerId": "4871023",
-              "gameId": "401873152",
+              "playerId": "4361370",
+              "gameId": "401873148",
               "sport": "NFL",
               "stat": "rec_yds",
-              "storyId": "story-nfl-4871023-career-rec_yds-1000"
+              "storyId": "story-nfl-4361370-career-rec_yds-5000"
+            },
+            {
+              "id": "story-story-nfl-2577417-career-pass_yds-40000",
+              "text": "Dak Prescott has 39,703 career passing yards and averages 265.29 per game. Needs 297 more for 40,000. That is inside 1.5× the average (397.94).",
+              "facts": [
+                "ESPN season rows summed"
+              ],
+              "pickId": null,
+              "playerId": "2577417",
+              "gameId": "401873154",
+              "sport": "NFL",
+              "stat": "pass_yds",
+              "storyId": "story-nfl-2577417-career-pass_yds-40000"
             }
           ]
         },
@@ -359,11 +345,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-26|NFL|14880|pass_tds|UNDER|2.5|main",
-              "text": "WSH allows 2.0 passing tds per game to QBs, +0.5 versus the 1.5 league average, rank 2 of the teams with 12 games. Kirk Cousins is a QB.",
+              "text": "WSH allows 1.9 passing tds per game to QBs, +0.4 versus the 1.5 league average, rank 4 of the teams with 12 games. Kirk Cousins is a QB.",
               "facts": [
-                "rank 2",
-                "2.0 allowed",
-                "+0.5 vs avg"
+                "rank 4",
+                "1.9 allowed",
+                "+0.4 vs avg"
               ],
               "pickId": "2026-12-26|NFL|14880|pass_tds|UNDER|2.5|main",
               "playerId": "14880",
@@ -386,30 +372,30 @@
               "stat": "pass_tds"
             },
             {
-              "id": "usage-2026-12-24|NFL|3117256|receptions|UNDER|3.5|main",
-              "text": "Tank Dell, Marlin Klein listed out for HOU. Their combined season rate on the absence model is 48.1 points per game. Dalton Schultz UNDER 3.5 Receptions is on the board.",
+              "id": "usage-2026-12-27|NFL|4688380|pass_yds|OVER|227.5|main",
+              "text": "Carnell Tate listed out for TEN. Their combined season rate on the absence model is 77.7 points per game. Cam Ward OVER 227.5 Passing Yards is on the board.",
+              "facts": [
+                "77.7 ppg out",
+                "Carnell Tate"
+              ],
+              "pickId": "2026-12-27|NFL|4688380|pass_yds|OVER|227.5|main",
+              "playerId": "4688380",
+              "gameId": "401873152",
+              "sport": "NFL",
+              "stat": "pass_yds"
+            },
+            {
+              "id": "usage-2026-12-24|NFL|4432708|receptions|OVER|2.5|main",
+              "text": "Tank Dell, Marlin Klein listed out for HOU. Their combined season rate on the absence model is 48.1 points per game. Marvin Harrison Jr. OVER 2.5 Receptions is on the board.",
               "facts": [
                 "48.1 ppg out",
                 "Tank Dell, Marlin Klein"
               ],
-              "pickId": "2026-12-24|NFL|3117256|receptions|UNDER|3.5|main",
-              "playerId": "3117256",
+              "pickId": "2026-12-24|NFL|4432708|receptions|OVER|2.5|main",
+              "playerId": "4432708",
               "gameId": "401873140",
               "sport": "NFL",
               "stat": "receptions"
-            },
-            {
-              "id": "usage-2026-12-25|NFL|4430878|anytime_td|OVER|0.5|longshot",
-              "text": "Zach Charbonnet listed out for SEA. Their combined season rate on the absence model is 80.0 points per game. Jaxon Smith-Njigba OVER Yes Anytime TD is on the board.",
-              "facts": [
-                "80.0 ppg out",
-                "Zach Charbonnet"
-              ],
-              "pickId": "2026-12-25|NFL|4430878|anytime_td|OVER|0.5|longshot",
-              "playerId": "4430878",
-              "gameId": "401873143",
-              "sport": "NFL",
-              "stat": "anytime_td"
             },
             {
               "id": "pace-401873142",
@@ -777,11 +763,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-26|NBA|5041935|rebounds|UNDER|9.5|main",
-              "text": "LAC allows 17.0 rebounds per game to Fs, +3.3 versus the 13.7 league average, rank 1 of the teams with 24 games. Cameron Boozer is a F.",
+              "text": "LAC allows 16.2 rebounds per game to Fs, +2.9 versus the 13.3 league average, rank 1 of the teams with 24 games. Cameron Boozer is a F.",
               "facts": [
                 "rank 1",
-                "17.0 allowed",
-                "+3.3 vs avg"
+                "16.2 allowed",
+                "+2.9 vs avg"
               ],
               "pickId": "2026-12-26|NBA|5041935|rebounds|UNDER|9.5|main",
               "playerId": "5041935",
