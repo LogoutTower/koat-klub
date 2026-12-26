@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T08:11:35Z",
-  "updatedAtCt": "Dec 26, 2:11 AM CT",
+  "updatedAt": "2026-12-26T15:02:18Z",
+  "updatedAtCt": "Dec 26, 9:02 AM CT",
   "timezone": "America/Chicago",
   "staking": "Flat 1 unit on main plays and 0.5 units on longshots. Hit rate is wins divided by wins plus losses. Pushes, voids, and pending picks are not wins. ROI is profit divided by units risked on settled picks that have a price: a stored book price, or -110 on a model-line main play. That -110 is an assumption for the ledger, not a quoted line. Longshots without a book price stay in the hit rate and out of ROI. Top Alt Lines are a separate record. A settled rung uses its posted model price, not the board record.",
   "notes": [],
@@ -79821,7 +79821,7 @@
       "status": "WIN",
       "actual": 1.0,
       "profit": 0.1087,
-      "gradedAt": "2026-12-26T08:11:35Z",
+      "gradedAt": "2026-12-26T15:02:18Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 1
@@ -79902,7 +79902,7 @@
       "status": "WIN",
       "actual": 25.0,
       "profit": null,
-      "gradedAt": "2026-12-26T08:11:35Z",
+      "gradedAt": "2026-12-26T15:02:18Z",
       "roiIncluded": false,
       "note": null,
       "koatRank": 2
@@ -79988,7 +79988,7 @@
       "status": "LOSS",
       "actual": 0.0,
       "profit": -0.5,
-      "gradedAt": "2026-12-26T08:11:35Z",
+      "gradedAt": "2026-12-26T15:02:18Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 3
@@ -80060,7 +80060,7 @@
       "status": "WIN",
       "actual": 3.0,
       "profit": 0.1111,
-      "gradedAt": "2026-12-26T08:11:35Z",
+      "gradedAt": "2026-12-26T15:02:18Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 4
@@ -80133,7 +80133,7 @@
       "status": "WIN",
       "actual": 2.0,
       "profit": 0.1087,
-      "gradedAt": "2026-12-26T08:11:35Z",
+      "gradedAt": "2026-12-26T15:02:18Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 5
@@ -80205,7 +80205,7 @@
       "status": "WIN",
       "actual": 3.0,
       "profit": 0.1235,
-      "gradedAt": "2026-12-26T08:11:35Z",
+      "gradedAt": "2026-12-26T15:02:18Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 6
@@ -80278,7 +80278,7 @@
       "status": "WIN",
       "actual": 360.0,
       "profit": null,
-      "gradedAt": "2026-12-26T08:11:35Z",
+      "gradedAt": "2026-12-26T15:02:18Z",
       "roiIncluded": false,
       "note": null,
       "koatRank": 7
@@ -80351,7 +80351,7 @@
       "status": "WIN",
       "actual": 105.0,
       "profit": null,
-      "gradedAt": "2026-12-26T08:11:35Z",
+      "gradedAt": "2026-12-26T15:02:18Z",
       "roiIncluded": false,
       "note": null,
       "koatRank": 8
@@ -80424,7 +80424,7 @@
       "status": "WIN",
       "actual": 15.0,
       "profit": 0.9091,
-      "gradedAt": "2026-12-26T08:11:35Z",
+      "gradedAt": "2026-12-26T15:02:18Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 9,
@@ -80497,7 +80497,7 @@
       "status": "WIN",
       "actual": 4.0,
       "profit": 0.1887,
-      "gradedAt": "2026-12-26T08:11:35Z",
+      "gradedAt": "2026-12-26T15:02:18Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 10

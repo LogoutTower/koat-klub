@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-26T08:11:35Z",
-  "updatedAtCt": "Dec 26, 2:11 AM CT",
+  "updatedAt": "2026-12-26T15:02:18Z",
+  "updatedAtCt": "Dec 26, 9:02 AM CT",
   "source": "ESPN public injury and news feeds",
   "sports": {
     "NBA": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-26T08:11:35Z",
-      "updatedAtCt": "Dec 26, 2:11 AM CT",
+      "updatedAt": "2026-12-26T15:02:18Z",
+      "updatedAtCt": "Dec 26, 9:02 AM CT",
       "note": null,
       "injuries": [
         {
@@ -1225,8 +1225,8 @@
     "NHL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-26T08:11:35Z",
-      "updatedAtCt": "Dec 26, 2:11 AM CT",
+      "updatedAt": "2026-12-26T15:02:18Z",
+      "updatedAtCt": "Dec 26, 9:02 AM CT",
       "note": null,
       "injuries": [
         {
@@ -1318,16 +1318,6 @@
           "injury": "Lower Body",
           "updated": "2026-12-23T12:24Z",
           "updatedCt": "Wed 6:24 AM CT"
-        },
-        {
-          "id": "injury-nhl-buf-mattgrzelcyk",
-          "team": "BUF",
-          "teamName": "Buffalo Sabres",
-          "player": "Matt Grzelcyk",
-          "status": "IR",
-          "injury": "Lower Body",
-          "updated": "2026-10-13T20:51Z",
-          "updatedCt": "Tue 3:51 PM CT"
         },
         {
           "id": "injury-nhl-buf-mattiassamuelsson",
@@ -1620,16 +1610,6 @@
           "updatedCt": "Sat 10:23 AM CT"
         },
         {
-          "id": "injury-nhl-fla-jonahgadjovich",
-          "team": "FLA",
-          "teamName": "Florida Panthers",
-          "player": "Jonah Gadjovich",
-          "status": "IR",
-          "injury": "Neck Surgery",
-          "updated": "2026-11-19T16:20Z",
-          "updatedCt": "Thu 10:20 AM CT"
-        },
-        {
           "id": "injury-nhl-lak-darcykuemper",
           "team": "LAK",
           "teamName": "Los Angeles Kings",
@@ -1698,16 +1678,6 @@
           "injury": "Ankle",
           "updated": "2026-12-04T17:06Z",
           "updatedCt": "Fri 11:06 AM CT"
-        },
-        {
-          "id": "injury-nhl-nyi-alexanderromanov",
-          "team": "NYI",
-          "teamName": "New York Islanders",
-          "player": "Alexander Romanov",
-          "status": "IR",
-          "injury": "Knee Surgery",
-          "updated": "2026-10-19T13:56Z",
-          "updatedCt": "Mon 8:56 AM CT"
         },
         {
           "id": "injury-nhl-nyi-anthonyduclair",
@@ -1800,36 +1770,6 @@
           "updatedCt": "Thu 12:18 PM CT"
         },
         {
-          "id": "injury-nhl-nyr-igorshesterkin",
-          "team": "NYR",
-          "teamName": "New York Rangers",
-          "player": "Igor Shesterkin",
-          "status": "IR",
-          "injury": "Knee Surgery",
-          "updated": "2026-10-11T21:06Z",
-          "updatedCt": "Sun 4:06 PM CT"
-        },
-        {
-          "id": "injury-nhl-nyr-joeveleno",
-          "team": "NYR",
-          "teamName": "New York Rangers",
-          "player": "Joe Veleno",
-          "status": "IR",
-          "injury": "Lower Body",
-          "updated": "2026-11-20T16:23Z",
-          "updatedCt": "Fri 10:23 AM CT"
-        },
-        {
-          "id": "injury-nhl-nyr-oliverbjorkstrand",
-          "team": "NYR",
-          "teamName": "New York Rangers",
-          "player": "Oliver Bjorkstrand",
-          "status": "IR",
-          "injury": "Upper Body",
-          "updated": "2026-11-21T16:33Z",
-          "updatedCt": "Sat 10:33 AM CT"
-        },
-        {
           "id": "injury-nhl-ott-warrenfoegele",
           "team": "OTT",
           "teamName": "Ottawa Senators",
@@ -1868,16 +1808,6 @@
           "injury": "Upper Body",
           "updated": "2026-12-22T13:31Z",
           "updatedCt": "Tue 7:31 AM CT"
-        },
-        {
-          "id": "injury-nhl-phi-nikitagrebenkin",
-          "team": "PHI",
-          "teamName": "Philadelphia Flyers",
-          "player": "Nikita Grebenkin",
-          "status": "IR",
-          "injury": "Back",
-          "updated": "2026-10-10T16:58Z",
-          "updatedCt": "Sat 11:58 AM CT"
         },
         {
           "id": "injury-nhl-phi-owentippett",
@@ -1938,16 +1868,6 @@
           "injury": "Upper Body",
           "updated": "2026-12-18T18:29Z",
           "updatedCt": "Fri 12:29 PM CT"
-        },
-        {
-          "id": "injury-nhl-pit-ryangraves",
-          "team": "PIT",
-          "teamName": "Pittsburgh Penguins",
-          "player": "Ryan Graves",
-          "status": "IR",
-          "injury": "Knee",
-          "updated": "2026-09-27T15:21Z",
-          "updatedCt": "Sun 10:21 AM CT"
         },
         {
           "id": "injury-nhl-pit-samuelgirard",
@@ -2060,16 +1980,6 @@
           "updatedCt": "Mon 12:05 PM CT"
         },
         {
-          "id": "injury-nhl-stl-toreykrug",
-          "team": "STL",
-          "teamName": "St. Louis Blues",
-          "player": "Torey Krug",
-          "status": "IR",
-          "injury": "Ankle",
-          "updated": "2026-10-13T01:42Z",
-          "updatedCt": "Mon 8:42 PM CT"
-        },
-        {
           "id": "injury-nhl-tbl-brandonhagel",
           "team": "TBL",
           "teamName": "Tampa Bay Lightning",
@@ -2150,26 +2060,6 @@
           "updatedCt": "Thu 9:22 PM CT"
         },
         {
-          "id": "injury-nhl-tor-maxdomi",
-          "team": "TOR",
-          "teamName": "Toronto Maple Leafs",
-          "player": "Max Domi",
-          "status": "IR",
-          "injury": "Back Surgery",
-          "updated": "2026-09-30T18:51Z",
-          "updatedCt": "Wed 1:51 PM CT"
-        },
-        {
-          "id": "injury-nhl-tor-mileswood",
-          "team": "TOR",
-          "teamName": "Toronto Maple Leafs",
-          "player": "Miles Wood",
-          "status": "IR",
-          "injury": "Undisclosed",
-          "updated": "2026-10-29T00:11Z",
-          "updatedCt": "Wed 7:11 PM CT"
-        },
-        {
           "id": "injury-nhl-tor-williamvilleneuve",
           "team": "TOR",
           "teamName": "Toronto Maple Leafs",
@@ -2248,16 +2138,6 @@
           "injury": "Undisclosed",
           "updated": "2026-09-29T17:03Z",
           "updatedCt": "Tue 12:03 PM CT"
-        },
-        {
-          "id": "injury-nhl-van-thatcherdemko",
-          "team": "VAN",
-          "teamName": "Vancouver Canucks",
-          "player": "Thatcher Demko",
-          "status": "IR",
-          "injury": "Hip Surgery",
-          "updated": "2026-09-28T17:58Z",
-          "updatedCt": "Mon 12:58 PM CT"
         },
         {
           "id": "injury-nhl-van-zeevbuium",
@@ -2350,16 +2230,6 @@
           "updatedCt": "Fri 5:13 PM CT"
         },
         {
-          "id": "injury-nhl-wpg-nickbjugstad",
-          "team": "WPG",
-          "teamName": "Winnipeg Jets",
-          "player": "Nick Bjugstad",
-          "status": "IR",
-          "injury": "Pectoral Surgery",
-          "updated": "2026-10-23T16:48Z",
-          "updatedCt": "Fri 11:48 AM CT"
-        },
-        {
           "id": "injury-nhl-wpg-nicodaws",
           "team": "WPG",
           "teamName": "Winnipeg Jets",
@@ -2371,6 +2241,42 @@
         }
       ],
       "headlines": [
+        {
+          "id": "headline-50878656",
+          "headline": "NHL Tonight: Battle of Florida highlights 11-game Saturday slate",
+          "blurb": "Find game previews, betting intel, broadcast information, stats and highlights here.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50878656/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting",
+          "published": "2026-12-26T12:22:01Z",
+          "timeCt": "Sat 6:22 AM CT"
+        },
+        {
+          "id": "headline-50883082",
+          "headline": "Chicago aims to break home losing streak in game against Philadelphia",
+          "blurb": "Philadelphia Flyers (15-17-7, in the Metropolitan Division) vs. Chicago Blackhawks (13-21-2, in the Central Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401893005",
+          "published": "2026-12-26T09:11:35Z",
+          "timeCt": "Sat 3:11 AM CT"
+        },
+        {
+          "id": "headline-50883081",
+          "headline": "Blues bring win streak into game against the Rangers",
+          "blurb": "New York Rangers (19-16-3, in the Metropolitan Division) vs. St. Louis Blues (21-14-4, in the Central Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401893007",
+          "published": "2026-12-26T09:11:33Z",
+          "timeCt": "Sat 3:11 AM CT"
+        },
+        {
+          "id": "headline-50883080",
+          "headline": "Ducks play the Avalanche after Gauthier's 2-goal showing",
+          "blurb": "Colorado Avalanche (22-9-5, in the Central Division) vs. Anaheim Ducks (18-18-3, in the Pacific Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401893011",
+          "published": "2026-12-26T09:11:32Z",
+          "timeCt": "Sat 3:11 AM CT"
+        },
         {
           "id": "headline-50877667",
           "headline": "Bruins bring losing streak into home matchup against the Islanders",
@@ -2442,50 +2348,14 @@
           "url": "https://www.espn.com/nhl/preview?gameId=401892998",
           "published": "2026-12-25T09:11:36Z",
           "timeCt": "Fri 3:11 AM CT"
-        },
-        {
-          "id": "headline-50877659",
-          "headline": "Buffalo looks to keep win streak going, hosts New Jersey",
-          "blurb": "New Jersey Devils (27-11, in the Metropolitan Division) vs. Buffalo Sabres (19-13-5, in the Atlantic Division)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/preview?gameId=401892996",
-          "published": "2026-12-25T09:11:34Z",
-          "timeCt": "Fri 3:11 AM CT"
-        },
-        {
-          "id": "headline-50877658",
-          "headline": "Florida faces Tampa Bay in Atlantic Division action",
-          "blurb": "Tampa Bay Lightning (20-12-5, in the Atlantic Division) vs. Florida Panthers (21-11-5, in the Atlantic Division)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/preview?gameId=401892994",
-          "published": "2026-12-25T09:11:33Z",
-          "timeCt": "Fri 3:11 AM CT"
-        },
-        {
-          "id": "headline-50877657",
-          "headline": "Hurricanes play the Penguins, look to extend home win streak",
-          "blurb": "Pittsburgh Penguins (15-19-3, in the Metropolitan Division) vs. Carolina Hurricanes (27-6-3, in the Metropolitan Division)",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/preview?gameId=401892999",
-          "published": "2026-12-25T09:11:32Z",
-          "timeCt": "Fri 3:11 AM CT"
-        },
-        {
-          "id": "headline-50866845",
-          "headline": "Connor and Lauren Kyle McDavid announce they're expecting their first child",
-          "blurb": "The McDavids shared a photo of Lauren's baby bump and an ultrasound in a joint Instagram post.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/story/_/id/50866845/connor-mcdavid-lauren-kyle-baby",
-          "published": "2026-12-23T16:07:14Z",
-          "timeCt": "Wed 10:07 AM CT"
         }
       ]
     },
     "NFL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-26T08:11:35Z",
-      "updatedAtCt": "Dec 26, 2:11 AM CT",
+      "updatedAt": "2026-12-26T15:02:18Z",
+      "updatedAtCt": "Dec 26, 9:02 AM CT",
       "note": null,
       "injuries": [
         {
@@ -7055,8 +6925,8 @@
           "player": "Davante Adams",
           "status": "IR",
           "injury": "Hamstring Surgery",
-          "updated": "2026-12-23T22:36Z",
-          "updatedCt": "Wed 4:36 PM CT"
+          "updated": "2026-12-26T13:47Z",
+          "updatedCt": "Sat 7:47 AM CT"
         },
         {
           "id": "injury-nfl-lar-desjuanjohnson",
@@ -10491,13 +10361,94 @@
       ],
       "headlines": [
         {
+          "id": "headline-50858086",
+          "headline": "Fantasy football Week 16 inactives: Who is playing, who is out for Saturday's games",
+          "blurb": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active",
+          "published": "2026-12-26T14:25:17Z",
+          "timeCt": "Sat 8:25 AM CT"
+        },
+        {
+          "id": "headline-50873046",
+          "headline": "Best bets and top prop plays for Saturday's Commanders-Vikings game",
+          "blurb": "Odds, analysis and picks to help you bet Commanders-Vikings on Saturday night.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/espn/betting/story/_/id/50873046/nfl-week-16-odds-commanders-vikings-betting-preview",
+          "published": "2026-12-26T14:16:32Z",
+          "timeCt": "Sat 8:16 AM CT"
+        },
+        {
+          "id": "headline-50873890",
+          "headline": "Best bets and top prop plays for Saturday's Bengals-Colts game",
+          "blurb": "Odds, analysis and picks to help you bet Bengals-Colts on Saturday afternoon.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/espn/betting/story/_/id/50873890/nfl-week-16-odds-bengals-colts-betting-preview",
+          "published": "2026-12-26T14:04:01Z",
+          "timeCt": "Sat 8:04 AM CT"
+        },
+        {
+          "id": "headline-50850544",
+          "headline": "Fantasy football flex and superflex rankings for Week 16",
+          "blurb": "Trying to decide between a couple of closely ranked players this week? Eric Karabell's ranks are here to help.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50850544/fantasy-football-superflex-rankings-2026-qb-rb-wr-te",
+          "published": "2026-12-26T12:15:48Z",
+          "timeCt": "Sat 6:15 AM CT"
+        },
+        {
+          "id": "headline-50725352",
+          "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
+          "blurb": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
+          "source": "ESPN",
+          "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+          "published": "2026-12-26T13:19:06Z",
+          "timeCt": "Sat 7:19 AM CT"
+        },
+        {
+          "id": "headline-50871065",
+          "headline": "Nakobe Dean on the state of the Raiders' defense, his health in 2026",
+          "blurb": "We spoke with Nakobe Dean about his return to health and his first season in Las Vegas.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50871065/las-vegas-raiders-nakobe-dean-leader-defense",
+          "published": "2026-12-26T11:00:03Z",
+          "timeCt": "Sat 5:00 AM CT"
+        },
+        {
+          "id": "headline-49794361",
+          "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 16",
+          "blurb": "ESPN's Football Power Index is projecting the full draft order for Round 1 throughout Week 16, and Chargers-Dolphins will impact the No. 1 pick race.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+          "published": "2026-12-26T13:20:13Z",
+          "timeCt": "Sat 7:20 AM CT"
+        },
+        {
+          "id": "headline-50866874",
+          "headline": "Titans' Anthony Hill Jr. having impressive rookie campaign",
+          "blurb": "The middle linebacker is being groomed to be the quarterback of Robert Saleh's defense.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50866874/titans-anthony-hill-impressive-rookie-season-2026",
+          "published": "2026-12-26T11:00:13Z",
+          "timeCt": "Sat 5:00 AM CT"
+        },
+        {
+          "id": "headline-49745176",
+          "headline": "2026 NFL playoff picture: Chances to make it, risers and fallers in Week 16",
+          "blurb": "We're looking at how the 14-team playoff picture could line up en route to the Super Bowl. Which teams can still make the field?",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
+          "published": "2026-12-26T13:23:59Z",
+          "timeCt": "Sat 7:23 AM CT"
+        },
+        {
           "id": "headline-50882736",
           "headline": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
           "blurb": "Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.",
           "source": "ESPN",
           "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record",
-          "published": "2026-12-26T08:00:18Z",
-          "timeCt": "Sat 2:00 AM CT"
+          "published": "2026-12-26T13:01:59Z",
+          "timeCt": "Sat 7:01 AM CT"
         },
         {
           "id": "headline-50882495",
@@ -10516,95 +10467,14 @@
           "url": "https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas",
           "published": "2026-12-26T06:02:36Z",
           "timeCt": "Sat 12:02 AM CT"
-        },
-        {
-          "id": "headline-50882023",
-          "headline": "JSN's performance helps lift Seahawks to win, hurting Rams' playoff hopes",
-          "blurb": "Can the Rams still make the playoffs? Has Seattle found its winning formula? What to know after Friday night's game.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50882023/rams-seahawks-christmas-playoffs-darnold-jsn-stafford",
-          "published": "2026-12-26T05:53:43Z",
-          "timeCt": "Fri 11:53 PM CT"
-        },
-        {
-          "id": "headline-50882128",
-          "headline": "Seahawks capitalize on Rams' costly fourth-down gamble to strengthen playoff position",
-          "blurb": "Jarran Reed and Byron Murphy II stuffed Matthew Stafford on a fourth-down quarterback sneak, and Sam Darnold connected with Jaxon Smith-Njigba for the go-ahead touchdown on the…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/recap?gameId=401873143",
-          "published": "2026-12-26T06:08:41Z",
-          "timeCt": "Sat 12:08 AM CT"
-        },
-        {
-          "id": "headline-50646627",
-          "headline": "Jaxon Smith-Njigba's pace to break NFL receiving record: First WR to 2,000 yards?",
-          "blurb": "JSN has 1,734 receiving yards through 15 games. We are tracking how close he comes to breaking Calvin Johnson's record of 1,964 yards.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50646627/receiving-record-jaxon-smith-njigba-calvin-johnson",
-          "published": "2026-12-26T04:39:03Z",
-          "timeCt": "Fri 10:39 PM CT"
-        },
-        {
-          "id": "headline-50876017",
-          "headline": "Week 16 NFL highlights: Best plays, moments, touchdowns, more",
-          "blurb": "Check here for top moments and TDs from Week 16.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50876017/week-16-highlights-best-plays-touchdowns-2026",
-          "published": "2026-12-26T04:34:52Z",
-          "timeCt": "Fri 10:34 PM CT"
-        },
-        {
-          "id": "headline-50882037",
-          "headline": "Seahawks take down Rams to secure third straight 10-win season",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50882037/seahawks-take-rams-secure-third-straight-10-win-season",
-          "published": "2026-12-26T04:36:40Z",
-          "timeCt": "Fri 10:36 PM CT"
-        },
-        {
-          "id": "headline-50849746",
-          "headline": "NFL Week 16 preview: Picks, predictions, schedule, betting odds, fantasy tips",
-          "blurb": "Get ready for 49ers-Chiefs, Giants-Lions, Panthers-Steelers and more. We have picks, predictions and more for 12 remaining games this week.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
-          "published": "2026-12-26T03:38:28Z",
-          "timeCt": "Fri 9:38 PM CT"
-        },
-        {
-          "id": "headline-50725352",
-          "headline": "Live tracking 2026 NFL playoff picture in Week 16: Bracket, seeds, draft order",
-          "blurb": "We're following the NFL playoff picture and tight races in Weeks 16-18, plus the projected draft order. Which teams will make the postseason field?",
-          "source": "ESPN",
-          "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
-          "published": "2026-12-26T03:22:06Z",
-          "timeCt": "Fri 9:22 PM CT"
-        },
-        {
-          "id": "headline-50881668",
-          "headline": "Bills' DJ Moore returns from injury scare to catch game-winning TD",
-          "blurb": "DJ Moore bounced back from what looked like a terrible injury to catch the game-deciding TD off a 46-yard heave from Josh Allen.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50881668/bills-wr-dj-moore-returns-injury-scare-catch-key-td",
-          "published": "2026-12-26T03:57:54Z",
-          "timeCt": "Fri 9:57 PM CT"
-        },
-        {
-          "id": "headline-50881598",
-          "headline": "Broncos' Pat Bryant owns late fumble, Bo Nix expresses faith in WR",
-          "blurb": "Pat Bryant took responsibility after his fumble ended a late Broncos rally in a loss to the Bills and QB Bo Nix said he'll have no hesitation going back to Bryant in a big moment.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50881598/broncos-bryant-owns-late-fumble-nix-expresses-faith-wr",
-          "published": "2026-12-26T03:14:56Z",
-          "timeCt": "Fri 9:14 PM CT"
         }
       ]
     },
     "CFB": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2026-12-26T08:11:35Z",
-      "updatedAtCt": "Dec 26, 2:11 AM CT",
+      "updatedAt": "2026-12-26T15:02:18Z",
+      "updatedAtCt": "Dec 26, 9:02 AM CT",
       "note": null,
       "injuries": [
         {
@@ -10639,6 +10509,15 @@
         }
       ],
       "headlines": [
+        {
+          "id": "headline-50723578",
+          "headline": "College football betting: One bet to make for every bowl game",
+          "blurb": "Mark Zinno provides one bet to make for every college football bowl game, spanning from Dec. 15 through Jan. 2.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/espn/betting/story/_/id/50723578/college-football-bowl-game-odds-one-bet-make",
+          "published": "2026-12-26T14:34:00Z",
+          "timeCt": "Sat 8:34 AM CT"
+        },
         {
           "id": "headline-50879376",
           "headline": "Iowa OL Pieper, DB Lutmer announce returns for 2027 season",
@@ -10737,15 +10616,6 @@
           "url": "https://www.espn.com/college-football/story/_/id/50874948/tcu-hires-new-mexico-defensive-coordinator-spence-nowinsky",
           "published": "2026-12-24T21:31:08Z",
           "timeCt": "Thu 3:31 PM CT"
-        },
-        {
-          "id": "headline-50848792",
-          "headline": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
-          "blurb": "Odds and FPI predictions for the quarterfinal round of the CFP.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
-          "published": "2026-12-24T16:10:59Z",
-          "timeCt": "Thu 10:10 AM CT"
         }
       ]
     }

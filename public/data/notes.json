@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T08:11:35Z",
-  "updatedAtCt": "Dec 26, 2:11 AM CT",
+  "updatedAt": "2026-12-26T15:02:18Z",
+  "updatedAtCt": "Dec 26, 9:02 AM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -878,19 +878,6 @@
               "stat": "assists"
             },
             {
-              "id": "story-story-nba-4397002-career-threes-500",
-              "text": "Ayo Dosunmu has 497 career threes and averages 2.06 per game. Needs 3 more for 500. That is inside 1.5× the average (3.09).",
-              "facts": [
-                "ESPN career totals"
-              ],
-              "pickId": null,
-              "playerId": "4397002",
-              "gameId": "401910204",
-              "sport": "NBA",
-              "stat": "threes",
-              "storyId": "story-nba-4397002-career-threes-500"
-            },
-            {
               "id": "story-story-nba-5041935-career-assists-100",
               "text": "Cameron Boozer has 93 career assists and averages 5.17 per game. Needs 7 more for 100. That is inside 1.5× the average (7.75).",
               "facts": [
@@ -902,6 +889,19 @@
               "sport": "NBA",
               "stat": "assists",
               "storyId": "story-nba-5041935-career-assists-100"
+            },
+            {
+              "id": "story-story-nba-4432158-career-threes-250",
+              "text": "Evan Mobley has 249 career threes and averages 1.75 per game. Needs 1 more for 250. That is inside 1.5× the average (2.62).",
+              "facts": [
+                "ESPN career totals"
+              ],
+              "pickId": null,
+              "playerId": "4432158",
+              "gameId": "401910196",
+              "sport": "NBA",
+              "stat": "threes",
+              "storyId": "story-nba-4432158-career-threes-250"
             }
           ]
         },
