@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T19:31:36Z",
-  "updatedAtCt": "Dec 26, 1:31 PM CT",
+  "updatedAt": "2026-12-26T23:17:05Z",
+  "updatedAtCt": "Dec 26, 5:17 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -11,6 +11,20 @@
           "id": "highlights",
           "title": "Highlights",
           "notes": [
+            {
+              "id": "edge-2026-12-26|NBA|6583|double_double|OVER|0.5|main",
+              "text": "Anthony Davis OVER Yes Double-Double. Projection 72%, Bot 72%, L10 9/10, edge 97.",
+              "facts": [
+                "Bot 72%",
+                "L10 9/10",
+                "edge 97"
+              ],
+              "pickId": "2026-12-26|NBA|6583|double_double|OVER|0.5|main",
+              "playerId": "6583",
+              "gameId": "401910187",
+              "sport": "NBA",
+              "stat": "double_double"
+            },
             {
               "id": "edge-2026-12-26|NBA|5041939|double_double|OVER|0.5|longshot",
               "text": "Cooper Flagg OVER Yes Double-Double. Projection 56%, Bot 56%, L10 6/10, edge 86.",
@@ -27,28 +41,14 @@
             },
             {
               "id": "edge-2026-12-26|NBA|4277905|double_double|OVER|0.5|longshot",
-              "text": "Trae Young OVER Yes Double-Double. Projection 51%, Bot 51%, L10 6/10, edge 86.",
+              "text": "Trae Young OVER Yes Double-Double. Projection 48%, Bot 48%, L10 6/10, edge 86.",
               "facts": [
-                "Bot 51%",
+                "Bot 48%",
                 "L10 6/10",
                 "edge 86"
               ],
               "pickId": "2026-12-26|NBA|4277905|double_double|OVER|0.5|longshot",
               "playerId": "4277905",
-              "gameId": "401910187",
-              "sport": "NBA",
-              "stat": "double_double"
-            },
-            {
-              "id": "edge-2026-12-26|NBA|4683021|double_double|OVER|0.5|longshot",
-              "text": "Deni Avdija OVER Yes Double-Double. Projection 42%, Bot 42%, L10 6/10, edge 86.",
-              "facts": [
-                "Bot 42%",
-                "L10 6/10",
-                "edge 86"
-              ],
-              "pickId": "2026-12-26|NBA|4683021|double_double|OVER|0.5|longshot",
-              "playerId": "4683021",
               "gameId": "401910187",
               "sport": "NBA",
               "stat": "double_double"
@@ -125,46 +125,18 @@
           "title": "Weaknesses to attack",
           "notes": [
             {
-              "id": "dvp-2026-12-26|NBA|4431736|threes|OVER|3.5|main",
-              "text": "WSH allows 4.4 3-pointers per game to Fs, +0.5 versus the 3.9 league average, rank 4 of the teams with 24 games. Toumani Camara is a F.",
-              "facts": [
-                "rank 4",
-                "4.4 allowed",
-                "+0.5 vs avg"
-              ],
-              "pickId": "2026-12-26|NBA|4431736|threes|OVER|3.5|main",
-              "playerId": "4431736",
-              "gameId": "401910187",
-              "sport": "NBA",
-              "stat": "threes"
-            },
-            {
               "id": "dvp-2026-12-26|NBA|5041935|rebounds|UNDER|9.5|main",
-              "text": "LAC allows 17.0 rebounds per game to Fs, +3.7 versus the 13.3 league average, rank 2 of the teams with 27 games. Cameron Boozer is a F.",
+              "text": "LAC allows 17.0 rebounds per game to Fs, +3.5 versus the 13.5 league average, rank 2 of the teams with 27 games. Cameron Boozer is a F.",
               "facts": [
                 "rank 2",
                 "17.0 allowed",
-                "+3.7 vs avg"
+                "+3.5 vs avg"
               ],
               "pickId": "2026-12-26|NBA|5041935|rebounds|UNDER|9.5|main",
               "playerId": "5041935",
               "gameId": "401910194",
               "sport": "NBA",
               "stat": "rebounds"
-            },
-            {
-              "id": "dvp-2026-12-26|NBA|4683021|threes|UNDER|2.5|main",
-              "text": "WSH allows 4.4 3-pointers per game to Fs, +0.5 versus the 3.9 league average, rank 4 of the teams with 24 games. Deni Avdija is a F.",
-              "facts": [
-                "rank 4",
-                "4.4 allowed",
-                "+0.5 vs avg"
-              ],
-              "pickId": "2026-12-26|NBA|4683021|threes|UNDER|2.5|main",
-              "playerId": "4683021",
-              "gameId": "401910187",
-              "sport": "NBA",
-              "stat": "threes"
             },
             {
               "id": "usage-2026-12-26|NBA|4066320|points|OVER|19.5|main",
@@ -194,10 +166,10 @@
             },
             {
               "id": "pace-401910188",
-              "text": "CHA pace 213.4 and ATL pace 225.7 differ by 12.2. Pace is points scored plus points allowed per game.",
+              "text": "CHA pace 213.6 and ATL pace 225.4 differ by 11.8. Pace is points scored plus points allowed per game.",
               "facts": [
-                "213.4",
-                "225.7"
+                "213.6",
+                "225.4"
               ],
               "pickId": null,
               "playerId": null,
@@ -317,19 +289,6 @@
               "stat": "sog"
             },
             {
-              "id": "story-story-nhl-8484166-season-sog-100",
-              "text": "Adam Fantilli has 98 season shots and averages 2.8 per game. Needs 2 more for 100. That is inside 1.5× the average (4.2).",
-              "facts": [
-                "player game log"
-              ],
-              "pickId": null,
-              "playerId": "8484166",
-              "gameId": "2026020605",
-              "sport": "NHL",
-              "stat": "sog",
-              "storyId": "story-nhl-8484166-season-sog-100"
-            },
-            {
               "id": "story-story-nhl-8476917-season-sog-50",
               "text": "Adam Pelech has 49 season shots and averages 1.32 per game. Needs 1 more for 50. That is inside 1.5× the average (1.98).",
               "facts": [
@@ -341,6 +300,19 @@
               "sport": "NHL",
               "stat": "sog",
               "storyId": "story-nhl-8476917-season-sog-50"
+            },
+            {
+              "id": "story-story-nhl-8477493-season-sog-25",
+              "text": "Aleksander Barkov has 24 season shots and averages 1.6 per game. Needs 1 more for 25. That is inside 1.5× the average (2.4).",
+              "facts": [
+                "player game log"
+              ],
+              "pickId": null,
+              "playerId": "8477493",
+              "gameId": "2026020601",
+              "sport": "NHL",
+              "stat": "sog",
+              "storyId": "story-nhl-8477493-season-sog-25"
             }
           ]
         },
@@ -506,11 +478,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-26|NFL|14880|pass_tds|UNDER|2.5|main",
-              "text": "WSH allows 1.9 passing tds per game to QBs, +0.4 versus the 1.5 league average, rank 4 of the teams with 12 games. Kirk Cousins is a QB.",
+              "text": "WSH allows 1.8 passing tds per game to QBs, +0.3 versus the 1.5 league average, rank 4 of the teams with 13 games. Kirk Cousins is a QB.",
               "facts": [
                 "rank 4",
-                "1.9 allowed",
-                "+0.4 vs avg"
+                "1.8 allowed",
+                "+0.3 vs avg"
               ],
               "pickId": "2026-12-26|NFL|14880|pass_tds|UNDER|2.5|main",
               "playerId": "14880",
@@ -838,16 +810,16 @@
               "stat": "double_double"
             },
             {
-              "id": "edge-2026-12-27|NBA|5104157|double_double|OVER|0.5|main",
-              "text": "Victor Wembanyama OVER Yes Double-Double. Projection 88%, Bot 88%, L10 9/10, edge 97.",
+              "id": "edge-2026-12-27|NBA|6583|double_double|OVER|0.5|main",
+              "text": "Anthony Davis OVER Yes Double-Double. Projection 77%, Bot 76%, L10 9/10, edge 97.",
               "facts": [
-                "Bot 88%",
+                "Bot 76%",
                 "L10 9/10",
                 "edge 97"
               ],
-              "pickId": "2026-12-27|NBA|5104157|double_double|OVER|0.5|main",
-              "playerId": "5104157",
-              "gameId": "401910202",
+              "pickId": "2026-12-27|NBA|6583|double_double|OVER|0.5|main",
+              "playerId": "6583",
+              "gameId": "401910196",
               "sport": "NBA",
               "stat": "double_double"
             },
@@ -879,19 +851,6 @@
               "stat": "double_double"
             },
             {
-              "id": "hot-2026-12-27|NBA|5104157|double_double|OVER|0.5|main",
-              "text": "Victor Wembanyama has cleared Yes Double-Double in 9 straight counted games (W9). Bot 88% at that line.",
-              "facts": [
-                "W9",
-                "Bot 88%"
-              ],
-              "pickId": "2026-12-27|NBA|5104157|double_double|OVER|0.5|main",
-              "playerId": "5104157",
-              "gameId": "401910202",
-              "sport": "NBA",
-              "stat": "double_double"
-            },
-            {
               "id": "hot-2026-12-27|NBA|1966|threes|OVER|1.5|main",
               "text": "LeBron James has cleared 1.5 3-Pointers in 5 straight counted games (W5). Bot 86% at that line.",
               "facts": [
@@ -903,6 +862,19 @@
               "gameId": "401910205",
               "sport": "NBA",
               "stat": "threes"
+            },
+            {
+              "id": "hot-2026-12-27|NBA|4431678|assists|UNDER|5.5|main",
+              "text": "Tyrese Maxey has cleared 5.5 Assists in 8 straight counted games (W8). Bot 84% at that line.",
+              "facts": [
+                "W8",
+                "Bot 84%"
+              ],
+              "pickId": "2026-12-27|NBA|4431678|assists|UNDER|5.5|main",
+              "playerId": "4431678",
+              "gameId": "401910205",
+              "sport": "NBA",
+              "stat": "assists"
             },
             {
               "id": "story-story-nba-5041935-career-assists-100",
@@ -938,11 +910,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-27|NBA|4066320|points|OVER|20.5|main",
-              "text": "MIL allows 46.4 points per game to Gs, +4.1 versus the 42.3 league average, rank 5 of the teams with 29 games. Desmond Bane is a G.",
+              "text": "MIL allows 46.4 points per game to Gs, +2.4 versus the 44.0 league average, rank 5 of the teams with 29 games. Desmond Bane is a G.",
               "facts": [
                 "rank 5",
                 "46.4 allowed",
-                "+4.1 vs avg"
+                "+2.4 vs avg"
               ],
               "pickId": "2026-12-27|NBA|4066320|points|OVER|20.5|main",
               "playerId": "4066320",
@@ -951,10 +923,24 @@
               "stat": "points"
             },
             {
-              "id": "dvp-2026-12-27|NBA|4278355|threes|OVER|1.5|main",
-              "text": "DEN allows 4.5 3-pointers per game to Fs, +0.6 versus the 3.9 league average, rank 3 of the teams with 26 games. Obi Toppin is a F.",
+              "id": "dvp-2026-12-27|NBA|1966|threes|OVER|1.5|main",
+              "text": "LAC allows 4.2 3-pointers per game to Fs, +0.3 versus the 3.9 league average, rank 5 of the teams with 27 games. LeBron James is a F.",
               "facts": [
-                "rank 3",
+                "rank 5",
+                "4.2 allowed",
+                "+0.3 vs avg"
+              ],
+              "pickId": "2026-12-27|NBA|1966|threes|OVER|1.5|main",
+              "playerId": "1966",
+              "gameId": "401910205",
+              "sport": "NBA",
+              "stat": "threes"
+            },
+            {
+              "id": "dvp-2026-12-27|NBA|4278355|threes|OVER|1.5|main",
+              "text": "DEN allows 4.5 3-pointers per game to Fs, +0.6 versus the 3.9 league average, rank 2 of the teams with 26 games. Obi Toppin is a F.",
+              "facts": [
+                "rank 2",
                 "4.5 allowed",
                 "+0.6 vs avg"
               ],
@@ -992,9 +978,9 @@
             },
             {
               "id": "pace-401910196",
-              "text": "WSH pace 224.0 and CLE pace 232.2 differ by 8.2. Pace is points scored plus points allowed per game.",
+              "text": "WSH pace 224.3 and CLE pace 232.2 differ by 7.8. Pace is points scored plus points allowed per game.",
               "facts": [
-                "224.0",
+                "224.3",
                 "232.2"
               ],
               "pickId": null,
@@ -1005,9 +991,9 @@
             },
             {
               "id": "pace-401910197",
-              "text": "CHA pace 213.4 and MIA pace 234.6 differ by 21.2. Pace is points scored plus points allowed per game.",
+              "text": "CHA pace 213.6 and MIA pace 234.6 differ by 21.0. Pace is points scored plus points allowed per game.",
               "facts": [
-                "213.4",
+                "213.6",
                 "234.6"
               ],
               "pickId": null,
@@ -1021,7 +1007,34 @@
         {
           "id": "caution",
           "title": "Caution",
-          "notes": []
+          "notes": [
+            {
+              "id": "b2b-2026-12-27|NBA|4277905|double_double|OVER|0.5|longshot",
+              "text": "Trae Young is on a back-to-back, 0 days between games. The double-double projection is 40% against Yes.",
+              "facts": [
+                "0 days rest",
+                "40%"
+              ],
+              "pickId": "2026-12-27|NBA|4277905|double_double|OVER|0.5|longshot",
+              "playerId": "4277905",
+              "gameId": "401910196",
+              "sport": "NBA",
+              "stat": "double_double"
+            },
+            {
+              "id": "b2b-2026-12-27|NBA|4683021|double_double|OVER|0.5|longshot",
+              "text": "Deni Avdija is on a back-to-back, 0 days between games. The double-double projection is 37% against Yes.",
+              "facts": [
+                "0 days rest",
+                "37%"
+              ],
+              "pickId": "2026-12-27|NBA|4683021|double_double|OVER|0.5|longshot",
+              "playerId": "4683021",
+              "gameId": "401910201",
+              "sport": "NBA",
+              "stat": "double_double"
+            }
+          ]
         }
       ]
     },
@@ -1115,19 +1128,6 @@
               "stat": "points"
             },
             {
-              "id": "story-story-nhl-8484166-season-sog-100",
-              "text": "Adam Fantilli has 98 season shots and averages 2.8 per game. Needs 2 more for 100. That is inside 1.5× the average (4.2).",
-              "facts": [
-                "player game log"
-              ],
-              "pickId": null,
-              "playerId": "8484166",
-              "gameId": "2026020613",
-              "sport": "NHL",
-              "stat": "sog",
-              "storyId": "story-nhl-8484166-season-sog-100"
-            },
-            {
               "id": "story-story-nhl-8476917-season-sog-50",
               "text": "Adam Pelech has 49 season shots and averages 1.32 per game. Needs 1 more for 50. That is inside 1.5× the average (1.98).",
               "facts": [
@@ -1139,6 +1139,19 @@
               "sport": "NHL",
               "stat": "sog",
               "storyId": "story-nhl-8476917-season-sog-50"
+            },
+            {
+              "id": "story-story-nhl-8484762-season-sog-100",
+              "text": "Beckett Sennecke has 96 season shots and averages 2.74 per game. Needs 4 more for 100. That is inside 1.5× the average (4.11).",
+              "facts": [
+                "player game log"
+              ],
+              "pickId": null,
+              "playerId": "8484762",
+              "gameId": "2026020618",
+              "sport": "NHL",
+              "stat": "sog",
+              "storyId": "story-nhl-8484762-season-sog-100"
             }
           ]
         },
@@ -1162,10 +1175,10 @@
             },
             {
               "id": "dvp-2026-12-27|NHL|8478439|sog|UNDER|2.5|main",
-              "text": "CHI allows 12.5 shots on goal per game to Fs, +1.2 versus the 11.3 league average, rank 5 of the teams with 35 games. Travis Konecny is a R.",
+              "text": "CHI allows 12.4 shots on goal per game to Fs, +1.2 versus the 11.2 league average, rank 5 of the teams with 35 games. Travis Konecny is a R.",
               "facts": [
                 "rank 5",
-                "12.5 allowed",
+                "12.4 allowed",
                 "+1.2 vs avg"
               ],
               "pickId": "2026-12-27|NHL|8478439|sog|UNDER|2.5|main",
@@ -1173,6 +1186,20 @@
               "gameId": "2026020612",
               "sport": "NHL",
               "stat": "sog"
+            },
+            {
+              "id": "dvp-2026-12-27|NHL|8477492|points|OVER|1.5|longshot",
+              "text": "ANA allows 4.54 2+ points per game to Fs, +0.6 versus the 3.92 league average, rank 5 of the teams with 37 games. Nathan MacKinnon is a C.",
+              "facts": [
+                "rank 5",
+                "4.54 allowed",
+                "+0.62 vs avg"
+              ],
+              "pickId": "2026-12-27|NHL|8477492|points|OVER|1.5|longshot",
+              "playerId": "8477492",
+              "gameId": "2026020618",
+              "sport": "NHL",
+              "stat": "points"
             },
             {
               "id": "usage-2026-12-27|NHL|8474141|assists|OVER|0.5|main",
