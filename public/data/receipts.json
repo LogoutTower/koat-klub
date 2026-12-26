@@ -1,31 +1,31 @@
 {
-  "updatedAt": "2026-12-25T21:47:11Z",
-  "updatedAtCt": "Dec 25, 3:47 PM CT",
+  "updatedAt": "2026-12-26T01:57:26Z",
+  "updatedAtCt": "Dec 25, 7:57 PM CT",
   "timezone": "America/Chicago",
   "staking": "Flat 1 unit on main plays and 0.5 units on longshots. Hit rate is wins divided by wins plus losses. Pushes, voids, and pending picks are not wins. ROI is profit divided by units risked on settled picks that have a price: a stored book price, or -110 on a model-line main play. That -110 is an assumption for the ledger, not a quoted line. Longshots without a book price stay in the hit rate and out of ROI. Top Alt Lines are a separate record. A settled rung uses its posted model price, not the board record.",
   "notes": [],
   "record": {
-    "wins": 119,
-    "losses": 89,
+    "wins": 122,
+    "losses": 93,
     "pushes": 0,
     "voids": 8,
-    "pending": 49,
-    "hitRate": 0.5721,
-    "unitsRisked": 131.0,
-    "unitsProfit": 27.1169,
-    "roi": 0.207
+    "pending": 43,
+    "hitRate": 0.5674,
+    "unitsRisked": 135.0,
+    "unitsProfit": 28.8667,
+    "roi": 0.2138
   },
   "bySport": {
     "NBA": {
-      "wins": 61,
-      "losses": 42,
+      "wins": 64,
+      "losses": 46,
       "pushes": 0,
       "voids": 0,
-      "pending": 13,
-      "hitRate": 0.5922,
-      "unitsRisked": 63.0,
-      "unitsProfit": 19.0374,
-      "roi": 0.3022
+      "pending": 6,
+      "hitRate": 0.5818,
+      "unitsRisked": 67.0,
+      "unitsProfit": 20.7872,
+      "roi": 0.3103
     },
     "NHL": {
       "wins": 34,
@@ -43,7 +43,7 @@
       "losses": 8,
       "pushes": 0,
       "voids": 2,
-      "pending": 16,
+      "pending": 17,
       "hitRate": 0.7241,
       "unitsRisked": 20.0,
       "unitsProfit": 6.7274,
@@ -63,23 +63,23 @@
   },
   "byTier": {
     "main": {
-      "wins": 89,
-      "losses": 46,
+      "wins": 92,
+      "losses": 47,
       "pushes": 0,
       "voids": 3,
-      "pending": 29,
-      "hitRate": 0.6593,
-      "unitsRisked": 131.0,
-      "unitsProfit": 27.1169,
-      "roi": 0.207
+      "pending": 26,
+      "hitRate": 0.6619,
+      "unitsRisked": 135.0,
+      "unitsProfit": 28.8667,
+      "roi": 0.2138
     },
     "longshot": {
       "wins": 30,
-      "losses": 43,
+      "losses": 46,
       "pushes": 0,
       "voids": 5,
-      "pending": 20,
-      "hitRate": 0.411,
+      "pending": 17,
+      "hitRate": 0.3947,
       "unitsRisked": 0,
       "unitsProfit": null,
       "roi": null
@@ -87,15 +87,15 @@
   },
   "byList": {
     "botTop10": {
-      "wins": 37,
-      "losses": 19,
+      "wins": 39,
+      "losses": 20,
       "pushes": 0,
       "voids": 1,
-      "pending": 6,
-      "hitRate": 0.6607,
-      "unitsRisked": 52.0,
-      "unitsProfit": 6.8437,
-      "roi": 0.1316
+      "pending": 3,
+      "hitRate": 0.661,
+      "unitsRisked": 55.0,
+      "unitsProfit": 7.6844,
+      "roi": 0.1397
     },
     "koatTop10": {
       "wins": 9,
@@ -109,26 +109,26 @@
       "roi": 0.2625
     },
     "topAltLines": {
-      "wins": 163,
-      "losses": 87,
+      "wins": 169,
+      "losses": 90,
       "pushes": 0,
       "voids": 19,
-      "pending": 21,
-      "hitRate": 0.652,
-      "unitsRisked": 250.0,
-      "unitsProfit": -4.9404,
-      "roi": -0.0198
+      "pending": 12,
+      "hitRate": 0.6525,
+      "unitsRisked": 259.0,
+      "unitsProfit": -4.2855,
+      "roi": -0.0165
     },
     "topMilestones": {
-      "wins": 163,
-      "losses": 87,
+      "wins": 169,
+      "losses": 90,
       "pushes": 0,
       "voids": 19,
-      "pending": 21,
-      "hitRate": 0.652,
-      "unitsRisked": 250.0,
-      "unitsProfit": -4.9404,
-      "roi": -0.0198
+      "pending": 12,
+      "hitRate": 0.6525,
+      "unitsRisked": 259.0,
+      "unitsProfit": -4.2855,
+      "roi": -0.0165
     }
   },
   "byDate": {
@@ -258,7 +258,7 @@
         "losses": 0,
         "pushes": 0,
         "voids": 0,
-        "pending": 7,
+        "pending": 8,
         "hitRate": null,
         "unitsRisked": 0,
         "unitsProfit": null,
@@ -302,26 +302,26 @@
     },
     "2026-12-25": {
       "props": {
-        "wins": 6,
-        "losses": 1,
+        "wins": 9,
+        "losses": 5,
         "pushes": 0,
         "voids": 0,
-        "pending": 19,
-        "hitRate": 0.8571,
-        "unitsRisked": 6.0,
-        "unitsProfit": 2.3018,
-        "roi": 0.3836
+        "pending": 12,
+        "hitRate": 0.6429,
+        "unitsRisked": 10.0,
+        "unitsProfit": 4.0516,
+        "roi": 0.4052
       },
       "topAltLines": {
-        "wins": 4,
-        "losses": 3,
+        "wins": 10,
+        "losses": 6,
         "pushes": 0,
         "voids": 0,
-        "pending": 13,
-        "hitRate": 0.5714,
-        "unitsRisked": 7.0,
-        "unitsProfit": -0.5083,
-        "roi": -0.0726
+        "pending": 4,
+        "hitRate": 0.625,
+        "unitsRisked": 16.0,
+        "unitsProfit": 0.1466,
+        "roi": 0.0092
       }
     },
     "2026-12-24": {
@@ -1898,20 +1898,23 @@
       "sampleGames": 12,
       "rationale": [
         "Projects a 62% chance to score a touchdown (0.86 expected scores; L5 4/5, L10 7/10).",
-        "Playable up to -128 before the edge is gone, away at DAL (31st of 32 in fewest points allowed, 29.8 vs 23.1 league), with 6 days of rest."
+        "Playable up to -128 before the edge is gone, away at DAL (31st of 32 in fewest points allowed, 29.8 vs 23.1 league), with 6 days of rest, with LeQuint Allen Jr. out."
       ],
       "tags": [
         "Away",
-        "6 days rest"
+        "6 days rest",
+        "1 out"
       ],
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4882093.png",
       "units": 0.5,
       "roiBasis": "hit-rate-only",
       "freshness": "today",
       "injury": {
-        "status": "Questionable",
+        "status": "Active",
         "newsId": "injury-nfl-jax-bhayshultuten",
-        "teammatesOut": []
+        "teammatesOut": [
+          "LeQuint Allen Jr."
+        ]
       },
       "status": "PENDING",
       "actual": null,
@@ -1975,11 +1978,12 @@
       "sampleGames": 14,
       "rationale": [
         "Projects a 25% chance of 2 or more touchdowns (0.89 expected scores; L5 2/5, L10 2/10).",
-        "Playable up to +415 before the edge is gone, home vs JAX (3rd of 32 in fewest points allowed, 16.6 vs 23.1 league), with 6 days of rest."
+        "Playable up to +415 before the edge is gone, home vs JAX (3rd of 32 in fewest points allowed, 16.6 vs 23.1 league), with 6 days of rest, with Camden Brown out."
       ],
       "tags": [
         "Home",
-        "6 days rest"
+        "6 days rest",
+        "1 out"
       ],
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361579.png",
       "units": 0.5,
@@ -1988,7 +1992,9 @@
       "injury": {
         "status": "Active",
         "newsId": "injury-nfl-dal-javontewilliams",
-        "teammatesOut": []
+        "teammatesOut": [
+          "Camden Brown"
+        ]
       },
       "status": "PENDING",
       "actual": null,
@@ -2176,7 +2182,7 @@
       "direction": "OVER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 266.1779,
+      "projection": 266.1998,
       "projectionDisplay": "266.2",
       "line": 227.5,
       "lineDisplay": "227.5",
@@ -2190,7 +2196,7 @@
       "book": null,
       "bookLabel": null,
       "bookQuotes": [],
-      "prob": 0.7394,
+      "prob": 0.7395,
       "std": 60.3075,
       "edgeScore": 71,
       "l5": "5/5",
@@ -2306,6 +2312,87 @@
         "newsId": "injury-nfl-bal-rashodbateman",
         "teammatesOut": [
           "Rashod Bateman"
+        ]
+      },
+      "status": "PENDING",
+      "actual": null,
+      "profit": null,
+      "gradedAt": null,
+      "roiIncluded": false,
+      "note": null
+    },
+    {
+      "id": "2026-12-27|NFL|4360248|receptions|OVER|3.5|main",
+      "sport": "NFL",
+      "slateDate": "2026-12-27",
+      "playerId": "4360248",
+      "player": "Kyle Pitts Sr.",
+      "position": "TE",
+      "team": "ATL",
+      "teamName": "Atlanta Falcons",
+      "opponent": "TB",
+      "opponentName": "Tampa Bay Buccaneers",
+      "matchup": "ATL vs TB",
+      "home": true,
+      "gameId": "401873146",
+      "startTimeUtc": "2026-12-27T18:00:00Z",
+      "startTimeCt": "Sun 12:00 PM CT",
+      "stat": "receptions",
+      "statLabel": "Receptions",
+      "direction": "OVER",
+      "tier": "main",
+      "projectionKind": "mean",
+      "projection": 4.4293,
+      "projectionDisplay": "4.4",
+      "line": 3.5,
+      "lineDisplay": "3.5",
+      "lineSource": "model",
+      "playUpToDisplay": "3.5",
+      "playUpToKind": "line",
+      "priceAmerican": -417,
+      "oddsSource": "model",
+      "oddsDisplay": "Est. -417",
+      "lineLabel": "Model Odds",
+      "book": null,
+      "bookLabel": null,
+      "bookQuotes": [],
+      "prob": 0.7719,
+      "std": 1.2472,
+      "edgeScore": 71,
+      "l5": "3/5",
+      "l10": "6/10",
+      "l5Hits": 3,
+      "l5Games": 5,
+      "l10Hits": 6,
+      "l10Games": 10,
+      "seasonAvg": 3.214,
+      "l5Avg": 4.0,
+      "l10Avg": 4.0,
+      "h2hGames": 3,
+      "h2hHits": 2,
+      "h2hAvg": 6.67,
+      "h2hOpponent": "TB",
+      "h2hDisplay": "H2H 2/3 vs TB · 6.7 avg",
+      "sampleGames": 14,
+      "rationale": [
+        "Projects 4.4 receptions against a 3.5 model line (L5 4.0, L10 4.0, season 3.2).",
+        "Cleared 3.5 in 3/5 and 6/10, home vs TB (17th of 32 in fewest points allowed, 23.1 vs 23.1 league), with 6 days of rest, with Drake London, Bijan Robinson out."
+      ],
+      "tags": [
+        "Home",
+        "6 days rest",
+        "2 out"
+      ],
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4360248.png",
+      "units": 1.0,
+      "roiBasis": "assumed-minus-110",
+      "freshness": "today",
+      "injury": {
+        "status": "Active",
+        "newsId": "injury-nfl-atl-kylepitts",
+        "teammatesOut": [
+          "Drake London",
+          "Bijan Robinson"
         ]
       },
       "status": "PENDING",
@@ -3015,21 +3102,21 @@
       "direction": "UNDER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 2.4824,
+      "projection": 2.473,
       "projectionDisplay": "2.5",
       "line": 3.5,
       "lineDisplay": "3.5",
       "lineSource": "model",
       "playUpToDisplay": "3.5",
       "playUpToKind": "line",
-      "priceAmerican": -395,
+      "priceAmerican": -400,
       "oddsSource": "model",
-      "oddsDisplay": "Est. -395",
+      "oddsDisplay": "Est. -400",
       "lineLabel": "Model Odds",
       "book": null,
       "bookLabel": null,
       "bookQuotes": [],
-      "prob": 0.7635,
+      "prob": 0.7655,
       "std": 1.4181,
       "edgeScore": 77,
       "l5": "5/5",
@@ -3049,11 +3136,12 @@
       "sampleGames": 13,
       "rationale": [
         "Projects 2.5 receptions against a 3.5 model line (L5 2.0, L10 2.3, season 2.9).",
-        "Stayed under 3.5 in 5/5 and 8/10, away at SEA (2nd of 32 in fewest points allowed, 16.6 vs 23.1 league)."
+        "Stayed under 3.5 in 5/5 and 8/10, away at SEA (2nd of 32 in fewest points allowed, 16.6 vs 23.1 league), with Brennan Presley, Ty Simpson out."
       ],
       "tags": [
         "Away",
-        "4 days rest"
+        "4 days rest",
+        "2 out"
       ],
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/2573401.png",
       "units": 1.0,
@@ -3062,7 +3150,10 @@
       "injury": {
         "status": "Active",
         "newsId": "injury-nfl-lar-tylerhigbee",
-        "teammatesOut": []
+        "teammatesOut": [
+          "Brennan Presley",
+          "Ty Simpson"
+        ]
       },
       "streak": {
         "count": 8,
@@ -3097,21 +3188,21 @@
       "direction": "UNDER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 2.5123,
+      "projection": 2.5172,
       "projectionDisplay": "2.5",
       "line": 3.5,
       "lineDisplay": "3.5",
       "lineSource": "model",
       "playUpToDisplay": "3.5",
       "playUpToKind": "line",
-      "priceAmerican": -300,
+      "priceAmerican": -298,
       "oddsSource": "model",
-      "oddsDisplay": "Est. -300",
+      "oddsDisplay": "Est. -298",
       "lineLabel": "Model Odds",
       "book": null,
       "bookLabel": null,
       "bookQuotes": [],
-      "prob": 0.7176,
+      "prob": 0.7166,
       "std": 1.7159,
       "edgeScore": 72,
       "l5": "4/5",
@@ -3131,11 +3222,12 @@
       "sampleGames": 14,
       "rationale": [
         "Projects 2.5 receptions against a 3.5 model line (L5 2.0, L10 2.5, season 3.3).",
-        "Stayed under 3.5 in 4/5 and 8/10, away at SEA (2nd of 32 in fewest points allowed, 16.6 vs 23.1 league)."
+        "Stayed under 3.5 in 4/5 and 8/10, away at SEA (2nd of 32 in fewest points allowed, 16.6 vs 23.1 league), with Brennan Presley, Ty Simpson out."
       ],
       "tags": [
         "Away",
-        "4 days rest"
+        "4 days rest",
+        "2 out"
       ],
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430737.png",
       "units": 1.0,
@@ -3144,7 +3236,10 @@
       "injury": {
         "status": "Active",
         "newsId": "injury-nfl-lar-kyrenwilliams",
-        "teammatesOut": []
+        "teammatesOut": [
+          "Brennan Presley",
+          "Ty Simpson"
+        ]
       },
       "status": "PENDING",
       "actual": null,
@@ -3208,11 +3303,12 @@
       "sampleGames": 14,
       "rationale": [
         "Projects 38.4 rushing yards against a 50.5 model line (L5 30.4, L10 45.1, season 53.2).",
-        "Stayed under 50.5 in 5/5 and 8/10, away at SEA (2nd of 32 in fewest points allowed, 16.6 vs 23.1 league)."
+        "Stayed under 50.5 in 5/5 and 8/10, away at SEA (2nd of 32 in fewest points allowed, 16.6 vs 23.1 league), with Brennan Presley, Ty Simpson out."
       ],
       "tags": [
         "Away",
-        "4 days rest"
+        "4 days rest",
+        "2 out"
       ],
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430737.png",
       "units": 1.0,
@@ -3221,7 +3317,10 @@
       "injury": {
         "status": "Active",
         "newsId": "injury-nfl-lar-kyrenwilliams",
-        "teammatesOut": []
+        "teammatesOut": [
+          "Brennan Presley",
+          "Ty Simpson"
+        ]
       },
       "streak": {
         "count": 6,
@@ -3290,11 +3389,12 @@
       "sampleGames": 14,
       "rationale": [
         "Projects 88.5 rushing yards against a 65.5 model line (L5 126.6, L10 91.8, season 77.1).",
-        "Cleared 65.5 in 5/5 and 7/10, away at SEA (2nd of 32 in fewest points allowed, 16.6 vs 23.1 league)."
+        "Cleared 65.5 in 5/5 and 7/10, away at SEA (2nd of 32 in fewest points allowed, 16.6 vs 23.1 league), with Brennan Presley, Ty Simpson out."
       ],
       "tags": [
         "Away",
-        "4 days rest"
+        "4 days rest",
+        "2 out"
       ],
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429096.png",
       "units": 1.0,
@@ -3303,7 +3403,10 @@
       "injury": {
         "status": "Active",
         "newsId": "injury-nfl-lar-blakecorum",
-        "teammatesOut": []
+        "teammatesOut": [
+          "Brennan Presley",
+          "Ty Simpson"
+        ]
       },
       "streak": {
         "count": 5,
@@ -3372,11 +3475,12 @@
       "sampleGames": 14,
       "rationale": [
         "Projects a 49% chance to score a touchdown (0.53 expected scores; L5 3/5, L10 8/10).",
-        "Playable up to +131 before the edge is gone, away at SEA (2nd of 32 in fewest points allowed, 16.6 vs 23.1 league)."
+        "Playable up to +131 before the edge is gone, away at SEA (2nd of 32 in fewest points allowed, 16.6 vs 23.1 league), with Brennan Presley, Ty Simpson out."
       ],
       "tags": [
         "Away",
-        "4 days rest"
+        "4 days rest",
+        "2 out"
       ],
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4429096.png",
       "units": 0.5,
@@ -3385,7 +3489,10 @@
       "injury": {
         "status": "Active",
         "newsId": "injury-nfl-lar-blakecorum",
-        "teammatesOut": []
+        "teammatesOut": [
+          "Brennan Presley",
+          "Ty Simpson"
+        ]
       },
       "status": "PENDING",
       "actual": null,
@@ -3449,12 +3556,12 @@
       "sampleGames": 14,
       "rationale": [
         "Projects a 67% chance to score a touchdown (0.98 expected scores; L5 4/5, L10 7/10).",
-        "Playable up to -155 before the edge is gone, home vs LAR (6th of 32 in fewest points allowed, 19.1 vs 23.1 league), with Zach Charbonnet out."
+        "Playable up to -155 before the edge is gone, home vs LAR (6th of 32 in fewest points allowed, 19.1 vs 23.1 league), with Zach Charbonnet, Irv Charles and 1 more out."
       ],
       "tags": [
         "Home",
         "5 days rest",
-        "1 out"
+        "3 out"
       ],
       "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430878.png",
       "units": 0.5,
@@ -3464,7 +3571,9 @@
         "status": "Active",
         "newsId": "injury-nfl-sea-jaxonsmithnjigba",
         "teammatesOut": [
-          "Zach Charbonnet"
+          "Zach Charbonnet",
+          "Irv Charles",
+          "Nick Mullens"
         ]
       },
       "status": "PENDING",
@@ -3610,7 +3719,7 @@
       "direction": "UNDER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 1.676,
+      "projection": 1.6761,
       "projectionDisplay": "1.7",
       "line": 2.5,
       "lineDisplay": "2.5",
@@ -3828,7 +3937,7 @@
       "direction": "OVER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 2.7093,
+      "projection": 2.7134,
       "projectionDisplay": "2.7",
       "line": 1.5,
       "lineDisplay": "1.5",
@@ -3879,7 +3988,7 @@
           "eventLink": "https://sportsbook.fanduel.com/basketball/nba/philadelphia-76ers-%40-los-angeles-lakers-35928398"
         }
       ],
-      "prob": 0.8208,
+      "prob": 0.8216,
       "std": 1.3166,
       "edgeScore": 87,
       "l5": "4/5",
@@ -3899,7 +4008,7 @@
       "sampleGames": 23,
       "rationale": [
         "Projects 2.7 3-pointers against a 1.5 model line (L5 2.8, L10 3.2, season 1.8).",
-        "Cleared 1.5 in 4/5 and 9/10, away at LAL (16th of 30 in fewest points allowed, 112.4 vs 112.6 league), with 3 days of rest, with Joel Embiid out."
+        "Cleared 1.5 in 4/5 and 9/10, away at LAL (17th of 30 in fewest points allowed, 112.8 vs 112.6 league), with 3 days of rest, with Joel Embiid out."
       ],
       "tags": [
         "Away",
@@ -3914,13 +4023,13 @@
       "whyTop5": [
         "Projected 2.7 3-pointers versus a 1.5 line (over, 82% model win chance, edge 87).",
         "L5 2.8 and L10 3.2 next to a 1.8 season average. Minutes 33 over the last 5 vs 33 on the season.",
-        "Cleared 1.5 in 4/5 and 9/10, away at LAL (16th of 30 in fewest points allowed, 112.4 vs 112.6 league), with 3 days of rest, with Joel Embiid out."
+        "Cleared 1.5 in 4/5 and 9/10, away at LAL (17th of 30 in fewest points allowed, 112.8 vs 112.6 league), with 3 days of rest, with Joel Embiid out."
       ],
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "WIN",
+      "actual": 2.0,
+      "profit": 0.7407,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -3944,7 +4053,7 @@
       "direction": "UNDER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 3.8871,
+      "projection": 3.893,
       "projectionDisplay": "3.9",
       "line": 4.5,
       "lineDisplay": "4.5",
@@ -3995,9 +4104,9 @@
           "eventLink": "https://sportsbook.fanduel.com/basketball/nba/philadelphia-76ers-%40-los-angeles-lakers-35928398"
         }
       ],
-      "prob": 0.808,
+      "prob": 0.8071,
       "std": 1.8529,
-      "edgeScore": 82,
+      "edgeScore": 81,
       "l5": "5/5",
       "l10": "8/10",
       "l5Hits": 5,
@@ -4015,7 +4124,7 @@
       "sampleGames": 29,
       "rationale": [
         "Projects 3.9 assists against a 4.5 BetMGM line (L5 2.6, L10 3.9, season 5.1).",
-        "Stayed under 4.5 in 5/5 and 8/10, away at LAL (16th of 30 in fewest points allowed, 112.4 vs 112.6 league), with Joel Embiid out."
+        "Stayed under 4.5 in 5/5 and 8/10, away at LAL (17th of 30 in fewest points allowed, 112.8 vs 112.6 league), with Joel Embiid out."
       ],
       "tags": [
         "Away",
@@ -4031,11 +4140,11 @@
         "kind": "hot",
         "label": "W7"
       },
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "WIN",
+      "actual": 4.0,
+      "profit": 1.1,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -4059,21 +4168,21 @@
       "direction": "OVER",
       "tier": "longshot",
       "projectionKind": "probability",
-      "projection": 0.5825,
+      "projection": 0.5819,
       "projectionDisplay": "58%",
       "line": 0.5,
       "lineDisplay": "Yes",
       "lineSource": "model",
       "playUpToDisplay": "-109",
       "playUpToKind": "odds",
-      "priceAmerican": -156,
+      "priceAmerican": -155,
       "oddsSource": "model",
-      "oddsDisplay": "Est. -156",
+      "oddsDisplay": "Est. -155",
       "lineLabel": "Model Odds",
       "book": null,
       "bookLabel": null,
       "bookQuotes": [],
-      "prob": 0.5825,
+      "prob": 0.5819,
       "std": null,
       "edgeScore": 86,
       "l5": "2/5",
@@ -4093,7 +4202,7 @@
       "sampleGames": 29,
       "rationale": [
         "Projects a 58% chance of a double-double (L5 2/5, L10 6/10, season 62%).",
-        "Playable up to -109 before the edge is gone, home vs PHI (14th of 30 in fewest points allowed, 112.4 vs 112.6 league), with Luka Doncic out."
+        "Playable up to -109 before the edge is gone, home vs PHI (14th of 30 in fewest points allowed, 112.1 vs 112.6 league), with Luka Doncic out."
       ],
       "tags": [
         "Home",
@@ -4103,10 +4212,10 @@
       "units": 0.5,
       "roiBasis": "hit-rate-only",
       "freshness": "today",
-      "status": "PENDING",
-      "actual": null,
+      "status": "LOSS",
+      "actual": 0.0,
       "profit": null,
-      "gradedAt": null,
+      "gradedAt": "2026-12-26T01:57:26Z",
       "roiIncluded": false,
       "note": null
     },
@@ -4131,21 +4240,21 @@
       "direction": "OVER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 17.9686,
+      "projection": 18.0186,
       "projectionDisplay": "18.0",
       "line": 14.5,
       "lineDisplay": "14.5",
       "lineSource": "model",
       "playUpToDisplay": "16.5",
       "playUpToKind": "line",
-      "priceAmerican": -505,
+      "priceAmerican": -518,
       "oddsSource": "model",
-      "oddsDisplay": "Est. -505",
+      "oddsDisplay": "Est. -518",
       "lineLabel": "Model Odds",
       "book": null,
       "bookLabel": null,
       "bookQuotes": [],
-      "prob": 0.7988,
+      "prob": 0.8022,
       "std": 4.1419,
       "edgeScore": 77,
       "l5": "4/5",
@@ -4165,7 +4274,7 @@
       "sampleGames": 29,
       "rationale": [
         "Projects 18.0 points against a 14.5 model line (L5 17.4, L10 16.4, season 13.8).",
-        "Cleared 14.5 in 4/5 and 7/10, home vs MIA (24th of 30 in fewest points allowed, 116.8 vs 112.6 league)."
+        "Cleared 14.5 in 4/5 and 7/10, home vs MIA (25th of 30 in fewest points allowed, 117.2 vs 112.6 league)."
       ],
       "tags": [
         "Home"
@@ -4174,12 +4283,13 @@
       "units": 1.0,
       "roiBasis": "assumed-minus-110",
       "freshness": "today",
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
-      "note": null
+      "status": "WIN",
+      "actual": 20.0,
+      "profit": 0.9091,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
+      "note": null,
+      "assumedPrice": -110
     },
     {
       "id": "2026-12-25|NBA|4066354|threes|UNDER|2.5|main",
@@ -4202,7 +4312,7 @@
       "direction": "UNDER",
       "tier": "main",
       "projectionKind": "mean",
-      "projection": 1.7708,
+      "projection": 1.7721,
       "projectionDisplay": "1.8",
       "line": 2.5,
       "lineDisplay": "2.5",
@@ -4253,7 +4363,7 @@
           "eventLink": "https://sportsbook.fanduel.com/basketball/nba/miami-heat-%40-boston-celtics-35928397"
         }
       ],
-      "prob": 0.7804,
+      "prob": 0.78,
       "std": 0.9428,
       "edgeScore": 78,
       "l5": "5/5",
@@ -4273,7 +4383,7 @@
       "sampleGames": 28,
       "rationale": [
         "Projects 1.8 3-pointers against a 2.5 model line (L5 1.6, L10 2.0, season 2.2).",
-        "Stayed under 2.5 in 5/5 and 8/10, home vs MIA (24th of 30 in fewest points allowed, 116.8 vs 112.6 league)."
+        "Stayed under 2.5 in 5/5 and 8/10, home vs MIA (25th of 30 in fewest points allowed, 117.2 vs 112.6 league)."
       ],
       "tags": [
         "Home"
@@ -4288,11 +4398,11 @@
         "kind": "hot",
         "label": "W7"
       },
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "LOSS",
+      "actual": 3.0,
+      "profit": -1.0,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -4316,12 +4426,12 @@
       "direction": "OVER",
       "tier": "longshot",
       "projectionKind": "probability",
-      "projection": 0.369,
+      "projection": 0.3693,
       "projectionDisplay": "37%",
       "line": 0.5,
       "lineDisplay": "Yes",
       "lineSource": "model",
-      "playUpToDisplay": "+224",
+      "playUpToDisplay": "+223",
       "playUpToKind": "odds",
       "priceAmerican": 159,
       "oddsSource": "model",
@@ -4330,7 +4440,7 @@
       "book": null,
       "bookLabel": null,
       "bookQuotes": [],
-      "prob": 0.369,
+      "prob": 0.3693,
       "std": null,
       "edgeScore": 78,
       "l5": "2/5",
@@ -4350,7 +4460,7 @@
       "sampleGames": 28,
       "rationale": [
         "Projects a 37% chance of a double-double (L5 2/5, L10 6/10, season 32%).",
-        "Playable up to +224 before the edge is gone, home vs MIA (24th of 30 in fewest points allowed, 116.8 vs 112.6 league)."
+        "Playable up to +223 before the edge is gone, home vs MIA (25th of 30 in fewest points allowed, 117.2 vs 112.6 league)."
       ],
       "tags": [
         "Home"
@@ -4359,10 +4469,10 @@
       "units": 0.5,
       "roiBasis": "hit-rate-only",
       "freshness": "today",
-      "status": "PENDING",
-      "actual": null,
+      "status": "LOSS",
+      "actual": 0.0,
       "profit": null,
-      "gradedAt": null,
+      "gradedAt": "2026-12-26T01:57:26Z",
       "roiIncluded": false,
       "note": null
     },
@@ -4387,21 +4497,21 @@
       "direction": "OVER",
       "tier": "longshot",
       "projectionKind": "probability",
-      "projection": 0.3277,
+      "projection": 0.3269,
       "projectionDisplay": "33%",
       "line": 0.5,
       "lineDisplay": "Yes",
       "lineSource": "model",
-      "playUpToDisplay": "+274",
+      "playUpToDisplay": "+275",
       "playUpToKind": "odds",
-      "priceAmerican": 192,
+      "priceAmerican": 193,
       "oddsSource": "model",
-      "oddsDisplay": "Est. +192",
+      "oddsDisplay": "Est. +193",
       "lineLabel": "Model Odds",
       "book": null,
       "bookLabel": null,
       "bookQuotes": [],
-      "prob": 0.3277,
+      "prob": 0.3269,
       "std": null,
       "edgeScore": 68,
       "l5": "2/5",
@@ -4421,7 +4531,7 @@
       "sampleGames": 30,
       "rationale": [
         "Projects a 33% chance of a double-double (L5 2/5, L10 5/10, season 33%).",
-        "Playable up to +274 before the edge is gone, away at BOS (1st of 30 in fewest points allowed, 104.5 vs 112.6 league)."
+        "Playable up to +275 before the edge is gone, away at BOS (1st of 30 in fewest points allowed, 103.9 vs 112.6 league)."
       ],
       "tags": [
         "Away"
@@ -4430,10 +4540,10 @@
       "units": 0.5,
       "roiBasis": "hit-rate-only",
       "freshness": "today",
-      "status": "PENDING",
-      "actual": null,
+      "status": "LOSS",
+      "actual": 0.0,
       "profit": null,
-      "gradedAt": null,
+      "gradedAt": "2026-12-26T01:57:26Z",
       "roiIncluded": false,
       "note": null
     },
@@ -44851,7 +44961,7 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 1.5625,
+      "projection": 1.5617,
       "std": 1.7638,
       "projectionDisplay": "1.6",
       "line": 1.5,
@@ -44863,7 +44973,7 @@
       "oddsSource": "book",
       "oddsDisplay": "+115",
       "book": "betmgm",
-      "prob": 0.7265,
+      "prob": 0.7264,
       "edgeScore": 0,
       "l5": "2/5",
       "l10": "4/10",
@@ -44877,9 +44987,9 @@
       "h2hDisplay": "H2H 4/4",
       "seasonHits": 23,
       "seasonN": 27,
-      "seasonAvg": 1.563,
-      "l5Avg": 1.563,
-      "l10Avg": 1.563,
+      "seasonAvg": 1.562,
+      "l5Avg": 1.562,
+      "l10Avg": 1.562,
       "sampleGames": 27,
       "rationale": [
         "Projects 1.6 3pm. 1.5 is a 73% model chance, last 10 9/10."
@@ -44889,7 +44999,7 @@
       "units": 1.0,
       "roiBasis": "model-price",
       "topRank": 1,
-      "valueScore": 0.8046,
+      "valueScore": 0.8045,
       "l5Games": 5,
       "l10Games": 10,
       "bookLabel": "BetMGM",
@@ -44920,11 +45030,11 @@
           "eventLink": "https://sportsbook.draftkings.com/event/34510097"
         }
       ],
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "LOSS",
+      "actual": 0.0,
+      "profit": -1.0,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -44951,19 +45061,19 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 0.9707,
+      "projection": 0.9684,
       "std": 0.8,
       "projectionDisplay": "1.0",
       "line": 0.5,
       "lineDisplay": "1+",
       "lineSource": "model",
-      "playUpToDisplay": "-307",
+      "playUpToDisplay": "-305",
       "playUpToKind": "odds",
-      "priceAmerican": -307,
+      "priceAmerican": -305,
       "oddsSource": "model",
       "oddsDisplay": "No book line yet",
       "book": null,
-      "prob": 0.7218,
+      "prob": 0.7209,
       "edgeScore": 0,
       "l5": "4/5",
       "l10": "9/10",
@@ -44977,9 +45087,9 @@
       "h2hDisplay": "H2H 3/3",
       "seasonHits": 22,
       "seasonN": 28,
-      "seasonAvg": 0.971,
-      "l5Avg": 0.971,
-      "l10Avg": 0.971,
+      "seasonAvg": 0.968,
+      "l5Avg": 0.968,
+      "l10Avg": 0.968,
       "sampleGames": 28,
       "rationale": [
         "Projects 1.0 3pm. 1+ is a 72% model chance, last 10 9/10."
@@ -44989,14 +45099,14 @@
       "units": 1.0,
       "roiBasis": "model-price",
       "topRank": 2,
-      "valueScore": 0.802,
+      "valueScore": 0.8015,
       "lineLabel": "No book line yet",
       "bookLabel": null,
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "WIN",
+      "actual": 1.0,
+      "profit": 0.3279,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -45100,19 +45210,19 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 1.1636,
+      "projection": 1.1654,
       "std": 0.9189,
       "projectionDisplay": "1.2",
       "line": 0.5,
       "lineDisplay": "1+",
       "lineSource": "model",
-      "playUpToDisplay": "-398",
+      "playUpToDisplay": "-400",
       "playUpToKind": "odds",
-      "priceAmerican": -398,
+      "priceAmerican": -400,
       "oddsSource": "model",
       "oddsDisplay": "No book line yet",
       "book": null,
-      "prob": 0.7649,
+      "prob": 0.7655,
       "edgeScore": 0,
       "l5": "3/5",
       "l10": "8/10",
@@ -45126,26 +45236,26 @@
       "h2hDisplay": "H2H 3/3",
       "seasonHits": 24,
       "seasonN": 30,
-      "seasonAvg": 1.164,
-      "l5Avg": 1.164,
-      "l10Avg": 1.164,
+      "seasonAvg": 1.165,
+      "l5Avg": 1.165,
+      "l10Avg": 1.165,
       "sampleGames": 30,
       "rationale": [
-        "Projects 1.2 3pm. 1+ is a 76% model chance, last 10 8/10."
+        "Projects 1.2 3pm. 1+ is a 77% model chance, last 10 8/10."
       ],
       "tags": [],
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2581018.png",
       "units": 1.0,
       "roiBasis": "model-price",
       "topRank": 4,
-      "valueScore": 0.7807,
+      "valueScore": 0.781,
       "lineLabel": "No book line yet",
       "bookLabel": null,
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "WIN",
+      "actual": 2.0,
+      "profit": 0.25,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -45172,19 +45282,19 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 8.4166,
+      "projection": 8.4225,
       "std": 3.3333,
       "projectionDisplay": "8.4",
       "line": 6.5,
       "lineDisplay": "6.5",
       "lineSource": "draftkings",
-      "playUpToDisplay": "-548",
+      "playUpToDisplay": "-550",
       "playUpToKind": "odds",
       "priceAmerican": -145,
       "oddsSource": "book",
       "oddsDisplay": "-145",
       "book": "draftkings",
-      "prob": 0.8092,
+      "prob": 0.8097,
       "edgeScore": 0,
       "l5": "4/5",
       "l10": "6/10",
@@ -45198,9 +45308,9 @@
       "h2hDisplay": "H2H 3/3",
       "seasonHits": 13,
       "seasonN": 24,
-      "seasonAvg": 8.417,
-      "l5Avg": 8.417,
-      "l10Avg": 8.417,
+      "seasonAvg": 8.422,
+      "l5Avg": 8.422,
+      "l10Avg": 8.422,
       "sampleGames": 24,
       "rationale": [
         "Projects 8.4 rebounds. 6.5 is a 81% model chance, last 10 7/10."
@@ -45210,7 +45320,7 @@
       "units": 1.0,
       "roiBasis": "model-price",
       "topRank": 5,
-      "valueScore": 0.7601,
+      "valueScore": 0.7603,
       "l5Games": 5,
       "l10Games": 10,
       "bookLabel": "DraftKings",
@@ -45253,11 +45363,11 @@
           "eventLink": "https://sportsbook.fanduel.com/basketball/nba/miami-heat-%40-boston-celtics-35928397"
         }
       ],
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "LOSS",
+      "actual": 6.0,
+      "profit": -1.0,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -45284,7 +45394,7 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 6.6682,
+      "projection": 6.6684,
       "std": 3.7786,
       "projectionDisplay": "6.7",
       "line": 8.5,
@@ -45401,19 +45511,19 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 1.0527,
+      "projection": 1.0503,
       "std": 1.1785,
       "projectionDisplay": "1.1",
       "line": 0.5,
       "lineDisplay": "1+",
       "lineSource": "model",
-      "playUpToDisplay": "-246",
+      "playUpToDisplay": "-245",
       "playUpToKind": "odds",
-      "priceAmerican": -246,
+      "priceAmerican": -245,
       "oddsSource": "model",
       "oddsDisplay": "No book line yet",
       "book": null,
-      "prob": 0.6805,
+      "prob": 0.6797,
       "edgeScore": 0,
       "l5": "3/5",
       "l10": "8/10",
@@ -45427,9 +45537,9 @@
       "h2hDisplay": "H2H 2/3",
       "seasonHits": 24,
       "seasonN": 30,
-      "seasonAvg": 1.053,
-      "l5Avg": 1.053,
-      "l10Avg": 1.053,
+      "seasonAvg": 1.05,
+      "l5Avg": 1.05,
+      "l10Avg": 1.05,
       "sampleGames": 30,
       "rationale": [
         "Projects 1.1 3pm. 1+ is a 68% model chance, last 10 8/10."
@@ -45439,14 +45549,14 @@
       "units": 1.0,
       "roiBasis": "model-price",
       "topRank": 7,
-      "valueScore": 0.7343,
+      "valueScore": 0.7338,
       "lineLabel": "No book line yet",
       "bookLabel": null,
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "WIN",
+      "actual": 2.0,
+      "profit": 0.4082,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -45625,19 +45735,19 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 1.9048,
+      "projection": 1.9004,
       "std": 1.3375,
       "projectionDisplay": "1.9",
       "line": 1.5,
       "lineDisplay": "2+",
       "lineSource": "model",
-      "playUpToDisplay": "-183",
+      "playUpToDisplay": "-182",
       "playUpToKind": "odds",
-      "priceAmerican": -183,
+      "priceAmerican": -182,
       "oddsSource": "model",
       "oddsDisplay": "No book line yet",
       "book": null,
-      "prob": 0.6189,
+      "prob": 0.6177,
       "edgeScore": 0,
       "l5": "3/5",
       "l10": "8/10",
@@ -45651,9 +45761,9 @@
       "h2hDisplay": null,
       "seasonHits": 16,
       "seasonN": 28,
-      "seasonAvg": 1.905,
-      "l5Avg": 1.905,
-      "l10Avg": 1.905,
+      "seasonAvg": 1.9,
+      "l5Avg": 1.9,
+      "l10Avg": 1.9,
       "sampleGames": 28,
       "rationale": [
         "Projects 1.9 3pm. 2+ is a 62% model chance, last 10 8/10."
@@ -45663,14 +45773,14 @@
       "units": 1.0,
       "roiBasis": "model-price",
       "topRank": 10,
-      "valueScore": 0.7004,
+      "valueScore": 0.6997,
       "lineLabel": "No book line yet",
       "bookLabel": null,
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "LOSS",
+      "actual": 1.0,
+      "profit": -1.0,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -45896,19 +46006,19 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 4.3782,
+      "projection": 4.3707,
       "std": 2.2828,
       "projectionDisplay": "4.4",
       "line": 4.5,
       "lineDisplay": "4.5",
       "lineSource": "fanduel",
-      "playUpToDisplay": "-212",
+      "playUpToDisplay": "-210",
       "playUpToKind": "odds",
       "priceAmerican": -130,
       "oddsSource": "book",
       "oddsDisplay": "-130",
       "book": "fanduel",
-      "prob": 0.6498,
+      "prob": 0.6486,
       "edgeScore": 0,
       "l5": "2/5",
       "l10": "2/10",
@@ -45922,9 +46032,9 @@
       "h2hDisplay": null,
       "seasonHits": 6,
       "seasonN": 10,
-      "seasonAvg": 4.378,
-      "l5Avg": 4.378,
-      "l10Avg": 4.378,
+      "seasonAvg": 4.371,
+      "l5Avg": 4.371,
+      "l10Avg": 4.371,
       "sampleGames": 10,
       "rationale": [
         "Projects 4.4 receptions. 4.5 is a 65% model chance, last 10 6/10."
@@ -45934,7 +46044,7 @@
       "units": 1.0,
       "roiBasis": "model-price",
       "topRank": 3,
-      "valueScore": 0.6274,
+      "valueScore": 0.6267,
       "l5Games": 5,
       "l10Games": 10,
       "bookLabel": "FanDuel",
@@ -45985,11 +46095,11 @@
           "Sam Ehlinger"
         ]
       },
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "WIN",
+      "actual": 10.0,
+      "profit": 0.7692,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -46136,19 +46246,19 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 4.1035,
+      "projection": 4.0965,
       "std": 1.2649,
       "projectionDisplay": "4.1",
       "line": 3.5,
       "lineDisplay": "3.5",
       "lineSource": "betmgm",
-      "playUpToDisplay": "-250",
+      "playUpToDisplay": "-247",
       "playUpToKind": "odds",
       "priceAmerican": -115,
       "oddsSource": "book",
       "oddsDisplay": "-115",
       "book": "betmgm",
-      "prob": 0.6834,
+      "prob": 0.6814,
       "edgeScore": 0,
       "l5": "3/5",
       "l10": "5/10",
@@ -46162,9 +46272,9 @@
       "h2hDisplay": "H2H 2/2",
       "seasonHits": 7,
       "seasonN": 14,
-      "seasonAvg": 4.103,
-      "l5Avg": 4.103,
-      "l10Avg": 4.103,
+      "seasonAvg": 4.096,
+      "l5Avg": 4.096,
+      "l10Avg": 4.096,
       "sampleGames": 14,
       "rationale": [
         "Projects 4.1 receptions. 3.5 is a 68% model chance, last 10 5/10."
@@ -46174,7 +46284,7 @@
       "units": 1.0,
       "roiBasis": "model-price",
       "topRank": 5,
-      "valueScore": 0.6009,
+      "valueScore": 0.5998,
       "l5Games": 5,
       "l10Games": 10,
       "bookLabel": "BetMGM",
@@ -46225,11 +46335,11 @@
           "Sam Ehlinger"
         ]
       },
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "WIN",
+      "actual": 5.0,
+      "profit": 0.8696,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -46340,7 +46450,10 @@
       "injury": {
         "status": "Active",
         "newsId": "injury-nfl-lar-konatamumpfield",
-        "teammatesOut": []
+        "teammatesOut": [
+          "Brennan Presley",
+          "Ty Simpson"
+        ]
       },
       "status": "PENDING",
       "actual": null,
@@ -46373,7 +46486,7 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 66.2996,
+      "projection": 66.306,
       "std": 32.4498,
       "projectionDisplay": "66.3",
       "line": 44.5,
@@ -46385,7 +46498,7 @@
       "oddsSource": "book",
       "oddsDisplay": "-110",
       "book": "draftkings",
-      "prob": 0.583,
+      "prob": 0.5831,
       "edgeScore": 0,
       "l5": "5/5",
       "l10": "8/10",
@@ -46399,9 +46512,9 @@
       "h2hDisplay": null,
       "seasonHits": 6,
       "seasonN": 10,
-      "seasonAvg": 66.3,
-      "l5Avg": 66.3,
-      "l10Avg": 66.3,
+      "seasonAvg": 66.306,
+      "l5Avg": 66.306,
+      "l10Avg": 66.306,
       "sampleGames": 10,
       "rationale": [
         "Projects 66.3 rushing yards. 44.5 is a 58% model chance, last 10 6/10."
@@ -46458,133 +46571,15 @@
         "status": "Active",
         "newsId": "injury-nfl-sea-emanuelwilson",
         "teammatesOut": [
-          "Zach Charbonnet"
+          "Zach Charbonnet",
+          "Irv Charles",
+          "Nick Mullens"
         ]
       },
       "streak": {
         "count": 7,
         "kind": "hot",
         "label": "W7"
-      },
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
-      "note": null
-    },
-    {
-      "id": "2026-12-25|NFL|4385690|receptions|3|milestone",
-      "kind": "milestone",
-      "sport": "NFL",
-      "slateDate": "2026-12-25",
-      "playerId": "4385690",
-      "player": "Dalton Kincaid",
-      "position": "TE",
-      "team": "BUF",
-      "teamName": "Buffalo Bills",
-      "opponent": "DEN",
-      "opponentName": "Denver Broncos",
-      "matchup": "BUF @ DEN",
-      "home": false,
-      "gameId": "401873142",
-      "startTimeUtc": "2026-12-25T21:30:00Z",
-      "startTimeCt": "Fri 3:30 PM CT",
-      "stat": "receptions",
-      "statLabel": "Receptions",
-      "rung": 3,
-      "anytime": false,
-      "direction": "OVER",
-      "tier": "milestone",
-      "projectionKind": "mean",
-      "projection": 3.3113,
-      "std": 1.912,
-      "projectionDisplay": "3.3",
-      "line": 3.5,
-      "lineDisplay": "3.5",
-      "lineSource": "draftkings",
-      "playUpToDisplay": "-227",
-      "playUpToKind": "odds",
-      "priceAmerican": 103,
-      "oddsSource": "book",
-      "oddsDisplay": "+103",
-      "book": "draftkings",
-      "prob": 0.6643,
-      "edgeScore": 0,
-      "l5": "2/5",
-      "l10": "4/10",
-      "l5Hits": 2,
-      "l5N": 5,
-      "l10Hits": 4,
-      "l10N": 10,
-      "h2hHits": null,
-      "h2hN": null,
-      "h2hGames": 0,
-      "h2hDisplay": null,
-      "seasonHits": 7,
-      "seasonN": 13,
-      "seasonAvg": 3.311,
-      "l5Avg": 3.311,
-      "l10Avg": 3.311,
-      "sampleGames": 13,
-      "rationale": [
-        "Projects 3.3 receptions. 3.5 is a 66% model chance, last 10 5/10."
-      ],
-      "tags": [],
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4385690.png",
-      "units": 1.0,
-      "roiBasis": "model-price",
-      "topRank": 8,
-      "valueScore": 0.5904,
-      "l5Games": 5,
-      "l10Games": 10,
-      "bookLabel": "DraftKings",
-      "lineLabel": "Real line · DraftKings",
-      "bookQuotes": [
-        {
-          "book": "betmgm",
-          "label": "BetMGM",
-          "line": 3.5,
-          "lineDisplay": "3.5",
-          "price": -105,
-          "link": "https://sports.{state}.betmgm.com/en/sports?options=6:44120-5191080-8839751&type=Single",
-          "sid": "8839751",
-          "marketSid": null,
-          "eventSid": "6:44120",
-          "eventLink": "https://sports.{state}.betmgm.com/en/sports/events/buffalo-bills-@-denver-broncos-6%3A44120"
-        },
-        {
-          "book": "draftkings",
-          "label": "DraftKings",
-          "line": 3.5,
-          "lineDisplay": "3.5",
-          "price": 103,
-          "link": "https://sportsbook.draftkings.com/?outcomes=0QA399213794%232412511098_13L88808Q1730991375Q20",
-          "sid": "0QA399213794#2412511098_13L88808Q1730991375Q20",
-          "marketSid": null,
-          "eventSid": "34118273",
-          "eventLink": "https://sportsbook.draftkings.com/event/34118273"
-        },
-        {
-          "book": "fanduel",
-          "label": "FanDuel",
-          "line": 3.5,
-          "lineDisplay": "3.5",
-          "price": 100,
-          "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636003355&selectionId=41602583",
-          "sid": "41602583",
-          "marketSid": null,
-          "eventSid": "35610174",
-          "eventLink": "https://sportsbook.fanduel.com/football/nfl/buffalo-bills-%40-denver-broncos-35610174"
-        }
-      ],
-      "injury": {
-        "status": "Active",
-        "newsId": "injury-nfl-buf-daltonkincaid",
-        "teammatesOut": [
-          "Skyler Bell",
-          "Keleki Latu"
-        ]
       },
       "status": "PENDING",
       "actual": null,
@@ -46713,6 +46708,126 @@
       "note": null
     },
     {
+      "id": "2026-12-25|NFL|4385690|receptions|3|milestone",
+      "kind": "milestone",
+      "sport": "NFL",
+      "slateDate": "2026-12-25",
+      "playerId": "4385690",
+      "player": "Dalton Kincaid",
+      "position": "TE",
+      "team": "BUF",
+      "teamName": "Buffalo Bills",
+      "opponent": "DEN",
+      "opponentName": "Denver Broncos",
+      "matchup": "BUF @ DEN",
+      "home": false,
+      "gameId": "401873142",
+      "startTimeUtc": "2026-12-25T21:30:00Z",
+      "startTimeCt": "Fri 3:30 PM CT",
+      "stat": "receptions",
+      "statLabel": "Receptions",
+      "rung": 3,
+      "anytime": false,
+      "direction": "OVER",
+      "tier": "milestone",
+      "projectionKind": "mean",
+      "projection": 3.2819,
+      "std": 1.912,
+      "projectionDisplay": "3.3",
+      "line": 3.5,
+      "lineDisplay": "3.5",
+      "lineSource": "draftkings",
+      "playUpToDisplay": "-221",
+      "playUpToKind": "odds",
+      "priceAmerican": 103,
+      "oddsSource": "book",
+      "oddsDisplay": "+103",
+      "book": "draftkings",
+      "prob": 0.6587,
+      "edgeScore": 0,
+      "l5": "2/5",
+      "l10": "4/10",
+      "l5Hits": 2,
+      "l5N": 5,
+      "l10Hits": 4,
+      "l10N": 10,
+      "h2hHits": null,
+      "h2hN": null,
+      "h2hGames": 0,
+      "h2hDisplay": null,
+      "seasonHits": 7,
+      "seasonN": 13,
+      "seasonAvg": 3.282,
+      "l5Avg": 3.282,
+      "l10Avg": 3.282,
+      "sampleGames": 13,
+      "rationale": [
+        "Projects 3.3 receptions. 3.5 is a 66% model chance, last 10 5/10."
+      ],
+      "tags": [],
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4385690.png",
+      "units": 1.0,
+      "roiBasis": "model-price",
+      "topRank": 9,
+      "valueScore": 0.5873,
+      "l5Games": 5,
+      "l10Games": 10,
+      "bookLabel": "DraftKings",
+      "lineLabel": "Real line · DraftKings",
+      "bookQuotes": [
+        {
+          "book": "betmgm",
+          "label": "BetMGM",
+          "line": 3.5,
+          "lineDisplay": "3.5",
+          "price": -105,
+          "link": "https://sports.{state}.betmgm.com/en/sports?options=6:44120-5191080-8839751&type=Single",
+          "sid": "8839751",
+          "marketSid": null,
+          "eventSid": "6:44120",
+          "eventLink": "https://sports.{state}.betmgm.com/en/sports/events/buffalo-bills-@-denver-broncos-6%3A44120"
+        },
+        {
+          "book": "draftkings",
+          "label": "DraftKings",
+          "line": 3.5,
+          "lineDisplay": "3.5",
+          "price": 103,
+          "link": "https://sportsbook.draftkings.com/?outcomes=0QA399213794%232412511098_13L88808Q1730991375Q20",
+          "sid": "0QA399213794#2412511098_13L88808Q1730991375Q20",
+          "marketSid": null,
+          "eventSid": "34118273",
+          "eventLink": "https://sportsbook.draftkings.com/event/34118273"
+        },
+        {
+          "book": "fanduel",
+          "label": "FanDuel",
+          "line": 3.5,
+          "lineDisplay": "3.5",
+          "price": 100,
+          "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636003355&selectionId=41602583",
+          "sid": "41602583",
+          "marketSid": null,
+          "eventSid": "35610174",
+          "eventLink": "https://sportsbook.fanduel.com/football/nfl/buffalo-bills-%40-denver-broncos-35610174"
+        }
+      ],
+      "injury": {
+        "status": "Active",
+        "newsId": "injury-nfl-buf-daltonkincaid",
+        "teammatesOut": [
+          "Skyler Bell",
+          "Keleki Latu"
+        ]
+      },
+      "status": "WIN",
+      "actual": 7.0,
+      "profit": 1.03,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
+      "note": null
+    },
+    {
       "id": "2026-12-25|NFL|4429096|rush_yds|80|milestone",
       "kind": "milestone",
       "sport": "NFL",
@@ -46779,7 +46894,10 @@
       "injury": {
         "status": "Active",
         "newsId": "injury-nfl-lar-blakecorum",
-        "teammatesOut": []
+        "teammatesOut": [
+          "Brennan Presley",
+          "Ty Simpson"
+        ]
       },
       "streak": {
         "count": 5,
@@ -69694,7 +69812,7 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 1.5625,
+      "projection": 1.5617,
       "std": 1.7638,
       "projectionDisplay": "1.6",
       "line": 1.5,
@@ -69706,7 +69824,7 @@
       "oddsSource": "book",
       "oddsDisplay": "+115",
       "book": "betmgm",
-      "prob": 0.7265,
+      "prob": 0.7264,
       "edgeScore": 0,
       "l5": "2/5",
       "l10": "4/10",
@@ -69720,9 +69838,9 @@
       "h2hDisplay": "H2H 4/4",
       "seasonHits": 23,
       "seasonN": 27,
-      "seasonAvg": 1.563,
-      "l5Avg": 1.563,
-      "l10Avg": 1.563,
+      "seasonAvg": 1.562,
+      "l5Avg": 1.562,
+      "l10Avg": 1.562,
       "sampleGames": 27,
       "rationale": [
         "Projects 1.6 3pm. 1.5 is a 73% model chance, last 10 9/10."
@@ -69732,7 +69850,7 @@
       "units": 1.0,
       "roiBasis": "model-price",
       "topRank": 1,
-      "valueScore": 0.8046,
+      "valueScore": 0.8045,
       "l5Games": 5,
       "l10Games": 10,
       "bookLabel": "BetMGM",
@@ -69763,11 +69881,11 @@
           "eventLink": "https://sportsbook.draftkings.com/event/34510097"
         }
       ],
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "LOSS",
+      "actual": 0.0,
+      "profit": -1.0,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -69794,19 +69912,19 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 0.9707,
+      "projection": 0.9684,
       "std": 0.8,
       "projectionDisplay": "1.0",
       "line": 0.5,
       "lineDisplay": "1+",
       "lineSource": "model",
-      "playUpToDisplay": "-307",
+      "playUpToDisplay": "-305",
       "playUpToKind": "odds",
-      "priceAmerican": -307,
+      "priceAmerican": -305,
       "oddsSource": "model",
       "oddsDisplay": "No book line yet",
       "book": null,
-      "prob": 0.7218,
+      "prob": 0.7209,
       "edgeScore": 0,
       "l5": "4/5",
       "l10": "9/10",
@@ -69820,9 +69938,9 @@
       "h2hDisplay": "H2H 3/3",
       "seasonHits": 22,
       "seasonN": 28,
-      "seasonAvg": 0.971,
-      "l5Avg": 0.971,
-      "l10Avg": 0.971,
+      "seasonAvg": 0.968,
+      "l5Avg": 0.968,
+      "l10Avg": 0.968,
       "sampleGames": 28,
       "rationale": [
         "Projects 1.0 3pm. 1+ is a 72% model chance, last 10 9/10."
@@ -69832,14 +69950,14 @@
       "units": 1.0,
       "roiBasis": "model-price",
       "topRank": 2,
-      "valueScore": 0.802,
+      "valueScore": 0.8015,
       "lineLabel": "No book line yet",
       "bookLabel": null,
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "WIN",
+      "actual": 1.0,
+      "profit": 0.3279,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -69943,19 +70061,19 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 1.1636,
+      "projection": 1.1654,
       "std": 0.9189,
       "projectionDisplay": "1.2",
       "line": 0.5,
       "lineDisplay": "1+",
       "lineSource": "model",
-      "playUpToDisplay": "-398",
+      "playUpToDisplay": "-400",
       "playUpToKind": "odds",
-      "priceAmerican": -398,
+      "priceAmerican": -400,
       "oddsSource": "model",
       "oddsDisplay": "No book line yet",
       "book": null,
-      "prob": 0.7649,
+      "prob": 0.7655,
       "edgeScore": 0,
       "l5": "3/5",
       "l10": "8/10",
@@ -69969,26 +70087,26 @@
       "h2hDisplay": "H2H 3/3",
       "seasonHits": 24,
       "seasonN": 30,
-      "seasonAvg": 1.164,
-      "l5Avg": 1.164,
-      "l10Avg": 1.164,
+      "seasonAvg": 1.165,
+      "l5Avg": 1.165,
+      "l10Avg": 1.165,
       "sampleGames": 30,
       "rationale": [
-        "Projects 1.2 3pm. 1+ is a 76% model chance, last 10 8/10."
+        "Projects 1.2 3pm. 1+ is a 77% model chance, last 10 8/10."
       ],
       "tags": [],
       "headshot": "https://a.espncdn.com/i/headshots/nba/players/full/2581018.png",
       "units": 1.0,
       "roiBasis": "model-price",
       "topRank": 4,
-      "valueScore": 0.7807,
+      "valueScore": 0.781,
       "lineLabel": "No book line yet",
       "bookLabel": null,
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "WIN",
+      "actual": 2.0,
+      "profit": 0.25,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -70015,19 +70133,19 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 8.4166,
+      "projection": 8.4225,
       "std": 3.3333,
       "projectionDisplay": "8.4",
       "line": 6.5,
       "lineDisplay": "6.5",
       "lineSource": "draftkings",
-      "playUpToDisplay": "-548",
+      "playUpToDisplay": "-550",
       "playUpToKind": "odds",
       "priceAmerican": -145,
       "oddsSource": "book",
       "oddsDisplay": "-145",
       "book": "draftkings",
-      "prob": 0.8092,
+      "prob": 0.8097,
       "edgeScore": 0,
       "l5": "4/5",
       "l10": "6/10",
@@ -70041,9 +70159,9 @@
       "h2hDisplay": "H2H 3/3",
       "seasonHits": 13,
       "seasonN": 24,
-      "seasonAvg": 8.417,
-      "l5Avg": 8.417,
-      "l10Avg": 8.417,
+      "seasonAvg": 8.422,
+      "l5Avg": 8.422,
+      "l10Avg": 8.422,
       "sampleGames": 24,
       "rationale": [
         "Projects 8.4 rebounds. 6.5 is a 81% model chance, last 10 7/10."
@@ -70053,7 +70171,7 @@
       "units": 1.0,
       "roiBasis": "model-price",
       "topRank": 5,
-      "valueScore": 0.7601,
+      "valueScore": 0.7603,
       "l5Games": 5,
       "l10Games": 10,
       "bookLabel": "DraftKings",
@@ -70096,11 +70214,11 @@
           "eventLink": "https://sportsbook.fanduel.com/basketball/nba/miami-heat-%40-boston-celtics-35928397"
         }
       ],
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "LOSS",
+      "actual": 6.0,
+      "profit": -1.0,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -70127,7 +70245,7 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 6.6682,
+      "projection": 6.6684,
       "std": 3.7786,
       "projectionDisplay": "6.7",
       "line": 8.5,
@@ -70244,19 +70362,19 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 1.0527,
+      "projection": 1.0503,
       "std": 1.1785,
       "projectionDisplay": "1.1",
       "line": 0.5,
       "lineDisplay": "1+",
       "lineSource": "model",
-      "playUpToDisplay": "-246",
+      "playUpToDisplay": "-245",
       "playUpToKind": "odds",
-      "priceAmerican": -246,
+      "priceAmerican": -245,
       "oddsSource": "model",
       "oddsDisplay": "No book line yet",
       "book": null,
-      "prob": 0.6805,
+      "prob": 0.6797,
       "edgeScore": 0,
       "l5": "3/5",
       "l10": "8/10",
@@ -70270,9 +70388,9 @@
       "h2hDisplay": "H2H 2/3",
       "seasonHits": 24,
       "seasonN": 30,
-      "seasonAvg": 1.053,
-      "l5Avg": 1.053,
-      "l10Avg": 1.053,
+      "seasonAvg": 1.05,
+      "l5Avg": 1.05,
+      "l10Avg": 1.05,
       "sampleGames": 30,
       "rationale": [
         "Projects 1.1 3pm. 1+ is a 68% model chance, last 10 8/10."
@@ -70282,14 +70400,14 @@
       "units": 1.0,
       "roiBasis": "model-price",
       "topRank": 7,
-      "valueScore": 0.7343,
+      "valueScore": 0.7338,
       "lineLabel": "No book line yet",
       "bookLabel": null,
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "WIN",
+      "actual": 2.0,
+      "profit": 0.4082,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -70468,19 +70586,19 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 1.9048,
+      "projection": 1.9004,
       "std": 1.3375,
       "projectionDisplay": "1.9",
       "line": 1.5,
       "lineDisplay": "2+",
       "lineSource": "model",
-      "playUpToDisplay": "-183",
+      "playUpToDisplay": "-182",
       "playUpToKind": "odds",
-      "priceAmerican": -183,
+      "priceAmerican": -182,
       "oddsSource": "model",
       "oddsDisplay": "No book line yet",
       "book": null,
-      "prob": 0.6189,
+      "prob": 0.6177,
       "edgeScore": 0,
       "l5": "3/5",
       "l10": "8/10",
@@ -70494,9 +70612,9 @@
       "h2hDisplay": null,
       "seasonHits": 16,
       "seasonN": 28,
-      "seasonAvg": 1.905,
-      "l5Avg": 1.905,
-      "l10Avg": 1.905,
+      "seasonAvg": 1.9,
+      "l5Avg": 1.9,
+      "l10Avg": 1.9,
       "sampleGames": 28,
       "rationale": [
         "Projects 1.9 3pm. 2+ is a 62% model chance, last 10 8/10."
@@ -70506,14 +70624,14 @@
       "units": 1.0,
       "roiBasis": "model-price",
       "topRank": 10,
-      "valueScore": 0.7004,
+      "valueScore": 0.6997,
       "lineLabel": "No book line yet",
       "bookLabel": null,
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "LOSS",
+      "actual": 1.0,
+      "profit": -1.0,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -70739,19 +70857,19 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 4.3782,
+      "projection": 4.3707,
       "std": 2.2828,
       "projectionDisplay": "4.4",
       "line": 4.5,
       "lineDisplay": "4.5",
       "lineSource": "fanduel",
-      "playUpToDisplay": "-212",
+      "playUpToDisplay": "-210",
       "playUpToKind": "odds",
       "priceAmerican": -130,
       "oddsSource": "book",
       "oddsDisplay": "-130",
       "book": "fanduel",
-      "prob": 0.6498,
+      "prob": 0.6486,
       "edgeScore": 0,
       "l5": "2/5",
       "l10": "2/10",
@@ -70765,9 +70883,9 @@
       "h2hDisplay": null,
       "seasonHits": 6,
       "seasonN": 10,
-      "seasonAvg": 4.378,
-      "l5Avg": 4.378,
-      "l10Avg": 4.378,
+      "seasonAvg": 4.371,
+      "l5Avg": 4.371,
+      "l10Avg": 4.371,
       "sampleGames": 10,
       "rationale": [
         "Projects 4.4 receptions. 4.5 is a 65% model chance, last 10 6/10."
@@ -70777,7 +70895,7 @@
       "units": 1.0,
       "roiBasis": "model-price",
       "topRank": 3,
-      "valueScore": 0.6274,
+      "valueScore": 0.6267,
       "l5Games": 5,
       "l10Games": 10,
       "bookLabel": "FanDuel",
@@ -70828,11 +70946,11 @@
           "Sam Ehlinger"
         ]
       },
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "WIN",
+      "actual": 10.0,
+      "profit": 0.7692,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -70979,19 +71097,19 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 4.1035,
+      "projection": 4.0965,
       "std": 1.2649,
       "projectionDisplay": "4.1",
       "line": 3.5,
       "lineDisplay": "3.5",
       "lineSource": "betmgm",
-      "playUpToDisplay": "-250",
+      "playUpToDisplay": "-247",
       "playUpToKind": "odds",
       "priceAmerican": -115,
       "oddsSource": "book",
       "oddsDisplay": "-115",
       "book": "betmgm",
-      "prob": 0.6834,
+      "prob": 0.6814,
       "edgeScore": 0,
       "l5": "3/5",
       "l10": "5/10",
@@ -71005,9 +71123,9 @@
       "h2hDisplay": "H2H 2/2",
       "seasonHits": 7,
       "seasonN": 14,
-      "seasonAvg": 4.103,
-      "l5Avg": 4.103,
-      "l10Avg": 4.103,
+      "seasonAvg": 4.096,
+      "l5Avg": 4.096,
+      "l10Avg": 4.096,
       "sampleGames": 14,
       "rationale": [
         "Projects 4.1 receptions. 3.5 is a 68% model chance, last 10 5/10."
@@ -71017,7 +71135,7 @@
       "units": 1.0,
       "roiBasis": "model-price",
       "topRank": 5,
-      "valueScore": 0.6009,
+      "valueScore": 0.5998,
       "l5Games": 5,
       "l10Games": 10,
       "bookLabel": "BetMGM",
@@ -71068,11 +71186,11 @@
           "Sam Ehlinger"
         ]
       },
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
+      "status": "WIN",
+      "actual": 5.0,
+      "profit": 0.8696,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
       "note": null
     },
     {
@@ -71183,7 +71301,10 @@
       "injury": {
         "status": "Active",
         "newsId": "injury-nfl-lar-konatamumpfield",
-        "teammatesOut": []
+        "teammatesOut": [
+          "Brennan Presley",
+          "Ty Simpson"
+        ]
       },
       "status": "PENDING",
       "actual": null,
@@ -71216,7 +71337,7 @@
       "direction": "OVER",
       "tier": "milestone",
       "projectionKind": "mean",
-      "projection": 66.2996,
+      "projection": 66.306,
       "std": 32.4498,
       "projectionDisplay": "66.3",
       "line": 44.5,
@@ -71228,7 +71349,7 @@
       "oddsSource": "book",
       "oddsDisplay": "-110",
       "book": "draftkings",
-      "prob": 0.583,
+      "prob": 0.5831,
       "edgeScore": 0,
       "l5": "5/5",
       "l10": "8/10",
@@ -71242,9 +71363,9 @@
       "h2hDisplay": null,
       "seasonHits": 6,
       "seasonN": 10,
-      "seasonAvg": 66.3,
-      "l5Avg": 66.3,
-      "l10Avg": 66.3,
+      "seasonAvg": 66.306,
+      "l5Avg": 66.306,
+      "l10Avg": 66.306,
       "sampleGames": 10,
       "rationale": [
         "Projects 66.3 rushing yards. 44.5 is a 58% model chance, last 10 6/10."
@@ -71301,133 +71422,15 @@
         "status": "Active",
         "newsId": "injury-nfl-sea-emanuelwilson",
         "teammatesOut": [
-          "Zach Charbonnet"
+          "Zach Charbonnet",
+          "Irv Charles",
+          "Nick Mullens"
         ]
       },
       "streak": {
         "count": 7,
         "kind": "hot",
         "label": "W7"
-      },
-      "status": "PENDING",
-      "actual": null,
-      "profit": null,
-      "gradedAt": null,
-      "roiIncluded": false,
-      "note": null
-    },
-    {
-      "id": "2026-12-25|NFL|4385690|receptions|3|milestone",
-      "kind": "milestone",
-      "sport": "NFL",
-      "slateDate": "2026-12-25",
-      "playerId": "4385690",
-      "player": "Dalton Kincaid",
-      "position": "TE",
-      "team": "BUF",
-      "teamName": "Buffalo Bills",
-      "opponent": "DEN",
-      "opponentName": "Denver Broncos",
-      "matchup": "BUF @ DEN",
-      "home": false,
-      "gameId": "401873142",
-      "startTimeUtc": "2026-12-25T21:30:00Z",
-      "startTimeCt": "Fri 3:30 PM CT",
-      "stat": "receptions",
-      "statLabel": "Receptions",
-      "rung": 3,
-      "anytime": false,
-      "direction": "OVER",
-      "tier": "milestone",
-      "projectionKind": "mean",
-      "projection": 3.3113,
-      "std": 1.912,
-      "projectionDisplay": "3.3",
-      "line": 3.5,
-      "lineDisplay": "3.5",
-      "lineSource": "draftkings",
-      "playUpToDisplay": "-227",
-      "playUpToKind": "odds",
-      "priceAmerican": 103,
-      "oddsSource": "book",
-      "oddsDisplay": "+103",
-      "book": "draftkings",
-      "prob": 0.6643,
-      "edgeScore": 0,
-      "l5": "2/5",
-      "l10": "4/10",
-      "l5Hits": 2,
-      "l5N": 5,
-      "l10Hits": 4,
-      "l10N": 10,
-      "h2hHits": null,
-      "h2hN": null,
-      "h2hGames": 0,
-      "h2hDisplay": null,
-      "seasonHits": 7,
-      "seasonN": 13,
-      "seasonAvg": 3.311,
-      "l5Avg": 3.311,
-      "l10Avg": 3.311,
-      "sampleGames": 13,
-      "rationale": [
-        "Projects 3.3 receptions. 3.5 is a 66% model chance, last 10 5/10."
-      ],
-      "tags": [],
-      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4385690.png",
-      "units": 1.0,
-      "roiBasis": "model-price",
-      "topRank": 8,
-      "valueScore": 0.5904,
-      "l5Games": 5,
-      "l10Games": 10,
-      "bookLabel": "DraftKings",
-      "lineLabel": "Real line · DraftKings",
-      "bookQuotes": [
-        {
-          "book": "betmgm",
-          "label": "BetMGM",
-          "line": 3.5,
-          "lineDisplay": "3.5",
-          "price": -105,
-          "link": "https://sports.{state}.betmgm.com/en/sports?options=6:44120-5191080-8839751&type=Single",
-          "sid": "8839751",
-          "marketSid": null,
-          "eventSid": "6:44120",
-          "eventLink": "https://sports.{state}.betmgm.com/en/sports/events/buffalo-bills-@-denver-broncos-6%3A44120"
-        },
-        {
-          "book": "draftkings",
-          "label": "DraftKings",
-          "line": 3.5,
-          "lineDisplay": "3.5",
-          "price": 103,
-          "link": "https://sportsbook.draftkings.com/?outcomes=0QA399213794%232412511098_13L88808Q1730991375Q20",
-          "sid": "0QA399213794#2412511098_13L88808Q1730991375Q20",
-          "marketSid": null,
-          "eventSid": "34118273",
-          "eventLink": "https://sportsbook.draftkings.com/event/34118273"
-        },
-        {
-          "book": "fanduel",
-          "label": "FanDuel",
-          "line": 3.5,
-          "lineDisplay": "3.5",
-          "price": 100,
-          "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636003355&selectionId=41602583",
-          "sid": "41602583",
-          "marketSid": null,
-          "eventSid": "35610174",
-          "eventLink": "https://sportsbook.fanduel.com/football/nfl/buffalo-bills-%40-denver-broncos-35610174"
-        }
-      ],
-      "injury": {
-        "status": "Active",
-        "newsId": "injury-nfl-buf-daltonkincaid",
-        "teammatesOut": [
-          "Skyler Bell",
-          "Keleki Latu"
-        ]
       },
       "status": "PENDING",
       "actual": null,
@@ -71556,6 +71559,126 @@
       "note": null
     },
     {
+      "id": "2026-12-25|NFL|4385690|receptions|3|milestone",
+      "kind": "milestone",
+      "sport": "NFL",
+      "slateDate": "2026-12-25",
+      "playerId": "4385690",
+      "player": "Dalton Kincaid",
+      "position": "TE",
+      "team": "BUF",
+      "teamName": "Buffalo Bills",
+      "opponent": "DEN",
+      "opponentName": "Denver Broncos",
+      "matchup": "BUF @ DEN",
+      "home": false,
+      "gameId": "401873142",
+      "startTimeUtc": "2026-12-25T21:30:00Z",
+      "startTimeCt": "Fri 3:30 PM CT",
+      "stat": "receptions",
+      "statLabel": "Receptions",
+      "rung": 3,
+      "anytime": false,
+      "direction": "OVER",
+      "tier": "milestone",
+      "projectionKind": "mean",
+      "projection": 3.2819,
+      "std": 1.912,
+      "projectionDisplay": "3.3",
+      "line": 3.5,
+      "lineDisplay": "3.5",
+      "lineSource": "draftkings",
+      "playUpToDisplay": "-221",
+      "playUpToKind": "odds",
+      "priceAmerican": 103,
+      "oddsSource": "book",
+      "oddsDisplay": "+103",
+      "book": "draftkings",
+      "prob": 0.6587,
+      "edgeScore": 0,
+      "l5": "2/5",
+      "l10": "4/10",
+      "l5Hits": 2,
+      "l5N": 5,
+      "l10Hits": 4,
+      "l10N": 10,
+      "h2hHits": null,
+      "h2hN": null,
+      "h2hGames": 0,
+      "h2hDisplay": null,
+      "seasonHits": 7,
+      "seasonN": 13,
+      "seasonAvg": 3.282,
+      "l5Avg": 3.282,
+      "l10Avg": 3.282,
+      "sampleGames": 13,
+      "rationale": [
+        "Projects 3.3 receptions. 3.5 is a 66% model chance, last 10 5/10."
+      ],
+      "tags": [],
+      "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4385690.png",
+      "units": 1.0,
+      "roiBasis": "model-price",
+      "topRank": 9,
+      "valueScore": 0.5873,
+      "l5Games": 5,
+      "l10Games": 10,
+      "bookLabel": "DraftKings",
+      "lineLabel": "Real line · DraftKings",
+      "bookQuotes": [
+        {
+          "book": "betmgm",
+          "label": "BetMGM",
+          "line": 3.5,
+          "lineDisplay": "3.5",
+          "price": -105,
+          "link": "https://sports.{state}.betmgm.com/en/sports?options=6:44120-5191080-8839751&type=Single",
+          "sid": "8839751",
+          "marketSid": null,
+          "eventSid": "6:44120",
+          "eventLink": "https://sports.{state}.betmgm.com/en/sports/events/buffalo-bills-@-denver-broncos-6%3A44120"
+        },
+        {
+          "book": "draftkings",
+          "label": "DraftKings",
+          "line": 3.5,
+          "lineDisplay": "3.5",
+          "price": 103,
+          "link": "https://sportsbook.draftkings.com/?outcomes=0QA399213794%232412511098_13L88808Q1730991375Q20",
+          "sid": "0QA399213794#2412511098_13L88808Q1730991375Q20",
+          "marketSid": null,
+          "eventSid": "34118273",
+          "eventLink": "https://sportsbook.draftkings.com/event/34118273"
+        },
+        {
+          "book": "fanduel",
+          "label": "FanDuel",
+          "line": 3.5,
+          "lineDisplay": "3.5",
+          "price": 100,
+          "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.636003355&selectionId=41602583",
+          "sid": "41602583",
+          "marketSid": null,
+          "eventSid": "35610174",
+          "eventLink": "https://sportsbook.fanduel.com/football/nfl/buffalo-bills-%40-denver-broncos-35610174"
+        }
+      ],
+      "injury": {
+        "status": "Active",
+        "newsId": "injury-nfl-buf-daltonkincaid",
+        "teammatesOut": [
+          "Skyler Bell",
+          "Keleki Latu"
+        ]
+      },
+      "status": "WIN",
+      "actual": 7.0,
+      "profit": 1.03,
+      "gradedAt": "2026-12-26T01:57:26Z",
+      "roiIncluded": true,
+      "note": null
+    },
+    {
       "id": "2026-12-25|NFL|4429096|rush_yds|80|milestone",
       "kind": "milestone",
       "sport": "NFL",
@@ -71622,7 +71745,10 @@
       "injury": {
         "status": "Active",
         "newsId": "injury-nfl-lar-blakecorum",
-        "teammatesOut": []
+        "teammatesOut": [
+          "Brennan Presley",
+          "Ty Simpson"
+        ]
       },
       "streak": {
         "count": 5,
@@ -71706,7 +71832,7 @@
       "status": "WIN",
       "actual": 1.0,
       "profit": 0.1087,
-      "gradedAt": "2026-12-25T21:47:11Z",
+      "gradedAt": "2026-12-26T01:57:26Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 1
@@ -71787,7 +71913,7 @@
       "status": "WIN",
       "actual": 25.0,
       "profit": null,
-      "gradedAt": "2026-12-25T21:47:11Z",
+      "gradedAt": "2026-12-26T01:57:26Z",
       "roiIncluded": false,
       "note": null,
       "koatRank": 2
@@ -71873,7 +71999,7 @@
       "status": "LOSS",
       "actual": 0.0,
       "profit": -0.5,
-      "gradedAt": "2026-12-25T21:47:11Z",
+      "gradedAt": "2026-12-26T01:57:26Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 3
@@ -71945,7 +72071,7 @@
       "status": "WIN",
       "actual": 3.0,
       "profit": 0.1111,
-      "gradedAt": "2026-12-25T21:47:11Z",
+      "gradedAt": "2026-12-26T01:57:26Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 4
@@ -72018,7 +72144,7 @@
       "status": "WIN",
       "actual": 2.0,
       "profit": 0.1087,
-      "gradedAt": "2026-12-25T21:47:11Z",
+      "gradedAt": "2026-12-26T01:57:26Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 5
@@ -72090,7 +72216,7 @@
       "status": "WIN",
       "actual": 3.0,
       "profit": 0.1235,
-      "gradedAt": "2026-12-25T21:47:11Z",
+      "gradedAt": "2026-12-26T01:57:26Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 6
@@ -72163,7 +72289,7 @@
       "status": "WIN",
       "actual": 360.0,
       "profit": null,
-      "gradedAt": "2026-12-25T21:47:11Z",
+      "gradedAt": "2026-12-26T01:57:26Z",
       "roiIncluded": false,
       "note": null,
       "koatRank": 7
@@ -72236,7 +72362,7 @@
       "status": "WIN",
       "actual": 105.0,
       "profit": null,
-      "gradedAt": "2026-12-25T21:47:11Z",
+      "gradedAt": "2026-12-26T01:57:26Z",
       "roiIncluded": false,
       "note": null,
       "koatRank": 8
@@ -72309,7 +72435,7 @@
       "status": "WIN",
       "actual": 15.0,
       "profit": 0.9091,
-      "gradedAt": "2026-12-25T21:47:11Z",
+      "gradedAt": "2026-12-26T01:57:26Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 9,
@@ -72382,7 +72508,7 @@
       "status": "WIN",
       "actual": 4.0,
       "profit": 0.1887,
-      "gradedAt": "2026-12-25T21:47:11Z",
+      "gradedAt": "2026-12-26T01:57:26Z",
       "roiIncluded": true,
       "note": null,
       "koatRank": 10

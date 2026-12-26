@@ -2551,6 +2551,20 @@
       "target": 30
     },
     {
+      "id": "story-nba-1966-return",
+      "kind": "return",
+      "sport": "NBA",
+      "slateDate": "2026-12-25",
+      "playerId": "1966",
+      "player": "LeBron James",
+      "team": "PHI",
+      "opponent": "LAL",
+      "gameId": "401909099",
+      "url": "https://www.espn.com/nba/recap?gameId=401909099",
+      "source": "ESPN",
+      "text": "ESPN headline: LeBron James leads 76ers past Lakers 126-104 and even guards Bronny in his LA return"
+    },
+    {
       "id": "story-nba-2991350-season-steals-25",
       "kind": "season",
       "sport": "NBA",
@@ -3106,31 +3120,31 @@
       "gameId": "401873142",
       "stat": "receptions",
       "statLabel": "receptions",
-      "have": 97,
-      "need": 3,
+      "have": 98,
+      "need": 2,
       "target": 100,
-      "average": 2.31,
+      "average": 2.21,
       "source": "ESPN season rows summed",
-      "text": "Keon Coleman has 97 career receptions and averages 2.31 per game. Needs 3 more for 100. That is inside 1.5× the average (3.46)."
+      "text": "Keon Coleman has 98 career receptions and averages 2.21 per game. Needs 2 more for 100. That is inside 1.5× the average (3.31)."
     },
     {
-      "id": "story-nfl-4600981-career-rec_yds-1000",
+      "id": "story-nfl-4568490-career-receptions-100",
       "kind": "career",
       "sport": "NFL",
       "slateDate": "2026-12-25",
-      "playerId": "4600981",
-      "player": "Pat Bryant",
+      "playerId": "4568490",
+      "player": "RJ Harvey",
       "team": "DEN",
       "opponent": "BUF",
       "gameId": "401873142",
-      "stat": "rec_yds",
-      "statLabel": "receiving yards",
-      "have": 919,
-      "need": 81,
-      "target": 1000,
-      "average": 54.1,
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 95,
+      "need": 5,
+      "target": 100,
+      "average": 4.8,
       "source": "ESPN season rows summed",
-      "text": "Pat Bryant has 919 career receiving yards and averages 54.1 per game. Needs 81 more for 1,000. That is inside 1.5× the average (81.15)."
+      "text": "RJ Harvey has 95 career receptions and averages 4.8 per game. Needs 5 more for 100. That is inside 1.5× the average (7.2)."
     },
     {
       "id": "story-nfl-5083754-career-receptions-100",
@@ -3354,10 +3368,10 @@
       "opponent": "BUF",
       "gameId": "401873142",
       "source": "ESPN bio",
-      "text": "Jonah Coleman is in a first season. ESPN lists 10 games played.",
-      "have": 10,
+      "text": "Jonah Coleman is in a first season. ESPN lists 11 games played.",
+      "have": 11,
       "need": 0,
-      "target": 10
+      "target": 11
     },
     {
       "id": "story-nfl-4880281-debut",
@@ -3616,20 +3630,6 @@
       "target": 15
     },
     {
-      "id": "story-nfl-4685702-return",
-      "kind": "return",
-      "sport": "NFL",
-      "slateDate": "2026-12-25",
-      "playerId": "4685702",
-      "player": "Quinshon Judkins",
-      "team": "CLE",
-      "opponent": "BAL",
-      "gameId": "401873149",
-      "url": "https://www.espn.com/nfl/story/_/id/50879760/browns-rb-judkins-return-2-game-absence-vs-ravens",
-      "source": "ESPN",
-      "text": "ESPN headline: Browns RB Judkins to return from 2-game absence vs. Ravens"
-    },
-    {
       "id": "story-nfl-4597500-season-rec_yds-500",
       "kind": "season",
       "sport": "NFL",
@@ -3723,44 +3723,6 @@
       "average": 18.75,
       "source": "ESPN season totals",
       "text": "Bhayshul Tuten has 225 season receiving yards and averages 18.75 per game. Needs 25 more for 250. That is inside 1.5× the average (28.12)."
-    },
-    {
-      "id": "story-nfl-4426338-season-pass_tds-20",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-25",
-      "playerId": "4426338",
-      "player": "Bo Nix",
-      "team": "DEN",
-      "opponent": "BUF",
-      "gameId": "401873142",
-      "stat": "pass_tds",
-      "statLabel": "passing touchdowns",
-      "have": 19,
-      "need": 1,
-      "target": 20,
-      "average": 1.36,
-      "source": "ESPN season totals",
-      "text": "Bo Nix has 19 season passing touchdowns and averages 1.36 per game. Needs 1 more for 20. That is inside 1.5× the average (2.04)."
-    },
-    {
-      "id": "story-nfl-4426338-season-completions-300",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-25",
-      "playerId": "4426338",
-      "player": "Bo Nix",
-      "team": "DEN",
-      "opponent": "BUF",
-      "gameId": "401873142",
-      "stat": "completions",
-      "statLabel": "completions",
-      "have": 292,
-      "need": 8,
-      "target": 300,
-      "average": 20.86,
-      "source": "ESPN season totals",
-      "text": "Bo Nix has 292 season completions and averages 20.86 per game. Needs 8 more for 300. That is inside 1.5× the average (31.29)."
     },
     {
       "id": "story-nfl-4685247-season-rush_yds-1000",
@@ -4534,12 +4496,31 @@
       "gameId": "401873142",
       "stat": "rush_yds",
       "statLabel": "rushing yards",
-      "have": 1441,
-      "need": 59,
+      "have": 1497,
+      "need": 3,
       "target": 1500,
-      "average": 102.93,
+      "average": 99.8,
       "source": "ESPN season totals",
-      "text": "James Cook III has 1,441 season rushing yards and averages 102.93 per game. Needs 59 more for 1,500. That is inside 1.5× the average (154.4)."
+      "text": "James Cook III has 1,497 season rushing yards and averages 99.8 per game. Needs 3 more for 1,500. That is inside 1.5× the average (149.7)."
+    },
+    {
+      "id": "story-nfl-4379399-season-receptions-25",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-25",
+      "playerId": "4379399",
+      "player": "James Cook III",
+      "team": "BUF",
+      "opponent": "DEN",
+      "gameId": "401873142",
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 24,
+      "need": 1,
+      "target": 25,
+      "average": 1.6,
+      "source": "ESPN season totals",
+      "text": "James Cook III has 24 season receptions and averages 1.6 per game. Needs 1 more for 25. That is inside 1.5× the average (2.4)."
     },
     {
       "id": "story-nfl-4426388-season-rec_yds-1000",
@@ -4656,25 +4637,6 @@
       "text": "Jaylen Warren has 917 season rushing yards and averages 65.5 per game. Needs 83 more for 1,000. That is inside 1.5× the average (98.25)."
     },
     {
-      "id": "story-nfl-4702555-season-rec_yds-250",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-25",
-      "playerId": "4702555",
-      "player": "Jonah Coleman",
-      "team": "DEN",
-      "opponent": "BUF",
-      "gameId": "401873142",
-      "stat": "rec_yds",
-      "statLabel": "receiving yards",
-      "have": 229,
-      "need": 21,
-      "target": 250,
-      "average": 22.9,
-      "source": "ESPN season totals",
-      "text": "Jonah Coleman has 229 season receiving yards and averages 22.9 per game. Needs 21 more for 250. That is inside 1.5× the average (34.35)."
-    },
-    {
       "id": "story-nfl-4429205-season-rec_yds-500",
       "kind": "season",
       "sport": "NFL",
@@ -4713,7 +4675,7 @@
       "text": "Jordan Mason has 456 season rushing yards and averages 45.6 per game. Needs 44 more for 500. That is inside 1.5× the average (68.4)."
     },
     {
-      "id": "story-nfl-3918298-season-pass_tds-25",
+      "id": "story-nfl-3918298-season-pass_yds-4000",
       "kind": "season",
       "sport": "NFL",
       "slateDate": "2026-12-25",
@@ -4722,17 +4684,17 @@
       "team": "BUF",
       "opponent": "DEN",
       "gameId": "401873142",
-      "stat": "pass_tds",
-      "statLabel": "passing touchdowns",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 1.71,
+      "stat": "pass_yds",
+      "statLabel": "passing yards",
+      "have": 3668,
+      "need": 332,
+      "target": 4000,
+      "average": 244.53,
       "source": "ESPN season totals",
-      "text": "Josh Allen has 24 season passing touchdowns and averages 1.71 per game. Needs 1 more for 25. That is inside 1.5× the average (2.56)."
+      "text": "Josh Allen has 3,668 season passing yards and averages 244.53 per game. Needs 332 more for 4,000. That is inside 1.5× the average (366.8)."
     },
     {
-      "id": "story-nfl-3918298-season-rush_yds-500",
+      "id": "story-nfl-3918298-season-completions-300",
       "kind": "season",
       "sport": "NFL",
       "slateDate": "2026-12-25",
@@ -4741,14 +4703,14 @@
       "team": "BUF",
       "opponent": "DEN",
       "gameId": "401873142",
-      "stat": "rush_yds",
-      "statLabel": "rushing yards",
-      "have": 499,
-      "need": 1,
-      "target": 500,
-      "average": 35.64,
+      "stat": "completions",
+      "statLabel": "completions",
+      "have": 293,
+      "need": 7,
+      "target": 300,
+      "average": 19.53,
       "source": "ESPN season totals",
-      "text": "Josh Allen has 499 season rushing yards and averages 35.64 per game. Needs 1 more for 500. That is inside 1.5× the average (53.46)."
+      "text": "Josh Allen has 293 season completions and averages 19.53 per game. Needs 7 more for 300. That is inside 1.5× the average (29.3)."
     },
     {
       "id": "story-nfl-4038441-season-rush_yds-500",
@@ -4844,6 +4806,25 @@
       "average": 21.18,
       "source": "ESPN season totals",
       "text": "Kenneth Walker III has 233 season receiving yards and averages 21.18 per game. Needs 17 more for 250. That is inside 1.5× the average (31.77)."
+    },
+    {
+      "id": "story-nfl-4373678-season-rec_yds-1000",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-25",
+      "playerId": "4373678",
+      "player": "Khalil Shakir",
+      "team": "BUF",
+      "opponent": "DEN",
+      "gameId": "401873142",
+      "stat": "rec_yds",
+      "statLabel": "receiving yards",
+      "have": 963,
+      "need": 37,
+      "target": 1000,
+      "average": 64.2,
+      "source": "ESPN season totals",
+      "text": "Khalil Shakir has 963 season receiving yards and averages 64.2 per game. Needs 37 more for 1,000. That is inside 1.5× the average (96.3)."
     },
     {
       "id": "story-nfl-14880-season-pass_yds-4000",
@@ -4998,6 +4979,25 @@
       "text": "Parker Washington has 49 season receptions and averages 4.45 per game. Needs 1 more for 50. That is inside 1.5× the average (6.68)."
     },
     {
+      "id": "story-nfl-4600981-season-receptions-50",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-25",
+      "playerId": "4600981",
+      "player": "Pat Bryant",
+      "team": "DEN",
+      "opponent": "BUF",
+      "gameId": "401873142",
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 49,
+      "need": 1,
+      "target": 50,
+      "average": 4.45,
+      "source": "ESPN season totals",
+      "text": "Pat Bryant has 49 season receptions and averages 4.45 per game. Needs 1 more for 50. That is inside 1.5× the average (6.68)."
+    },
+    {
       "id": "story-nfl-4361411-season-receptions-50",
       "kind": "season",
       "sport": "NFL",
@@ -5066,12 +5066,12 @@
       "gameId": "401873142",
       "stat": "receptions",
       "statLabel": "receptions",
-      "have": 43,
-      "need": 7,
+      "have": 48,
+      "need": 2,
       "target": 50,
-      "average": 4.78,
+      "average": 4.8,
       "source": "ESPN season totals",
-      "text": "RJ Harvey has 43 season receptions and averages 4.78 per game. Needs 7 more for 50. That is inside 1.5× the average (7.17)."
+      "text": "RJ Harvey has 48 season receptions and averages 4.8 per game. Needs 2 more for 50. That is inside 1.5× the average (7.2)."
     },
     {
       "id": "story-nfl-4697815-season-receptions-25",
@@ -6766,6 +6766,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2026-12-25T21:47:11Z",
-  "updatedAtCt": "Dec 25, 3:47 PM CT"
+  "updatedAt": "2026-12-26T01:57:26Z",
+  "updatedAtCt": "Dec 25, 7:57 PM CT"
 }
