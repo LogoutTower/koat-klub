@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T15:02:18Z",
-  "updatedAtCt": "Dec 26, 9:02 AM CT",
+  "updatedAt": "2026-12-26T19:31:36Z",
+  "updatedAtCt": "Dec 26, 1:31 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -11,20 +11,6 @@
           "id": "highlights",
           "title": "Highlights",
           "notes": [
-            {
-              "id": "edge-2026-12-26|NBA|6583|double_double|OVER|0.5|main",
-              "text": "Anthony Davis OVER Yes Double-Double. Projection 72%, Bot 72%, L10 9/10, edge 97.",
-              "facts": [
-                "Bot 72%",
-                "L10 9/10",
-                "edge 97"
-              ],
-              "pickId": "2026-12-26|NBA|6583|double_double|OVER|0.5|main",
-              "playerId": "6583",
-              "gameId": "401910187",
-              "sport": "NBA",
-              "stat": "double_double"
-            },
             {
               "id": "edge-2026-12-26|NBA|5041939|double_double|OVER|0.5|longshot",
               "text": "Cooper Flagg OVER Yes Double-Double. Projection 56%, Bot 56%, L10 6/10, edge 86.",
@@ -41,14 +27,28 @@
             },
             {
               "id": "edge-2026-12-26|NBA|4277905|double_double|OVER|0.5|longshot",
-              "text": "Trae Young OVER Yes Double-Double. Projection 48%, Bot 48%, L10 6/10, edge 86.",
+              "text": "Trae Young OVER Yes Double-Double. Projection 51%, Bot 51%, L10 6/10, edge 86.",
               "facts": [
-                "Bot 48%",
+                "Bot 51%",
                 "L10 6/10",
                 "edge 86"
               ],
               "pickId": "2026-12-26|NBA|4277905|double_double|OVER|0.5|longshot",
               "playerId": "4277905",
+              "gameId": "401910187",
+              "sport": "NBA",
+              "stat": "double_double"
+            },
+            {
+              "id": "edge-2026-12-26|NBA|4683021|double_double|OVER|0.5|longshot",
+              "text": "Deni Avdija OVER Yes Double-Double. Projection 42%, Bot 42%, L10 6/10, edge 86.",
+              "facts": [
+                "Bot 42%",
+                "L10 6/10",
+                "edge 86"
+              ],
+              "pickId": "2026-12-26|NBA|4683021|double_double|OVER|0.5|longshot",
+              "playerId": "4683021",
               "gameId": "401910187",
               "sport": "NBA",
               "stat": "double_double"
@@ -80,17 +80,17 @@
               "stat": "threes"
             },
             {
-              "id": "hot-2026-12-26|NBA|4433287|assists|OVER|2.5|main",
-              "text": "Brandon Miller has cleared 2.5 Assists in 6 straight counted games (W6). Bot 81% at that line.",
+              "id": "hot-2026-12-26|NBA|4873138|rebounds|UNDER|5.5|main",
+              "text": "Ace Bailey has cleared 5.5 Rebounds in 8 straight counted games (W8). Bot 79% at that line.",
               "facts": [
-                "W6",
-                "Bot 81%"
+                "W8",
+                "Bot 79%"
               ],
-              "pickId": "2026-12-26|NBA|4433287|assists|OVER|2.5|main",
-              "playerId": "4433287",
-              "gameId": "401910188",
+              "pickId": "2026-12-26|NBA|4873138|rebounds|UNDER|5.5|main",
+              "playerId": "4873138",
+              "gameId": "401910189",
               "sport": "NBA",
-              "stat": "assists"
+              "stat": "rebounds"
             },
             {
               "id": "story-story-nba-5041935-career-assists-100",
@@ -125,12 +125,26 @@
           "title": "Weaknesses to attack",
           "notes": [
             {
+              "id": "dvp-2026-12-26|NBA|4431736|threes|OVER|3.5|main",
+              "text": "WSH allows 4.4 3-pointers per game to Fs, +0.5 versus the 3.9 league average, rank 4 of the teams with 24 games. Toumani Camara is a F.",
+              "facts": [
+                "rank 4",
+                "4.4 allowed",
+                "+0.5 vs avg"
+              ],
+              "pickId": "2026-12-26|NBA|4431736|threes|OVER|3.5|main",
+              "playerId": "4431736",
+              "gameId": "401910187",
+              "sport": "NBA",
+              "stat": "threes"
+            },
+            {
               "id": "dvp-2026-12-26|NBA|5041935|rebounds|UNDER|9.5|main",
-              "text": "LAC allows 16.4 rebounds per game to Fs, +3.0 versus the 13.4 league average, rank 2 of the teams with 27 games. Cameron Boozer is a F.",
+              "text": "LAC allows 17.0 rebounds per game to Fs, +3.7 versus the 13.3 league average, rank 2 of the teams with 27 games. Cameron Boozer is a F.",
               "facts": [
                 "rank 2",
-                "16.4 allowed",
-                "+3.0 vs avg"
+                "17.0 allowed",
+                "+3.7 vs avg"
               ],
               "pickId": "2026-12-26|NBA|5041935|rebounds|UNDER|9.5|main",
               "playerId": "5041935",
@@ -140,9 +154,9 @@
             },
             {
               "id": "dvp-2026-12-26|NBA|4683021|threes|UNDER|2.5|main",
-              "text": "WSH allows 4.4 3-pointers per game to Fs, +0.5 versus the 3.9 league average, rank 3 of the teams with 24 games. Deni Avdija is a F.",
+              "text": "WSH allows 4.4 3-pointers per game to Fs, +0.5 versus the 3.9 league average, rank 4 of the teams with 24 games. Deni Avdija is a F.",
               "facts": [
-                "rank 3",
+                "rank 4",
                 "4.4 allowed",
                 "+0.5 vs avg"
               ],
@@ -223,10 +237,10 @@
           "notes": [
             {
               "id": "edge-2026-12-26|NHL|8478483|assists|UNDER|1.5|main",
-              "text": "Mitch Marner UNDER 1.5 Assists. Projection 0.76, Bot 94%, L10 10/10, edge 99.",
+              "text": "Mitch Marner UNDER 0.5 Assists. Projection 0.76, Bot 94%, L10 3/10, edge 99.",
               "facts": [
                 "Bot 94%",
-                "L10 10/10",
+                "L10 3/10",
                 "edge 99"
               ],
               "pickId": "2026-12-26|NHL|8478483|assists|UNDER|1.5|main",
@@ -251,10 +265,10 @@
             },
             {
               "id": "edge-2026-12-26|NHL|8479318|points|UNDER|1.5|main",
-              "text": "Auston Matthews UNDER 1.5 Points. Projection 0.63, Bot 89%, L10 9/10, edge 95.",
+              "text": "Auston Matthews UNDER 0.5 Points. Projection 0.63, Bot 89%, L10 7/10, edge 95.",
               "facts": [
                 "Bot 89%",
-                "L10 9/10",
+                "L10 7/10",
                 "edge 95"
               ],
               "pickId": "2026-12-26|NHL|8479318|points|UNDER|1.5|main",
@@ -262,19 +276,6 @@
               "gameId": "2026020604",
               "sport": "NHL",
               "stat": "points"
-            },
-            {
-              "id": "hot-2026-12-26|NHL|8478483|assists|UNDER|1.5|main",
-              "text": "Mitch Marner has cleared 1.5 Assists in 10 straight counted games (W10). Bot 94% at that line.",
-              "facts": [
-                "W10",
-                "Bot 94%"
-              ],
-              "pickId": "2026-12-26|NHL|8478483|assists|UNDER|1.5|main",
-              "playerId": "8478483",
-              "gameId": "2026020611",
-              "sport": "NHL",
-              "stat": "assists"
             },
             {
               "id": "hot-2026-12-26|NHL|8486103|points|OVER|0.5|main",
@@ -301,6 +302,19 @@
               "gameId": "2026020603",
               "sport": "NHL",
               "stat": "points"
+            },
+            {
+              "id": "hot-2026-12-26|NHL|8478414|sog|UNDER|3.5|main",
+              "text": "Timo Meier has cleared 3.5 Shots on Goal in 7 straight counted games (W7). Bot 87% at that line.",
+              "facts": [
+                "W7",
+                "Bot 87%"
+              ],
+              "pickId": "2026-12-26|NHL|8478414|sog|UNDER|3.5|main",
+              "playerId": "8478414",
+              "gameId": "2026020603",
+              "sport": "NHL",
+              "stat": "sog"
             },
             {
               "id": "story-story-nhl-8484166-season-sog-100",
@@ -352,7 +366,20 @@
         {
           "id": "caution",
           "title": "Caution",
-          "notes": []
+          "notes": [
+            {
+              "id": "l10-2026-12-26|NHL|8478483|assists|UNDER|1.5|main",
+              "text": "Mitch Marner UNDER 0.5 Assists is 3/10 over the last 10 counted games.",
+              "facts": [
+                "L10 3/10"
+              ],
+              "pickId": "2026-12-26|NHL|8478483|assists|UNDER|1.5|main",
+              "playerId": "8478483",
+              "gameId": "2026020611",
+              "sport": "NHL",
+              "stat": "assists"
+            }
+          ]
         }
       ]
     },
@@ -655,6 +682,19 @@
               "stat": "receptions"
             },
             {
+              "id": "story-story-cfb-5125715-return",
+              "text": "ESPN headline: Sources: Wisconsin, Colton Joseph reach deal for '27 season",
+              "facts": [
+                "ESPN"
+              ],
+              "pickId": null,
+              "playerId": "5125715",
+              "gameId": "401874432",
+              "sport": "CFB",
+              "stat": null,
+              "storyId": "story-cfb-5125715-return"
+            },
+            {
               "id": "story-story-cfb-5132812-season-pass_yds-2000",
               "text": "Aaron Philo has 1,854 season passing yards and averages 185.4 per game. Needs 146 more for 2,000. That is inside 1.5× the average (278.1).",
               "facts": [
@@ -692,19 +732,6 @@
               "sport": "CFB",
               "stat": "pass_yds",
               "storyId": "story-cfb-5075805-season-pass_yds-2000"
-            },
-            {
-              "id": "story-story-cfb-5075805-season-pass_tds-15",
-              "text": "Aidan Chiles has 13 season passing touchdowns and averages 1.62 per game. Needs 2 more for 15. That is inside 1.5× the average (2.43).",
-              "facts": [
-                "player game log"
-              ],
-              "pickId": null,
-              "playerId": "5075805",
-              "gameId": "401874417",
-              "sport": "CFB",
-              "stat": "pass_tds",
-              "storyId": "story-cfb-5075805-season-pass_tds-15"
             }
           ]
         },
@@ -811,16 +838,16 @@
               "stat": "double_double"
             },
             {
-              "id": "edge-2026-12-27|NBA|6583|double_double|OVER|0.5|main",
-              "text": "Anthony Davis OVER Yes Double-Double. Projection 77%, Bot 76%, L10 9/10, edge 97.",
+              "id": "edge-2026-12-27|NBA|5104157|double_double|OVER|0.5|main",
+              "text": "Victor Wembanyama OVER Yes Double-Double. Projection 88%, Bot 88%, L10 9/10, edge 97.",
               "facts": [
-                "Bot 76%",
+                "Bot 88%",
                 "L10 9/10",
                 "edge 97"
               ],
-              "pickId": "2026-12-27|NBA|6583|double_double|OVER|0.5|main",
-              "playerId": "6583",
-              "gameId": "401910196",
+              "pickId": "2026-12-27|NBA|5104157|double_double|OVER|0.5|main",
+              "playerId": "5104157",
+              "gameId": "401910202",
               "sport": "NBA",
               "stat": "double_double"
             },
@@ -852,6 +879,19 @@
               "stat": "double_double"
             },
             {
+              "id": "hot-2026-12-27|NBA|5104157|double_double|OVER|0.5|main",
+              "text": "Victor Wembanyama has cleared Yes Double-Double in 9 straight counted games (W9). Bot 88% at that line.",
+              "facts": [
+                "W9",
+                "Bot 88%"
+              ],
+              "pickId": "2026-12-27|NBA|5104157|double_double|OVER|0.5|main",
+              "playerId": "5104157",
+              "gameId": "401910202",
+              "sport": "NBA",
+              "stat": "double_double"
+            },
+            {
               "id": "hot-2026-12-27|NBA|1966|threes|OVER|1.5|main",
               "text": "LeBron James has cleared 1.5 3-Pointers in 5 straight counted games (W5). Bot 86% at that line.",
               "facts": [
@@ -863,19 +903,6 @@
               "gameId": "401910205",
               "sport": "NBA",
               "stat": "threes"
-            },
-            {
-              "id": "hot-2026-12-27|NBA|4431678|assists|UNDER|5.5|main",
-              "text": "Tyrese Maxey has cleared 5.5 Assists in 8 straight counted games (W8). Bot 84% at that line.",
-              "facts": [
-                "W8",
-                "Bot 84%"
-              ],
-              "pickId": "2026-12-27|NBA|4431678|assists|UNDER|5.5|main",
-              "playerId": "4431678",
-              "gameId": "401910205",
-              "sport": "NBA",
-              "stat": "assists"
             },
             {
               "id": "story-story-nba-5041935-career-assists-100",
@@ -911,11 +938,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-27|NBA|4066320|points|OVER|20.5|main",
-              "text": "MIL allows 45.3 points per game to Gs, +3.7 versus the 41.6 league average, rank 4 of the teams with 29 games. Desmond Bane is a G.",
+              "text": "MIL allows 46.4 points per game to Gs, +4.1 versus the 42.3 league average, rank 5 of the teams with 29 games. Desmond Bane is a G.",
               "facts": [
-                "rank 4",
-                "45.3 allowed",
-                "+3.7 vs avg"
+                "rank 5",
+                "46.4 allowed",
+                "+4.1 vs avg"
               ],
               "pickId": "2026-12-27|NBA|4066320|points|OVER|20.5|main",
               "playerId": "4066320",
@@ -925,11 +952,11 @@
             },
             {
               "id": "dvp-2026-12-27|NBA|4278355|threes|OVER|1.5|main",
-              "text": "DEN allows 4.3 3-pointers per game to Fs, +0.4 versus the 3.9 league average, rank 4 of the teams with 26 games. Obi Toppin is a F.",
+              "text": "DEN allows 4.5 3-pointers per game to Fs, +0.6 versus the 3.9 league average, rank 3 of the teams with 26 games. Obi Toppin is a F.",
               "facts": [
-                "rank 4",
-                "4.3 allowed",
-                "+0.4 vs avg"
+                "rank 3",
+                "4.5 allowed",
+                "+0.6 vs avg"
               ],
               "pickId": "2026-12-27|NBA|4278355|threes|OVER|1.5|main",
               "playerId": "4278355",
@@ -1007,6 +1034,20 @@
           "title": "Highlights",
           "notes": [
             {
+              "id": "edge-2026-12-27|NHL|8478402|goals|OVER|0.5|longshot",
+              "text": "Connor McDavid OVER 1+ Anytime Goal. Projection 58%, Bot 58%, L10 8/10, edge 93.",
+              "facts": [
+                "Bot 58%",
+                "L10 8/10",
+                "edge 93"
+              ],
+              "pickId": "2026-12-27|NHL|8478402|goals|OVER|0.5|longshot",
+              "playerId": "8478402",
+              "gameId": "2026020613",
+              "sport": "NHL",
+              "stat": "goals"
+            },
+            {
               "id": "edge-2026-12-27|NHL|8478414|sog|UNDER|3.5|main",
               "text": "Timo Meier UNDER 3.5 Shots on Goal. Projection 2.4, Bot 85%, L10 9/10, edge 90.",
               "facts": [
@@ -1035,20 +1076,6 @@
               "stat": "goals"
             },
             {
-              "id": "edge-2026-12-27|NHL|8483445|goals|OVER|0.5|longshot",
-              "text": "Cutter Gauthier OVER 1+ Anytime Goal. Projection 53%, Bot 53%, L10 6/10, edge 86.",
-              "facts": [
-                "Bot 53%",
-                "L10 6/10",
-                "edge 86"
-              ],
-              "pickId": "2026-12-27|NHL|8483445|goals|OVER|0.5|longshot",
-              "playerId": "8483445",
-              "gameId": "2026020618",
-              "sport": "NHL",
-              "stat": "goals"
-            },
-            {
               "id": "hot-2026-12-27|NHL|8478414|sog|UNDER|3.5|main",
               "text": "Timo Meier has cleared 3.5 Shots on Goal in 7 straight counted games (W7). Bot 85% at that line.",
               "facts": [
@@ -1062,30 +1089,30 @@
               "stat": "sog"
             },
             {
-              "id": "hot-2026-12-27|NHL|8484762|sog|OVER|2.5|main",
-              "text": "Beckett Sennecke has cleared 2.5 Shots on Goal in 5 straight counted games (W5). Bot 79% at that line.",
+              "id": "hot-2026-12-27|NHL|8474141|assists|OVER|0.5|main",
+              "text": "Patrick Kane has cleared 0.5 Assists in 6 straight counted games (W6). Bot 83% at that line.",
               "facts": [
-                "W5",
-                "Bot 79%"
+                "W6",
+                "Bot 83%"
               ],
-              "pickId": "2026-12-27|NHL|8484762|sog|OVER|2.5|main",
-              "playerId": "8484762",
-              "gameId": "2026020618",
-              "sport": "NHL",
-              "stat": "sog"
-            },
-            {
-              "id": "hot-2026-12-27|NHL|8478402|assists|UNDER|1.5|main",
-              "text": "Connor McDavid has cleared 1.5 Assists in 7 straight counted games (W7). Bot 77% at that line.",
-              "facts": [
-                "W7",
-                "Bot 77%"
-              ],
-              "pickId": "2026-12-27|NHL|8478402|assists|UNDER|1.5|main",
-              "playerId": "8478402",
-              "gameId": "2026020613",
+              "pickId": "2026-12-27|NHL|8474141|assists|OVER|0.5|main",
+              "playerId": "8474141",
+              "gameId": "2026020612",
               "sport": "NHL",
               "stat": "assists"
+            },
+            {
+              "id": "hot-2026-12-27|NHL|8474141|points|OVER|0.5|main",
+              "text": "Patrick Kane has cleared 0.5 Points in 6 straight counted games (W6). Bot 82% at that line.",
+              "facts": [
+                "W6",
+                "Bot 82%"
+              ],
+              "pickId": "2026-12-27|NHL|8474141|points|OVER|0.5|main",
+              "playerId": "8474141",
+              "gameId": "2026020612",
+              "sport": "NHL",
+              "stat": "points"
             },
             {
               "id": "story-story-nhl-8484166-season-sog-100",
@@ -1121,11 +1148,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-27|NHL|8475218|sog|OVER|1.5|main",
-              "text": "CBJ allows 7.8 shots on goal per game to Ds, +1.3 versus the 6.5 league average, rank 2 of the teams with 35 games. Mattias Ekholm is a D.",
+              "text": "CBJ allows 7.8 shots on goal per game to Ds, +1.4 versus the 6.4 league average, rank 2 of the teams with 35 games. Mattias Ekholm is a D.",
               "facts": [
                 "rank 2",
                 "7.8 allowed",
-                "+1.3 vs avg"
+                "+1.4 vs avg"
               ],
               "pickId": "2026-12-27|NHL|8475218|sog|OVER|1.5|main",
               "playerId": "8475218",
@@ -1135,11 +1162,11 @@
             },
             {
               "id": "dvp-2026-12-27|NHL|8478439|sog|UNDER|2.5|main",
-              "text": "CHI allows 12.7 shots on goal per game to Fs, +1.4 versus the 11.3 league average, rank 4 of the teams with 35 games. Travis Konecny is a R.",
+              "text": "CHI allows 12.5 shots on goal per game to Fs, +1.2 versus the 11.3 league average, rank 5 of the teams with 35 games. Travis Konecny is a R.",
               "facts": [
-                "rank 4",
-                "12.7 allowed",
-                "+1.4 vs avg"
+                "rank 5",
+                "12.5 allowed",
+                "+1.2 vs avg"
               ],
               "pickId": "2026-12-27|NHL|8478439|sog|UNDER|2.5|main",
               "playerId": "8478439",
@@ -1148,58 +1175,30 @@
               "stat": "sog"
             },
             {
-              "id": "dvp-2026-12-27|NHL|8480039|points|UNDER|1.5|main",
-              "text": "ANA allows 4.54 points per game to Fs, +0.6 versus the 3.95 league average, rank 5 of the teams with 37 games. Martin Necas is a C.",
-              "facts": [
-                "rank 5",
-                "4.54 allowed",
-                "+0.59 vs avg"
-              ],
-              "pickId": "2026-12-27|NHL|8480039|points|UNDER|1.5|main",
-              "playerId": "8480039",
-              "gameId": "2026020618",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
-              "id": "dvp-2026-12-27|NHL|8477492|points|OVER|1.5|longshot",
-              "text": "ANA allows 4.54 2+ points per game to Fs, +0.6 versus the 3.95 league average, rank 5 of the teams with 37 games. Nathan MacKinnon is a C.",
-              "facts": [
-                "rank 5",
-                "4.54 allowed",
-                "+0.59 vs avg"
-              ],
-              "pickId": "2026-12-27|NHL|8477492|points|OVER|1.5|longshot",
-              "playerId": "8477492",
-              "gameId": "2026020618",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
-              "id": "usage-2026-12-27|NHL|8477956|points|UNDER|1.5|main",
-              "text": "Elias Lindholm listed out for BOS. Their combined season rate on the absence model is 0.8 points per game. David Pastrnak UNDER 1.5 Points is on the board.",
-              "facts": [
-                "0.8 ppg out",
-                "Elias Lindholm"
-              ],
-              "pickId": "2026-12-27|NHL|8477956|points|UNDER|1.5|main",
-              "playerId": "8477956",
-              "gameId": "2026020616",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
-              "id": "usage-2026-12-27|NHL|8482740|goals|OVER|0.5|longshot",
-              "text": "Mikko Rantanen listed out for DAL. Their combined season rate on the absence model is 1.2 points per game. Wyatt Johnston OVER 1+ Anytime Goal is on the board.",
+              "id": "usage-2026-12-27|NHL|8474141|assists|OVER|0.5|main",
+              "text": "Connor Bedard listed out for CHI. Their combined season rate on the absence model is 1.2 points per game. Patrick Kane OVER 0.5 Assists is on the board.",
               "facts": [
                 "1.2 ppg out",
-                "Mikko Rantanen"
+                "Connor Bedard"
               ],
-              "pickId": "2026-12-27|NHL|8482740|goals|OVER|0.5|longshot",
-              "playerId": "8482740",
-              "gameId": "2026020615",
+              "pickId": "2026-12-27|NHL|8474141|assists|OVER|0.5|main",
+              "playerId": "8474141",
+              "gameId": "2026020612",
               "sport": "NHL",
-              "stat": "goals"
+              "stat": "assists"
+            },
+            {
+              "id": "usage-2026-12-27|NHL|8474141|points|OVER|0.5|main",
+              "text": "Connor Bedard listed out for CHI. Their combined season rate on the absence model is 1.2 points per game. Patrick Kane OVER 0.5 Points is on the board.",
+              "facts": [
+                "1.2 ppg out",
+                "Connor Bedard"
+              ],
+              "pickId": "2026-12-27|NHL|8474141|points|OVER|0.5|main",
+              "playerId": "8474141",
+              "gameId": "2026020612",
+              "sport": "NHL",
+              "stat": "points"
             }
           ]
         },
