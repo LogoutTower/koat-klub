@@ -2727,25 +2727,6 @@
       "target": 31
     },
     {
-      "id": "story-nba-4396909-season-rebounds-100",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-27",
-      "playerId": "4396909",
-      "player": "Aaron Nesmith",
-      "team": "IND",
-      "opponent": "DEN",
-      "gameId": "401910203",
-      "stat": "rebounds",
-      "statLabel": "rebounds",
-      "have": 96,
-      "need": 4,
-      "target": 100,
-      "average": 3.43,
-      "source": "ESPN season totals",
-      "text": "Aaron Nesmith has 96 season rebounds and averages 3.43 per game. Needs 4 more for 100. That is inside 1.5× the average (5.15)."
-    },
-    {
       "id": "story-nba-5160992-season-assists-50",
       "kind": "season",
       "sport": "NBA",
@@ -3105,25 +3086,6 @@
       "average": 1.2,
       "source": "ESPN season totals",
       "text": "Jayson Kent has 24 season threes and averages 1.2 per game. Needs 1 more for 25. That is inside 1.5× the average (1.8)."
-    },
-    {
-      "id": "story-nba-3102530-season-rebounds-100",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-27",
-      "playerId": "3102530",
-      "player": "Jusuf Nurkic",
-      "team": "UTAH",
-      "opponent": "SAC",
-      "gameId": "401910200",
-      "stat": "rebounds",
-      "statLabel": "rebounds",
-      "have": 96,
-      "need": 4,
-      "target": 100,
-      "average": 8.0,
-      "source": "ESPN season totals",
-      "text": "Jusuf Nurkic has 96 season rebounds and averages 8.0 per game. Needs 4 more for 100. That is inside 1.5× the average (12.0)."
     },
     {
       "id": "story-nba-3136195-season-blocks-25",
@@ -3680,42 +3642,6 @@
       "target": 5,
       "average": 1.62,
       "text": "Kelly Oubre Jr. has a three in 4 straight counted games and averages 1.62 per game. One more makes it 5."
-    },
-    {
-      "id": "story-nba-5174563-streak-threes-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-27",
-      "playerId": "5174563",
-      "player": "Kyshawn George",
-      "team": "WSH",
-      "opponent": "CLE",
-      "gameId": "401910196",
-      "stat": "threes",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 2.42,
-      "text": "Kyshawn George has a three in 4 straight counted games and averages 2.42 per game. One more makes it 5."
-    },
-    {
-      "id": "story-nba-5174563-streak-points-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-27",
-      "playerId": "5174563",
-      "player": "Kyshawn George",
-      "team": "WSH",
-      "opponent": "CLE",
-      "gameId": "401910196",
-      "stat": "points",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 17.58,
-      "text": "Kyshawn George has 10 points in 4 straight counted games and averages 17.58 per game. One more makes it 5."
     },
     {
       "id": "story-nba-4397020-streak-threes-5",
@@ -4565,20 +4491,6 @@
       "have": 15,
       "need": 0,
       "target": 15
-    },
-    {
-      "id": "story-nfl-4608686-return",
-      "kind": "return",
-      "sport": "NFL",
-      "slateDate": "2026-12-27",
-      "playerId": "4608686",
-      "player": "Kyle Monangai",
-      "team": "CHI",
-      "opponent": "GB",
-      "gameId": "401873141",
-      "url": "https://www.espn.com/video/clip/_/id/50891495/bears-cautiously-optimistic-kyle-monangai-return-playoffs",
-      "source": "ESPN",
-      "text": "ESPN headline: Rapoport: Bears cautiously optimistic Kyle Monangai will return for playoffs"
     },
     {
       "id": "story-nfl-3042519-season-rec_yds-250",
@@ -6215,23 +6127,18 @@
       "text": "Zay Flowers has 72 season receptions and averages 5.54 per game. Needs 3 more for 75. That is inside 1.5× the average (8.31)."
     },
     {
-      "id": "story-nhl-8484166-season-sog-100",
-      "kind": "season",
+      "id": "story-nhl-8474141-return",
+      "kind": "return",
       "sport": "NHL",
       "slateDate": "2026-12-27",
-      "playerId": "8484166",
-      "player": "Adam Fantilli",
-      "team": "CBJ",
-      "opponent": "EDM",
-      "gameId": "2026020613",
-      "stat": "sog",
-      "statLabel": "shots",
-      "have": 98,
-      "need": 2,
-      "target": 100,
-      "average": 2.8,
-      "source": "player game log",
-      "text": "Adam Fantilli has 98 season shots and averages 2.8 per game. Needs 2 more for 100. That is inside 1.5× the average (4.2)."
+      "playerId": "8474141",
+      "player": "Patrick Kane",
+      "team": "CHI",
+      "opponent": "PHI",
+      "gameId": "2026020612",
+      "url": "https://www.espn.com/nhl/story/_/id/50892444/blackhawks-activate-patrick-kane-lower-body-ir",
+      "source": "ESPN",
+      "text": "ESPN headline: Blackhawks activate Patrick Kane (lower body) from IR"
     },
     {
       "id": "story-nhl-8484987-season-sog-25",
@@ -7070,6 +6977,6 @@
       "text": "Connor McDavid has a goal in 4 straight counted games and averages 0.67 per game. One more makes it 5."
     }
   ],
-  "updatedAt": "2026-12-27T16:45:23Z",
-  "updatedAtCt": "Dec 27, 10:45 AM CT"
+  "updatedAt": "2026-12-27T21:13:04Z",
+  "updatedAtCt": "Dec 27, 3:13 PM CT"
 }
