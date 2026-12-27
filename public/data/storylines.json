@@ -2,20 +2,6 @@
   "method": "Season marks are 10, 25, 50, and 100. Career marks are 100, 250, 500, 1,000, 5,000, 10,000, and 20,000. NFL uses round yard and score marks from the ESPN season row, and a career total only as the sum of the season rows ESPN listed. A mark is listed only when the gap is at most 1.5 times the per-game average from the same source. Birthdays use an unambiguous ESPN date. Injury notes come from the saved news file.",
   "items": [
     {
-      "id": "story-cfb-5125715-return",
-      "kind": "return",
-      "sport": "CFB",
-      "slateDate": "2026-12-26",
-      "playerId": "5125715",
-      "player": "Colton Joseph",
-      "team": "WIS",
-      "opponent": "OU",
-      "gameId": "401874432",
-      "url": "https://www.espn.com/college-football/story/_/id/50884502/sources-wisconsin-colton-joseph-reach-deal-27-season",
-      "source": "ESPN",
-      "text": "ESPN headline: Sources: Wisconsin, Colton Joseph reach deal for '27 season"
-    },
-    {
       "id": "story-cfb-5132812-season-pass_yds-2000",
       "kind": "season",
       "sport": "CFB",
@@ -3194,6 +3180,22 @@
       "target": 24
     },
     {
+      "id": "story-nba-5095151-debut",
+      "kind": "debut",
+      "sport": "NBA",
+      "slateDate": "2026-12-26",
+      "playerId": "5095151",
+      "player": "Caleb Wilson",
+      "team": "CHI",
+      "opponent": "DET",
+      "gameId": "401910192",
+      "source": "ESPN bio",
+      "text": "Caleb Wilson is in a first season. ESPN lists 10 games played.",
+      "have": 10,
+      "need": 0,
+      "target": 10
+    },
+    {
       "id": "story-nba-5041935-debut",
       "kind": "debut",
       "sport": "NBA",
@@ -3369,6 +3371,44 @@
       "text": "Brook Lopez has 49 season assists and averages 1.69 per game. Needs 1 more for 50. That is inside 1.5× the average (2.54)."
     },
     {
+      "id": "story-nba-5095151-season-threes-25",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-26",
+      "playerId": "5095151",
+      "player": "Caleb Wilson",
+      "team": "CHI",
+      "opponent": "DET",
+      "gameId": "401910192",
+      "stat": "threes",
+      "statLabel": "threes",
+      "have": 23,
+      "need": 2,
+      "target": 25,
+      "average": 2.3,
+      "source": "ESPN season totals",
+      "text": "Caleb Wilson has 23 season threes and averages 2.3 per game. Needs 2 more for 25. That is inside 1.5× the average (3.45)."
+    },
+    {
+      "id": "story-nba-5095151-season-blocks-10",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-26",
+      "playerId": "5095151",
+      "player": "Caleb Wilson",
+      "team": "CHI",
+      "opponent": "DET",
+      "gameId": "401910192",
+      "stat": "blocks",
+      "statLabel": "blocks",
+      "have": 9,
+      "need": 1,
+      "target": 10,
+      "average": 0.9,
+      "source": "ESPN season totals",
+      "text": "Caleb Wilson has 9 season blocks and averages 0.9 per game. Needs 1 more for 10. That is inside 1.5× the average (1.35)."
+    },
+    {
       "id": "story-nba-5041935-season-assists-100",
       "kind": "season",
       "sport": "NBA",
@@ -3386,6 +3426,25 @@
       "average": 5.17,
       "source": "ESPN season totals",
       "text": "Cameron Boozer has 93 season assists and averages 5.17 per game. Needs 7 more for 100. That is inside 1.5× the average (7.75)."
+    },
+    {
+      "id": "story-nba-4278585-season-assists-100",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-26",
+      "playerId": "4278585",
+      "player": "Collin Gillespie",
+      "team": "PHX",
+      "opponent": "DAL",
+      "gameId": "401910193",
+      "stat": "assists",
+      "statLabel": "assists",
+      "have": 98,
+      "need": 2,
+      "target": 100,
+      "average": 3.92,
+      "source": "ESPN season totals",
+      "text": "Collin Gillespie has 98 season assists and averages 3.92 per game. Needs 2 more for 100. That is inside 1.5× the average (5.88)."
     },
     {
       "id": "story-nba-3032979-season-rebounds-50",
@@ -3557,25 +3616,6 @@
       "average": 0.83,
       "source": "ESPN season totals",
       "text": "Kevin Huerter has 24 season steals and averages 0.83 per game. Needs 1 more for 25. That is inside 1.5× the average (1.24)."
-    },
-    {
-      "id": "story-nba-4397140-season-assists-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-26",
-      "playerId": "4397140",
-      "player": "Kevin Porter Jr.",
-      "team": "ORL",
-      "opponent": "TOR",
-      "gameId": "401910191",
-      "stat": "assists",
-      "statLabel": "assists",
-      "have": 23,
-      "need": 2,
-      "target": 25,
-      "average": 2.3,
-      "source": "ESPN season totals",
-      "text": "Kevin Porter Jr. has 23 season assists and averages 2.3 per game. Needs 2 more for 25. That is inside 1.5× the average (3.45)."
     },
     {
       "id": "story-nba-4066336-season-rebounds-100",
@@ -4115,6 +4155,25 @@
       "text": "Elic Ayomanor has 992 career receiving yards and averages 34.07 per game. Needs 8 more for 1,000. That is inside 1.5× the average (51.11)."
     },
     {
+      "id": "story-nfl-3915511-career-rush_yds-1000",
+      "kind": "career",
+      "sport": "NFL",
+      "slateDate": "2026-12-26",
+      "playerId": "3915511",
+      "player": "Joe Burrow",
+      "team": "CIN",
+      "opponent": "IND",
+      "gameId": "401873145",
+      "stat": "rush_yds",
+      "statLabel": "rushing yards",
+      "have": 993,
+      "need": 7,
+      "target": 1000,
+      "average": 9.73,
+      "source": "ESPN season rows summed",
+      "text": "Joe Burrow has 993 career rushing yards and averages 9.73 per game. Needs 7 more for 1,000. That is inside 1.5× the average (14.6)."
+    },
+    {
       "id": "story-nfl-4429022-career-receptions-100",
       "kind": "career",
       "sport": "NFL",
@@ -4300,10 +4359,10 @@
       "opponent": "IND",
       "gameId": "401873145",
       "source": "ESPN bio",
-      "text": "Dohnte Meyers is in a first season. ESPN lists 14 games played.",
-      "have": 14,
+      "text": "Dohnte Meyers is in a first season. ESPN lists 15 games played.",
+      "have": 15,
       "need": 0,
-      "target": 14
+      "target": 15
     },
     {
       "id": "story-nfl-4831959-debut",
@@ -4604,10 +4663,10 @@
       "opponent": "CIN",
       "gameId": "401873145",
       "source": "ESPN bio",
-      "text": "Seth McGowan is in a first season. ESPN lists 12 games played.",
-      "have": 12,
+      "text": "Seth McGowan is in a first season. ESPN lists 13 games played.",
+      "have": 13,
       "need": 0,
-      "target": 12
+      "target": 13
     },
     {
       "id": "story-nfl-5220680-debut",
@@ -5244,25 +5303,6 @@
       "text": "Derrick Henry has 942 season rushing yards and averages 67.29 per game. Needs 58 more for 1,000. That is inside 1.5× the average (100.94)."
     },
     {
-      "id": "story-nfl-4384852-season-receptions-25",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-26",
-      "playerId": "4384852",
-      "player": "Dohnte Meyers",
-      "team": "CIN",
-      "opponent": "IND",
-      "gameId": "401873145",
-      "stat": "receptions",
-      "statLabel": "receptions",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 1.71,
-      "source": "ESPN season totals",
-      "text": "Dohnte Meyers has 24 season receptions and averages 1.71 per game. Needs 1 more for 25. That is inside 1.5× the average (2.56)."
-    },
-    {
       "id": "story-nfl-5081397-season-rec_yds-250",
       "kind": "season",
       "sport": "NFL",
@@ -5510,25 +5550,6 @@
       "text": "J.J. McCarthy has 1,893 season passing yards and averages 189.3 per game. Needs 107 more for 2,000. That is inside 1.5× the average (283.95)."
     },
     {
-      "id": "story-nfl-4362628-season-receptions-100",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-26",
-      "playerId": "4362628",
-      "player": "Ja'Marr Chase",
-      "team": "CIN",
-      "opponent": "IND",
-      "gameId": "401873145",
-      "stat": "receptions",
-      "statLabel": "receptions",
-      "have": 98,
-      "need": 2,
-      "target": 100,
-      "average": 7.0,
-      "source": "ESPN season totals",
-      "text": "Ja'Marr Chase has 98 season receptions and averages 7.0 per game. Needs 2 more for 100. That is inside 1.5× the average (10.5)."
-    },
-    {
       "id": "story-nfl-4361409-season-receptions-25",
       "kind": "season",
       "sport": "NFL",
@@ -5717,6 +5738,25 @@
       "average": 65.5,
       "source": "ESPN season totals",
       "text": "Jaylen Warren has 917 season rushing yards and averages 65.5 per game. Needs 83 more for 1,000. That is inside 1.5× the average (98.25)."
+    },
+    {
+      "id": "story-nfl-3915511-season-completions-400",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-26",
+      "playerId": "3915511",
+      "player": "Joe Burrow",
+      "team": "CIN",
+      "opponent": "IND",
+      "gameId": "401873145",
+      "stat": "completions",
+      "statLabel": "completions",
+      "have": 376,
+      "need": 24,
+      "target": 400,
+      "average": 25.07,
+      "source": "ESPN season totals",
+      "text": "Joe Burrow has 376 season completions and averages 25.07 per game. Needs 24 more for 400. That is inside 1.5× the average (37.61)."
     },
     {
       "id": "story-nfl-4429205-season-rec_yds-500",
@@ -6213,6 +6253,25 @@
       "text": "Ryan Flournoy has 48 season receptions and averages 3.43 per game. Needs 2 more for 50. That is inside 1.5× the average (5.15)."
     },
     {
+      "id": "story-nfl-3116389-season-rush_yds-500",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-26",
+      "playerId": "3116389",
+      "player": "Samaje Perine",
+      "team": "CIN",
+      "opponent": "IND",
+      "gameId": "401873145",
+      "stat": "rush_yds",
+      "statLabel": "rushing yards",
+      "have": 456,
+      "need": 44,
+      "target": 500,
+      "average": 30.4,
+      "source": "ESPN season totals",
+      "text": "Samaje Perine has 456 season rushing yards and averages 30.4 per game. Needs 44 more for 500. That is inside 1.5× the average (45.6)."
+    },
+    {
       "id": "story-nfl-4240391-season-completions-100",
       "kind": "season",
       "sport": "NFL",
@@ -6268,25 +6327,6 @@
       "average": 1.77,
       "source": "ESPN season totals",
       "text": "Trevor Lawrence has 23 season passing touchdowns and averages 1.77 per game. Needs 2 more for 25. That is inside 1.5× the average (2.66)."
-    },
-    {
-      "id": "story-nfl-4431459-season-rec_yds-500",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-26",
-      "playerId": "4431459",
-      "player": "Tyler Warren",
-      "team": "IND",
-      "opponent": "CIN",
-      "gameId": "401873145",
-      "stat": "rec_yds",
-      "statLabel": "receiving yards",
-      "have": 460,
-      "need": 40,
-      "target": 500,
-      "average": 38.33,
-      "source": "ESPN season totals",
-      "text": "Tyler Warren has 460 season receiving yards and averages 38.33 per game. Needs 40 more for 500. That is inside 1.5× the average (57.49)."
     },
     {
       "id": "story-nfl-4686422-season-receptions-50",
@@ -7099,25 +7139,6 @@
       "text": "Aaron Nesmith has 95 season rebounds and averages 3.52 per game. Needs 5 more for 100. That is inside 1.5× the average (5.28)."
     },
     {
-      "id": "story-nba-2991350-season-steals-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-27",
-      "playerId": "2991350",
-      "player": "Alex Caruso",
-      "team": "OKC",
-      "opponent": "HOU",
-      "gameId": "401910195",
-      "stat": "steals",
-      "statLabel": "steals",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 1.14,
-      "source": "ESPN season totals",
-      "text": "Alex Caruso has 24 season steals and averages 1.14 per game. Needs 1 more for 25. That is inside 1.5× the average (1.71)."
-    },
-    {
       "id": "story-nba-5160992-season-assists-50",
       "kind": "season",
       "sport": "NBA",
@@ -7211,25 +7232,6 @@
       "average": 0.96,
       "source": "ESPN season totals",
       "text": "Austin Reaves has 24 season steals and averages 0.96 per game. Needs 1 more for 25. That is inside 1.5× the average (1.44)."
-    },
-    {
-      "id": "story-nba-4592492-season-assists-100",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-27",
-      "playerId": "4592492",
-      "player": "Bones Hyland",
-      "team": "MIN",
-      "opponent": "GS",
-      "gameId": "401910204",
-      "stat": "assists",
-      "statLabel": "assists",
-      "have": 99,
-      "need": 1,
-      "target": 100,
-      "average": 3.41,
-      "source": "ESPN season totals",
-      "text": "Bones Hyland has 99 season assists and averages 3.41 per game. Needs 1 more for 100. That is inside 1.5× the average (5.12)."
     },
     {
       "id": "story-nba-3448-season-assists-50",
@@ -7574,25 +7576,6 @@
       "text": "Kevin Huerter has 24 season steals and averages 0.83 per game. Needs 1 more for 25. That is inside 1.5× the average (1.24)."
     },
     {
-      "id": "story-nba-4397140-season-assists-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-27",
-      "playerId": "4397140",
-      "player": "Kevin Porter Jr.",
-      "team": "ORL",
-      "opponent": "MIL",
-      "gameId": "401910199",
-      "stat": "assists",
-      "statLabel": "assists",
-      "have": 23,
-      "need": 2,
-      "target": 25,
-      "average": 2.3,
-      "source": "ESPN season totals",
-      "text": "Kevin Porter Jr. has 23 season assists and averages 2.3 per game. Needs 2 more for 25. That is inside 1.5× the average (3.45)."
-    },
-    {
       "id": "story-nba-4066336-season-rebounds-100",
       "kind": "season",
       "sport": "NBA",
@@ -7840,24 +7823,6 @@
       "text": "Trey Murphy III has 97 season rebounds and averages 4.62 per game. Needs 3 more for 100. That is inside 1.5× the average (6.93)."
     },
     {
-      "id": "story-nba-4396909-streak-points-10",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-27",
-      "playerId": "4396909",
-      "player": "Aaron Nesmith",
-      "team": "IND",
-      "opponent": "DEN",
-      "gameId": "401910203",
-      "stat": "points",
-      "source": "player game log",
-      "have": 9,
-      "need": 1,
-      "target": 10,
-      "average": 13.48,
-      "text": "Aaron Nesmith has 10 points in 9 straight counted games and averages 13.48 per game. One more makes it 10."
-    },
-    {
       "id": "story-nba-5174983-streak-points-5",
       "kind": "streak",
       "sport": "NBA",
@@ -8038,6 +8003,24 @@
       "text": "Kel'el Ware has 10 points in 4 straight counted games and averages 11.62 per game. One more makes it 5."
     },
     {
+      "id": "story-nba-3133603-streak-threes-5",
+      "kind": "streak",
+      "sport": "NBA",
+      "slateDate": "2026-12-27",
+      "playerId": "3133603",
+      "player": "Kelly Oubre Jr.",
+      "team": "IND",
+      "opponent": "DEN",
+      "gameId": "401910203",
+      "stat": "threes",
+      "source": "player game log",
+      "have": 4,
+      "need": 1,
+      "target": 5,
+      "average": 1.62,
+      "text": "Kelly Oubre Jr. has a three in 4 straight counted games and averages 1.62 per game. One more makes it 5."
+    },
+    {
       "id": "story-nba-5174563-streak-threes-5",
       "kind": "streak",
       "sport": "NBA",
@@ -8092,24 +8075,6 @@
       "text": "Luguentz Dort has a three in 4 straight counted games and averages 1.79 per game. One more makes it 5."
     },
     {
-      "id": "story-nba-5101761-streak-points-10",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-27",
-      "playerId": "5101761",
-      "player": "Mikel Brown Jr.",
-      "team": "BKN",
-      "opponent": "NY",
-      "gameId": "401910198",
-      "stat": "points",
-      "source": "player game log",
-      "have": 9,
-      "need": 1,
-      "target": 10,
-      "average": 14.88,
-      "text": "Mikel Brown Jr. has 10 points in 9 straight counted games and averages 14.88 per game. One more makes it 10."
-    },
-    {
       "id": "story-nba-4278039-streak-threes-10",
       "kind": "streak",
       "sport": "NBA",
@@ -8146,22 +8111,22 @@
       "text": "Nickeil Alexander-Walker has 10 points in 9 straight counted games and averages 20.53 per game. One more makes it 10."
     },
     {
-      "id": "story-nba-4278355-streak-threes-10",
+      "id": "story-nba-6478-streak-threes-5",
       "kind": "streak",
       "sport": "NBA",
       "slateDate": "2026-12-27",
-      "playerId": "4278355",
-      "player": "Obi Toppin",
-      "team": "IND",
-      "opponent": "DEN",
-      "gameId": "401910203",
+      "playerId": "6478",
+      "player": "Nikola Vucevic",
+      "team": "ORL",
+      "opponent": "MIL",
+      "gameId": "401910199",
       "stat": "threes",
       "source": "player game log",
-      "have": 9,
+      "have": 4,
       "need": 1,
-      "target": 10,
-      "average": 1.74,
-      "text": "Obi Toppin has a three in 9 straight counted games and averages 1.74 per game. One more makes it 10."
+      "target": 5,
+      "average": 0.67,
+      "text": "Nikola Vucevic has a three in 4 straight counted games and averages 0.67 per game. One more makes it 5."
     },
     {
       "id": "story-nba-4711272-streak-threes-5",
@@ -8200,24 +8165,6 @@
       "text": "Rudy Gobert has 10 points in 4 straight counted games and averages 9.47 per game. One more makes it 5."
     },
     {
-      "id": "story-nba-3133602-streak-threes-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-27",
-      "playerId": "3133602",
-      "player": "Svi Mykhailiuk",
-      "team": "UTAH",
-      "opponent": "SAC",
-      "gameId": "401910200",
-      "stat": "threes",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 1.62,
-      "text": "Svi Mykhailiuk has a three in 4 straight counted games and averages 1.62 per game. One more makes it 5."
-    },
-    {
       "id": "story-nba-5238230-streak-threes-5",
       "kind": "streak",
       "sport": "NBA",
@@ -8234,24 +8181,6 @@
       "target": 5,
       "average": 1.55,
       "text": "Tre Johnson has a three in 4 straight counted games and averages 1.55 per game. One more makes it 5."
-    },
-    {
-      "id": "story-nba-4702382-streak-points-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-27",
-      "playerId": "4702382",
-      "player": "Tristan da Silva",
-      "team": "ORL",
-      "opponent": "MIL",
-      "gameId": "401910199",
-      "stat": "points",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 13.96,
-      "text": "Tristan da Silva has 10 points in 4 straight counted games and averages 13.96 per game. One more makes it 5."
     },
     {
       "id": "story-nba-5175737-streak-threes-5",
@@ -8575,6 +8504,6 @@
       "text": "Connor McDavid has a goal in 4 straight counted games and averages 0.67 per game. One more makes it 5."
     }
   ],
-  "updatedAt": "2026-12-26T23:17:05Z",
-  "updatedAtCt": "Dec 26, 5:17 PM CT"
+  "updatedAt": "2026-12-27T02:42:45Z",
+  "updatedAtCt": "Dec 26, 8:42 PM CT"
 }
