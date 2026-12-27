@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T09:42:16Z",
-  "updatedAtCt": "Dec 27, 3:42 AM CT",
+  "updatedAt": "2026-12-27T16:45:23Z",
+  "updatedAtCt": "Dec 27, 10:45 AM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -93,8 +93,21 @@
               "stat": "threes"
             },
             {
+              "id": "story-story-nba-5142718-career-points-500",
+              "text": "AJ Dybantsa has 487 career points and averages 17.39 per game. Needs 13 more for 500. That is inside 1.5× the average (26.09).",
+              "facts": [
+                "ESPN career totals"
+              ],
+              "pickId": null,
+              "playerId": "5142718",
+              "gameId": "401910196",
+              "sport": "NBA",
+              "stat": "points",
+              "storyId": "story-nba-5142718-career-points-500"
+            },
+            {
               "id": "story-story-nba-5041935-career-assists-100",
-              "text": "Cameron Boozer has 93 career assists and averages 5.17 per game. Needs 7 more for 100. That is inside 1.5× the average (7.75).",
+              "text": "Cameron Boozer has 94 career assists and averages 4.95 per game. Needs 6 more for 100. That is inside 1.5× the average (7.43).",
               "facts": [
                 "ESPN career totals"
               ],
@@ -104,19 +117,6 @@
               "sport": "NBA",
               "stat": "assists",
               "storyId": "story-nba-5041935-career-assists-100"
-            },
-            {
-              "id": "story-story-nba-4432158-career-threes-250",
-              "text": "Evan Mobley has 249 career threes and averages 1.75 per game. Needs 1 more for 250. That is inside 1.5× the average (2.62).",
-              "facts": [
-                "ESPN career totals"
-              ],
-              "pickId": null,
-              "playerId": "4432158",
-              "gameId": "401910196",
-              "sport": "NBA",
-              "stat": "threes",
-              "storyId": "story-nba-4432158-career-threes-250"
             }
           ]
         },
@@ -248,19 +248,6 @@
               "gameId": "401910201",
               "sport": "NBA",
               "stat": "double_double"
-            },
-            {
-              "id": "b2b-2026-12-27|NBA|4684742|double_double|OVER|0.5|longshot",
-              "text": "Ausar Thompson is on a back-to-back, 0 days between games. The double-double projection is 33% against Yes.",
-              "facts": [
-                "0 days rest",
-                "33%"
-              ],
-              "pickId": "2026-12-27|NBA|4684742|double_double|OVER|0.5|longshot",
-              "playerId": "4684742",
-              "gameId": "401910201",
-              "sport": "NBA",
-              "stat": "double_double"
             }
           ]
         }
@@ -356,6 +343,19 @@
               "stat": "points"
             },
             {
+              "id": "story-story-nhl-8484166-season-sog-100",
+              "text": "Adam Fantilli has 98 season shots and averages 2.8 per game. Needs 2 more for 100. That is inside 1.5× the average (4.2).",
+              "facts": [
+                "player game log"
+              ],
+              "pickId": null,
+              "playerId": "8484166",
+              "gameId": "2026020613",
+              "sport": "NHL",
+              "stat": "sog",
+              "storyId": "story-nhl-8484166-season-sog-100"
+            },
+            {
               "id": "story-story-nhl-8484987-season-sog-25",
               "text": "Anton Silaev has 23 season shots and averages 1.53 per game. Needs 2 more for 25. That is inside 1.5× the average (2.29).",
               "facts": [
@@ -367,19 +367,6 @@
               "sport": "NHL",
               "stat": "sog",
               "storyId": "story-nhl-8484987-season-sog-25"
-            },
-            {
-              "id": "story-story-nhl-8484762-season-sog-100",
-              "text": "Beckett Sennecke has 96 season shots and averages 2.74 per game. Needs 4 more for 100. That is inside 1.5× the average (4.11).",
-              "facts": [
-                "player game log"
-              ],
-              "pickId": null,
-              "playerId": "8484762",
-              "gameId": "2026020618",
-              "sport": "NHL",
-              "stat": "sog",
-              "storyId": "story-nhl-8484762-season-sog-100"
             }
           ]
         },
@@ -389,10 +376,10 @@
           "notes": [
             {
               "id": "dvp-2026-12-27|NHL|8475218|sog|OVER|1.5|main",
-              "text": "CBJ allows 7.6 shots on goal per game to Ds, +1.3 versus the 6.3 league average, rank 2 of the teams with 31 games. Mattias Ekholm is a D.",
+              "text": "CBJ allows 7.7 shots on goal per game to Ds, +1.3 versus the 6.4 league average, rank 2 of the teams with 31 games. Mattias Ekholm is a D.",
               "facts": [
                 "rank 2",
-                "7.6 allowed",
+                "7.7 allowed",
                 "+1.3 vs avg"
               ],
               "pickId": "2026-12-27|NHL|8475218|sog|OVER|1.5|main",
@@ -403,11 +390,11 @@
             },
             {
               "id": "dvp-2026-12-27|NHL|8480039|points|UNDER|1.5|main",
-              "text": "ANA allows 4.97 points per game to Fs, +1.0 versus the 4.0 league average, rank 3 of the teams with 30 games. Martin Necas is a C.",
+              "text": "ANA allows 4.93 points per game to Fs, +0.9 versus the 4.04 league average, rank 4 of the teams with 30 games. Martin Necas is a C.",
               "facts": [
-                "rank 3",
-                "4.97 allowed",
-                "+0.97 vs avg"
+                "rank 4",
+                "4.93 allowed",
+                "+0.89 vs avg"
               ],
               "pickId": "2026-12-27|NHL|8480039|points|UNDER|1.5|main",
               "playerId": "8480039",
@@ -417,11 +404,11 @@
             },
             {
               "id": "dvp-2026-12-27|NHL|8477492|points|OVER|1.5|longshot",
-              "text": "ANA allows 4.97 2+ points per game to Fs, +1.0 versus the 4.0 league average, rank 3 of the teams with 30 games. Nathan MacKinnon is a C.",
+              "text": "ANA allows 4.93 2+ points per game to Fs, +0.9 versus the 4.04 league average, rank 4 of the teams with 30 games. Nathan MacKinnon is a C.",
               "facts": [
-                "rank 3",
-                "4.97 allowed",
-                "+0.97 vs avg"
+                "rank 4",
+                "4.93 allowed",
+                "+0.89 vs avg"
               ],
               "pickId": "2026-12-27|NHL|8477492|points|OVER|1.5|longshot",
               "playerId": "8477492",
@@ -1028,6 +1015,19 @@
               "stat": "rebounds"
             },
             {
+              "id": "story-story-nba-5093267-career-steals-100",
+              "text": "Collin Murray-Boyles has 98 career steals and averages 1.84 per game. Needs 2 more for 100. That is inside 1.5× the average (2.76).",
+              "facts": [
+                "ESPN career totals"
+              ],
+              "pickId": null,
+              "playerId": "5093267",
+              "gameId": "401910207",
+              "sport": "NBA",
+              "stat": "steals",
+              "storyId": "story-nba-5093267-career-steals-100"
+            },
+            {
               "id": "story-story-nba-4432158-career-threes-250",
               "text": "Evan Mobley has 249 career threes and averages 1.75 per game. Needs 1 more for 250. That is inside 1.5× the average (2.62).",
               "facts": [
@@ -1042,7 +1042,7 @@
             },
             {
               "id": "story-story-nba-4277813-career-steals-500",
-              "text": "Herbert Jones has 499 career steals and averages 1.2 per game. Needs 1 more for 500. That is inside 1.5× the average (1.8).",
+              "text": "Herbert Jones has 499 career steals and averages 1.16 per game. Needs 1 more for 500. That is inside 1.5× the average (1.74).",
               "facts": [
                 "ESPN career totals"
               ],
@@ -1052,19 +1052,6 @@
               "sport": "NBA",
               "stat": "steals",
               "storyId": "story-nba-4277813-career-steals-500"
-            },
-            {
-              "id": "story-story-nba-5149115-season-threes-25",
-              "text": "Allen Graves has 24 season threes and averages 0.8 per game. Needs 1 more for 25. That is inside 1.5× the average (1.2).",
-              "facts": [
-                "ESPN season totals"
-              ],
-              "pickId": null,
-              "playerId": "5149115",
-              "gameId": "401910207",
-              "sport": "NBA",
-              "stat": "threes",
-              "storyId": "story-nba-5149115-season-threes-25"
             }
           ]
         },
@@ -1171,16 +1158,16 @@
               "stat": "points"
             },
             {
-              "id": "edge-2026-12-28|NHL|8480839|points|OVER|0.5|main",
-              "text": "Rasmus Dahlin OVER 0.5 Points. Projection 1.58, Bot 90%, L10 9/10, edge 95.",
+              "id": "edge-2026-12-28|NHL|8478403|points|UNDER|1.5|main",
+              "text": "Jack Eichel UNDER 1.5 Points. Projection 0.68, Bot 90%, L10 9/10, edge 95.",
               "facts": [
                 "Bot 90%",
                 "L10 9/10",
                 "edge 95"
               ],
-              "pickId": "2026-12-28|NHL|8480839|points|OVER|0.5|main",
-              "playerId": "8480839",
-              "gameId": "2026020620",
+              "pickId": "2026-12-28|NHL|8478403|points|UNDER|1.5|main",
+              "playerId": "8478403",
+              "gameId": "2026020619",
               "sport": "NHL",
               "stat": "points"
             },
@@ -1211,15 +1198,15 @@
               "stat": "points"
             },
             {
-              "id": "hot-2026-12-28|NHL|8480839|points|OVER|0.5|main",
-              "text": "Rasmus Dahlin has cleared 0.5 Points in 8 straight counted games (W8). Bot 90% at that line.",
+              "id": "hot-2026-12-28|NHL|8478403|points|UNDER|1.5|main",
+              "text": "Jack Eichel has cleared 1.5 Points in 7 straight counted games (W7). Bot 90% at that line.",
               "facts": [
-                "W8",
+                "W7",
                 "Bot 90%"
               ],
-              "pickId": "2026-12-28|NHL|8480839|points|OVER|0.5|main",
-              "playerId": "8480839",
-              "gameId": "2026020620",
+              "pickId": "2026-12-28|NHL|8478403|points|UNDER|1.5|main",
+              "playerId": "8478403",
+              "gameId": "2026020619",
               "sport": "NHL",
               "stat": "points"
             },
@@ -1257,11 +1244,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-28|NHL|8476460|points|UNDER|1.5|main",
-              "text": "SJS allows 5.03 points per game to Fs, +1.0 versus the 4.0 league average, rank 2 of the teams with 32 games. Mark Scheifele is a C.",
+              "text": "SJS allows 5.0 points per game to Fs, +1.0 versus the 4.04 league average, rank 3 of the teams with 32 games. Mark Scheifele is a C.",
               "facts": [
-                "rank 2",
-                "5.03 allowed",
-                "+1.03 vs avg"
+                "rank 3",
+                "5.0 allowed",
+                "+0.96 vs avg"
               ],
               "pickId": "2026-12-28|NHL|8476460|points|UNDER|1.5|main",
               "playerId": "8476460",
@@ -1271,11 +1258,11 @@
             },
             {
               "id": "dvp-2026-12-28|NHL|8478550|points|OVER|1.5|longshot",
-              "text": "VAN allows 6.12 2+ points per game to Fs, +2.1 versus the 4.0 league average, rank 1 of the teams with 34 games. Artemi Panarin is a L.",
+              "text": "VAN allows 6.35 2+ points per game to Fs, +2.3 versus the 4.04 league average, rank 1 of the teams with 34 games. Artemi Panarin is a L.",
               "facts": [
                 "rank 1",
-                "6.12 allowed",
-                "+2.12 vs avg"
+                "6.35 allowed",
+                "+2.31 vs avg"
               ],
               "pickId": "2026-12-28|NHL|8478550|points|OVER|1.5|longshot",
               "playerId": "8478550",
@@ -1285,43 +1272,17 @@
             },
             {
               "id": "dvp-2026-12-28|NHL|8477960|points|OVER|1.5|longshot",
-              "text": "VAN allows 6.12 2+ points per game to Fs, +2.1 versus the 4.0 league average, rank 1 of the teams with 34 games. Adrian Kempe is a R.",
+              "text": "VAN allows 6.35 2+ points per game to Fs, +2.3 versus the 4.04 league average, rank 1 of the teams with 34 games. Adrian Kempe is a R.",
               "facts": [
                 "rank 1",
-                "6.12 allowed",
-                "+2.12 vs avg"
+                "6.35 allowed",
+                "+2.31 vs avg"
               ],
               "pickId": "2026-12-28|NHL|8477960|points|OVER|1.5|longshot",
               "playerId": "8477960",
               "gameId": "2026020625",
               "sport": "NHL",
               "stat": "points"
-            },
-            {
-              "id": "usage-2026-12-28|NHL|8478403|points|UNDER|1.5|main",
-              "text": "Victor Olofsson listed out for VGK. Their combined season rate on the absence model is 0.9 points per game. Jack Eichel UNDER 1.5 Points is on the board.",
-              "facts": [
-                "0.9 ppg out",
-                "Victor Olofsson"
-              ],
-              "pickId": "2026-12-28|NHL|8478403|points|UNDER|1.5|main",
-              "playerId": "8478403",
-              "gameId": "2026020619",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
-              "id": "usage-2026-12-28|NHL|8476881|sog|UNDER|2.5|main",
-              "text": "Victor Olofsson listed out for VGK. Their combined season rate on the absence model is 0.9 points per game. Tomas Hertl UNDER 2.5 Shots on Goal is on the board.",
-              "facts": [
-                "0.9 ppg out",
-                "Victor Olofsson"
-              ],
-              "pickId": "2026-12-28|NHL|8476881|sog|UNDER|2.5|main",
-              "playerId": "8476881",
-              "gameId": "2026020619",
-              "sport": "NHL",
-              "stat": "sog"
             }
           ]
         },
