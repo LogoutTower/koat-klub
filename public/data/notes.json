@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T21:13:04Z",
-  "updatedAtCt": "Dec 27, 3:13 PM CT",
+  "updatedAt": "2026-12-28T01:27:19Z",
+  "updatedAtCt": "Dec 27, 7:27 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -27,9 +27,9 @@
             },
             {
               "id": "edge-2026-12-27|NBA|6583|double_double|OVER|0.5|main",
-              "text": "Anthony Davis OVER Yes Double-Double. Projection 77%, Bot 77%, L10 9/10, edge 97.",
+              "text": "Anthony Davis OVER Yes Double-Double. Projection 76%, Bot 76%, L10 9/10, edge 97.",
               "facts": [
-                "Bot 77%",
+                "Bot 76%",
                 "L10 9/10",
                 "edge 97"
               ],
@@ -40,18 +40,31 @@
               "stat": "double_double"
             },
             {
-              "id": "edge-2026-12-27|NBA|1966|threes|OVER|1.5|main",
-              "text": "LeBron James OVER 1.5 3-Pointers. Projection 2.9, Bot 86%, L10 9/10, edge 93.",
+              "id": "edge-2026-12-27|NBA|4431678|assists|UNDER|5.5|main",
+              "text": "Tyrese Maxey UNDER 4.5 Assists. Projection 4.1, Bot 83%, L10 9/10, edge 88.",
               "facts": [
-                "Bot 86%",
+                "Bot 83%",
                 "L10 9/10",
-                "edge 93"
+                "edge 88"
               ],
-              "pickId": "2026-12-27|NBA|1966|threes|OVER|1.5|main",
-              "playerId": "1966",
+              "pickId": "2026-12-27|NBA|4431678|assists|UNDER|5.5|main",
+              "playerId": "4431678",
               "gameId": "401910205",
               "sport": "NBA",
-              "stat": "threes"
+              "stat": "assists"
+            },
+            {
+              "id": "hot-2026-12-27|NBA|4591725|points|OVER|11.5|main",
+              "text": "Ryan Rollins has cleared 11.5 Points in 6 straight counted games (W6). Bot 71% at that line.",
+              "facts": [
+                "W6",
+                "Bot 71%"
+              ],
+              "pickId": "2026-12-27|NBA|4591725|points|OVER|11.5|main",
+              "playerId": "4591725",
+              "gameId": "401910199",
+              "sport": "NBA",
+              "stat": "points"
             },
             {
               "id": "hot-2026-12-27|NBA|3136195|double_double|OVER|0.5|main",
@@ -67,24 +80,11 @@
               "stat": "double_double"
             },
             {
-              "id": "hot-2026-12-27|NBA|1966|threes|OVER|1.5|main",
-              "text": "LeBron James has cleared 1.5 3-Pointers in 5 straight counted games (W5). Bot 86% at that line.",
-              "facts": [
-                "W5",
-                "Bot 86%"
-              ],
-              "pickId": "2026-12-27|NBA|1966|threes|OVER|1.5|main",
-              "playerId": "1966",
-              "gameId": "401910205",
-              "sport": "NBA",
-              "stat": "threes"
-            },
-            {
               "id": "hot-2026-12-27|NBA|4431678|assists|UNDER|5.5|main",
-              "text": "Tyrese Maxey has cleared 4.5 Assists in 8 straight counted games (W8). Bot 84% at that line.",
+              "text": "Tyrese Maxey has cleared 4.5 Assists in 8 straight counted games (W8). Bot 83% at that line.",
               "facts": [
                 "W8",
-                "Bot 84%"
+                "Bot 83%"
               ],
               "pickId": "2026-12-27|NBA|4431678|assists|UNDER|5.5|main",
               "playerId": "4431678",
@@ -125,11 +125,25 @@
           "title": "Weaknesses to attack",
           "notes": [
             {
+              "id": "dvp-2026-12-27|NBA|4278355|threes|OVER|1.5|main",
+              "text": "DEN allows 4.1 3-pointers per game to Fs, +0.5 versus the 3.6 league average, rank 4 of the teams with 25 games. Obi Toppin is a F.",
+              "facts": [
+                "rank 4",
+                "4.1 allowed",
+                "+0.5 vs avg"
+              ],
+              "pickId": "2026-12-27|NBA|4278355|threes|OVER|1.5|main",
+              "playerId": "4278355",
+              "gameId": "401910203",
+              "sport": "NBA",
+              "stat": "threes"
+            },
+            {
               "id": "dvp-2026-12-27|NBA|4432639|threes|UNDER|2.5|main",
-              "text": "OKC allows 4.9 3-pointers per game to Fs, +1.2 versus the 3.7 league average, rank 1 of the teams with 28 games. Jabari Smith Jr. is a F.",
+              "text": "OKC allows 4.8 3-pointers per game to Fs, +1.2 versus the 3.6 league average, rank 1 of the teams with 28 games. Jabari Smith Jr. is a F.",
               "facts": [
                 "rank 1",
-                "4.9 allowed",
+                "4.8 allowed",
                 "+1.2 vs avg"
               ],
               "pickId": "2026-12-27|NBA|4432639|threes|UNDER|2.5|main",
@@ -140,10 +154,10 @@
             },
             {
               "id": "pace-401910196",
-              "text": "WSH pace 224.3 and CLE pace 232.2 differ by 7.8. Pace is points scored plus points allowed per game.",
+              "text": "WSH pace 224.4 and CLE pace 232.0 differ by 7.6. Pace is points scored plus points allowed per game.",
               "facts": [
-                "224.3",
-                "232.2"
+                "224.4",
+                "232.0"
               ],
               "pickId": null,
               "playerId": null,
@@ -180,6 +194,19 @@
               "pickId": "2026-12-27|NBA|4278355|threes|OVER|1.5|main",
               "playerId": "4278355",
               "gameId": "401910203",
+              "sport": "NBA",
+              "stat": "threes"
+            },
+            {
+              "id": "b2b-2026-12-27|NBA|4397688|threes|OVER|2.5|main",
+              "text": "Trey Murphy III is on a back-to-back, 0 days between games. The 3-pointers projection is 3.5 against 2.5.",
+              "facts": [
+                "0 days rest",
+                "3.5"
+              ],
+              "pickId": "2026-12-27|NBA|4397688|threes|OVER|2.5|main",
+              "playerId": "4397688",
+              "gameId": "401910198",
               "sport": "NBA",
               "stat": "threes"
             },
@@ -362,11 +389,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-27|NHL|8475218|sog|OVER|1.5|main",
-              "text": "CBJ allows 7.5 shots on goal per game to Ds, +1.1 versus the 6.4 league average, rank 2 of the teams with 31 games. Mattias Ekholm is a D.",
+              "text": "CBJ allows 7.5 shots on goal per game to Ds, +1.2 versus the 6.3 league average, rank 2 of the teams with 31 games. Mattias Ekholm is a D.",
               "facts": [
                 "rank 2",
                 "7.5 allowed",
-                "+1.1 vs avg"
+                "+1.2 vs avg"
               ],
               "pickId": "2026-12-27|NHL|8475218|sog|OVER|1.5|main",
               "playerId": "8475218",
@@ -376,11 +403,11 @@
             },
             {
               "id": "dvp-2026-12-27|NHL|8480039|points|UNDER|1.5|main",
-              "text": "ANA allows 4.93 points per game to Fs, +0.9 versus the 4.03 league average, rank 4 of the teams with 30 games. Martin Necas is a C.",
+              "text": "ANA allows 4.93 points per game to Fs, +0.9 versus the 4.02 league average, rank 4 of the teams with 30 games. Martin Necas is a C.",
               "facts": [
                 "rank 4",
                 "4.93 allowed",
-                "+0.9 vs avg"
+                "+0.91 vs avg"
               ],
               "pickId": "2026-12-27|NHL|8480039|points|UNDER|1.5|main",
               "playerId": "8480039",
@@ -390,11 +417,11 @@
             },
             {
               "id": "dvp-2026-12-27|NHL|8477492|points|OVER|1.5|longshot",
-              "text": "ANA allows 4.93 2+ points per game to Fs, +0.9 versus the 4.03 league average, rank 4 of the teams with 30 games. Nathan MacKinnon is a C.",
+              "text": "ANA allows 4.93 2+ points per game to Fs, +0.9 versus the 4.02 league average, rank 4 of the teams with 30 games. Nathan MacKinnon is a C.",
               "facts": [
                 "rank 4",
                 "4.93 allowed",
-                "+0.9 vs avg"
+                "+0.91 vs avg"
               ],
               "pickId": "2026-12-27|NHL|8477492|points|OVER|1.5|longshot",
               "playerId": "8477492",
@@ -502,13 +529,13 @@
               "stat": "anytime_td"
             },
             {
-              "id": "hot-2026-12-27|NFL|4688380|pass_yds|OVER|227.5|main",
-              "text": "Cam Ward has cleared 227.5 Passing Yards in 7 straight counted games (W7). Bot 74% at that line.",
+              "id": "hot-2026-12-27|NFL|4688380|pass_yds|OVER|225.5|main",
+              "text": "Cam Ward has cleared 225.5 Passing Yards in 7 straight counted games (W7). Bot 74% at that line.",
               "facts": [
                 "W7",
                 "Bot 74%"
               ],
-              "pickId": "2026-12-27|NFL|4688380|pass_yds|OVER|227.5|main",
+              "pickId": "2026-12-27|NFL|4688380|pass_yds|OVER|225.5|main",
               "playerId": "4688380",
               "gameId": "401873152",
               "sport": "NFL",
@@ -554,17 +581,17 @@
               "storyId": "story-nfl-3068267-career-receptions-500"
             },
             {
-              "id": "story-story-nfl-4361370-career-rec_yds-5000",
-              "text": "Chris Olave has 4,982 career receiving yards and averages 89.57 per game. Needs 18 more for 5,000. That is inside 1.5× the average (134.35).",
+              "id": "story-story-nfl-4432665-career-receptions-250",
+              "text": "Brock Bowers has 247 career receptions and averages 6.45 per game. Needs 3 more for 250. That is inside 1.5× the average (9.68).",
               "facts": [
                 "ESPN season rows summed"
               ],
               "pickId": null,
-              "playerId": "4361370",
-              "gameId": "401873148",
+              "playerId": "4432665",
+              "gameId": "401873152",
               "sport": "NFL",
-              "stat": "rec_yds",
-              "storyId": "story-nfl-4361370-career-rec_yds-5000"
+              "stat": "receptions",
+              "storyId": "story-nfl-4432665-career-receptions-250"
             }
           ]
         },
@@ -947,6 +974,20 @@
               "stat": "double_double"
             },
             {
+              "id": "edge-2026-12-28|NBA|5041951|threes|UNDER|2.5|main",
+              "text": "Meleek Thomas UNDER 2.5 3-Pointers. Projection 1.6, Bot 83%, L10 8/10, edge 84.",
+              "facts": [
+                "Bot 83%",
+                "L10 8/10",
+                "edge 84"
+              ],
+              "pickId": "2026-12-28|NBA|5041951|threes|UNDER|2.5|main",
+              "playerId": "5041951",
+              "gameId": "401910208",
+              "sport": "NBA",
+              "stat": "threes"
+            },
+            {
               "id": "edge-2026-12-28|NBA|3032976|double_double|OVER|0.5|longshot",
               "text": "Rudy Gobert OVER Yes Double-Double. Projection 41%, Bot 41%, L10 6/10, edge 84.",
               "facts": [
@@ -959,20 +1000,6 @@
               "gameId": "401910210",
               "sport": "NBA",
               "stat": "double_double"
-            },
-            {
-              "id": "edge-2026-12-28|NBA|4278104|threes|UNDER|3.5|main",
-              "text": "Michael Porter Jr. UNDER 3.5 3-Pointers. Projection 2.1, Bot 82%, L10 8/10, edge 83.",
-              "facts": [
-                "Bot 82%",
-                "L10 8/10",
-                "edge 83"
-              ],
-              "pickId": "2026-12-28|NBA|4278104|threes|UNDER|3.5|main",
-              "playerId": "4278104",
-              "gameId": "401910207",
-              "sport": "NBA",
-              "stat": "threes"
             },
             {
               "id": "hot-2026-12-28|NBA|5093267|points|OVER|11.5|main",
@@ -1047,11 +1074,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-28|NBA|5093267|points|OVER|11.5|main",
-              "text": "NO allows 34.9 points per game to Fs, +4.6 versus the 30.3 league average, rank 4 of the teams with 31 games. Collin Murray-Boyles is a F.",
+              "text": "NO allows 33.1 points per game to Fs, +4.0 versus the 29.1 league average, rank 4 of the teams with 31 games. Collin Murray-Boyles is a F.",
               "facts": [
                 "rank 4",
-                "34.9 allowed",
-                "+4.6 vs avg"
+                "33.1 allowed",
+                "+4.0 vs avg"
               ],
               "pickId": "2026-12-28|NBA|5093267|points|OVER|11.5|main",
               "playerId": "5093267",
@@ -1087,9 +1114,9 @@
             },
             {
               "id": "pace-401910208",
-              "text": "CLE pace 232.2 and BOS pace 218.0 differ by 14.1. Pace is points scored plus points allowed per game.",
+              "text": "CLE pace 232.0 and BOS pace 218.0 differ by 14.0. Pace is points scored plus points allowed per game.",
               "facts": [
-                "232.2",
+                "232.0",
                 "218.0"
               ],
               "pickId": null,
@@ -1103,7 +1130,21 @@
         {
           "id": "caution",
           "title": "Caution",
-          "notes": []
+          "notes": [
+            {
+              "id": "b2b-2026-12-28|NBA|5041951|threes|UNDER|2.5|main",
+              "text": "Meleek Thomas is on a back-to-back, 0 days between games. The 3-pointers projection is 1.6 against 2.5.",
+              "facts": [
+                "0 days rest",
+                "1.6"
+              ],
+              "pickId": "2026-12-28|NBA|5041951|threes|UNDER|2.5|main",
+              "playerId": "5041951",
+              "gameId": "401910208",
+              "sport": "NBA",
+              "stat": "threes"
+            }
+          ]
         }
       ]
     },
@@ -1230,11 +1271,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-28|NHL|8476460|points|UNDER|1.5|main",
-              "text": "SJS allows 5.0 points per game to Fs, +1.0 versus the 4.03 league average, rank 3 of the teams with 32 games. Mark Scheifele is a C.",
+              "text": "SJS allows 5.0 points per game to Fs, +1.0 versus the 4.02 league average, rank 3 of the teams with 32 games. Mark Scheifele is a C.",
               "facts": [
                 "rank 3",
                 "5.0 allowed",
-                "+0.97 vs avg"
+                "+0.98 vs avg"
               ],
               "pickId": "2026-12-28|NHL|8476460|points|UNDER|1.5|main",
               "playerId": "8476460",
@@ -1244,11 +1285,11 @@
             },
             {
               "id": "dvp-2026-12-28|NHL|8478550|points|OVER|1.5|longshot",
-              "text": "VAN allows 6.35 2+ points per game to Fs, +2.3 versus the 4.03 league average, rank 1 of the teams with 34 games. Artemi Panarin is a L.",
+              "text": "VAN allows 6.35 2+ points per game to Fs, +2.3 versus the 4.02 league average, rank 1 of the teams with 34 games. Artemi Panarin is a L.",
               "facts": [
                 "rank 1",
                 "6.35 allowed",
-                "+2.32 vs avg"
+                "+2.33 vs avg"
               ],
               "pickId": "2026-12-28|NHL|8478550|points|OVER|1.5|longshot",
               "playerId": "8478550",
@@ -1258,11 +1299,11 @@
             },
             {
               "id": "dvp-2026-12-28|NHL|8477960|points|OVER|1.5|longshot",
-              "text": "VAN allows 6.35 2+ points per game to Fs, +2.3 versus the 4.03 league average, rank 1 of the teams with 34 games. Adrian Kempe is a R.",
+              "text": "VAN allows 6.35 2+ points per game to Fs, +2.3 versus the 4.02 league average, rank 1 of the teams with 34 games. Adrian Kempe is a R.",
               "facts": [
                 "rank 1",
                 "6.35 allowed",
-                "+2.32 vs avg"
+                "+2.33 vs avg"
               ],
               "pickId": "2026-12-28|NHL|8477960|points|OVER|1.5|longshot",
               "playerId": "8477960",
