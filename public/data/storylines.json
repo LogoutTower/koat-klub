@@ -3335,6 +3335,25 @@
       "text": "Austin Ekeler has 498 career receptions and averages 1.5 per game. Needs 2 more for 500. That is inside 1.5× the average (2.25)."
     },
     {
+      "id": "story-nfl-4430807-career-receptions-250",
+      "kind": "career",
+      "sport": "NFL",
+      "slateDate": "2026-12-29",
+      "playerId": "4430807",
+      "player": "Bijan Robinson",
+      "team": "ATL",
+      "opponent": "TB",
+      "gameId": "401873146",
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 247,
+      "need": 3,
+      "target": 250,
+      "average": 3.5,
+      "source": "ESPN season rows summed",
+      "text": "Bijan Robinson has 247 career receptions and averages 3.5 per game. Needs 3 more for 250. That is inside 1.5× the average (5.25)."
+    },
+    {
       "id": "story-nfl-4432665-career-receptions-250",
       "kind": "career",
       "sport": "NFL",
@@ -3352,6 +3371,25 @@
       "average": 6.45,
       "source": "ESPN season rows summed",
       "text": "Brock Bowers has 247 career receptions and averages 6.45 per game. Needs 3 more for 250. That is inside 1.5× the average (9.68)."
+    },
+    {
+      "id": "story-nfl-4871023-career-rec_yds-1000",
+      "kind": "career",
+      "sport": "NFL",
+      "slateDate": "2026-12-29",
+      "playerId": "4871023",
+      "player": "Carnell Tate",
+      "team": "TEN",
+      "opponent": "LV",
+      "gameId": "401873152",
+      "stat": "rec_yds",
+      "statLabel": "receiving yards",
+      "have": 932,
+      "need": 68,
+      "target": 1000,
+      "average": 77.67,
+      "source": "ESPN season rows summed",
+      "text": "Carnell Tate has 932 career receiving yards and averages 77.67 per game. Needs 68 more for 1,000. That is inside 1.5× the average (116.5)."
     },
     {
       "id": "story-nfl-2577417-career-pass_yds-40000",
@@ -3590,6 +3628,22 @@
       "gameId": "401873150",
       "source": "ESPN bio",
       "text": "Caleb Douglas is in a first season. ESPN lists 12 games played.",
+      "have": 12,
+      "need": 0,
+      "target": 12
+    },
+    {
+      "id": "story-nfl-4871023-debut",
+      "kind": "debut",
+      "sport": "NFL",
+      "slateDate": "2026-12-29",
+      "playerId": "4871023",
+      "player": "Carnell Tate",
+      "team": "TEN",
+      "opponent": "LV",
+      "gameId": "401873152",
+      "source": "ESPN bio",
+      "text": "Carnell Tate is in a first season. ESPN lists 12 games played.",
       "have": 12,
       "need": 0,
       "target": 12
@@ -4103,6 +4157,25 @@
       "text": "Bhayshul Tuten has 225 season receiving yards and averages 17.31 per game. Needs 25 more for 250. That is inside 1.5× the average (25.96)."
     },
     {
+      "id": "story-nfl-4430807-season-receptions-50",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-29",
+      "playerId": "4430807",
+      "player": "Bijan Robinson",
+      "team": "ATL",
+      "opponent": "TB",
+      "gameId": "401873146",
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 49,
+      "need": 1,
+      "target": 50,
+      "average": 3.5,
+      "source": "ESPN season totals",
+      "text": "Bijan Robinson has 49 season receptions and averages 3.5 per game. Needs 1 more for 50. That is inside 1.5× the average (5.25)."
+    },
+    {
       "id": "story-nfl-4429096-season-receptions-25",
       "kind": "season",
       "sport": "NFL",
@@ -4350,6 +4423,25 @@
       "text": "Caleb Williams has 243 season rushing yards and averages 20.25 per game. Needs 7 more for 250. That is inside 1.5× the average (30.38)."
     },
     {
+      "id": "story-nfl-4871023-season-rec_yds-1000",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-29",
+      "playerId": "4871023",
+      "player": "Carnell Tate",
+      "team": "TEN",
+      "opponent": "LV",
+      "gameId": "401873152",
+      "stat": "rec_yds",
+      "statLabel": "receiving yards",
+      "have": 932,
+      "need": 68,
+      "target": 1000,
+      "average": 77.67,
+      "source": "ESPN season totals",
+      "text": "Carnell Tate has 932 season receiving yards and averages 77.67 per game. Needs 68 more for 1,000. That is inside 1.5× the average (116.5)."
+    },
+    {
       "id": "story-nfl-4241389-season-rec_yds-1500",
       "kind": "season",
       "sport": "NFL",
@@ -4502,6 +4594,25 @@
       "text": "David Njoku has 219 season receiving yards and averages 24.33 per game. Needs 31 more for 250. That is inside 1.5× the average (36.49)."
     },
     {
+      "id": "story-nfl-3126486-season-rec_yds-500",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-29",
+      "playerId": "3126486",
+      "player": "Deebo Samuel Sr.",
+      "team": "SF",
+      "opponent": "KC",
+      "gameId": "401873153",
+      "stat": "rec_yds",
+      "statLabel": "receiving yards",
+      "have": 475,
+      "need": 25,
+      "target": 500,
+      "average": 47.5,
+      "source": "ESPN season totals",
+      "text": "Deebo Samuel Sr. has 475 season receiving yards and averages 47.5 per game. Needs 25 more for 500. That is inside 1.5× the average (71.25)."
+    },
+    {
       "id": "story-nfl-3043078-season-rush_yds-1000",
       "kind": "season",
       "sport": "NFL",
@@ -4519,6 +4630,25 @@
       "average": 64.4,
       "source": "ESPN season totals",
       "text": "Derrick Henry has 966 season rushing yards and averages 64.4 per game. Needs 34 more for 1,000. That is inside 1.5× the average (96.6)."
+    },
+    {
+      "id": "story-nfl-4426502-season-receptions-75",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-29",
+      "playerId": "4426502",
+      "player": "Drake London",
+      "team": "ATL",
+      "opponent": "TB",
+      "gameId": "401873146",
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 72,
+      "need": 3,
+      "target": 75,
+      "average": 5.14,
+      "source": "ESPN season totals",
+      "text": "Drake London has 72 season receptions and averages 5.14 per game. Needs 3 more for 75. That is inside 1.5× the average (7.71)."
     },
     {
       "id": "story-nfl-5081397-season-rush_yds-250",
@@ -5053,6 +5183,25 @@
       "text": "Luther Burden III has 70 season receptions and averages 4.67 per game. Needs 5 more for 75. That is inside 1.5× the average (7.0)."
     },
     {
+      "id": "story-nfl-16737-season-receptions-50",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-29",
+      "playerId": "16737",
+      "player": "Mike Evans",
+      "team": "SF",
+      "opponent": "KC",
+      "gameId": "401873153",
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 45,
+      "need": 5,
+      "target": 50,
+      "average": 4.09,
+      "source": "ESPN season totals",
+      "text": "Mike Evans has 45 season receptions and averages 4.09 per game. Needs 5 more for 50. That is inside 1.5× the average (6.13)."
+    },
+    {
       "id": "story-nfl-4600981-season-receptions-50",
       "kind": "season",
       "sport": "NFL",
@@ -5070,6 +5219,25 @@
       "average": 4.45,
       "source": "ESPN season totals",
       "text": "Pat Bryant has 49 season receptions and averages 4.45 per game. Needs 1 more for 50. That is inside 1.5× the average (6.68)."
+    },
+    {
+      "id": "story-nfl-4361411-season-receptions-50",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-29",
+      "playerId": "4361411",
+      "player": "Pat Freiermuth",
+      "team": "PIT",
+      "opponent": "CAR",
+      "gameId": "401873144",
+      "stat": "receptions",
+      "statLabel": "receptions",
+      "have": 46,
+      "need": 4,
+      "target": 50,
+      "average": 3.29,
+      "source": "ESPN season totals",
+      "text": "Pat Freiermuth has 46 season receptions and averages 3.29 per game. Needs 4 more for 50. That is inside 1.5× the average (4.94)."
     },
     {
       "id": "story-nfl-3139477-season-pass_yds-4000",
@@ -5300,6 +5468,25 @@
       "text": "Tony Pollard has 230 season receiving yards and averages 15.33 per game. Needs 20 more for 250. That is inside 1.5× the average (23.0)."
     },
     {
+      "id": "story-nfl-4686612-season-rec_yds-500",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-29",
+      "playerId": "4686612",
+      "player": "Tre' Harris",
+      "team": "LAC",
+      "opponent": "MIA",
+      "gameId": "401873150",
+      "stat": "rec_yds",
+      "statLabel": "receiving yards",
+      "have": 442,
+      "need": 58,
+      "target": 500,
+      "average": 40.18,
+      "source": "ESPN season totals",
+      "text": "Tre' Harris has 442 season receiving yards and averages 40.18 per game. Needs 58 more for 500. That is inside 1.5× the average (60.27)."
+    },
+    {
       "id": "story-nfl-4361307-season-rec_yds-1000",
       "kind": "season",
       "sport": "NFL",
@@ -5336,6 +5523,25 @@
       "average": 3.2,
       "source": "ESPN season totals",
       "text": "Xavier Hutchinson has 48 season receptions and averages 3.2 per game. Needs 2 more for 50. That is inside 1.5× the average (4.8)."
+    },
+    {
+      "id": "story-nfl-4426385-season-rush_yds-500",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-29",
+      "playerId": "4426385",
+      "player": "Zach Charbonnet",
+      "team": "SEA",
+      "opponent": "LAR",
+      "gameId": "401873143",
+      "stat": "rush_yds",
+      "statLabel": "rushing yards",
+      "have": 488,
+      "need": 12,
+      "target": 500,
+      "average": 69.71,
+      "source": "ESPN season totals",
+      "text": "Zach Charbonnet has 488 season rushing yards and averages 69.71 per game. Needs 12 more for 500. That is inside 1.5× the average (104.56)."
     },
     {
       "id": "story-nhl-8484166-season-sog-100",
@@ -5623,6 +5829,25 @@
       "text": "Sean Couturier has 49 season shots and averages 1.23 per game. Needs 1 more for 50. That is inside 1.5× the average (1.84)."
     },
     {
+      "id": "story-nhl-8478109-season-sog-50",
+      "kind": "season",
+      "sport": "NHL",
+      "slateDate": "2026-12-29",
+      "playerId": "8478109",
+      "player": "Victor Olofsson",
+      "team": "VGK",
+      "opponent": "CHI",
+      "gameId": "2026020631",
+      "stat": "sog",
+      "statLabel": "shots",
+      "have": 47,
+      "need": 3,
+      "target": 50,
+      "average": 2.24,
+      "source": "player game log",
+      "text": "Victor Olofsson has 47 season shots and averages 2.24 per game. Needs 3 more for 50. That is inside 1.5× the average (3.36)."
+    },
+    {
       "id": "story-nhl-8484227-season-sog-100",
       "kind": "season",
       "sport": "NHL",
@@ -5696,44 +5921,6 @@
       "text": "AJ Dybantsa has 499 career points and averages 17.21 per game. Needs 1 more for 500. That is inside 1.5× the average (25.82)."
     },
     {
-      "id": "story-nba-5093267-career-steals-100",
-      "kind": "career",
-      "sport": "NBA",
-      "slateDate": "2026-12-30",
-      "playerId": "5093267",
-      "player": "Collin Murray-Boyles",
-      "team": "TOR",
-      "opponent": "WSH",
-      "gameId": "401910221",
-      "stat": "steals",
-      "statLabel": "steals",
-      "have": 98,
-      "need": 2,
-      "target": 100,
-      "average": 1.84,
-      "source": "ESPN career totals",
-      "text": "Collin Murray-Boyles has 98 career steals and averages 1.84 per game. Needs 2 more for 100. That is inside 1.5× the average (2.76)."
-    },
-    {
-      "id": "story-nba-4277813-career-steals-500",
-      "kind": "career",
-      "sport": "NBA",
-      "slateDate": "2026-12-30",
-      "playerId": "4277813",
-      "player": "Herbert Jones",
-      "team": "NO",
-      "opponent": "DET",
-      "gameId": "401910220",
-      "stat": "steals",
-      "statLabel": "steals",
-      "have": 499,
-      "need": 1,
-      "target": 500,
-      "average": 1.16,
-      "source": "ESPN career totals",
-      "text": "Herbert Jones has 499 career steals and averages 1.16 per game. Needs 1 more for 500. That is inside 1.5× the average (1.74)."
-    },
-    {
       "id": "story-nba-5144126-career-threes-100",
       "kind": "career",
       "sport": "NBA",
@@ -5779,10 +5966,10 @@
       "opponent": "WSH",
       "gameId": "401910221",
       "source": "ESPN bio",
-      "text": "Allen Graves is in a first season. ESPN lists 31 games played.",
-      "have": 31,
+      "text": "Allen Graves is in a first season. ESPN lists 32 games played.",
+      "have": 32,
       "need": 0,
-      "target": 31
+      "target": 32
     },
     {
       "id": "story-nba-5095151-debut",
@@ -5811,10 +5998,10 @@
       "opponent": "HOU",
       "gameId": "401910225",
       "source": "ESPN bio",
-      "text": "Yaxel Lendeborg is in a first season. ESPN lists 32 games played.",
-      "have": 32,
+      "text": "Yaxel Lendeborg is in a first season. ESPN lists 33 games played.",
+      "have": 33,
       "need": 0,
-      "target": 32
+      "target": 33
     },
     {
       "id": "story-nba-5160992-season-steals-25",
@@ -5874,6 +6061,25 @@
       "text": "Caleb Wilson has 23 season threes and averages 2.09 per game. Needs 2 more for 25. That is inside 1.5× the average (3.13)."
     },
     {
+      "id": "story-nba-5093267-season-steals-50",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-30",
+      "playerId": "5093267",
+      "player": "Collin Murray-Boyles",
+      "team": "TOR",
+      "opponent": "WSH",
+      "gameId": "401910221",
+      "stat": "steals",
+      "statLabel": "steals",
+      "have": 48,
+      "need": 2,
+      "target": 50,
+      "average": 1.85,
+      "source": "ESPN season totals",
+      "text": "Collin Murray-Boyles has 48 season steals and averages 1.85 per game. Needs 2 more for 50. That is inside 1.5× the average (2.78)."
+    },
+    {
       "id": "story-nba-3912848-season-points-100",
       "kind": "season",
       "sport": "NBA",
@@ -5904,12 +6110,12 @@
       "gameId": "401910223",
       "stat": "rebounds",
       "statLabel": "rebounds",
-      "have": 96,
-      "need": 4,
+      "have": 97,
+      "need": 3,
       "target": 100,
-      "average": 3.1,
+      "average": 3.03,
       "source": "ESPN season totals",
-      "text": "Devin Booker has 96 season rebounds and averages 3.1 per game. Needs 4 more for 100. That is inside 1.5× the average (4.65)."
+      "text": "Devin Booker has 97 season rebounds and averages 3.03 per game. Needs 3 more for 100. That is inside 1.5× the average (4.54)."
     },
     {
       "id": "story-nba-4395702-season-rebounds-50",
@@ -5948,25 +6154,6 @@
       "average": 0.8,
       "source": "ESPN season totals",
       "text": "Jabari Smith Jr. has 24 season blocks and averages 0.8 per game. Needs 1 more for 25. That is inside 1.5× the average (1.2)."
-    },
-    {
-      "id": "story-nba-3134908-season-blocks-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-30",
-      "playerId": "3134908",
-      "player": "Jakob Poeltl",
-      "team": "TOR",
-      "opponent": "WSH",
-      "gameId": "401910221",
-      "stat": "blocks",
-      "statLabel": "blocks",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 0.92,
-      "source": "ESPN season totals",
-      "text": "Jakob Poeltl has 24 season blocks and averages 0.92 per game. Needs 1 more for 25. That is inside 1.5× the average (1.38)."
     },
     {
       "id": "story-nba-4277961-season-blocks-10",
@@ -6140,6 +6327,25 @@
       "text": "Norman Powell has 24 season steals and averages 1.14 per game. Needs 1 more for 25. That is inside 1.5× the average (1.71)."
     },
     {
+      "id": "story-nba-4251-season-assists-100",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-30",
+      "playerId": "4251",
+      "player": "Paul George",
+      "team": "BOS",
+      "opponent": "CHI",
+      "gameId": "401910222",
+      "stat": "assists",
+      "statLabel": "assists",
+      "have": 96,
+      "need": 4,
+      "target": 100,
+      "average": 3.69,
+      "source": "ESPN season totals",
+      "text": "Paul George has 96 season assists and averages 3.69 per game. Needs 4 more for 100. That is inside 1.5× the average (5.54)."
+    },
+    {
       "id": "story-nba-4278562-season-blocks-25",
       "kind": "season",
       "sport": "NBA",
@@ -6159,6 +6365,25 @@
       "text": "Paul Reed has 24 season blocks and averages 0.92 per game. Needs 1 more for 25. That is inside 1.5× the average (1.38)."
     },
     {
+      "id": "story-nba-4395625-season-assists-100",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-30",
+      "playerId": "4395625",
+      "player": "RJ Barrett",
+      "team": "TOR",
+      "opponent": "WSH",
+      "gameId": "401910221",
+      "stat": "assists",
+      "statLabel": "assists",
+      "have": 96,
+      "need": 4,
+      "target": 100,
+      "average": 4.17,
+      "source": "ESPN season totals",
+      "text": "RJ Barrett has 96 season assists and averages 4.17 per game. Needs 4 more for 100. That is inside 1.5× the average (6.25)."
+    },
+    {
       "id": "story-nba-5175737-season-blocks-25",
       "kind": "season",
       "sport": "NBA",
@@ -6173,28 +6398,9 @@
       "have": 24,
       "need": 1,
       "target": 25,
-      "average": 0.75,
+      "average": 0.73,
       "source": "ESPN season totals",
-      "text": "Yaxel Lendeborg has 24 season blocks and averages 0.75 per game. Needs 1 more for 25. That is inside 1.5× the average (1.12)."
-    },
-    {
-      "id": "story-nba-5061589-season-blocks-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-30",
-      "playerId": "5061589",
-      "player": "Yves Missi",
-      "team": "NO",
-      "opponent": "DET",
-      "gameId": "401910220",
-      "stat": "blocks",
-      "statLabel": "blocks",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 1.14,
-      "source": "ESPN season totals",
-      "text": "Yves Missi has 24 season blocks and averages 1.14 per game. Needs 1 more for 25. That is inside 1.5× the average (1.71)."
+      "text": "Yaxel Lendeborg has 24 season blocks and averages 0.73 per game. Needs 1 more for 25. That is inside 1.5× the average (1.09)."
     },
     {
       "id": "story-nba-4871144-streak-threes-5",
@@ -6485,6 +6691,24 @@
       "text": "Saddiq Bey has 10 points in 4 straight counted games and averages 14.26 per game. One more makes it 5."
     },
     {
+      "id": "story-nba-3975-streak-points-10",
+      "kind": "streak",
+      "sport": "NBA",
+      "slateDate": "2026-12-30",
+      "playerId": "3975",
+      "player": "Stephen Curry",
+      "team": "GS",
+      "opponent": "HOU",
+      "gameId": "401910225",
+      "stat": "points",
+      "source": "player game log",
+      "have": 9,
+      "need": 1,
+      "target": 10,
+      "average": 28.42,
+      "text": "Stephen Curry has 10 points in 9 straight counted games and averages 28.42 per game. One more makes it 10."
+    },
+    {
       "id": "story-nba-5144126-streak-threes-5",
       "kind": "streak",
       "sport": "NBA",
@@ -6541,6 +6765,6 @@
       "text": "Mathew Barzal has 49 season shots and averages 2.33 per game. Needs 1 more for 50. That is inside 1.5× the average (3.5)."
     }
   ],
-  "updatedAt": "2026-12-29T10:19:00Z",
-  "updatedAtCt": "Dec 29, 4:19 AM CT"
+  "updatedAt": "2026-12-29T18:11:53Z",
+  "updatedAtCt": "Dec 29, 12:11 PM CT"
 }

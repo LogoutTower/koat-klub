@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T10:19:00Z",
-  "updatedAtCt": "Dec 29, 4:19 AM CT",
+  "updatedAt": "2026-12-29T18:11:53Z",
+  "updatedAtCt": "Dec 29, 12:11 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -13,10 +13,10 @@
           "notes": [
             {
               "id": "edge-2026-12-29|NBA|4396909|threes|OVER|1.5|main",
-              "text": "Aaron Nesmith OVER 1.5 3-Pointers. Projection 3.0, Bot 89%, L10 10/10, edge 98.",
+              "text": "Aaron Nesmith OVER 2.5 3-Pointers. Projection 3.0, Bot 89%, L10 7/10, edge 98.",
               "facts": [
                 "Bot 89%",
-                "L10 10/10",
+                "L10 7/10",
                 "edge 98"
               ],
               "pickId": "2026-12-29|NBA|4396909|threes|OVER|1.5|main",
@@ -41,10 +41,10 @@
             },
             {
               "id": "edge-2026-12-29|NBA|4592479|rebounds|OVER|4.5|main",
-              "text": "Julian Champagnie OVER 4.5 Rebounds. Projection 6.5, Bot 86%, L10 8/10, edge 90.",
+              "text": "Julian Champagnie OVER 5.5 Rebounds. Projection 6.5, Bot 86%, L10 5/10, edge 90.",
               "facts": [
                 "Bot 86%",
-                "L10 8/10",
+                "L10 5/10",
                 "edge 90"
               ],
               "pickId": "2026-12-29|NBA|4592479|rebounds|OVER|4.5|main",
@@ -55,7 +55,7 @@
             },
             {
               "id": "hot-2026-12-29|NBA|4396909|points|OVER|13.5|main",
-              "text": "Aaron Nesmith has cleared 13.5 Points in 5 straight counted games (W5). Bot 83% at that line.",
+              "text": "Aaron Nesmith has cleared 15.5 Points in 5 straight counted games (W5). Bot 83% at that line.",
               "facts": [
                 "W5",
                 "Bot 83%"
@@ -68,9 +68,9 @@
             },
             {
               "id": "hot-2026-12-29|NBA|4396909|threes|OVER|1.5|main",
-              "text": "Aaron Nesmith has cleared 1.5 3-Pointers in 10 straight counted games (W10). Bot 89% at that line.",
+              "text": "Aaron Nesmith has cleared 2.5 3-Pointers in 7 straight counted games (W7). Bot 89% at that line.",
               "facts": [
-                "W10",
+                "W7",
                 "Bot 89%"
               ],
               "pickId": "2026-12-29|NBA|4396909|threes|OVER|1.5|main",
@@ -126,11 +126,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-29|NBA|4683778|points|OVER|16.5|main",
-              "text": "MIL allows 44.3 points per game to Gs, +2.4 versus the 41.9 league average, rank 5 of the teams with 29 games. Jared McCain is a G.",
+              "text": "MIL allows 45.4 points per game to Gs, +3.4 versus the 42.0 league average, rank 5 of the teams with 29 games. Jared McCain is a G.",
               "facts": [
                 "rank 5",
-                "44.3 allowed",
-                "+2.4 vs avg"
+                "45.4 allowed",
+                "+3.4 vs avg"
               ],
               "pickId": "2026-12-29|NBA|4683778|points|OVER|16.5|main",
               "playerId": "4683778",
@@ -140,11 +140,11 @@
             },
             {
               "id": "dvp-2026-12-29|NBA|4278073|threes|UNDER|2.5|main",
-              "text": "MIL allows 6.5 3-pointers per game to Gs, +0.7 versus the 5.8 league average, rank 3 of the teams with 29 games. Shai Gilgeous-Alexander is a G.",
+              "text": "MIL allows 6.7 3-pointers per game to Gs, +0.8 versus the 5.9 league average, rank 3 of the teams with 29 games. Shai Gilgeous-Alexander is a G.",
               "facts": [
                 "rank 3",
-                "6.5 allowed",
-                "+0.7 vs avg"
+                "6.7 allowed",
+                "+0.8 vs avg"
               ],
               "pickId": "2026-12-29|NBA|4278073|threes|UNDER|2.5|main",
               "playerId": "4278073",
@@ -197,10 +197,10 @@
           "notes": [
             {
               "id": "edge-2026-12-29|NHL|8478483|assists|UNDER|1.5|main",
-              "text": "Mitch Marner UNDER 1.5 Assists. Projection 0.82, Bot 92%, L10 10/10, edge 99.",
+              "text": "Mitch Marner UNDER 0.5 Assists. Projection 0.79, Bot 93%, L10 3/10, edge 99.",
               "facts": [
-                "Bot 92%",
-                "L10 10/10",
+                "Bot 93%",
+                "L10 3/10",
                 "edge 99"
               ],
               "pickId": "2026-12-29|NHL|8478483|assists|UNDER|1.5|main",
@@ -211,10 +211,10 @@
             },
             {
               "id": "edge-2026-12-29|NHL|8475798|points|UNDER|1.5|main",
-              "text": "Mikael Granlund UNDER 1.5 Points. Projection 0.66, Bot 94%, L10 10/10, edge 98.",
+              "text": "Mikael Granlund UNDER 0.5 Points. Projection 0.66, Bot 94%, L10 6/10, edge 98.",
               "facts": [
                 "Bot 94%",
-                "L10 10/10",
+                "L10 6/10",
                 "edge 98"
               ],
               "pickId": "2026-12-29|NHL|8475798|points|UNDER|1.5|main",
@@ -224,55 +224,55 @@
               "stat": "points"
             },
             {
-              "id": "edge-2026-12-29|NHL|8484227|goals|OVER|0.5|longshot",
-              "text": "Will Smith OVER 1+ Anytime Goal. Projection 40%, Bot 40%, L10 8/10, edge 91.",
+              "id": "edge-2026-12-29|NHL|8478403|points|UNDER|1.5|main",
+              "text": "Jack Eichel UNDER 1.5 Points. Projection 0.86, Bot 85%, L10 9/10, edge 91.",
               "facts": [
-                "Bot 40%",
-                "L10 8/10",
+                "Bot 85%",
+                "L10 9/10",
                 "edge 91"
               ],
-              "pickId": "2026-12-29|NHL|8484227|goals|OVER|0.5|longshot",
-              "playerId": "8484227",
-              "gameId": "2026020632",
-              "sport": "NHL",
-              "stat": "goals"
-            },
-            {
-              "id": "hot-2026-12-29|NHL|8478483|assists|UNDER|1.5|main",
-              "text": "Mitch Marner has cleared 1.5 Assists in 12 straight counted games (W12). Bot 92% at that line.",
-              "facts": [
-                "W12",
-                "Bot 92%"
-              ],
-              "pickId": "2026-12-29|NHL|8478483|assists|UNDER|1.5|main",
-              "playerId": "8478483",
+              "pickId": "2026-12-29|NHL|8478403|points|UNDER|1.5|main",
+              "playerId": "8478403",
               "gameId": "2026020631",
-              "sport": "NHL",
-              "stat": "assists"
-            },
-            {
-              "id": "hot-2026-12-29|NHL|8475798|points|UNDER|1.5|main",
-              "text": "Mikael Granlund has cleared 1.5 Points in 10 straight counted games (W10). Bot 94% at that line.",
-              "facts": [
-                "W10",
-                "Bot 94%"
-              ],
-              "pickId": "2026-12-29|NHL|8475798|points|UNDER|1.5|main",
-              "playerId": "8475798",
-              "gameId": "2026020636",
               "sport": "NHL",
               "stat": "points"
             },
             {
               "id": "hot-2026-12-29|NHL|8478403|points|UNDER|1.5|main",
-              "text": "Jack Eichel has cleared 1.5 Points in 8 straight counted games (W8). Bot 83% at that line.",
+              "text": "Jack Eichel has cleared 1.5 Points in 8 straight counted games (W8). Bot 85% at that line.",
               "facts": [
                 "W8",
-                "Bot 83%"
+                "Bot 85%"
               ],
               "pickId": "2026-12-29|NHL|8478403|points|UNDER|1.5|main",
               "playerId": "8478403",
               "gameId": "2026020631",
+              "sport": "NHL",
+              "stat": "points"
+            },
+            {
+              "id": "hot-2026-12-29|NHL|8479343|sog|UNDER|2.5|main",
+              "text": "Clayton Keller has cleared 2.5 Shots on Goal in 7 straight counted games (W7). Bot 83% at that line.",
+              "facts": [
+                "W7",
+                "Bot 83%"
+              ],
+              "pickId": "2026-12-29|NHL|8479343|sog|UNDER|2.5|main",
+              "playerId": "8479343",
+              "gameId": "2026020634",
+              "sport": "NHL",
+              "stat": "sog"
+            },
+            {
+              "id": "hot-2026-12-29|NHL|8484227|points|OVER|0.5|main",
+              "text": "Will Smith has cleared 0.5 Points in 10 straight counted games (W10). Bot 80% at that line.",
+              "facts": [
+                "W10",
+                "Bot 80%"
+              ],
+              "pickId": "2026-12-29|NHL|8484227|points|OVER|0.5|main",
+              "playerId": "8484227",
+              "gameId": "2026020632",
               "sport": "NHL",
               "stat": "points"
             },
@@ -310,11 +310,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-29|NHL|8480018|points|OVER|1.5|longshot",
-              "text": "CBJ allows 4.61 2+ points per game to Fs, +0.8 versus the 3.81 league average, rank 3 of the teams with 36 games. Nick Suzuki is a C.",
+              "text": "CBJ allows 4.67 2+ points per game to Fs, +0.8 versus the 3.84 league average, rank 3 of the teams with 36 games. Nick Suzuki is a C.",
               "facts": [
                 "rank 3",
-                "4.61 allowed",
-                "+0.8 vs avg"
+                "4.67 allowed",
+                "+0.83 vs avg"
               ],
               "pickId": "2026-12-29|NHL|8480018|points|OVER|1.5|longshot",
               "playerId": "8480018",
@@ -330,10 +330,22 @@
           "notes": [
             {
               "id": "b2b-2026-12-29|NHL|8478483|assists|UNDER|1.5|main",
-              "text": "Mitch Marner is on a back-to-back, 0 days between games. The assists projection is 0.82 against 1.5.",
+              "text": "Mitch Marner is on a back-to-back, 0 days between games. The assists projection is 0.79 against 0.5.",
               "facts": [
                 "0 days rest",
-                "0.82"
+                "0.79"
+              ],
+              "pickId": "2026-12-29|NHL|8478483|assists|UNDER|1.5|main",
+              "playerId": "8478483",
+              "gameId": "2026020631",
+              "sport": "NHL",
+              "stat": "assists"
+            },
+            {
+              "id": "l10-2026-12-29|NHL|8478483|assists|UNDER|1.5|main",
+              "text": "Mitch Marner UNDER 0.5 Assists is 3/10 over the last 10 counted games.",
+              "facts": [
+                "L10 3/10"
               ],
               "pickId": "2026-12-29|NHL|8478483|assists|UNDER|1.5|main",
               "playerId": "8478483",
@@ -343,10 +355,10 @@
             },
             {
               "id": "b2b-2026-12-29|NHL|8478403|points|UNDER|1.5|main",
-              "text": "Jack Eichel is on a back-to-back, 0 days between games. The points projection is 0.89 against 1.5.",
+              "text": "Jack Eichel is on a back-to-back, 0 days between games. The points projection is 0.86 against 1.5.",
               "facts": [
                 "0 days rest",
-                "0.89"
+                "0.86"
               ],
               "pickId": "2026-12-29|NHL|8478403|points|UNDER|1.5|main",
               "playerId": "8478403",
@@ -421,9 +433,9 @@
             },
             {
               "id": "edge-2026-12-25|NFL|4430878|anytime_td|OVER|0.5|longshot",
-              "text": "Jaxon Smith-Njigba OVER Yes Anytime TD. Projection 67%, Bot 67%, L10 7/10, edge 90.",
+              "text": "Jaxon Smith-Njigba OVER Yes Anytime TD. Projection 66%, Bot 66%, L10 7/10, edge 90.",
               "facts": [
-                "Bot 67%",
+                "Bot 66%",
                 "L10 7/10",
                 "edge 90"
               ],
@@ -474,6 +486,19 @@
               "storyId": "story-nfl-3068267-career-receptions-500"
             },
             {
+              "id": "story-story-nfl-4430807-career-receptions-250",
+              "text": "Bijan Robinson has 247 career receptions and averages 3.5 per game. Needs 3 more for 250. That is inside 1.5× the average (5.25).",
+              "facts": [
+                "ESPN season rows summed"
+              ],
+              "pickId": null,
+              "playerId": "4430807",
+              "gameId": "401873146",
+              "sport": "NFL",
+              "stat": "receptions",
+              "storyId": "story-nfl-4430807-career-receptions-250"
+            },
+            {
               "id": "story-story-nfl-4432665-career-receptions-250",
               "text": "Brock Bowers has 247 career receptions and averages 6.45 per game. Needs 3 more for 250. That is inside 1.5× the average (9.68).",
               "facts": [
@@ -487,30 +512,17 @@
               "storyId": "story-nfl-4432665-career-receptions-250"
             },
             {
-              "id": "story-story-nfl-2577417-career-pass_yds-40000",
-              "text": "Dak Prescott has 39,990 career passing yards and averages 266.73 per game. Needs 10 more for 40,000. That is inside 1.5× the average (400.1).",
+              "id": "story-story-nfl-4871023-career-rec_yds-1000",
+              "text": "Carnell Tate has 932 career receiving yards and averages 77.67 per game. Needs 68 more for 1,000. That is inside 1.5× the average (116.5).",
               "facts": [
                 "ESPN season rows summed"
               ],
               "pickId": null,
-              "playerId": "2577417",
-              "gameId": "401873154",
+              "playerId": "4871023",
+              "gameId": "401873152",
               "sport": "NFL",
-              "stat": "pass_yds",
-              "storyId": "story-nfl-2577417-career-pass_yds-40000"
-            },
-            {
-              "id": "story-story-nfl-3915511-career-rush_yds-1000",
-              "text": "Joe Burrow has 993 career rushing yards and averages 9.73 per game. Needs 7 more for 1,000. That is inside 1.5× the average (14.6).",
-              "facts": [
-                "ESPN season rows summed"
-              ],
-              "pickId": null,
-              "playerId": "3915511",
-              "gameId": "401873145",
-              "sport": "NFL",
-              "stat": "rush_yds",
-              "storyId": "story-nfl-3915511-career-rush_yds-1000"
+              "stat": "rec_yds",
+              "storyId": "story-nfl-4871023-career-rec_yds-1000"
             }
           ]
         },
@@ -520,11 +532,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-26|NFL|14880|pass_tds|UNDER|2.5|main",
-              "text": "WSH allows 1.9 passing tds per game to QBs, +0.4 versus the 1.5 league average, rank 4 of the teams with 12 games. Kirk Cousins is a QB.",
+              "text": "WSH allows 2.0 passing tds per game to QBs, +0.5 versus the 1.5 league average, rank 3 of the teams with 12 games. Kirk Cousins is a QB.",
               "facts": [
-                "rank 4",
-                "1.9 allowed",
-                "+0.4 vs avg"
+                "rank 3",
+                "2.0 allowed",
+                "+0.5 vs avg"
               ],
               "pickId": "2026-12-26|NFL|14880|pass_tds|UNDER|2.5|main",
               "playerId": "14880",
@@ -547,30 +559,31 @@
               "stat": "pass_tds"
             },
             {
-              "id": "usage-2026-12-27|NFL|4688380|pass_yds|OVER|225.5|main",
-              "text": "Carnell Tate listed out for TEN. Their combined season rate on the absence model is 77.7 points per game. Cam Ward OVER 225.5 Passing Yards is on the board.",
+              "id": "dvp-2026-12-25|NFL|4259545|rush_yds|UNDER|60.5|main",
+              "text": "GB allows 105.4 rushing yards per game to RBs, +18.9 versus the 86.5 league average, rank 4 of the teams with 14 games. D'Andre Swift is a RB.",
               "facts": [
-                "77.7 ppg out",
-                "Carnell Tate"
+                "rank 4",
+                "105.4 allowed",
+                "+18.9 vs avg"
               ],
-              "pickId": "2026-12-27|NFL|4688380|pass_yds|OVER|225.5|main",
-              "playerId": "4688380",
-              "gameId": "401873152",
+              "pickId": "2026-12-25|NFL|4259545|rush_yds|UNDER|60.5|main",
+              "playerId": "4259545",
+              "gameId": "401873141",
               "sport": "NFL",
-              "stat": "pass_yds"
+              "stat": "rush_yds"
             },
             {
-              "id": "usage-2026-12-24|NFL|3117256|receptions|UNDER|3.5|main",
-              "text": "Tank Dell, Marlin Klein listed out for HOU. Their combined season rate on the absence model is 48.1 points per game. Dalton Schultz UNDER 3.5 Receptions is on the board.",
+              "id": "usage-2026-12-27|NFL|4240391|pass_tds|OVER|0.5|main",
+              "text": "Drake Maye listed out for NE. Their combined season rate on the absence model is 233.0 points per game. Tommy DeVito OVER 0.5 Passing TDs is on the board.",
               "facts": [
-                "48.1 ppg out",
-                "Tank Dell, Marlin Klein"
+                "233.0 ppg out",
+                "Drake Maye"
               ],
-              "pickId": "2026-12-24|NFL|3117256|receptions|UNDER|3.5|main",
-              "playerId": "3117256",
-              "gameId": "401873140",
+              "pickId": "2026-12-27|NFL|4240391|pass_tds|OVER|0.5|main",
+              "playerId": "4240391",
+              "gameId": "401873151",
               "sport": "NFL",
-              "stat": "receptions"
+              "stat": "pass_tds"
             },
             {
               "id": "pace-401873142",
@@ -965,6 +978,20 @@
           "title": "Weaknesses to attack",
           "notes": [
             {
+              "id": "dvp-2026-12-30|NBA|3908845|points|OVER|12.5|main",
+              "text": "NO allows 37.2 points per game to Fs, +2.7 versus the 34.5 league average, rank 5 of the teams with 31 games. John Collins is a F.",
+              "facts": [
+                "rank 5",
+                "37.2 allowed",
+                "+2.7 vs avg"
+              ],
+              "pickId": "2026-12-30|NBA|3908845|points|OVER|12.5|main",
+              "playerId": "3908845",
+              "gameId": "401910220",
+              "sport": "NBA",
+              "stat": "points"
+            },
+            {
               "id": "usage-2026-12-30|NBA|5093267|points|OVER|11.5|main",
               "text": "Scottie Barnes listed out for TOR. Their combined season rate on the absence model is 28.1 points per game. Collin Murray-Boyles OVER 11.5 Points is on the board.",
               "facts": [
@@ -1148,11 +1175,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-30|NHL|8474586|points|OVER|0.5|main",
-              "text": "VAN allows 5.53 points per game to Fs, +1.7 versus the 3.81 league average, rank 1 of the teams with 38 games. Jordan Eberle is a R.",
+              "text": "VAN allows 5.61 points per game to Fs, +1.8 versus the 3.84 league average, rank 1 of the teams with 38 games. Jordan Eberle is a R.",
               "facts": [
                 "rank 1",
-                "5.53 allowed",
-                "+1.72 vs avg"
+                "5.61 allowed",
+                "+1.77 vs avg"
               ],
               "pickId": "2026-12-30|NHL|8474586|points|OVER|0.5|main",
               "playerId": "8474586",
@@ -1162,11 +1189,11 @@
             },
             {
               "id": "dvp-2026-12-30|NHL|8481656|sog|OVER|1.5|main",
-              "text": "NYI allows 12.5 shots on goal per game to Fs, +1.6 versus the 10.9 league average, rank 2 of the teams with 36 games. Aliaksei Protas is a L.",
+              "text": "NYI allows 12.7 shots on goal per game to Fs, +1.8 versus the 10.9 league average, rank 1 of the teams with 36 games. Aliaksei Protas is a L.",
               "facts": [
-                "rank 2",
-                "12.5 allowed",
-                "+1.6 vs avg"
+                "rank 1",
+                "12.7 allowed",
+                "+1.8 vs avg"
               ],
               "pickId": "2026-12-30|NHL|8481656|sog|OVER|1.5|main",
               "playerId": "8481656",
