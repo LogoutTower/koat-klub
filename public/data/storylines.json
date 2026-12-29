@@ -2,6 +2,20 @@
   "method": "Season marks are 10, 25, 50, and 100. Career marks are 100, 250, 500, 1,000, 5,000, 10,000, and 20,000. NFL uses round yard and score marks from the ESPN season row, and a career total only as the sum of the season rows ESPN listed. A mark is listed only when the gap is at most 1.5 times the per-game average from the same source. Birthdays use an unambiguous ESPN date. Injury notes come from the saved news file.",
   "items": [
     {
+      "id": "story-cfb-5121169-return",
+      "kind": "return",
+      "sport": "CFB",
+      "slateDate": "2026-12-29",
+      "playerId": "5121169",
+      "player": "Darian Mensah",
+      "team": "MIA",
+      "opponent": "UTAH",
+      "gameId": "401874299",
+      "url": "https://www.espn.com/college-football/story/_/id/50913354/miami-qb-darian-mensah-undecided-5th-season-vs-nfl-draft",
+      "source": "ESPN",
+      "text": "ESPN headline: Miami QB Darian Mensah, a projected top-10 pick, weighing 5th season vs. NFL draft"
+    },
+    {
       "id": "story-cfb-5132812-season-pass_yds-2000",
       "kind": "season",
       "sport": "CFB",
@@ -3120,6 +3134,24 @@
       "text": "Brandon Ingram has a three in 4 straight counted games and averages 1.36 per game. One more makes it 5."
     },
     {
+      "id": "story-nba-2490149-streak-threes-5",
+      "kind": "streak",
+      "sport": "NBA",
+      "slateDate": "2026-12-29",
+      "playerId": "2490149",
+      "player": "CJ McCollum",
+      "team": "ATL",
+      "opponent": "CHI",
+      "gameId": "401910211",
+      "stat": "threes",
+      "source": "player game log",
+      "have": 4,
+      "need": 1,
+      "target": 5,
+      "average": 1.79,
+      "text": "CJ McCollum has a three in 4 straight counted games and averages 1.79 per game. One more makes it 5."
+    },
+    {
       "id": "story-nba-3138160-streak-threes-5",
       "kind": "streak",
       "sport": "NBA",
@@ -3172,24 +3204,6 @@
       "target": 5,
       "average": 1.88,
       "text": "Devin Vassell has a three in 4 straight counted games and averages 1.88 per game. One more makes it 5."
-    },
-    {
-      "id": "story-nba-3917376-streak-points-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-29",
-      "playerId": "3917376",
-      "player": "Jaylen Brown",
-      "team": "PHI",
-      "opponent": "SAC",
-      "gameId": "401910218",
-      "stat": "points",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 19.86,
-      "text": "Jaylen Brown has 10 points in 4 straight counted games and averages 19.86 per game. One more makes it 5."
     },
     {
       "id": "story-nba-3995-streak-points-5",
@@ -4708,25 +4722,6 @@
       "text": "Harold Fannin Jr. has 73 season receptions and averages 4.87 per game. Needs 2 more for 75. That is inside 1.5× the average (7.3)."
     },
     {
-      "id": "story-nfl-4433970-season-pass_tds-10",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2026-12-29",
-      "playerId": "4433970",
-      "player": "J.J. McCarthy",
-      "team": "NYG",
-      "opponent": "DET",
-      "gameId": "401873155",
-      "stat": "pass_tds",
-      "statLabel": "passing touchdowns",
-      "have": 9,
-      "need": 1,
-      "target": 10,
-      "average": 0.82,
-      "source": "ESPN season totals",
-      "text": "J.J. McCarthy has 9 season passing touchdowns and averages 0.82 per game. Needs 1 more for 10. That is inside 1.5× the average (1.23)."
-    },
-    {
       "id": "story-nfl-4870847-season-receptions-25",
       "kind": "season",
       "sport": "NFL",
@@ -5677,25 +5672,6 @@
       "text": "Jackson Blake has 98 season shots and averages 2.58 per game. Needs 2 more for 100. That is inside 1.5× the average (3.87)."
     },
     {
-      "id": "story-nhl-8482684-season-sog-100",
-      "kind": "season",
-      "sport": "NHL",
-      "slateDate": "2026-12-29",
-      "playerId": "8482684",
-      "player": "Luke Hughes",
-      "team": "NJD",
-      "opponent": "UTA",
-      "gameId": "2026020634",
-      "stat": "sog",
-      "statLabel": "shots",
-      "have": 97,
-      "need": 3,
-      "target": 100,
-      "average": 2.42,
-      "source": "player game log",
-      "text": "Luke Hughes has 97 season shots and averages 2.42 per game. Needs 3 more for 100. That is inside 1.5× the average (3.63)."
-    },
-    {
       "id": "story-nhl-8478020-season-sog-50",
       "kind": "season",
       "sport": "NHL",
@@ -6511,24 +6487,6 @@
       "text": "Jaxson Hayes has 10 points in 4 straight counted games and averages 9.86 per game. One more makes it 5."
     },
     {
-      "id": "story-nba-3917376-streak-points-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-30",
-      "playerId": "3917376",
-      "player": "Jaylen Brown",
-      "team": "PHI",
-      "opponent": "PHX",
-      "gameId": "401910223",
-      "stat": "points",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 19.86,
-      "text": "Jaylen Brown has 10 points in 4 straight counted games and averages 19.86 per game. One more makes it 5."
-    },
-    {
       "id": "story-nba-2581018-streak-threes-5",
       "kind": "streak",
       "sport": "NBA",
@@ -6765,6 +6723,6 @@
       "text": "Mathew Barzal has 49 season shots and averages 2.33 per game. Needs 1 more for 50. That is inside 1.5× the average (3.5)."
     }
   ],
-  "updatedAt": "2026-12-29T18:11:53Z",
-  "updatedAtCt": "Dec 29, 12:11 PM CT"
+  "updatedAt": "2026-12-29T23:49:45Z",
+  "updatedAtCt": "Dec 29, 5:49 PM CT"
 }
