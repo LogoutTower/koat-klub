@@ -2440,25 +2440,6 @@
       "target": 32
     },
     {
-      "id": "story-nba-4592492-season-assists-100",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-28",
-      "playerId": "4592492",
-      "player": "Bones Hyland",
-      "team": "MIN",
-      "opponent": "DEN",
-      "gameId": "401910210",
-      "stat": "assists",
-      "statLabel": "assists",
-      "have": 99,
-      "need": 1,
-      "target": 100,
-      "average": 3.41,
-      "source": "ESPN season totals",
-      "text": "Bones Hyland has 99 season assists and averages 3.41 per game. Needs 1 more for 100. That is inside 1.5× the average (5.12)."
-    },
-    {
       "id": "story-nba-3136193-season-rebounds-100",
       "kind": "season",
       "sport": "NBA",
@@ -4873,44 +4854,6 @@
       "text": "Brock Faber has 48 season shots and averages 2.53 per game. Needs 2 more for 50. That is inside 1.5× the average (3.79)."
     },
     {
-      "id": "story-nhl-8482149-season-sog-100",
-      "kind": "season",
-      "sport": "NHL",
-      "slateDate": "2026-12-28",
-      "playerId": "8482149",
-      "player": "Cole Perfetti",
-      "team": "WPG",
-      "opponent": "SJS",
-      "gameId": "2026020624",
-      "stat": "sog",
-      "statLabel": "shots",
-      "have": 99,
-      "need": 1,
-      "target": 100,
-      "average": 2.48,
-      "source": "player game log",
-      "text": "Cole Perfetti has 99 season shots and averages 2.48 per game. Needs 1 more for 100. That is inside 1.5× the average (3.72)."
-    },
-    {
-      "id": "story-nhl-8477404-season-sog-100",
-      "kind": "season",
-      "sport": "NHL",
-      "slateDate": "2026-12-28",
-      "playerId": "8477404",
-      "player": "Jake Guentzel",
-      "team": "TBL",
-      "opponent": "CAR",
-      "gameId": "2026020623",
-      "stat": "sog",
-      "statLabel": "shots",
-      "have": 99,
-      "need": 1,
-      "target": 100,
-      "average": 2.61,
-      "source": "player game log",
-      "text": "Jake Guentzel has 99 season shots and averages 2.61 per game. Needs 1 more for 100. That is inside 1.5× the average (3.92)."
-    },
-    {
       "id": "story-nhl-8483468-season-sog-50",
       "kind": "season",
       "sport": "NHL",
@@ -6165,24 +6108,6 @@
       "text": "Kentavious Caldwell-Pope has a three in 4 straight counted games and averages 1.34 per game. One more makes it 5."
     },
     {
-      "id": "story-nba-3134907-streak-threes-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-29",
-      "playerId": "3134907",
-      "player": "Kyle Kuzma",
-      "team": "MIL",
-      "opponent": "OKC",
-      "gameId": "401910216",
-      "stat": "threes",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 1.69,
-      "text": "Kyle Kuzma has a three in 4 straight counted games and averages 1.69 per game. One more makes it 5."
-    },
-    {
       "id": "story-nba-4711294-streak-points-10",
       "kind": "streak",
       "sport": "NBA",
@@ -6369,25 +6294,6 @@
       "text": "Dylan Guenther has 24 season points and averages 0.71 per game. Needs 1 more for 25. That is inside 1.5× the average (1.06)."
     },
     {
-      "id": "story-nhl-8477404-season-sog-100",
-      "kind": "season",
-      "sport": "NHL",
-      "slateDate": "2026-12-29",
-      "playerId": "8477404",
-      "player": "Jake Guentzel",
-      "team": "TBL",
-      "opponent": "NSH",
-      "gameId": "2026020628",
-      "stat": "sog",
-      "statLabel": "shots",
-      "have": 99,
-      "need": 1,
-      "target": 100,
-      "average": 2.61,
-      "source": "player game log",
-      "text": "Jake Guentzel has 99 season shots and averages 2.61 per game. Needs 1 more for 100. That is inside 1.5× the average (3.92)."
-    },
-    {
       "id": "story-nhl-8482078-season-sog-100",
       "kind": "season",
       "sport": "NHL",
@@ -6516,9 +6422,9 @@
       "have": 24,
       "need": 1,
       "target": 25,
-      "average": 0.92,
+      "average": 0.89,
       "source": "player game log",
-      "text": "Parker Wotherspoon has 24 season shots and averages 0.92 per game. Needs 1 more for 25. That is inside 1.5× the average (1.38)."
+      "text": "Parker Wotherspoon has 24 season shots and averages 0.89 per game. Needs 1 more for 25. That is inside 1.5× the average (1.33)."
     },
     {
       "id": "story-nhl-8476461-season-sog-50",
@@ -6597,6 +6503,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2026-12-28T19:39:09Z",
-  "updatedAtCt": "Dec 28, 1:39 PM CT"
+  "updatedAt": "2026-12-29T02:43:07Z",
+  "updatedAtCt": "Dec 28, 8:43 PM CT"
 }

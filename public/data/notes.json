@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T19:39:09Z",
-  "updatedAtCt": "Dec 28, 1:39 PM CT",
+  "updatedAt": "2026-12-29T02:43:07Z",
+  "updatedAtCt": "Dec 28, 8:43 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -126,11 +126,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-28|NBA|5093267|points|OVER|11.5|main",
-              "text": "NO allows 39.5 points per game to Fs, +3.6 versus the 35.9 league average, rank 3 of the teams with 27 games. Collin Murray-Boyles is a F.",
+              "text": "NO allows 37.8 points per game to Fs, +3.4 versus the 34.4 league average, rank 4 of the teams with 27 games. Collin Murray-Boyles is a F.",
               "facts": [
-                "rank 3",
-                "39.5 allowed",
-                "+3.6 vs avg"
+                "rank 4",
+                "37.8 allowed",
+                "+3.4 vs avg"
               ],
               "pickId": "2026-12-28|NBA|5093267|points|OVER|11.5|main",
               "playerId": "5093267",
@@ -235,34 +235,6 @@
           "title": "Highlights",
           "notes": [
             {
-              "id": "edge-2026-12-28|NHL|8486103|points|OVER|0.5|main",
-              "text": "Ivar Stenberg OVER 0.5 Points. Projection 1.34, Bot 94%, L10 10/10, edge 98.",
-              "facts": [
-                "Bot 94%",
-                "L10 10/10",
-                "edge 98"
-              ],
-              "pickId": "2026-12-28|NHL|8486103|points|OVER|0.5|main",
-              "playerId": "8486103",
-              "gameId": "2026020624",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
-              "id": "edge-2026-12-28|NHL|8476460|points|UNDER|1.5|main",
-              "text": "Mark Scheifele UNDER 1.5 Points. Projection 0.73, Bot 89%, L10 9/10, edge 96.",
-              "facts": [
-                "Bot 89%",
-                "L10 9/10",
-                "edge 96"
-              ],
-              "pickId": "2026-12-28|NHL|8476460|points|UNDER|1.5|main",
-              "playerId": "8476460",
-              "gameId": "2026020624",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
               "id": "edge-2026-12-28|NHL|8480839|points|OVER|0.5|main",
               "text": "Rasmus Dahlin OVER 0.5 Points. Projection 1.58, Bot 90%, L10 9/10, edge 95.",
               "facts": [
@@ -277,30 +249,32 @@
               "stat": "points"
             },
             {
-              "id": "hot-2026-12-28|NHL|8486103|points|OVER|0.5|main",
-              "text": "Ivar Stenberg has cleared 0.5 Points in 13 straight counted games (W13). Bot 94% at that line.",
+              "id": "edge-2026-12-28|NHL|8478403|points|UNDER|1.5|main",
+              "text": "Jack Eichel UNDER 1.5 Points. Projection 0.71, Bot 89%, L10 9/10, edge 95.",
               "facts": [
-                "W13",
-                "Bot 94%"
+                "Bot 89%",
+                "L10 9/10",
+                "edge 95"
               ],
-              "pickId": "2026-12-28|NHL|8486103|points|OVER|0.5|main",
-              "playerId": "8486103",
-              "gameId": "2026020624",
+              "pickId": "2026-12-28|NHL|8478403|points|UNDER|1.5|main",
+              "playerId": "8478403",
+              "gameId": "2026020619",
               "sport": "NHL",
               "stat": "points"
             },
             {
-              "id": "hot-2026-12-28|NHL|8476460|points|UNDER|1.5|main",
-              "text": "Mark Scheifele has cleared 1.5 Points in 7 straight counted games (W7). Bot 89% at that line.",
+              "id": "edge-2026-12-28|NHL|8477933|goals|OVER|0.5|longshot",
+              "text": "Sam Reinhart OVER 1+ Anytime Goal. Projection 46%, Bot 46%, L10 6/10, edge 86.",
               "facts": [
-                "W7",
-                "Bot 89%"
+                "Bot 46%",
+                "L10 6/10",
+                "edge 86"
               ],
-              "pickId": "2026-12-28|NHL|8476460|points|UNDER|1.5|main",
-              "playerId": "8476460",
-              "gameId": "2026020624",
+              "pickId": "2026-12-28|NHL|8477933|goals|OVER|0.5|longshot",
+              "playerId": "8477933",
+              "gameId": "2026020621",
               "sport": "NHL",
-              "stat": "points"
+              "stat": "goals"
             },
             {
               "id": "hot-2026-12-28|NHL|8480839|points|OVER|0.5|main",
@@ -311,6 +285,32 @@
               ],
               "pickId": "2026-12-28|NHL|8480839|points|OVER|0.5|main",
               "playerId": "8480839",
+              "gameId": "2026020620",
+              "sport": "NHL",
+              "stat": "points"
+            },
+            {
+              "id": "hot-2026-12-28|NHL|8478403|points|UNDER|1.5|main",
+              "text": "Jack Eichel has cleared 1.5 Points in 7 straight counted games (W7). Bot 89% at that line.",
+              "facts": [
+                "W7",
+                "Bot 89%"
+              ],
+              "pickId": "2026-12-28|NHL|8478403|points|UNDER|1.5|main",
+              "playerId": "8478403",
+              "gameId": "2026020619",
+              "sport": "NHL",
+              "stat": "points"
+            },
+            {
+              "id": "hot-2026-12-28|NHL|8477946|points|OVER|0.5|main",
+              "text": "Dylan Larkin has cleared 0.5 Points in 8 straight counted games (W8). Bot 83% at that line.",
+              "facts": [
+                "W8",
+                "Bot 83%"
+              ],
+              "pickId": "2026-12-28|NHL|8477946|points|OVER|0.5|main",
+              "playerId": "8477946",
               "gameId": "2026020620",
               "sport": "NHL",
               "stat": "points"
@@ -329,17 +329,17 @@
               "storyId": "story-nhl-8482122-season-sog-50"
             },
             {
-              "id": "story-story-nhl-8482149-season-sog-100",
-              "text": "Cole Perfetti has 99 season shots and averages 2.48 per game. Needs 1 more for 100. That is inside 1.5× the average (3.72).",
+              "id": "story-story-nhl-8483468-season-sog-50",
+              "text": "Jiri Kulich has 49 season shots and averages 1.75 per game. Needs 1 more for 50. That is inside 1.5× the average (2.62).",
               "facts": [
                 "player game log"
               ],
               "pickId": null,
-              "playerId": "8482149",
-              "gameId": "2026020624",
+              "playerId": "8483468",
+              "gameId": "2026020620",
               "sport": "NHL",
               "stat": "sog",
-              "storyId": "story-nhl-8482149-season-sog-100"
+              "storyId": "story-nhl-8483468-season-sog-50"
             }
           ]
         },
@@ -348,40 +348,12 @@
           "title": "Weaknesses to attack",
           "notes": [
             {
-              "id": "dvp-2026-12-28|NHL|8476460|points|UNDER|1.5|main",
-              "text": "SJS allows 4.76 points per game to Fs, +0.8 versus the 3.98 league average, rank 2 of the teams with 37 games. Mark Scheifele is a C.",
-              "facts": [
-                "rank 2",
-                "4.76 allowed",
-                "+0.78 vs avg"
-              ],
-              "pickId": "2026-12-28|NHL|8476460|points|UNDER|1.5|main",
-              "playerId": "8476460",
-              "gameId": "2026020624",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
-              "id": "dvp-2026-12-28|NHL|8477960|sog|OVER|3.5|main",
-              "text": "VAN allows 12.5 shots on goal per game to Fs, +1.1 versus the 11.4 league average, rank 3 of the teams with 38 games. Adrian Kempe is a R.",
-              "facts": [
-                "rank 3",
-                "12.5 allowed",
-                "+1.1 vs avg"
-              ],
-              "pickId": "2026-12-28|NHL|8477960|sog|OVER|3.5|main",
-              "playerId": "8477960",
-              "gameId": "2026020625",
-              "sport": "NHL",
-              "stat": "sog"
-            },
-            {
               "id": "dvp-2026-12-28|NHL|8478550|points|OVER|1.5|longshot",
-              "text": "VAN allows 5.82 2+ points per game to Fs, +1.8 versus the 3.98 league average, rank 1 of the teams with 38 games. Artemi Panarin is a L.",
+              "text": "VAN allows 5.7 2+ points per game to Fs, +1.8 versus the 3.93 league average, rank 1 of the teams with 37 games. Artemi Panarin is a L.",
               "facts": [
                 "rank 1",
-                "5.82 allowed",
-                "+1.84 vs avg"
+                "5.7 allowed",
+                "+1.77 vs avg"
               ],
               "pickId": "2026-12-28|NHL|8478550|points|OVER|1.5|longshot",
               "playerId": "8478550",
@@ -391,11 +363,11 @@
             },
             {
               "id": "dvp-2026-12-28|NHL|8477960|points|OVER|1.5|longshot",
-              "text": "VAN allows 5.82 2+ points per game to Fs, +1.8 versus the 3.98 league average, rank 1 of the teams with 38 games. Adrian Kempe is a R.",
+              "text": "VAN allows 5.7 2+ points per game to Fs, +1.8 versus the 3.93 league average, rank 1 of the teams with 37 games. Adrian Kempe is a R.",
               "facts": [
                 "rank 1",
-                "5.82 allowed",
-                "+1.84 vs avg"
+                "5.7 allowed",
+                "+1.77 vs avg"
               ],
               "pickId": "2026-12-28|NHL|8477960|points|OVER|1.5|longshot",
               "playerId": "8477960",
@@ -415,6 +387,19 @@
               "gameId": "2026020619",
               "sport": "NHL",
               "stat": "points"
+            },
+            {
+              "id": "usage-2026-12-28|NHL|8476881|sog|UNDER|2.5|main",
+              "text": "Victor Olofsson listed out for VGK. Their combined season rate on the absence model is 0.9 points per game. Tomas Hertl UNDER 2.5 Shots on Goal is on the board.",
+              "facts": [
+                "0.9 ppg out",
+                "Victor Olofsson"
+              ],
+              "pickId": "2026-12-28|NHL|8476881|sog|UNDER|2.5|main",
+              "playerId": "8476881",
+              "gameId": "2026020619",
+              "sport": "NHL",
+              "stat": "sog"
             }
           ]
         },
@@ -424,10 +409,10 @@
           "notes": [
             {
               "id": "b2b-2026-12-28|NHL|8481617|sog|OVER|1.5|main",
-              "text": "Vasily Podkolzin is on a back-to-back, 0 days between games. The shots on goal projection is 2.2 against 1.5.",
+              "text": "Vasily Podkolzin is on a back-to-back, 0 days between games. The shots on goal projection is 2.3 against 1.5.",
               "facts": [
                 "0 days rest",
-                "2.2"
+                "2.3"
               ],
               "pickId": "2026-12-28|NHL|8481617|sog|OVER|1.5|main",
               "playerId": "8481617",
@@ -601,11 +586,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-26|NFL|14880|pass_tds|UNDER|2.5|main",
-              "text": "WSH allows 1.8 passing tds per game to QBs, +0.3 versus the 1.5 league average, rank 4 of the teams with 13 games. Kirk Cousins is a QB.",
+              "text": "WSH allows 1.9 passing tds per game to QBs, +0.4 versus the 1.5 league average, rank 4 of the teams with 12 games. Kirk Cousins is a QB.",
               "facts": [
                 "rank 4",
-                "1.8 allowed",
-                "+0.3 vs avg"
+                "1.9 allowed",
+                "+0.4 vs avg"
               ],
               "pickId": "2026-12-26|NFL|14880|pass_tds|UNDER|2.5|main",
               "playerId": "14880",
@@ -615,11 +600,11 @@
             },
             {
               "id": "dvp-2026-12-28|NFL|4433970|pass_tds|OVER|0.5|main",
-              "text": "DET allows 2.0 passing tds per game to QBs, +0.5 versus the 1.5 league average, rank 2 of the teams with 13 games. J.J. McCarthy is a QB.",
+              "text": "DET allows 2.2 passing tds per game to QBs, +0.7 versus the 1.5 league average, rank 1 of the teams with 12 games. J.J. McCarthy is a QB.",
               "facts": [
-                "rank 2",
-                "2.0 allowed",
-                "+0.5 vs avg"
+                "rank 1",
+                "2.2 allowed",
+                "+0.7 vs avg"
               ],
               "pickId": "2026-12-28|NFL|4433970|pass_tds|OVER|0.5|main",
               "playerId": "4433970",
@@ -641,17 +626,17 @@
               "stat": "pass_yds"
             },
             {
-              "id": "usage-2026-12-25|NFL|4430878|anytime_td|OVER|0.5|longshot",
-              "text": "Zach Charbonnet, Irv Charles listed out for SEA. Their combined season rate on the absence model is 80.0 points per game. Jaxon Smith-Njigba OVER Yes Anytime TD is on the board.",
+              "id": "usage-2026-12-24|NFL|3117256|receptions|UNDER|3.5|main",
+              "text": "Tank Dell, Marlin Klein listed out for HOU. Their combined season rate on the absence model is 48.1 points per game. Dalton Schultz UNDER 3.5 Receptions is on the board.",
               "facts": [
-                "80.0 ppg out",
-                "Zach Charbonnet, Irv Charles"
+                "48.1 ppg out",
+                "Tank Dell, Marlin Klein"
               ],
-              "pickId": "2026-12-25|NFL|4430878|anytime_td|OVER|0.5|longshot",
-              "playerId": "4430878",
-              "gameId": "401873143",
+              "pickId": "2026-12-24|NFL|3117256|receptions|UNDER|3.5|main",
+              "playerId": "3117256",
+              "gameId": "401873140",
               "sport": "NFL",
-              "stat": "anytime_td"
+              "stat": "receptions"
             },
             {
               "id": "pace-401873142",
@@ -1047,11 +1032,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-29|NBA|4431736|points|OVER|13.5|main",
-              "text": "BKN allows 38.8 points per game to Fs, +2.9 versus the 35.9 league average, rank 5 of the teams with 24 games. Toumani Camara is a F.",
+              "text": "BKN allows 37.7 points per game to Fs, +3.3 versus the 34.4 league average, rank 5 of the teams with 24 games. Toumani Camara is a F.",
               "facts": [
                 "rank 5",
-                "38.8 allowed",
-                "+2.9 vs avg"
+                "37.7 allowed",
+                "+3.3 vs avg"
               ],
               "pickId": "2026-12-29|NBA|4431736|points|OVER|13.5|main",
               "playerId": "4431736",
@@ -1060,26 +1045,12 @@
               "stat": "points"
             },
             {
-              "id": "dvp-2026-12-29|NBA|5041935|rebounds|UNDER|8.5|main",
-              "text": "SA allows 16.2 rebounds per game to Fs, +2.0 versus the 14.2 league average, rank 3 of the teams with 28 games. Cameron Boozer is a F.",
-              "facts": [
-                "rank 3",
-                "16.2 allowed",
-                "+2.0 vs avg"
-              ],
-              "pickId": "2026-12-29|NBA|5041935|rebounds|UNDER|8.5|main",
-              "playerId": "5041935",
-              "gameId": "401910215",
-              "sport": "NBA",
-              "stat": "rebounds"
-            },
-            {
               "id": "dvp-2026-12-29|NBA|4278073|threes|UNDER|2.5|main",
-              "text": "MIL allows 7.0 3-pointers per game to Gs, +0.9 versus the 6.1 league average, rank 2 of the teams with 27 games. Shai Gilgeous-Alexander is a G.",
+              "text": "MIL allows 6.7 3-pointers per game to Gs, +0.8 versus the 5.9 league average, rank 2 of the teams with 27 games. Shai Gilgeous-Alexander is a G.",
               "facts": [
                 "rank 2",
-                "7.0 allowed",
-                "+0.9 vs avg"
+                "6.7 allowed",
+                "+0.8 vs avg"
               ],
               "pickId": "2026-12-29|NBA|4278073|threes|UNDER|2.5|main",
               "playerId": "4278073",
@@ -1158,9 +1129,9 @@
           "notes": [
             {
               "id": "edge-2026-12-29|NHL|8478483|assists|UNDER|1.5|main",
-              "text": "Mitch Marner UNDER 1.5 Assists. Projection 0.92, Bot 89%, L10 10/10, edge 99.",
+              "text": "Mitch Marner UNDER 1.5 Assists. Projection 0.82, Bot 92%, L10 10/10, edge 99.",
               "facts": [
-                "Bot 89%",
+                "Bot 92%",
                 "L10 10/10",
                 "edge 99"
               ],
@@ -1200,10 +1171,10 @@
             },
             {
               "id": "hot-2026-12-29|NHL|8478483|assists|UNDER|1.5|main",
-              "text": "Mitch Marner has cleared 1.5 Assists in 11 straight counted games (W11). Bot 89% at that line.",
+              "text": "Mitch Marner has cleared 1.5 Assists in 12 straight counted games (W12). Bot 92% at that line.",
               "facts": [
-                "W11",
-                "Bot 89%"
+                "W12",
+                "Bot 92%"
               ],
               "pickId": "2026-12-29|NHL|8478483|assists|UNDER|1.5|main",
               "playerId": "8478483",
@@ -1271,11 +1242,11 @@
           "notes": [
             {
               "id": "dvp-2026-12-29|NHL|8480018|points|OVER|1.5|longshot",
-              "text": "CBJ allows 4.7 2+ points per game to Fs, +0.7 versus the 3.98 league average, rank 4 of the teams with 37 games. Nick Suzuki is a C.",
+              "text": "CBJ allows 4.62 2+ points per game to Fs, +0.7 versus the 3.93 league average, rank 5 of the teams with 37 games. Nick Suzuki is a C.",
               "facts": [
-                "rank 4",
-                "4.7 allowed",
-                "+0.72 vs avg"
+                "rank 5",
+                "4.62 allowed",
+                "+0.69 vs avg"
               ],
               "pickId": "2026-12-29|NHL|8480018|points|OVER|1.5|longshot",
               "playerId": "8480018",
@@ -1314,7 +1285,34 @@
         {
           "id": "caution",
           "title": "Caution",
-          "notes": []
+          "notes": [
+            {
+              "id": "b2b-2026-12-29|NHL|8478483|assists|UNDER|1.5|main",
+              "text": "Mitch Marner is on a back-to-back, 0 days between games. The assists projection is 0.82 against 1.5.",
+              "facts": [
+                "0 days rest",
+                "0.82"
+              ],
+              "pickId": "2026-12-29|NHL|8478483|assists|UNDER|1.5|main",
+              "playerId": "8478483",
+              "gameId": "2026020631",
+              "sport": "NHL",
+              "stat": "assists"
+            },
+            {
+              "id": "b2b-2026-12-29|NHL|8478403|points|UNDER|1.5|main",
+              "text": "Jack Eichel is on a back-to-back, 0 days between games. The points projection is 0.89 against 1.5.",
+              "facts": [
+                "0 days rest",
+                "0.89"
+              ],
+              "pickId": "2026-12-29|NHL|8478403|points|UNDER|1.5|main",
+              "playerId": "8478403",
+              "gameId": "2026020631",
+              "sport": "NHL",
+              "stat": "points"
+            }
+          ]
         }
       ]
     }
