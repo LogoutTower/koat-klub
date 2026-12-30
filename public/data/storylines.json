@@ -1669,25 +1669,6 @@
       "text": "AJ Dybantsa has 499 career points and averages 17.21 per game. Needs 1 more for 500. That is inside 1.5× the average (25.82)."
     },
     {
-      "id": "story-nba-5144126-career-threes-100",
-      "kind": "career",
-      "sport": "NBA",
-      "slateDate": "2026-12-30",
-      "playerId": "5144126",
-      "player": "Will Riley",
-      "team": "WSH",
-      "opponent": "TOR",
-      "gameId": "401910221",
-      "stat": "threes",
-      "statLabel": "threes",
-      "have": 99,
-      "need": 1,
-      "target": 100,
-      "average": 0.7,
-      "source": "ESPN career totals",
-      "text": "Will Riley has 99 career threes and averages 0.7 per game. Needs 1 more for 100. That is inside 1.5× the average (1.05)."
-    },
-    {
       "id": "story-nba-5142718-debut",
       "kind": "debut",
       "sport": "NBA",
@@ -2239,42 +2220,6 @@
       "text": "Keyonte George has 10 points in 4 straight counted games and averages 20.25 per game. One more makes it 5."
     },
     {
-      "id": "story-nba-5174563-streak-threes-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-30",
-      "playerId": "5174563",
-      "player": "Kyshawn George",
-      "team": "WSH",
-      "opponent": "TOR",
-      "gameId": "401910221",
-      "stat": "threes",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 2.42,
-      "text": "Kyshawn George has a three in 4 straight counted games and averages 2.42 per game. One more makes it 5."
-    },
-    {
-      "id": "story-nba-5174563-streak-points-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-30",
-      "playerId": "5174563",
-      "player": "Kyshawn George",
-      "team": "WSH",
-      "opponent": "TOR",
-      "gameId": "401910221",
-      "stat": "points",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 17.58,
-      "text": "Kyshawn George has 10 points in 4 straight counted games and averages 17.58 per game. One more makes it 5."
-    },
-    {
       "id": "story-nba-4278104-streak-threes-5",
       "kind": "streak",
       "sport": "NBA",
@@ -2311,24 +2256,6 @@
       "text": "RJ Barrett has a three in 4 straight counted games and averages 1.39 per game. One more makes it 5."
     },
     {
-      "id": "story-nba-4397136-streak-points-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-30",
-      "playerId": "4397136",
-      "player": "Saddiq Bey",
-      "team": "NO",
-      "opponent": "DET",
-      "gameId": "401910220",
-      "stat": "points",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 14.26,
-      "text": "Saddiq Bey has 10 points in 4 straight counted games and averages 14.26 per game. One more makes it 5."
-    },
-    {
       "id": "story-nba-5124612-streak-threes-5",
       "kind": "streak",
       "sport": "NBA",
@@ -2345,24 +2272,6 @@
       "target": 5,
       "average": 1.62,
       "text": "VJ Edgecombe has a three in 4 straight counted games and averages 1.62 per game. One more makes it 5."
-    },
-    {
-      "id": "story-nba-5144126-streak-threes-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-30",
-      "playerId": "5144126",
-      "player": "Will Riley",
-      "team": "WSH",
-      "opponent": "TOR",
-      "gameId": "401910221",
-      "stat": "threes",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 0.78,
-      "text": "Will Riley has a three in 4 straight counted games and averages 0.78 per game. One more makes it 5."
     },
     {
       "id": "story-nfl-3068267-career-receptions-500",
@@ -3125,6 +3034,20 @@
       "have": 15,
       "need": 0,
       "target": 15
+    },
+    {
+      "id": "story-nfl-4430807-return",
+      "kind": "return",
+      "sport": "NFL",
+      "slateDate": "2026-12-30",
+      "playerId": "4430807",
+      "player": "Bijan Robinson",
+      "team": "ATL",
+      "opponent": "NO",
+      "gameId": "401873164",
+      "url": "https://www.espn.com/nfl/story/_/id/50921171/falcons-bijan-robinson-says-play-week-17-vs-saints",
+      "source": "ESPN",
+      "text": "ESPN headline: Falcons RB Bijan Robinson says he'll return from knee injury, play in Week 17"
     },
     {
       "id": "story-nfl-3042519-season-rec_yds-250",
@@ -4911,20 +4834,6 @@
       "target": 26
     },
     {
-      "id": "story-nba-3945274-return",
-      "kind": "return",
-      "sport": "NBA",
-      "slateDate": "2026-12-31",
-      "playerId": "3945274",
-      "player": "Luka Doncic",
-      "team": "LAL",
-      "opponent": "NO",
-      "gameId": "401910232",
-      "url": "https://www.espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
-      "source": "ESPN",
-      "text": "ESPN headline: Luka Doncic returns to lineup in style, scores 40 as Lakers knock off Rockets"
-    },
-    {
       "id": "story-nba-3064290-season-threes-25",
       "kind": "season",
       "sport": "NBA",
@@ -5917,24 +5826,6 @@
       "text": "Michael Porter Jr. has a three in 4 straight counted games and averages 3.0 per game. One more makes it 5."
     },
     {
-      "id": "story-nba-4397136-streak-points-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-31",
-      "playerId": "4397136",
-      "player": "Saddiq Bey",
-      "team": "NO",
-      "opponent": "LAL",
-      "gameId": "401910232",
-      "stat": "points",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 14.26,
-      "text": "Saddiq Bey has 10 points in 4 straight counted games and averages 14.26 per game. One more makes it 5."
-    },
-    {
       "id": "story-nba-4278073-streak-threes-5",
       "kind": "streak",
       "sport": "NBA",
@@ -6181,6 +6072,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2026-12-30T12:07:16Z",
-  "updatedAtCt": "Dec 30, 6:07 AM CT"
+  "updatedAt": "2026-12-30T19:48:33Z",
+  "updatedAtCt": "Dec 30, 1:48 PM CT"
 }
