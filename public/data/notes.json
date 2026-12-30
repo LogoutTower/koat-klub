@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T23:49:45Z",
-  "updatedAtCt": "Dec 29, 5:49 PM CT",
+  "updatedAt": "2026-12-30T04:26:48Z",
+  "updatedAtCt": "Dec 29, 10:26 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -41,9 +41,9 @@
             },
             {
               "id": "edge-2026-12-29|NBA|4592479|rebounds|OVER|4.5|main",
-              "text": "Julian Champagnie OVER 5.5 Rebounds. Projection 6.5, Bot 86%, L10 5/10, edge 90.",
+              "text": "Julian Champagnie OVER 5.5 Rebounds. Projection 6.5, Bot 87%, L10 5/10, edge 90.",
               "facts": [
-                "Bot 86%",
+                "Bot 87%",
                 "L10 5/10",
                 "edge 90"
               ],
@@ -126,31 +126,17 @@
           "notes": [
             {
               "id": "dvp-2026-12-29|NBA|4683778|points|OVER|16.5|main",
-              "text": "MIL allows 46.3 points per game to Gs, +4.7 versus the 41.6 league average, rank 1 of the teams with 29 games. Jared McCain is a G.",
+              "text": "MIL allows 45.2 points per game to Gs, +3.7 versus the 41.5 league average, rank 3 of the teams with 29 games. Jared McCain is a G.",
               "facts": [
-                "rank 1",
-                "46.3 allowed",
-                "+4.7 vs avg"
+                "rank 3",
+                "45.2 allowed",
+                "+3.7 vs avg"
               ],
               "pickId": "2026-12-29|NBA|4683778|points|OVER|16.5|main",
               "playerId": "4683778",
               "gameId": "401910216",
               "sport": "NBA",
               "stat": "points"
-            },
-            {
-              "id": "dvp-2026-12-29|NBA|4278073|threes|UNDER|2.5|main",
-              "text": "MIL allows 6.8 3-pointers per game to Gs, +1.0 versus the 5.8 league average, rank 2 of the teams with 29 games. Shai Gilgeous-Alexander is a G.",
-              "facts": [
-                "rank 2",
-                "6.8 allowed",
-                "+1.0 vs avg"
-              ],
-              "pickId": "2026-12-29|NBA|4278073|threes|UNDER|2.5|main",
-              "playerId": "4278073",
-              "gameId": "401910216",
-              "sport": "NBA",
-              "stat": "threes"
             },
             {
               "id": "usage-2026-12-29|NBA|1966|threes|OVER|1.5|main",
@@ -180,10 +166,10 @@
             },
             {
               "id": "pace-401910211",
-              "text": "CHI pace 234.3 and ATL pace 225.5 differ by 8.8. Pace is points scored plus points allowed per game.",
+              "text": "CHI pace 233.9 and ATL pace 225.4 differ by 8.5. Pace is points scored plus points allowed per game.",
               "facts": [
-                "234.3",
-                "225.5"
+                "233.9",
+                "225.4"
               ],
               "pickId": null,
               "playerId": null,
@@ -193,10 +179,10 @@
             },
             {
               "id": "pace-401910214",
-              "text": "MIA pace 235.2 and DAL pace 226.2 differ by 9.0. Pace is points scored plus points allowed per game.",
+              "text": "MIA pace 234.5 and DAL pace 225.8 differ by 8.7. Pace is points scored plus points allowed per game.",
               "facts": [
-                "235.2",
-                "226.2"
+                "234.5",
+                "225.8"
               ],
               "pickId": null,
               "playerId": null,
@@ -278,10 +264,10 @@
             },
             {
               "id": "hot-2026-12-29|NHL|8479343|sog|UNDER|2.5|main",
-              "text": "Clayton Keller has cleared 2.5 Shots on Goal in 7 straight counted games (W7). Bot 83% at that line.",
+              "text": "Clayton Keller has cleared 2.5 Shots on Goal in 7 straight counted games (W7). Bot 82% at that line.",
               "facts": [
                 "W7",
-                "Bot 83%"
+                "Bot 82%"
               ],
               "pickId": "2026-12-29|NHL|8479343|sog|UNDER|2.5|main",
               "playerId": "8479343",
@@ -290,15 +276,15 @@
               "stat": "sog"
             },
             {
-              "id": "hot-2026-12-29|NHL|8484227|points|OVER|0.5|main",
-              "text": "Will Smith has cleared 0.5 Points in 10 straight counted games (W10). Bot 80% at that line.",
+              "id": "hot-2026-12-29|NHL|8482109|points|OVER|0.5|main",
+              "text": "Alexis Lafrenière has cleared 0.5 Points in 8 straight counted games (W8). Bot 84% at that line.",
               "facts": [
-                "W10",
-                "Bot 80%"
+                "W8",
+                "Bot 84%"
               ],
-              "pickId": "2026-12-29|NHL|8484227|points|OVER|0.5|main",
-              "playerId": "8484227",
-              "gameId": "2026020632",
+              "pickId": "2026-12-29|NHL|8482109|points|OVER|0.5|main",
+              "playerId": "8482109",
+              "gameId": "2026020629",
               "sport": "NHL",
               "stat": "points"
             },
@@ -389,19 +375,6 @@
               "pickId": "2026-12-29|NHL|8478403|points|UNDER|1.5|main",
               "playerId": "8478403",
               "gameId": "2026020631",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
-              "id": "b2b-2026-12-29|NHL|8484227|points|OVER|0.5|main",
-              "text": "Will Smith is on a back-to-back, 0 days between games. The points projection is 0.95 against 0.5.",
-              "facts": [
-                "0 days rest",
-                "0.95"
-              ],
-              "pickId": "2026-12-29|NHL|8484227|points|OVER|0.5|main",
-              "playerId": "8484227",
-              "gameId": "2026020632",
               "sport": "NHL",
               "stat": "points"
             },
@@ -735,19 +708,6 @@
               "stat": "anytime_td"
             },
             {
-              "id": "story-story-cfb-5121169-return",
-              "text": "ESPN headline: Miami QB Darian Mensah, a projected top-10 pick, weighing 5th season vs. NFL draft",
-              "facts": [
-                "ESPN"
-              ],
-              "pickId": null,
-              "playerId": "5121169",
-              "gameId": "401874299",
-              "sport": "CFB",
-              "stat": null,
-              "storyId": "story-cfb-5121169-return"
-            },
-            {
               "id": "story-story-cfb-5132812-season-pass_yds-2000",
               "text": "Aaron Philo has 1,854 season passing yards and averages 185.4 per game. Needs 146 more for 2,000. That is inside 1.5× the average (278.1).",
               "facts": [
@@ -798,6 +758,19 @@
               "sport": "CFB",
               "stat": "rec_yds",
               "storyId": "story-cfb-5077060-season-rec_yds-1000"
+            },
+            {
+              "id": "story-story-cfb-5296374-season-rush_yds-500",
+              "text": "Andrew Burnette has 450 season rushing yards and averages 34.62 per game. Needs 50 more for 500. That is inside 1.5× the average (51.93).",
+              "facts": [
+                "player game log"
+              ],
+              "pickId": null,
+              "playerId": "5296374",
+              "gameId": "401874433",
+              "sport": "CFB",
+              "stat": "rush_yds",
+              "storyId": "story-cfb-5296374-season-rush_yds-500"
             }
           ]
         },
@@ -1018,10 +991,10 @@
           "notes": [
             {
               "id": "dvp-2026-12-30|NBA|4432241|assists|UNDER|6.5|main",
-              "text": "WSH allows 13.1 assists per game to Gs, +1.7 versus the 11.4 league average, rank 2 of the teams with 30 games. Jamal Shead is a G.",
+              "text": "WSH allows 13.2 assists per game to Gs, +1.7 versus the 11.5 league average, rank 2 of the teams with 30 games. Jamal Shead is a G.",
               "facts": [
                 "rank 2",
-                "13.1 allowed",
+                "13.2 allowed",
                 "+1.7 vs avg"
               ],
               "pickId": "2026-12-30|NBA|4432241|assists|UNDER|6.5|main",
@@ -1071,10 +1044,10 @@
             },
             {
               "id": "pace-401910222",
-              "text": "BOS pace 219.2 and CHI pace 234.3 differ by 15.1. Pace is points scored plus points allowed per game.",
+              "text": "BOS pace 219.2 and CHI pace 233.9 differ by 14.8. Pace is points scored plus points allowed per game.",
               "facts": [
                 "219.2",
-                "234.3"
+                "233.9"
               ],
               "pickId": null,
               "playerId": null,
