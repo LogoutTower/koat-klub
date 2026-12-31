@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T07:36:11Z",
-  "updatedAtCt": "Dec 31, 1:36 AM CT",
+  "updatedAt": "2026-12-31T15:54:24Z",
+  "updatedAtCt": "Dec 31, 9:54 AM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -140,11 +140,11 @@
             },
             {
               "id": "dvp-2026-12-31|NBA|4066383|rebounds|UNDER|6.5|main",
-              "text": "NY allows 14.6 rebounds per game to Fs, +1.8 versus the 12.8 league average, rank 4 of the teams with 25 games. Miles Bridges is a F.",
+              "text": "NY allows 14.6 rebounds per game to Fs, +1.9 versus the 12.7 league average, rank 3 of the teams with 25 games. Miles Bridges is a F.",
               "facts": [
-                "rank 4",
+                "rank 3",
                 "14.6 allowed",
-                "+1.8 vs avg"
+                "+1.9 vs avg"
               ],
               "pickId": "2026-12-31|NBA|4066383|rebounds|UNDER|6.5|main",
               "playerId": "4066383",
@@ -983,8 +983,8 @@
               "stat": "rebounds"
             },
             {
-              "id": "story-story-nba-5142718-career-points-500",
-              "text": "AJ Dybantsa has 499 career points and averages 17.21 per game. Needs 1 more for 500. That is inside 1.5× the average (25.82).",
+              "id": "story-story-nba-5142718-career-assists-100",
+              "text": "AJ Dybantsa has 96 career assists and averages 3.2 per game. Needs 4 more for 100. That is inside 1.5× the average (4.8).",
               "facts": [
                 "ESPN career totals"
               ],
@@ -992,21 +992,21 @@
               "playerId": "5142718",
               "gameId": "401910235",
               "sport": "NBA",
-              "stat": "points",
-              "storyId": "story-nba-5142718-career-points-500"
+              "stat": "assists",
+              "storyId": "story-nba-5142718-career-assists-100"
             },
             {
-              "id": "story-story-nba-4432165-career-threes-500",
-              "text": "Jalen Suggs has 499 career threes and averages 1.67 per game. Needs 1 more for 500. That is inside 1.5× the average (2.5).",
+              "id": "story-story-nba-5160992-career-blocks-250",
+              "text": "Alex Sarr has 248 career blocks and averages 1.58 per game. Needs 2 more for 250. That is inside 1.5× the average (2.37).",
               "facts": [
                 "ESPN career totals"
               ],
               "pickId": null,
-              "playerId": "4432165",
-              "gameId": "401910236",
+              "playerId": "5160992",
+              "gameId": "401910235",
               "sport": "NBA",
-              "stat": "threes",
-              "storyId": "story-nba-4432165-career-threes-500"
+              "stat": "blocks",
+              "storyId": "story-nba-5160992-career-blocks-250"
             }
           ]
         },
@@ -1016,11 +1016,11 @@
           "notes": [
             {
               "id": "dvp-2027-01-01|NBA|5093267|points|OVER|11.5|main",
-              "text": "LAC allows 37.5 points per game to Fs, +5.6 versus the 31.9 league average, rank 1 of the teams with 25 games. Collin Murray-Boyles is a F.",
+              "text": "LAC allows 36.8 points per game to Fs, +5.1 versus the 31.7 league average, rank 3 of the teams with 25 games. Collin Murray-Boyles is a F.",
               "facts": [
-                "rank 1",
-                "37.5 allowed",
-                "+5.6 vs avg"
+                "rank 3",
+                "36.8 allowed",
+                "+5.1 vs avg"
               ],
               "pickId": "2027-01-01|NBA|5093267|points|OVER|11.5|main",
               "playerId": "5093267",
