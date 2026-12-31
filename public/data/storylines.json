@@ -1422,22 +1422,6 @@
       "target": 28
     },
     {
-      "id": "story-nba-5075626-debut",
-      "kind": "debut",
-      "sport": "NBA",
-      "slateDate": "2026-12-31",
-      "playerId": "5075626",
-      "player": "Baba Miller",
-      "team": "LAC",
-      "opponent": "CLE",
-      "gameId": "401910228",
-      "source": "ESPN bio",
-      "text": "Baba Miller is in a first season. ESPN lists 26 games played.",
-      "have": 26,
-      "need": 0,
-      "target": 26
-    },
-    {
       "id": "story-nba-5241364-debut",
       "kind": "debut",
       "sport": "NBA",
@@ -3421,6 +3405,20 @@
       "target": 15
     },
     {
+      "id": "story-nfl-14880-return",
+      "kind": "return",
+      "sport": "NFL",
+      "slateDate": "2026-12-31",
+      "playerId": "14880",
+      "player": "Kirk Cousins",
+      "team": "MIN",
+      "opponent": "NYJ",
+      "gameId": "401873163",
+      "url": "https://www.espn.com/nfl/preview?gameId=401873163",
+      "source": "ESPN",
+      "text": "ESPN headline: Cousins returns to MetLife Stadium, but with Vikings this time and chasing playoff clincher vs. Jets"
+    },
+    {
       "id": "story-nfl-3042519-season-rec_yds-250",
       "kind": "season",
       "sport": "NFL",
@@ -5371,22 +5369,6 @@
       "target": 33
     },
     {
-      "id": "story-nba-5075626-debut",
-      "kind": "debut",
-      "sport": "NBA",
-      "slateDate": "2027-01-01",
-      "playerId": "5075626",
-      "player": "Baba Miller",
-      "team": "LAC",
-      "opponent": "TOR",
-      "gameId": "401910237",
-      "source": "ESPN bio",
-      "text": "Baba Miller is in a first season. ESPN lists 26 games played.",
-      "have": 26,
-      "need": 0,
-      "target": 26
-    },
-    {
       "id": "story-nba-5082206-debut",
       "kind": "debut",
       "sport": "NBA",
@@ -6110,24 +6092,6 @@
       "text": "Jaxson Hayes has 10 points in 4 straight counted games and averages 9.86 per game. One more makes it 5."
     },
     {
-      "id": "story-nba-4592479-streak-threes-10",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2027-01-01",
-      "playerId": "4592479",
-      "player": "Julian Champagnie",
-      "team": "SA",
-      "opponent": "WSH",
-      "gameId": "401910235",
-      "stat": "threes",
-      "source": "player game log",
-      "have": 9,
-      "need": 1,
-      "target": 10,
-      "average": 2.56,
-      "text": "Julian Champagnie has a three in 9 straight counted games and averages 2.56 per game. One more makes it 10."
-    },
-    {
       "id": "story-nba-4066372-streak-threes-5",
       "kind": "streak",
       "sport": "NBA",
@@ -6236,6 +6200,24 @@
       "text": "RJ Barrett has 10 points in 4 straight counted games and averages 20.62 per game. One more makes it 5."
     },
     {
+      "id": "story-nba-6440-streak-threes-5",
+      "kind": "streak",
+      "sport": "NBA",
+      "slateDate": "2027-01-01",
+      "playerId": "6440",
+      "player": "Tobias Harris",
+      "team": "SA",
+      "opponent": "WSH",
+      "gameId": "401910235",
+      "stat": "threes",
+      "source": "player game log",
+      "have": 4,
+      "need": 1,
+      "target": 5,
+      "average": 1.22,
+      "text": "Tobias Harris has a three in 4 straight counted games and averages 1.22 per game. One more makes it 5."
+    },
+    {
       "id": "story-nba-4431678-streak-threes-5",
       "kind": "streak",
       "sport": "NBA",
@@ -6252,6 +6234,24 @@
       "target": 5,
       "average": 2.15,
       "text": "Tyrese Maxey has a three in 4 straight counted games and averages 2.15 per game. One more makes it 5."
+    },
+    {
+      "id": "story-nba-5104157-streak-threes-5",
+      "kind": "streak",
+      "sport": "NBA",
+      "slateDate": "2027-01-01",
+      "playerId": "5104157",
+      "player": "Victor Wembanyama",
+      "team": "SA",
+      "opponent": "WSH",
+      "gameId": "401910235",
+      "stat": "threes",
+      "source": "player game log",
+      "have": 4,
+      "need": 1,
+      "target": 5,
+      "average": 2.15,
+      "text": "Victor Wembanyama has a three in 4 straight counted games and averages 2.15 per game. One more makes it 5."
     },
     {
       "id": "story-nba-5144126-streak-threes-5",
@@ -6500,6 +6500,6 @@
       "text": "Will Smith has 99 season shots and averages 2.3 per game. Needs 1 more for 100. That is inside 1.5× the average (3.45)."
     }
   ],
-  "updatedAt": "2026-12-31T15:54:24Z",
-  "updatedAtCt": "Dec 31, 9:54 AM CT"
+  "updatedAt": "2026-12-31T21:40:08Z",
+  "updatedAtCt": "Dec 31, 3:40 PM CT"
 }
