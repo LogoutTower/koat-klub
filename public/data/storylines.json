@@ -1634,22 +1634,6 @@
       "text": "Jaylin Carter has 80 rushing yards in 4 straight counted games and averages 114.17 per game. One more makes it 5."
     },
     {
-      "id": "story-nba-1966-birthday",
-      "kind": "birthday",
-      "sport": "NBA",
-      "slateDate": "2026-12-30",
-      "playerId": "1966",
-      "player": "LeBron James",
-      "team": "PHI",
-      "opponent": "PHX",
-      "gameId": "401910223",
-      "source": "ESPN bio",
-      "text": "LeBron James turns 42 on 2026-12-30 (ESPN birth date 1984-12-30).",
-      "have": 42,
-      "need": 0,
-      "target": 42
-    },
-    {
       "id": "story-nba-5142718-career-points-500",
       "kind": "career",
       "sport": "NBA",
@@ -1885,25 +1869,6 @@
       "text": "Jaren Jackson Jr. has 9 season steals and averages 0.82 per game. Needs 1 more for 10. That is inside 1.5× the average (1.23)."
     },
     {
-      "id": "story-nba-3059318-season-assists-100",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-30",
-      "playerId": "3059318",
-      "player": "Joel Embiid",
-      "team": "PHI",
-      "opponent": "PHX",
-      "gameId": "401910223",
-      "stat": "assists",
-      "statLabel": "assists",
-      "have": 96,
-      "need": 4,
-      "target": 100,
-      "average": 4.17,
-      "source": "ESPN season totals",
-      "text": "Joel Embiid has 96 season assists and averages 4.17 per game. Needs 4 more for 100. That is inside 1.5× the average (6.25)."
-    },
-    {
       "id": "story-nba-4277869-season-threes-25",
       "kind": "season",
       "sport": "NBA",
@@ -1940,25 +1905,6 @@
       "average": 0.8,
       "source": "ESPN season totals",
       "text": "Karl-Anthony Towns has 24 season blocks and averages 0.8 per game. Needs 1 more for 25. That is inside 1.5× the average (1.2)."
-    },
-    {
-      "id": "story-nba-3202-season-threes-50",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2026-12-30",
-      "playerId": "3202",
-      "player": "Kevin Durant",
-      "team": "HOU",
-      "opponent": "GS",
-      "gameId": "401910225",
-      "stat": "threes",
-      "statLabel": "threes",
-      "have": 49,
-      "need": 1,
-      "target": 50,
-      "average": 1.53,
-      "source": "ESPN season totals",
-      "text": "Kevin Durant has 49 season threes and averages 1.53 per game. Needs 1 more for 50. That is inside 1.5× the average (2.29)."
     },
     {
       "id": "story-nba-4066372-season-rebounds-100",
@@ -2218,24 +2164,6 @@
       "target": 5,
       "average": 20.25,
       "text": "Keyonte George has 10 points in 4 straight counted games and averages 20.25 per game. One more makes it 5."
-    },
-    {
-      "id": "story-nba-4278104-streak-threes-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-30",
-      "playerId": "4278104",
-      "player": "Michael Porter Jr.",
-      "team": "NO",
-      "opponent": "DET",
-      "gameId": "401910220",
-      "stat": "threes",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 3.0,
-      "text": "Michael Porter Jr. has a three in 4 straight counted games and averages 3.0 per game. One more makes it 5."
     },
     {
       "id": "story-nba-4395625-streak-threes-5",
@@ -3034,20 +2962,6 @@
       "have": 15,
       "need": 0,
       "target": 15
-    },
-    {
-      "id": "story-nfl-4430807-return",
-      "kind": "return",
-      "sport": "NFL",
-      "slateDate": "2026-12-30",
-      "playerId": "4430807",
-      "player": "Bijan Robinson",
-      "team": "ATL",
-      "opponent": "NO",
-      "gameId": "401873164",
-      "url": "https://www.espn.com/nfl/story/_/id/50921171/falcons-bijan-robinson-says-play-week-17-vs-saints",
-      "source": "ESPN",
-      "text": "ESPN headline: Falcons RB Bijan Robinson says he'll return from knee injury, play in Week 17"
     },
     {
       "id": "story-nfl-3042519-season-rec_yds-250",
@@ -4456,6 +4370,44 @@
       "text": "Trey McBride has 913 season receiving yards and averages 60.87 per game. Needs 87 more for 1,000. That is inside 1.5× the average (91.3)."
     },
     {
+      "id": "story-nfl-4360689-season-completions-300",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-30",
+      "playerId": "4360689",
+      "player": "Tyler Shough",
+      "team": "NO",
+      "opponent": "ATL",
+      "gameId": "401873164",
+      "stat": "completions",
+      "statLabel": "completions",
+      "have": 274,
+      "need": 26,
+      "target": 300,
+      "average": 24.91,
+      "source": "ESPN season totals",
+      "text": "Tyler Shough has 274 season completions and averages 24.91 per game. Needs 26 more for 300. That is inside 1.5× the average (37.37)."
+    },
+    {
+      "id": "story-nfl-4360689-season-rush_yds-250",
+      "kind": "season",
+      "sport": "NFL",
+      "slateDate": "2026-12-30",
+      "playerId": "4360689",
+      "player": "Tyler Shough",
+      "team": "NO",
+      "opponent": "ATL",
+      "gameId": "401873164",
+      "stat": "rush_yds",
+      "statLabel": "rushing yards",
+      "have": 238,
+      "need": 12,
+      "target": 250,
+      "average": 21.64,
+      "source": "ESPN season totals",
+      "text": "Tyler Shough has 238 season rushing yards and averages 21.64 per game. Needs 12 more for 250. That is inside 1.5× the average (32.46)."
+    },
+    {
       "id": "story-nfl-4686422-season-receptions-50",
       "kind": "season",
       "sport": "NFL",
@@ -5790,42 +5742,6 @@
       "text": "Kobe Sanders has a three in 4 straight counted games and averages 1.42 per game. One more makes it 5."
     },
     {
-      "id": "story-nba-3134907-streak-threes-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-31",
-      "playerId": "3134907",
-      "player": "Kyle Kuzma",
-      "team": "MIL",
-      "opponent": "ATL",
-      "gameId": "401910227",
-      "stat": "threes",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 1.69,
-      "text": "Kyle Kuzma has a three in 4 straight counted games and averages 1.69 per game. One more makes it 5."
-    },
-    {
-      "id": "story-nba-4278104-streak-threes-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-31",
-      "playerId": "4278104",
-      "player": "Michael Porter Jr.",
-      "team": "NO",
-      "opponent": "LAL",
-      "gameId": "401910232",
-      "stat": "threes",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 3.0,
-      "text": "Michael Porter Jr. has a three in 4 straight counted games and averages 3.0 per game. One more makes it 5."
-    },
-    {
       "id": "story-nba-4278073-streak-threes-5",
       "kind": "streak",
       "sport": "NBA",
@@ -5861,6 +5777,25 @@
       "average": 2.72,
       "source": "player game log",
       "text": "Adam Fantilli has 98 season shots and averages 2.72 per game. Needs 2 more for 100. That is inside 1.5× the average (4.08)."
+    },
+    {
+      "id": "story-nhl-8477949-season-sog-100",
+      "kind": "season",
+      "sport": "NHL",
+      "slateDate": "2026-12-31",
+      "playerId": "8477949",
+      "player": "Alex Tuch",
+      "team": "WSH",
+      "opponent": "CBJ",
+      "gameId": "2026020645",
+      "stat": "sog",
+      "statLabel": "shots",
+      "have": 97,
+      "need": 3,
+      "target": 100,
+      "average": 2.62,
+      "source": "player game log",
+      "text": "Alex Tuch has 97 season shots and averages 2.62 per game. Needs 3 more for 100. That is inside 1.5× the average (3.93)."
     },
     {
       "id": "story-nhl-8482100-season-sog-25",
@@ -5918,6 +5853,25 @@
       "average": 2.51,
       "source": "player game log",
       "text": "Jackson Blake has 98 season shots and averages 2.51 per game. Needs 2 more for 100. That is inside 1.5× the average (3.76)."
+    },
+    {
+      "id": "story-nhl-8477404-season-sog-100",
+      "kind": "season",
+      "sport": "NHL",
+      "slateDate": "2026-12-31",
+      "playerId": "8477404",
+      "player": "Jake Guentzel",
+      "team": "TBL",
+      "opponent": "MTL",
+      "gameId": "2026020644",
+      "stat": "sog",
+      "statLabel": "shots",
+      "have": 99,
+      "need": 1,
+      "target": 100,
+      "average": 2.54,
+      "source": "player game log",
+      "text": "Jake Guentzel has 99 season shots and averages 2.54 per game. Needs 1 more for 100. That is inside 1.5× the average (3.81)."
     },
     {
       "id": "story-nhl-8482679-season-sog-100",
@@ -6034,6 +5988,25 @@
       "text": "Nikita Kucherov has 97 season shots and averages 2.94 per game. Needs 3 more for 100. That is inside 1.5× the average (4.41)."
     },
     {
+      "id": "story-nhl-8479400-season-sog-50",
+      "kind": "season",
+      "sport": "NHL",
+      "slateDate": "2026-12-31",
+      "playerId": "8479400",
+      "player": "Pierre-Luc Dubois",
+      "team": "WSH",
+      "opponent": "CBJ",
+      "gameId": "2026020645",
+      "stat": "sog",
+      "statLabel": "shots",
+      "have": 49,
+      "need": 1,
+      "target": 50,
+      "average": 1.53,
+      "source": "player game log",
+      "text": "Pierre-Luc Dubois has 49 season shots and averages 1.53 per game. Needs 1 more for 50. That is inside 1.5× the average (2.29)."
+    },
+    {
       "id": "story-nhl-8478109-season-sog-50",
       "kind": "season",
       "sport": "NHL",
@@ -6072,6 +6045,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2026-12-30T19:48:33Z",
-  "updatedAtCt": "Dec 30, 1:48 PM CT"
+  "updatedAt": "2026-12-31T00:47:20Z",
+  "updatedAtCt": "Dec 30, 6:47 PM CT"
 }
