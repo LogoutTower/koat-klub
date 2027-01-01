@@ -970,25 +970,6 @@
       "text": "Tre Johnson has 994 career points and averages 8.42 per game. Needs 6 more for 1,000. That is inside 1.5× the average (12.63)."
     },
     {
-      "id": "story-nba-5144126-career-threes-100",
-      "kind": "career",
-      "sport": "NBA",
-      "slateDate": "2027-01-01",
-      "playerId": "5144126",
-      "player": "Will Riley",
-      "team": "WSH",
-      "opponent": "SA",
-      "gameId": "401910235",
-      "stat": "threes",
-      "statLabel": "threes",
-      "have": 99,
-      "need": 1,
-      "target": 100,
-      "average": 0.7,
-      "source": "ESPN career totals",
-      "text": "Will Riley has 99 career threes and averages 0.7 per game. Needs 1 more for 100. That is inside 1.5× the average (1.05)."
-    },
-    {
       "id": "story-nba-5211175-career-threes-250",
       "kind": "career",
       "sport": "NBA",
@@ -1057,22 +1038,6 @@
       "have": 33,
       "need": 0,
       "target": 33
-    },
-    {
-      "id": "story-nba-5075626-debut",
-      "kind": "debut",
-      "sport": "NBA",
-      "slateDate": "2027-01-01",
-      "playerId": "5075626",
-      "player": "Baba Miller",
-      "team": "LAC",
-      "opponent": "TOR",
-      "gameId": "401910237",
-      "source": "ESPN bio",
-      "text": "Baba Miller is in a first season. ESPN lists 26 games played.",
-      "have": 26,
-      "need": 0,
-      "target": 26
     },
     {
       "id": "story-nba-5082206-debut",
@@ -1291,25 +1256,6 @@
       "text": "Dean Wade has 24 season threes and averages 1.09 per game. Needs 1 more for 25. That is inside 1.5× the average (1.64)."
     },
     {
-      "id": "story-nba-3134908-season-assists-50",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2027-01-01",
-      "playerId": "3134908",
-      "player": "Jakob Poeltl",
-      "team": "TOR",
-      "opponent": "LAC",
-      "gameId": "401910237",
-      "stat": "assists",
-      "statLabel": "assists",
-      "have": 49,
-      "need": 1,
-      "target": 50,
-      "average": 1.75,
-      "source": "ESPN season totals",
-      "text": "Jakob Poeltl has 49 season assists and averages 1.75 per game. Needs 1 more for 50. That is inside 1.5× the average (2.62)."
-    },
-    {
       "id": "story-nba-4277961-season-blocks-10",
       "kind": "season",
       "sport": "NBA",
@@ -1403,25 +1349,6 @@
       "average": 0.86,
       "source": "ESPN season totals",
       "text": "Max Christie has 24 season assists and averages 0.86 per game. Needs 1 more for 25. That is inside 1.5× the average (1.29)."
-    },
-    {
-      "id": "story-nba-4351852-season-steals-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2027-01-01",
-      "playerId": "4351852",
-      "player": "Mitchell Robinson",
-      "team": "BOS",
-      "opponent": "UTAH",
-      "gameId": "401910240",
-      "stat": "steals",
-      "statLabel": "steals",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 0.92,
-      "source": "ESPN season totals",
-      "text": "Mitchell Robinson has 24 season steals and averages 0.92 per game. Needs 1 more for 25. That is inside 1.5× the average (1.38)."
     },
     {
       "id": "story-nba-4251-season-assists-100",
@@ -1827,24 +1754,6 @@
       "target": 5,
       "average": 2.15,
       "text": "Victor Wembanyama has a three in 4 straight counted games and averages 2.15 per game. One more makes it 5."
-    },
-    {
-      "id": "story-nba-5144126-streak-threes-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2027-01-01",
-      "playerId": "5144126",
-      "player": "Will Riley",
-      "team": "WSH",
-      "opponent": "SA",
-      "gameId": "401910235",
-      "stat": "threes",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 0.78,
-      "text": "Will Riley has a three in 4 straight counted games and averages 0.78 per game. One more makes it 5."
     },
     {
       "id": "story-nfl-3068267-career-receptions-500",
@@ -2465,22 +2374,6 @@
       "target": 15
     },
     {
-      "id": "story-nfl-4686658-debut",
-      "kind": "debut",
-      "sport": "NFL",
-      "slateDate": "2027-01-01",
-      "playerId": "4686658",
-      "player": "Mike Washington Jr.",
-      "team": "LV",
-      "opponent": "ARI",
-      "gameId": "401873168",
-      "source": "ESPN bio",
-      "text": "Mike Washington Jr. is in a first season. ESPN lists 15 games played.",
-      "have": 15,
-      "need": 0,
-      "target": 15
-    },
-    {
       "id": "story-nfl-4723820-debut",
       "kind": "debut",
       "sport": "NFL",
@@ -2591,6 +2484,20 @@
       "have": 15,
       "need": 0,
       "target": 15
+    },
+    {
+      "id": "story-nfl-4426385-return",
+      "kind": "return",
+      "sport": "NFL",
+      "slateDate": "2027-01-01",
+      "playerId": "4426385",
+      "player": "Zach Charbonnet",
+      "team": "SEA",
+      "opponent": "CAR",
+      "gameId": "401873167",
+      "url": "https://www.espn.com/nfl/story/_/id/50940991/seahawks-zach-charbonnet-set-return-vs-panthers",
+      "source": "ESPN",
+      "text": "ESPN headline: Seahawks' Zach Charbonnet set to return vs. Panthers"
     },
     {
       "id": "story-nfl-3042519-season-rec_yds-250",
@@ -3085,25 +2992,6 @@
       "average": 24.33,
       "source": "ESPN season totals",
       "text": "David Njoku has 219 season receiving yards and averages 24.33 per game. Needs 31 more for 250. That is inside 1.5× the average (36.49)."
-    },
-    {
-      "id": "story-nfl-3126486-season-rec_yds-500",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2027-01-01",
-      "playerId": "3126486",
-      "player": "Deebo Samuel Sr.",
-      "team": "SF",
-      "opponent": "PHI",
-      "gameId": "401873170",
-      "stat": "rec_yds",
-      "statLabel": "receiving yards",
-      "have": 475,
-      "need": 25,
-      "target": 500,
-      "average": 47.5,
-      "source": "ESPN season totals",
-      "text": "Deebo Samuel Sr. has 475 season receiving yards and averages 47.5 per game. Needs 25 more for 500. That is inside 1.5× the average (71.25)."
     },
     {
       "id": "story-nfl-4426502-season-receptions-75",
@@ -3674,25 +3562,6 @@
       "average": 4.67,
       "source": "ESPN season totals",
       "text": "Luther Burden III has 70 season receptions and averages 4.67 per game. Needs 5 more for 75. That is inside 1.5× the average (7.0)."
-    },
-    {
-      "id": "story-nfl-16737-season-receptions-50",
-      "kind": "season",
-      "sport": "NFL",
-      "slateDate": "2027-01-01",
-      "playerId": "16737",
-      "player": "Mike Evans",
-      "team": "SF",
-      "opponent": "PHI",
-      "gameId": "401873170",
-      "stat": "receptions",
-      "statLabel": "receptions",
-      "have": 45,
-      "need": 5,
-      "target": 50,
-      "average": 4.09,
-      "source": "ESPN season totals",
-      "text": "Mike Evans has 45 season receptions and averages 4.09 per game. Needs 5 more for 50. That is inside 1.5× the average (6.13)."
     },
     {
       "id": "story-nfl-4600981-season-receptions-50",
@@ -5140,25 +5009,6 @@
       "text": "Miles Bridges has 98 season assists and averages 2.88 per game. Needs 2 more for 100. That is inside 1.5× the average (4.32)."
     },
     {
-      "id": "story-nba-4351852-season-steals-25",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2027-01-02",
-      "playerId": "4351852",
-      "player": "Mitchell Robinson",
-      "team": "BOS",
-      "opponent": "POR",
-      "gameId": "401910250",
-      "stat": "steals",
-      "statLabel": "steals",
-      "have": 24,
-      "need": 1,
-      "target": 25,
-      "average": 0.92,
-      "source": "ESPN season totals",
-      "text": "Mitchell Robinson has 24 season steals and averages 0.92 per game. Needs 1 more for 25. That is inside 1.5× the average (1.38)."
-    },
-    {
       "id": "story-nba-3112335-season-double_double-25",
       "kind": "season",
       "sport": "NBA",
@@ -5856,25 +5706,6 @@
       "text": "Yaxel Lendeborg has 10 points in 4 straight counted games and averages 18.44 per game. One more makes it 5."
     },
     {
-      "id": "story-nhl-8477932-season-sog-50",
-      "kind": "season",
-      "sport": "NHL",
-      "slateDate": "2027-01-02",
-      "playerId": "8477932",
-      "player": "Aaron Ekblad",
-      "team": "FLA",
-      "opponent": "MTL",
-      "gameId": "2026020656",
-      "stat": "sog",
-      "statLabel": "shots",
-      "have": 49,
-      "need": 1,
-      "target": 50,
-      "average": 1.29,
-      "source": "player game log",
-      "text": "Aaron Ekblad has 49 season shots and averages 1.29 per game. Needs 1 more for 50. That is inside 1.5× the average (1.94)."
-    },
-    {
       "id": "story-nhl-8477505-season-sog-50",
       "kind": "season",
       "sport": "NHL",
@@ -5892,6 +5723,25 @@
       "average": 1.58,
       "source": "player game log",
       "text": "Alexander Wennberg has 49 season shots and averages 1.58 per game. Needs 1 more for 50. That is inside 1.5× the average (2.37)."
+    },
+    {
+      "id": "story-nhl-8482113-season-sog-100",
+      "kind": "season",
+      "sport": "NHL",
+      "slateDate": "2027-01-02",
+      "playerId": "8482113",
+      "player": "Anton Lundell",
+      "team": "FLA",
+      "opponent": "MTL",
+      "gameId": "2026020656",
+      "stat": "sog",
+      "statLabel": "shots",
+      "have": 97,
+      "need": 3,
+      "target": 100,
+      "average": 2.42,
+      "source": "player game log",
+      "text": "Anton Lundell has 97 season shots and averages 2.42 per game. Needs 3 more for 100. That is inside 1.5× the average (3.63)."
     },
     {
       "id": "story-nhl-8481721-season-sog-100",
@@ -5946,9 +5796,9 @@
       "have": 24,
       "need": 1,
       "target": 25,
-      "average": 0.71,
+      "average": 0.69,
       "source": "player game log",
-      "text": "Charlie McAvoy has 24 season points and averages 0.71 per game. Needs 1 more for 25. That is inside 1.5× the average (1.06)."
+      "text": "Charlie McAvoy has 24 season points and averages 0.69 per game. Needs 1 more for 25. That is inside 1.5× the average (1.03)."
     },
     {
       "id": "story-nhl-8475200-season-sog-50",
@@ -5970,23 +5820,23 @@
       "text": "Dmitry Orlov has 49 season shots and averages 1.14 per game. Needs 1 more for 50. That is inside 1.5× the average (1.71)."
     },
     {
-      "id": "story-nhl-8483493-season-points-25",
+      "id": "story-nhl-8483017-season-sog-25",
       "kind": "season",
       "sport": "NHL",
       "slateDate": "2027-01-02",
-      "playerId": "8483493",
-      "player": "Frank Nazar",
-      "team": "CHI",
-      "opponent": "DAL",
-      "gameId": "2026020664",
-      "stat": "points",
-      "statLabel": "points",
+      "playerId": "8483017",
+      "player": "Frederic Brunet",
+      "team": "BOS",
+      "opponent": "CBJ",
+      "gameId": "2026020660",
+      "stat": "sog",
+      "statLabel": "shots",
       "have": 24,
       "need": 1,
       "target": 25,
-      "average": 0.67,
+      "average": 0.92,
       "source": "player game log",
-      "text": "Frank Nazar has 24 season points and averages 0.67 per game. Needs 1 more for 25. That is inside 1.5× the average (1.01)."
+      "text": "Frederic Brunet has 24 season shots and averages 0.92 per game. Needs 1 more for 25. That is inside 1.5× the average (1.38)."
     },
     {
       "id": "story-nhl-8483516-season-sog-100",
@@ -6006,6 +5856,25 @@
       "average": 2.51,
       "source": "player game log",
       "text": "Jimmy Snuggerud has 98 season shots and averages 2.51 per game. Needs 2 more for 100. That is inside 1.5× the average (3.76)."
+    },
+    {
+      "id": "story-nhl-8481219-season-sog-25",
+      "kind": "season",
+      "sport": "NHL",
+      "slateDate": "2027-01-02",
+      "playerId": "8481219",
+      "player": "Jonathan Aspirot",
+      "team": "BOS",
+      "opponent": "CBJ",
+      "gameId": "2026020660",
+      "stat": "sog",
+      "statLabel": "shots",
+      "have": 24,
+      "need": 1,
+      "target": 25,
+      "average": 1.33,
+      "source": "player game log",
+      "text": "Jonathan Aspirot has 24 season shots and averages 1.33 per game. Needs 1 more for 25. That is inside 1.5× the average (2.0)."
     },
     {
       "id": "story-nhl-8478864-season-sog-100",
@@ -6247,12 +6116,12 @@
       "gameId": "2026020656",
       "stat": "sog",
       "statLabel": "shots",
-      "have": 98,
-      "need": 2,
+      "have": 99,
+      "need": 1,
       "target": 100,
-      "average": 2.45,
+      "average": 2.41,
       "source": "player game log",
-      "text": "Sam Bennett has 98 season shots and averages 2.45 per game. Needs 2 more for 100. That is inside 1.5× the average (3.68)."
+      "text": "Sam Bennett has 99 season shots and averages 2.41 per game. Needs 1 more for 100. That is inside 1.5× the average (3.62)."
     },
     {
       "id": "story-nhl-8477497-season-sog-50",
@@ -6285,12 +6154,12 @@
       "gameId": "2026020659",
       "stat": "sog",
       "statLabel": "shots",
-      "have": 97,
-      "need": 3,
+      "have": 98,
+      "need": 2,
       "target": 100,
-      "average": 2.42,
+      "average": 2.39,
       "source": "player game log",
-      "text": "Steven Stamkos has 97 season shots and averages 2.42 per game. Needs 3 more for 100. That is inside 1.5× the average (3.63)."
+      "text": "Steven Stamkos has 98 season shots and averages 2.39 per game. Needs 2 more for 100. That is inside 1.5× the average (3.58)."
     },
     {
       "id": "story-nhl-8474574-season-sog-25",
@@ -6388,6 +6257,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2027-01-01T17:58:43Z",
-  "updatedAtCt": "Jan 1, 11:58 AM CT"
+  "updatedAt": "2027-01-01T23:22:06Z",
+  "updatedAtCt": "Jan 1, 5:22 PM CT"
 }
