@@ -2,6 +2,20 @@
   "method": "Season marks are 10, 25, 50, and 100. Career marks are 100, 250, 500, 1,000, 5,000, 10,000, and 20,000. NFL uses round yard and score marks from the ESPN season row, and a career total only as the sum of the season rows ESPN listed. A mark is listed only when the gap is at most 1.5 times the per-game average from the same source. Birthdays use an unambiguous ESPN date. Injury notes come from the saved news file.",
   "items": [
     {
+      "id": "story-cfb-4870906-return",
+      "kind": "return",
+      "sport": "CFB",
+      "slateDate": "2026-12-31",
+      "playerId": "4870906",
+      "player": "Arch Manning",
+      "team": "TEX",
+      "opponent": "WAKE",
+      "gameId": "401874321",
+      "url": "https://www.espn.com/ncf/preview?gameId=401874431",
+      "source": "ESPN",
+      "text": "ESPN headline: Texas returns to the Rose Bowl to face upstart Wake Forest in a rainy CFP quarterfinal showdown"
+    },
+    {
       "id": "story-cfb-5132812-season-pass_yds-2000",
       "kind": "season",
       "sport": "CFB",
@@ -1422,6 +1436,22 @@
       "target": 28
     },
     {
+      "id": "story-nba-5075626-debut",
+      "kind": "debut",
+      "sport": "NBA",
+      "slateDate": "2026-12-31",
+      "playerId": "5075626",
+      "player": "Baba Miller",
+      "team": "LAC",
+      "opponent": "CLE",
+      "gameId": "401910228",
+      "source": "ESPN bio",
+      "text": "Baba Miller is in a first season. ESPN lists 26 games played.",
+      "have": 26,
+      "need": 0,
+      "target": 26
+    },
+    {
       "id": "story-nba-5241364-debut",
       "kind": "debut",
       "sport": "NBA",
@@ -1805,6 +1835,25 @@
       "average": 1.53,
       "source": "ESPN season totals",
       "text": "Devin Vassell has 49 season steals and averages 1.53 per game. Needs 1 more for 50. That is inside 1.5× the average (2.29)."
+    },
+    {
+      "id": "story-nba-4066218-season-rebounds-50",
+      "kind": "season",
+      "sport": "NBA",
+      "slateDate": "2026-12-31",
+      "playerId": "4066218",
+      "player": "Grant Williams",
+      "team": "CHA",
+      "opponent": "SA",
+      "gameId": "401910226",
+      "stat": "rebounds",
+      "statLabel": "rebounds",
+      "have": 49,
+      "need": 1,
+      "target": 50,
+      "average": 2.58,
+      "source": "ESPN season totals",
+      "text": "Grant Williams has 49 season rebounds and averages 2.58 per game. Needs 1 more for 50. That is inside 1.5× the average (3.87)."
     },
     {
       "id": "story-nba-3934672-season-rebounds-100",
@@ -2409,24 +2458,6 @@
       "text": "Collin Gillespie has 10 points in 4 straight counted games and averages 10.89 per game. One more makes it 5."
     },
     {
-      "id": "story-nba-3907497-streak-threes-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-31",
-      "playerId": "3907497",
-      "player": "Dejounte Murray",
-      "team": "PHX",
-      "opponent": "NY",
-      "gameId": "401910234",
-      "stat": "threes",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 0.95,
-      "text": "Dejounte Murray has a three in 4 straight counted games and averages 0.95 per game. One more makes it 5."
-    },
-    {
       "id": "story-nba-3032979-streak-threes-5",
       "kind": "streak",
       "sport": "NBA",
@@ -2587,24 +2618,6 @@
       "target": 5,
       "average": 1.42,
       "text": "Kobe Sanders has a three in 4 straight counted games and averages 1.42 per game. One more makes it 5."
-    },
-    {
-      "id": "story-nba-4278104-streak-threes-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2026-12-31",
-      "playerId": "4278104",
-      "player": "Michael Porter Jr.",
-      "team": "NO",
-      "opponent": "LAL",
-      "gameId": "401910232",
-      "stat": "threes",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 3.0,
-      "text": "Michael Porter Jr. has a three in 4 straight counted games and averages 3.0 per game. One more makes it 5."
     },
     {
       "id": "story-nba-4397136-streak-points-5",
@@ -3403,20 +3416,6 @@
       "have": 15,
       "need": 0,
       "target": 15
-    },
-    {
-      "id": "story-nfl-14880-return",
-      "kind": "return",
-      "sport": "NFL",
-      "slateDate": "2026-12-31",
-      "playerId": "14880",
-      "player": "Kirk Cousins",
-      "team": "MIN",
-      "opponent": "NYJ",
-      "gameId": "401873163",
-      "url": "https://www.espn.com/nfl/preview?gameId=401873163",
-      "source": "ESPN",
-      "text": "ESPN headline: Cousins returns to MetLife Stadium, but with Vikings this time and chasing playoff clincher vs. Jets"
     },
     {
       "id": "story-nfl-3042519-season-rec_yds-250",
@@ -5369,6 +5368,22 @@
       "target": 33
     },
     {
+      "id": "story-nba-5075626-debut",
+      "kind": "debut",
+      "sport": "NBA",
+      "slateDate": "2027-01-01",
+      "playerId": "5075626",
+      "player": "Baba Miller",
+      "team": "LAC",
+      "opponent": "TOR",
+      "gameId": "401910237",
+      "source": "ESPN bio",
+      "text": "Baba Miller is in a first season. ESPN lists 26 games played.",
+      "have": 26,
+      "need": 0,
+      "target": 26
+    },
+    {
       "id": "story-nba-5082206-debut",
       "kind": "debut",
       "sport": "NBA",
@@ -5659,25 +5674,6 @@
       "average": 1.75,
       "source": "ESPN season totals",
       "text": "Jakob Poeltl has 49 season assists and averages 1.75 per game. Needs 1 more for 50. That is inside 1.5× the average (2.62)."
-    },
-    {
-      "id": "story-nba-4398390-season-points-50",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2027-01-01",
-      "playerId": "4398390",
-      "player": "Jalen Pickett",
-      "team": "LAC",
-      "opponent": "TOR",
-      "gameId": "401910237",
-      "stat": "points",
-      "statLabel": "points",
-      "have": 49,
-      "need": 1,
-      "target": 50,
-      "average": 4.08,
-      "source": "ESPN season totals",
-      "text": "Jalen Pickett has 49 season points and averages 4.08 per game. Needs 1 more for 50. That is inside 1.5× the average (6.12)."
     },
     {
       "id": "story-nba-4277961-season-blocks-10",
@@ -5984,24 +5980,6 @@
       "text": "Tristan da Silva has 97 season threes and averages 3.23 per game. Needs 3 more for 100. That is inside 1.5× the average (4.84)."
     },
     {
-      "id": "story-nba-4397475-streak-threes-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2027-01-01",
-      "playerId": "4397475",
-      "player": "AJ Green",
-      "team": "MIL",
-      "opponent": "PHI",
-      "gameId": "401910238",
-      "stat": "threes",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 2.0,
-      "text": "AJ Green has a three in 4 straight counted games and averages 2.0 per game. One more makes it 5."
-    },
-    {
       "id": "story-nba-4684740-streak-points-5",
       "kind": "streak",
       "sport": "NBA",
@@ -6038,58 +6016,22 @@
       "text": "Baylor Scheierman has a three in 4 straight counted games and averages 1.52 per game. One more makes it 5."
     },
     {
-      "id": "story-nba-5082206-streak-threes-5",
+      "id": "story-nba-3913176-streak-points-5",
       "kind": "streak",
       "sport": "NBA",
       "slateDate": "2027-01-01",
-      "playerId": "5082206",
-      "player": "Brayden Burries",
-      "team": "MIL",
-      "opponent": "PHI",
-      "gameId": "401910238",
-      "stat": "threes",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 1.26,
-      "text": "Brayden Burries has a three in 4 straight counted games and averages 1.26 per game. One more makes it 5."
-    },
-    {
-      "id": "story-nba-5082206-streak-points-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2027-01-01",
-      "playerId": "5082206",
-      "player": "Brayden Burries",
-      "team": "MIL",
-      "opponent": "PHI",
-      "gameId": "401910238",
+      "playerId": "3913176",
+      "player": "Brandon Ingram",
+      "team": "LAC",
+      "opponent": "TOR",
+      "gameId": "401910237",
       "stat": "points",
       "source": "player game log",
       "have": 4,
       "need": 1,
       "target": 5,
-      "average": 12.79,
-      "text": "Brayden Burries has 10 points in 4 straight counted games and averages 12.79 per game. One more makes it 5."
-    },
-    {
-      "id": "story-nba-4397077-streak-points-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2027-01-01",
-      "playerId": "4397077",
-      "player": "Jaxson Hayes",
-      "team": "UTAH",
-      "opponent": "BOS",
-      "gameId": "401910240",
-      "stat": "points",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 9.86,
-      "text": "Jaxson Hayes has 10 points in 4 straight counted games and averages 9.86 per game. One more makes it 5."
+      "average": 15.81,
+      "text": "Brandon Ingram has 10 points in 4 straight counted games and averages 15.81 per game. One more makes it 5."
     },
     {
       "id": "story-nba-4066372-streak-threes-5",
@@ -6108,24 +6050,6 @@
       "target": 5,
       "average": 1.47,
       "text": "Kevin Huerter has a three in 4 straight counted games and averages 1.47 per game. One more makes it 5."
-    },
-    {
-      "id": "story-nba-4702352-streak-threes-5",
-      "kind": "streak",
-      "sport": "NBA",
-      "slateDate": "2027-01-01",
-      "playerId": "4702352",
-      "player": "Kobe Sanders",
-      "team": "LAC",
-      "opponent": "TOR",
-      "gameId": "401910237",
-      "stat": "threes",
-      "source": "player game log",
-      "have": 4,
-      "need": 1,
-      "target": 5,
-      "average": 1.42,
-      "text": "Kobe Sanders has a three in 4 straight counted games and averages 1.42 per game. One more makes it 5."
     },
     {
       "id": "story-nba-4432582-streak-threes-5",
@@ -6182,6 +6106,24 @@
       "text": "Paul George has a three in 9 straight counted games and averages 3.18 per game. One more makes it 10."
     },
     {
+      "id": "story-nba-4397233-streak-threes-5",
+      "kind": "streak",
+      "sport": "NBA",
+      "slateDate": "2027-01-01",
+      "playerId": "4397233",
+      "player": "Pete Nance",
+      "team": "MIL",
+      "opponent": "PHI",
+      "gameId": "401910238",
+      "stat": "threes",
+      "source": "player game log",
+      "have": 4,
+      "need": 1,
+      "target": 5,
+      "average": 1.06,
+      "text": "Pete Nance has a three in 4 straight counted games and averages 1.06 per game. One more makes it 5."
+    },
+    {
       "id": "story-nba-4395625-streak-points-5",
       "kind": "streak",
       "sport": "NBA",
@@ -6216,6 +6158,24 @@
       "target": 5,
       "average": 1.22,
       "text": "Tobias Harris has a three in 4 straight counted games and averages 1.22 per game. One more makes it 5."
+    },
+    {
+      "id": "story-nba-4395725-streak-points-5",
+      "kind": "streak",
+      "sport": "NBA",
+      "slateDate": "2027-01-01",
+      "playerId": "4395725",
+      "player": "Tyler Herro",
+      "team": "MIL",
+      "opponent": "PHI",
+      "gameId": "401910238",
+      "stat": "points",
+      "source": "player game log",
+      "have": 4,
+      "need": 1,
+      "target": 5,
+      "average": 20.38,
+      "text": "Tyler Herro has 10 points in 4 straight counted games and averages 20.38 per game. One more makes it 5."
     },
     {
       "id": "story-nba-4431678-streak-threes-5",
@@ -6500,6 +6460,6 @@
       "text": "Will Smith has 99 season shots and averages 2.3 per game. Needs 1 more for 100. That is inside 1.5× the average (3.45)."
     }
   ],
-  "updatedAt": "2026-12-31T21:40:08Z",
-  "updatedAtCt": "Dec 31, 3:40 PM CT"
+  "updatedAt": "2027-01-01T02:20:35Z",
+  "updatedAtCt": "Dec 31, 8:20 PM CT"
 }
