@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T09:58:58Z",
-  "updatedAtCt": "Jan 1, 3:58 AM CT",
+  "updatedAt": "2027-01-01T17:58:43Z",
+  "updatedAtCt": "Jan 1, 11:58 AM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -27,10 +27,10 @@
             },
             {
               "id": "edge-2027-01-01|NBA|6478|rebounds|OVER|4.5|main",
-              "text": "Nikola Vucevic OVER 4.5 Rebounds. Projection 6.8, Bot 86%, L10 10/10, edge 93.",
+              "text": "Nikola Vucevic OVER 6.5 Rebounds. Projection 6.8, Bot 86%, L10 8/10, edge 93.",
               "facts": [
                 "Bot 86%",
-                "L10 10/10",
+                "L10 8/10",
                 "edge 93"
               ],
               "pickId": "2027-01-01|NBA|6478|rebounds|OVER|4.5|main",
@@ -81,9 +81,9 @@
             },
             {
               "id": "hot-2027-01-01|NBA|6478|rebounds|OVER|4.5|main",
-              "text": "Nikola Vucevic has cleared 4.5 Rebounds in 10 straight counted games (W10). Bot 86% at that line.",
+              "text": "Nikola Vucevic has cleared 6.5 Rebounds in 8 straight counted games (W8). Bot 86% at that line.",
               "facts": [
-                "W10",
+                "W8",
                 "Bot 86%"
               ],
               "pickId": "2027-01-01|NBA|6478|rebounds|OVER|4.5|main",
@@ -140,45 +140,17 @@
             },
             {
               "id": "dvp-2027-01-01|NBA|5104157|threes|UNDER|2.5|main",
-              "text": "WSH allows 4.3 3-pointers per game to Fs, +0.6 versus the 3.7 league average, rank 2 of the teams with 28 games. Victor Wembanyama is a F.",
+              "text": "WSH allows 4.3 3-pointers per game to Fs, +0.7 versus the 3.6 league average, rank 2 of the teams with 28 games. Victor Wembanyama is a F.",
               "facts": [
                 "rank 2",
                 "4.3 allowed",
-                "+0.6 vs avg"
+                "+0.7 vs avg"
               ],
               "pickId": "2027-01-01|NBA|5104157|threes|UNDER|2.5|main",
               "playerId": "5104157",
               "gameId": "401910235",
               "sport": "NBA",
               "stat": "threes"
-            },
-            {
-              "id": "dvp-2027-01-01|NBA|4845367|rebounds|UNDER|4.5|main",
-              "text": "WSH allows 13.7 rebounds per game to Gs, +2.3 versus the 11.4 league average, rank 2 of the teams with 33 games. Stephon Castle is a G.",
-              "facts": [
-                "rank 2",
-                "13.7 allowed",
-                "+2.3 vs avg"
-              ],
-              "pickId": "2027-01-01|NBA|4845367|rebounds|UNDER|4.5|main",
-              "playerId": "4845367",
-              "gameId": "401910235",
-              "sport": "NBA",
-              "stat": "rebounds"
-            },
-            {
-              "id": "dvp-2027-01-01|NBA|5124612|assists|UNDER|4.5|main",
-              "text": "MIL allows 13.3 assists per game to Gs, +1.3 versus the 12.0 league average, rank 4 of the teams with 34 games. VJ Edgecombe is a G.",
-              "facts": [
-                "rank 4",
-                "13.3 allowed",
-                "+1.3 vs avg"
-              ],
-              "pickId": "2027-01-01|NBA|5124612|assists|UNDER|4.5|main",
-              "playerId": "5124612",
-              "gameId": "401910238",
-              "sport": "NBA",
-              "stat": "assists"
             },
             {
               "id": "usage-2027-01-01|NBA|5041939|points|OVER|26.5|main",
@@ -279,7 +251,7 @@
             },
             {
               "id": "b2b-2027-01-01|NBA|6478|rebounds|OVER|4.5|main",
-              "text": "Nikola Vucevic is on a back-to-back, 0 days between games. The rebounds projection is 6.8 against 4.5.",
+              "text": "Nikola Vucevic is on a back-to-back, 0 days between games. The rebounds projection is 6.8 against 6.5.",
               "facts": [
                 "0 days rest",
                 "6.8"
@@ -292,7 +264,7 @@
             },
             {
               "id": "b2b-2027-01-01|NBA|4702382|threes|UNDER|3.5|main",
-              "text": "Tristan da Silva is on a back-to-back, 0 days between games. The 3-pointers projection is 2.9 against 3.5.",
+              "text": "Tristan da Silva is on a back-to-back, 0 days between games. The 3-pointers projection is 2.9 against 2.5.",
               "facts": [
                 "0 days rest",
                 "2.9"
@@ -358,10 +330,10 @@
             },
             {
               "id": "edge-2027-01-01|NHL|8480002|points|UNDER|1.5|main",
-              "text": "Nico Hischier UNDER 1.5 Points. Projection 0.51, Bot 85%, L10 9/10, edge 91.",
+              "text": "Nico Hischier UNDER 0.5 Points. Projection 0.51, Bot 85%, L10 5/10, edge 91.",
               "facts": [
                 "Bot 85%",
-                "L10 9/10",
+                "L10 5/10",
                 "edge 91"
               ],
               "pickId": "2027-01-01|NHL|8480002|points|UNDER|1.5|main",
@@ -380,19 +352,6 @@
               "pickId": "2027-01-01|NHL|8484227|points|OVER|0.5|main",
               "playerId": "8484227",
               "gameId": "2026020653",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
-              "id": "hot-2027-01-01|NHL|8480002|points|UNDER|1.5|main",
-              "text": "Nico Hischier has cleared 1.5 Points in 9 straight counted games (W9). Bot 85% at that line.",
-              "facts": [
-                "W9",
-                "Bot 85%"
-              ],
-              "pickId": "2027-01-01|NHL|8480002|points|UNDER|1.5|main",
-              "playerId": "8480002",
-              "gameId": "2026020652",
               "sport": "NHL",
               "stat": "points"
             },
@@ -434,6 +393,19 @@
               "sport": "NHL",
               "stat": "sog",
               "storyId": "story-nhl-8477505-season-sog-50"
+            },
+            {
+              "id": "story-story-nhl-8481721-season-sog-100",
+              "text": "Arseny Gritsyuk has 98 season shots and averages 2.39 per game. Needs 2 more for 100. That is inside 1.5× the average (3.58).",
+              "facts": [
+                "player game log"
+              ],
+              "pickId": null,
+              "playerId": "8481721",
+              "gameId": "2026020652",
+              "sport": "NHL",
+              "stat": "sog",
+              "storyId": "story-nhl-8481721-season-sog-100"
             }
           ]
         },
@@ -620,19 +592,6 @@
               "storyId": "story-nfl-4432665-career-receptions-250"
             },
             {
-              "id": "story-story-nfl-4871023-career-rec_yds-1000",
-              "text": "Carnell Tate has 932 career receiving yards and averages 77.67 per game. Needs 68 more for 1,000. That is inside 1.5× the average (116.5).",
-              "facts": [
-                "ESPN season rows summed"
-              ],
-              "pickId": null,
-              "playerId": "4871023",
-              "gameId": "401873166",
-              "sport": "NFL",
-              "stat": "rec_yds",
-              "storyId": "story-nfl-4871023-career-rec_yds-1000"
-            },
-            {
               "id": "story-story-nfl-2577417-career-pass_yds-40000",
               "text": "Dak Prescott has 39,990 career passing yards and averages 266.73 per game. Needs 10 more for 40,000. That is inside 1.5× the average (400.1).",
               "facts": [
@@ -644,6 +603,19 @@
               "sport": "NFL",
               "stat": "pass_yds",
               "storyId": "story-nfl-2577417-career-pass_yds-40000"
+            },
+            {
+              "id": "story-story-nfl-3915511-career-pass_tds-200",
+              "text": "Joe Burrow has 197 career passing touchdowns and averages 2.5 per game. Needs 3 more for 200. That is inside 1.5× the average (3.75).",
+              "facts": [
+                "ESPN season rows summed"
+              ],
+              "pickId": null,
+              "playerId": "3915511",
+              "gameId": "401873156",
+              "sport": "NFL",
+              "stat": "pass_tds",
+              "storyId": "story-nfl-3915511-career-pass_tds-200"
             }
           ]
         },
@@ -651,6 +623,20 @@
           "id": "attack",
           "title": "Weaknesses to attack",
           "notes": [
+            {
+              "id": "dvp-2027-01-03|NFL|4883647|receptions|OVER|2.5|main",
+              "text": "PIT allows 12.7 receptions per game to WRs, +2.7 versus the 10.0 league average, rank 3 of the teams with 15 games. Elic Ayomanor is a WR.",
+              "facts": [
+                "rank 3",
+                "12.7 allowed",
+                "+2.7 vs avg"
+              ],
+              "pickId": "2027-01-03|NFL|4883647|receptions|OVER|2.5|main",
+              "playerId": "4883647",
+              "gameId": "401873166",
+              "sport": "NFL",
+              "stat": "receptions"
+            },
             {
               "id": "dvp-2027-01-03|NFL|4431611|pass_tds|OVER|1.5|main",
               "text": "DET allows 2.1 passing tds per game to QBs, +0.7 versus the 1.4 league average, rank 2 of the teams with 14 games. Caleb Williams is a QB.",
@@ -666,30 +652,30 @@
               "stat": "pass_tds"
             },
             {
-              "id": "usage-2027-01-03|NFL|4431611|pass_tds|OVER|1.5|main",
-              "text": "Kyle Monangai listed out for CHI. Their combined season rate on the absence model is 69.2 points per game. Caleb Williams OVER 1.5 Passing TDs is on the board.",
+              "id": "usage-2027-01-03|NFL|4688380|pass_tds|OVER|0.5|main",
+              "text": "Carnell Tate listed out for TEN. Their combined season rate on the absence model is 77.7 points per game. Cam Ward OVER 0.5 Passing TDs is on the board.",
               "facts": [
-                "69.2 ppg out",
-                "Kyle Monangai"
+                "77.7 ppg out",
+                "Carnell Tate"
               ],
-              "pickId": "2027-01-03|NFL|4431611|pass_tds|OVER|1.5|main",
-              "playerId": "4431611",
-              "gameId": "401873169",
+              "pickId": "2027-01-03|NFL|4688380|pass_tds|OVER|0.5|main",
+              "playerId": "4688380",
+              "gameId": "401873166",
               "sport": "NFL",
               "stat": "pass_tds"
             },
             {
-              "id": "usage-2027-01-03|NFL|4259545|anytime_td|OVER|0.5|longshot",
-              "text": "Kyle Monangai listed out for CHI. Their combined season rate on the absence model is 69.2 points per game. D'Andre Swift OVER Yes Anytime TD is on the board.",
+              "id": "usage-2027-01-03|NFL|4883647|receptions|OVER|2.5|main",
+              "text": "Carnell Tate listed out for TEN. Their combined season rate on the absence model is 77.7 points per game. Elic Ayomanor OVER 2.5 Receptions is on the board.",
               "facts": [
-                "69.2 ppg out",
-                "Kyle Monangai"
+                "77.7 ppg out",
+                "Carnell Tate"
               ],
-              "pickId": "2027-01-03|NFL|4259545|anytime_td|OVER|0.5|longshot",
-              "playerId": "4259545",
-              "gameId": "401873169",
+              "pickId": "2027-01-03|NFL|4883647|receptions|OVER|2.5|main",
+              "playerId": "4883647",
+              "gameId": "401873166",
               "sport": "NFL",
-              "stat": "anytime_td"
+              "stat": "receptions"
             },
             {
               "id": "pace-401873164",
@@ -1090,8 +1076,21 @@
               "stat": "double_double"
             },
             {
+              "id": "story-story-nba-5060701-career-points-250",
+              "text": "Christian Anderson has 241 career points and averages 7.53 per game. Needs 9 more for 250. That is inside 1.5× the average (11.29).",
+              "facts": [
+                "ESPN career totals"
+              ],
+              "pickId": null,
+              "playerId": "5060701",
+              "gameId": "401910241",
+              "sport": "NBA",
+              "stat": "points",
+              "storyId": "story-nba-5060701-career-points-250"
+            },
+            {
               "id": "story-story-nba-5175643-career-assists-250",
-              "text": "Egor Demin has 246 career assists and averages 2.81 per game. Needs 4 more for 250. That is inside 1.5× the average (4.21).",
+              "text": "Egor Demin has 249 career assists and averages 2.81 per game. Needs 1 more for 250. That is inside 1.5× the average (4.21).",
               "facts": [
                 "ESPN career totals"
               ],
@@ -1101,19 +1100,6 @@
               "sport": "NBA",
               "stat": "assists",
               "storyId": "story-nba-5175643-career-assists-250"
-            },
-            {
-              "id": "story-story-nba-4592691-career-threes-250",
-              "text": "Jake LaRavia has 249 career threes and averages 1.06 per game. Needs 1 more for 250. That is inside 1.5× the average (1.59).",
-              "facts": [
-                "ESPN career totals"
-              ],
-              "pickId": null,
-              "playerId": "4592691",
-              "gameId": "401910246",
-              "sport": "NBA",
-              "stat": "threes",
-              "storyId": "story-nba-4592691-career-threes-250"
             }
           ]
         },
@@ -1123,11 +1109,11 @@
           "notes": [
             {
               "id": "dvp-2027-01-02|NBA|4278053|points|UNDER|14.5|main",
-              "text": "NO allows 49.5 points per game to Gs, +5.2 versus the 44.3 league average, rank 3 of the teams with 32 games. Davion Mitchell is a G.",
+              "text": "NO allows 48.4 points per game to Gs, +4.8 versus the 43.6 league average, rank 3 of the teams with 32 games. Davion Mitchell is a G.",
               "facts": [
                 "rank 3",
-                "49.5 allowed",
-                "+5.2 vs avg"
+                "48.4 allowed",
+                "+4.8 vs avg"
               ],
               "pickId": "2027-01-02|NBA|4278053|points|UNDER|14.5|main",
               "playerId": "4278053",
