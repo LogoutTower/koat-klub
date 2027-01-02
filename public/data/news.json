@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-02T03:34:47Z",
-  "updatedAtCt": "Jan 1, 9:34 PM CT",
+  "updatedAt": "2027-01-02T11:00:02Z",
+  "updatedAtCt": "Jan 2, 5:00 AM CT",
   "source": "ESPN public injury and news feeds",
   "sports": {
     "NBA": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2027-01-02T03:34:47Z",
-      "updatedAtCt": "Jan 1, 9:34 PM CT",
+      "updatedAt": "2027-01-02T11:00:02Z",
+      "updatedAtCt": "Jan 2, 5:00 AM CT",
       "note": null,
       "injuries": [
         {
@@ -75,30 +75,40 @@
           "team": "BOS",
           "teamName": "Boston Celtics",
           "player": "Devin Carter",
-          "status": "Out",
+          "status": "Day-to-day",
           "injury": "Wrist Sprain",
-          "updated": "2027-01-01T19:15Z",
-          "updatedCt": "Fri 1:15 PM CT"
+          "updated": "2027-01-02T05:25Z",
+          "updatedCt": "Fri 11:25 PM CT"
         },
         {
           "id": "injury-nba-bos-jaysontatum",
           "team": "BOS",
           "teamName": "Boston Celtics",
           "player": "Jayson Tatum",
-          "status": "Out",
+          "status": "Day-to-day",
           "injury": "Rest",
-          "updated": "2027-01-01T19:11Z",
-          "updatedCt": "Fri 1:11 PM CT"
+          "updated": "2027-01-02T05:25Z",
+          "updatedCt": "Fri 11:25 PM CT"
         },
         {
           "id": "injury-nba-bos-mitchellrobinson",
           "team": "BOS",
           "teamName": "Boston Celtics",
           "player": "Mitchell Robinson",
-          "status": "Out",
+          "status": "Day-to-day",
           "injury": "Rest",
-          "updated": "2027-01-01T19:13Z",
-          "updatedCt": "Fri 1:13 PM CT"
+          "updated": "2027-01-02T05:25Z",
+          "updatedCt": "Fri 11:25 PM CT"
+        },
+        {
+          "id": "injury-nba-bos-paulgeorge",
+          "team": "BOS",
+          "teamName": "Boston Celtics",
+          "player": "Paul George",
+          "status": "Day-to-day",
+          "injury": "Arm",
+          "updated": "2027-01-02T06:01Z",
+          "updatedCt": "Sat 12:01 AM CT"
         },
         {
           "id": "injury-nba-bkn-nolantraore",
@@ -205,30 +215,30 @@
           "team": "DAL",
           "teamName": "Dallas Mavericks",
           "player": "Caleb Martin",
-          "status": "Out",
+          "status": "Day-to-day",
           "injury": "Ankle Bruise",
-          "updated": "2027-01-02T00:05Z",
-          "updatedCt": "Fri 6:05 PM CT"
+          "updated": "2027-01-02T05:23Z",
+          "updatedCt": "Fri 11:23 PM CT"
         },
         {
           "id": "injury-nba-dal-cooperflagg",
           "team": "DAL",
           "teamName": "Dallas Mavericks",
           "player": "Cooper Flagg",
-          "status": "Out",
+          "status": "Day-to-day",
           "injury": "Arm Strain",
-          "updated": "2027-01-01T23:59Z",
-          "updatedCt": "Fri 5:59 PM CT"
+          "updated": "2027-01-02T05:23Z",
+          "updatedCt": "Fri 11:23 PM CT"
         },
         {
           "id": "injury-nba-dal-danielgafford",
           "team": "DAL",
           "teamName": "Dallas Mavericks",
           "player": "Daniel Gafford",
-          "status": "Out",
+          "status": "Day-to-day",
           "injury": "Knee",
-          "updated": "2027-01-02T00:03Z",
-          "updatedCt": "Fri 6:03 PM CT"
+          "updated": "2027-01-02T05:24Z",
+          "updatedCt": "Fri 11:24 PM CT"
         },
         {
           "id": "injury-nba-dal-derecklively",
@@ -435,10 +445,10 @@
           "team": "HOU",
           "teamName": "Houston Rockets",
           "player": "Marcus Smart",
-          "status": "Out",
+          "status": "Day-to-day",
           "injury": "Illness",
-          "updated": "2027-01-02T00:10Z",
-          "updatedCt": "Fri 6:10 PM CT"
+          "updated": "2027-01-02T05:24Z",
+          "updatedCt": "Fri 11:24 PM CT"
         },
         {
           "id": "injury-nba-ind-bensheppard",
@@ -475,10 +485,10 @@
           "team": "LAC",
           "teamName": "LA Clippers",
           "player": "Baba Miller",
-          "status": "Out",
+          "status": "Day-to-day",
           "injury": "Foot",
-          "updated": "2027-01-01T18:08Z",
-          "updatedCt": "Fri 12:08 PM CT"
+          "updated": "2027-01-02T05:21Z",
+          "updatedCt": "Fri 11:21 PM CT"
         },
         {
           "id": "injury-nba-lac-bradleybeal",
@@ -955,20 +965,20 @@
           "team": "PHI",
           "teamName": "Philadelphia 76ers",
           "player": "Kentavious Caldwell-Pope",
-          "status": "Out",
+          "status": "Day-to-day",
           "injury": "Toe Sprain",
-          "updated": "2027-01-01T23:37Z",
-          "updatedCt": "Fri 5:37 PM CT"
+          "updated": "2027-01-02T05:22Z",
+          "updatedCt": "Fri 11:22 PM CT"
         },
         {
           "id": "injury-nba-phi-vjedgecombe",
           "team": "PHI",
           "teamName": "Philadelphia 76ers",
           "player": "VJ Edgecombe",
-          "status": "Out",
+          "status": "Day-to-day",
           "injury": "Back",
-          "updated": "2027-01-01T23:36Z",
-          "updatedCt": "Fri 5:36 PM CT"
+          "updated": "2027-01-02T05:22Z",
+          "updatedCt": "Fri 11:22 PM CT"
         },
         {
           "id": "injury-nba-phx-dillonbrooks",
@@ -1145,10 +1155,10 @@
           "team": "TOR",
           "teamName": "Toronto Raptors",
           "player": "Jakob Poeltl",
-          "status": "Out",
+          "status": "Day-to-day",
           "injury": "Ribs Bruise",
-          "updated": "2027-01-01T22:54Z",
-          "updatedCt": "Fri 4:54 PM CT"
+          "updated": "2027-01-02T05:22Z",
+          "updatedCt": "Fri 11:22 PM CT"
         },
         {
           "id": "injury-nba-tor-kawhileonard",
@@ -1185,10 +1195,10 @@
           "team": "UTAH",
           "teamName": "Utah Jazz",
           "player": "Ace Bailey",
-          "status": "Out",
+          "status": "Day-to-day",
           "injury": "Hip Soreness",
-          "updated": "2027-01-01T00:09Z",
-          "updatedCt": "Thu 6:09 PM CT"
+          "updated": "2027-01-02T05:26Z",
+          "updatedCt": "Fri 11:26 PM CT"
         },
         {
           "id": "injury-nba-utah-chuckyhepburn",
@@ -1225,10 +1235,10 @@
           "team": "UTAH",
           "teamName": "Utah Jazz",
           "player": "Jaxson Hayes",
-          "status": "Out",
+          "status": "Day-to-day",
           "injury": "Knee Tendinitis",
-          "updated": "2027-01-01T00:06Z",
-          "updatedCt": "Thu 6:06 PM CT"
+          "updated": "2027-01-02T05:27Z",
+          "updatedCt": "Fri 11:27 PM CT"
         },
         {
           "id": "injury-nba-utah-joshgreen",
@@ -1311,16 +1321,6 @@
           "updatedCt": "Tue 12:35 PM CT"
         },
         {
-          "id": "injury-nba-wsh-tristanvukcevic",
-          "team": "WSH",
-          "teamName": "Washington Wizards",
-          "player": "Tristan Vukcevic",
-          "status": "Out",
-          "injury": "Hip Pinched Nerve",
-          "updated": "2026-12-31T23:11Z",
-          "updatedCt": "Thu 5:11 PM CT"
-        },
-        {
           "id": "injury-nba-wsh-willriley",
           "team": "WSH",
           "teamName": "Washington Wizards",
@@ -1333,120 +1333,120 @@
       ],
       "headlines": [
         {
-          "id": "headline-50942653",
-          "headline": "Steph Curry, Steve Kerr not part of Warriors' decision to trade Draymond Green",
-          "blurb": "Steph Curry and coach Steve Kerr both made it clear Friday evening that they were not part of the decision to trade Draymond Green for Anthony Davis.",
+          "id": "headline-50943376",
+          "headline": "Orlando faces Memphis in non-conference matchup",
+          "blurb": "Memphis Grizzlies (22-13, sixth in the Western Conference) vs. Orlando Magic (18-16, sixth in the Eastern Conference)",
           "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50942653/steph-curry-steve-kerr-warriors-trade-draymond-green",
-          "published": "2027-01-02T03:27:32Z",
-          "timeCt": "Fri 9:27 PM CT"
+          "url": "https://www.espn.com/nba/preview?gameId=401910253",
+          "published": "2027-01-02T07:04:32Z",
+          "timeCt": "Sat 1:04 AM CT"
         },
         {
-          "id": "headline-50942648",
-          "headline": "Daniss Jenkins leads balanced scoring for Pistons in 119-104 win over Magic",
-          "blurb": "Daniss Jenkins scored 25 points and the Detroit Pistons won their fourth straight game with a 119-104 victory over the Orlando Magic on Friday night.",
+          "id": "headline-50943356",
+          "headline": "Gilgeous-Alexander leads Oklahoma City against Utah after 40-point game",
+          "blurb": "Utah Jazz (9-26, 12th in the Western Conference) vs. Oklahoma City Thunder (20-14, eighth in the Western Conference)",
           "source": "ESPN",
-          "url": "https://www.espn.com/nba/recap?gameId=401910236",
-          "published": "2027-01-02T03:26:32Z",
-          "timeCt": "Fri 9:26 PM CT"
+          "url": "https://www.espn.com/nba/preview?gameId=401910247",
+          "published": "2027-01-02T07:03:50Z",
+          "timeCt": "Sat 1:03 AM CT"
         },
         {
-          "id": "headline-50942589",
-          "headline": "Murray-Boyles scores career-high 28, Raptors beat Clippers 130-95 for first 3-game winning streak",
-          "blurb": "Collin Murray-Boyles set career-highs with 28 points and eight steals, RJ Barrett scored 25 points and the Toronto Raptors won three consecutive games for the first time this…",
+          "id": "headline-50943355",
+          "headline": "Boston puts road win streak on the line against Portland",
+          "blurb": "Boston Celtics (26-8, first in the Eastern Conference) vs. Portland Trail Blazers (18-15, ninth in the Western Conference)",
           "source": "ESPN",
-          "url": "https://www.espn.com/nba/recap?gameId=401910237",
-          "published": "2027-01-02T03:13:32Z",
-          "timeCt": "Fri 9:13 PM CT"
+          "url": "https://www.espn.com/nba/preview?gameId=401910250",
+          "published": "2027-01-02T07:03:49Z",
+          "timeCt": "Sat 1:03 AM CT"
         },
         {
-          "id": "headline-50942586",
-          "headline": "Orlando Magic vs. Detroit Pistons: Game Highlights",
+          "id": "headline-50943354",
+          "headline": "Los Angeles faces Washington, looks to stop 5-game skid",
+          "blurb": "Los Angeles Clippers (6-28, 14th in the Western Conference) vs. Washington Wizards (12-23, 14th in the Eastern Conference)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/preview?gameId=401910255",
+          "published": "2027-01-02T07:03:48Z",
+          "timeCt": "Sat 1:03 AM CT"
+        },
+        {
+          "id": "headline-50943353",
+          "headline": "Dallas puts road win streak on the line against Atlanta",
+          "blurb": "Dallas Mavericks (21-11, third in the Western Conference) vs. Atlanta Hawks (20-13, fourth in the Eastern Conference)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/preview?gameId=401910245",
+          "published": "2027-01-02T07:03:46Z",
+          "timeCt": "Sat 1:03 AM CT"
+        },
+        {
+          "id": "headline-50943205",
+          "headline": "Rockets have fallen 'way below' standard, Durant says, as skid reaches four",
+          "blurb": "After Houston dropped a 114-104 decision to depleted Dallas, Kevin Durant described the Rockets' next outing as their most important game of the season.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50943205/durant-stresses-urgency-next-game-rockets-skid-hits-4",
+          "published": "2027-01-02T07:41:12Z",
+          "timeCt": "Sat 1:41 AM CT"
+        },
+        {
+          "id": "headline-50943121",
+          "headline": "Without Jayson Tatum, Paul George keeps Celtics surging in 14th straight victory",
+          "blurb": "Veteran Paul George scored 33 points and kept the Celtics surging, as Boston, playing without star forward Jayson Tatum, defeated the Utah Jazz 121-107 on Friday night at the…",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50943121/george-scores-33-points-boston-celtics-win-14th-straight",
+          "published": "2027-01-02T06:21:37Z",
+          "timeCt": "Sat 12:21 AM CT"
+        },
+        {
+          "id": "headline-50943023",
+          "headline": "Paul George scores 33 points as Celtics top Jazz 121-107 without Tatum for 14th straight win",
+          "blurb": "Paul George scored 33 points and the Boston Celtics, playing without star forward Jayson Tatum, beat the Utah Jazz 121-107 on Friday night to run their winning streak to 14 games.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/recap?gameId=401910240",
+          "published": "2027-01-02T05:35:33Z",
+          "timeCt": "Fri 11:35 PM CT"
+        },
+        {
+          "id": "headline-50943013",
+          "headline": "Steph on the Warriors trading Draymond: 'It was obviously a shock'",
           "blurb": null,
           "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50942586/game-highlights",
-          "published": "2027-01-02T03:11:50Z",
-          "timeCt": "Fri 9:11 PM CT"
+          "url": "https://www.espn.com/video/clip/_/id/50943013/was-obviously-shock",
+          "published": "2027-01-02T05:32:54Z",
+          "timeCt": "Fri 11:32 PM CT"
         },
         {
-          "id": "headline-50942581",
-          "headline": "LA Clippers vs. Toronto Raptors: Game Highlights",
+          "id": "headline-50942945",
+          "headline": "Boston Celtics vs. Utah Jazz: Game Highlights",
           "blurb": null,
           "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50942581/game-highlights",
-          "published": "2027-01-02T03:12:53Z",
-          "timeCt": "Fri 9:12 PM CT"
+          "url": "https://www.espn.com/video/clip/_/id/50942945/game-highlights",
+          "published": "2027-01-02T05:03:14Z",
+          "timeCt": "Fri 11:03 PM CT"
         },
         {
-          "id": "headline-50942409",
-          "headline": "Nuggets' Kris Dunn suspended 1 game for 'forcibly' hitting Rudy Gobert in face",
-          "blurb": "The NBA on Friday suspended Nuggets guard Kris Dunn for one game without pay for what it said was \"forcibly shoving\" Wolves center Rudy Gobert in the face.",
+          "id": "headline-50942817",
+          "headline": "76ers' LeBron James, two days after turning 42, bags second triple-double in row",
+          "blurb": "LeBron James, in his first game as a 42-year-old, broke his own record as the oldest player with a triple-double.",
           "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50942409/nuggets-kris-dunn-suspended-1-game-nba",
-          "published": "2027-01-02T02:48:50Z",
-          "timeCt": "Fri 8:48 PM CT"
+          "url": "https://www.espn.com/nba/story/_/id/50942817/76ers-lebron-james-breaks-own-mark-oldest-triple-double",
+          "published": "2027-01-02T06:29:21Z",
+          "timeCt": "Sat 12:29 AM CT"
         },
         {
-          "id": "headline-50941790",
-          "headline": "Mavericks rule out Cooper Flagg (arm) against Rockets",
-          "blurb": "The Mavericks ruled out star forward Cooper Flagg from Friday night's matchup against the Rockets due to a right arm contusion.",
+          "id": "headline-50942813",
+          "headline": "Mavericks reserves notch a 114-104 win over the Rockets despite missing all 5 usual starters",
+          "blurb": "Santi Aldama scored 23 points off the bench and the Dallas Mavericks got a 114-104 victory over the Houston Rockets on Friday night despite playing without their entire usual…",
           "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50941790/mavericks-rule-cooper-flagg-arm-rockets",
-          "published": "2027-01-02T01:18:39Z",
-          "timeCt": "Fri 7:18 PM CT"
-        },
-        {
-          "id": "headline-50941706",
-          "headline": "San Antonio Spurs vs. Washington Wizards: Game Highlights",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50941706/game-highlights",
-          "published": "2027-01-02T00:42:30Z",
-          "timeCt": "Fri 6:42 PM CT"
-        },
-        {
-          "id": "headline-50941660",
-          "headline": "Dylan Harper just misses a triple-double as the Spurs rout the Wizards 120-101",
-          "blurb": "Dylan Harper scored 21 points and tied a career high with 12 assists to help the San Antonio Spurs to their eighth straight victory, 120-101 over the Washington Wizards on Friday.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/recap?gameId=401910235",
-          "published": "2027-01-02T00:24:44Z",
-          "timeCt": "Fri 6:24 PM CT"
-        },
-        {
-          "id": "headline-50940995",
-          "headline": "Anthony Davis hoping to pull off \"something special' with the Warriors",
-          "blurb": "Anthony Davis says he \"can't wait\" for Saturday's debut with the Warriors and is excited to do \"something special\" with Golden State.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50940995/anthony-davis-aiming-do-special-warriors",
-          "published": "2027-01-01T23:49:55Z",
-          "timeCt": "Fri 5:49 PM CT"
-        },
-        {
-          "id": "headline-50940715",
-          "headline": "Wizards coach hasn't spoken with Draymond Green since trade",
-          "blurb": "Wizards interim coach Adam Caporn said he has not spoken with Draymond Green, whose status remains unclear after he was traded to Washington in",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50940715/wizards-coach-spoken-draymond-green-trade",
-          "published": "2027-01-01T22:42:50Z",
-          "timeCt": "Fri 4:42 PM CT"
-        },
-        {
-          "id": "headline-50940501",
-          "headline": "Warriors GM says Kristaps Porzingis' no-show was a 'lowbrow move'",
-          "blurb": "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"lowbrow move\" that put the Warriors in a difficult spot.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow",
-          "published": "2027-01-02T02:25:08Z",
-          "timeCt": "Fri 8:25 PM CT"
+          "url": "https://www.espn.com/nba/recap?gameId=401910239",
+          "published": "2027-01-02T04:07:32Z",
+          "timeCt": "Fri 10:07 PM CT"
         }
       ]
     },
     "NHL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2027-01-02T03:34:47Z",
-      "updatedAtCt": "Jan 1, 9:34 PM CT",
+      "updatedAt": "2027-01-02T11:00:02Z",
+      "updatedAtCt": "Jan 2, 5:00 AM CT",
       "note": null,
       "injuries": [
         {
@@ -1558,6 +1558,16 @@
           "injury": "Lower Body",
           "updated": "2026-12-30T22:03Z",
           "updatedCt": "Wed 4:03 PM CT"
+        },
+        {
+          "id": "injury-nhl-buf-mattgrzelcyk",
+          "team": "BUF",
+          "teamName": "Buffalo Sabres",
+          "player": "Matt Grzelcyk",
+          "status": "IR",
+          "injury": "Lower Body",
+          "updated": "2026-10-13T20:51Z",
+          "updatedCt": "Tue 3:51 PM CT"
         },
         {
           "id": "injury-nhl-buf-mattiassamuelsson",
@@ -1800,6 +1810,16 @@
           "updatedCt": "Sat 10:23 AM CT"
         },
         {
+          "id": "injury-nhl-fla-jonahgadjovich",
+          "team": "FLA",
+          "teamName": "Florida Panthers",
+          "player": "Jonah Gadjovich",
+          "status": "IR",
+          "injury": "Neck Surgery",
+          "updated": "2026-11-19T16:20Z",
+          "updatedCt": "Thu 10:20 AM CT"
+        },
+        {
           "id": "injury-nhl-lak-mikeyanderson",
           "team": "LAK",
           "teamName": "Los Angeles Kings",
@@ -1910,6 +1930,16 @@
           "updatedCt": "Sun 4:04 PM CT"
         },
         {
+          "id": "injury-nhl-nyi-alexanderromanov",
+          "team": "NYI",
+          "teamName": "New York Islanders",
+          "player": "Alexander Romanov",
+          "status": "IR",
+          "injury": "Knee Surgery",
+          "updated": "2026-10-19T13:56Z",
+          "updatedCt": "Mon 8:56 AM CT"
+        },
+        {
           "id": "injury-nhl-nyi-anthonyduclair",
           "team": "NYI",
           "teamName": "New York Islanders",
@@ -1990,8 +2020,8 @@
           "updatedCt": "Wed 4:36 PM CT"
         },
         {
-          "id": "injury-nhl-newyorkrangers-aidanthompson",
-          "team": "",
+          "id": "injury-nhl-nyr-aidanthompson",
+          "team": "NYR",
           "teamName": "New York Rangers",
           "player": "Aidan Thompson",
           "status": "IR",
@@ -2000,8 +2030,8 @@
           "updatedCt": "Tue 11:39 AM CT"
         },
         {
-          "id": "injury-nhl-newyorkrangers-albertssmits",
-          "team": "",
+          "id": "injury-nhl-nyr-albertssmits",
+          "team": "NYR",
           "teamName": "New York Rangers",
           "player": "Alberts Smits",
           "status": "IR",
@@ -2010,14 +2040,34 @@
           "updatedCt": "Sat 10:18 AM CT"
         },
         {
-          "id": "injury-nhl-newyorkrangers-eelitolvanen",
-          "team": "",
+          "id": "injury-nhl-nyr-eelitolvanen",
+          "team": "NYR",
           "teamName": "New York Rangers",
           "player": "Eeli Tolvanen",
           "status": "IR",
           "injury": "Lower Body",
           "updated": "2026-12-10T18:18Z",
           "updatedCt": "Thu 12:18 PM CT"
+        },
+        {
+          "id": "injury-nhl-nyr-igorshesterkin",
+          "team": "NYR",
+          "teamName": "New York Rangers",
+          "player": "Igor Shesterkin",
+          "status": "IR",
+          "injury": "Knee Surgery",
+          "updated": "2026-10-11T21:06Z",
+          "updatedCt": "Sun 4:06 PM CT"
+        },
+        {
+          "id": "injury-nhl-nyr-oliverbjorkstrand",
+          "team": "NYR",
+          "teamName": "New York Rangers",
+          "player": "Oliver Bjorkstrand",
+          "status": "IR",
+          "injury": "Upper Body",
+          "updated": "2026-11-21T16:33Z",
+          "updatedCt": "Sat 10:33 AM CT"
         },
         {
           "id": "injury-nhl-ott-warrenfoegele",
@@ -2038,6 +2088,16 @@
           "injury": "Ankle",
           "updated": "2026-12-18T14:15Z",
           "updatedCt": "Fri 8:15 AM CT"
+        },
+        {
+          "id": "injury-nhl-phi-nikitagrebenkin",
+          "team": "PHI",
+          "teamName": "Philadelphia Flyers",
+          "player": "Nikita Grebenkin",
+          "status": "IR",
+          "injury": "Back",
+          "updated": "2026-10-10T16:58Z",
+          "updatedCt": "Sat 11:58 AM CT"
         },
         {
           "id": "injury-nhl-phi-owentippett",
@@ -2110,6 +2170,16 @@
           "updatedCt": "Fri 12:29 PM CT"
         },
         {
+          "id": "injury-nhl-pit-ryangraves",
+          "team": "PIT",
+          "teamName": "Pittsburgh Penguins",
+          "player": "Ryan Graves",
+          "status": "IR",
+          "injury": "Knee",
+          "updated": "2026-09-27T15:21Z",
+          "updatedCt": "Sun 10:21 AM CT"
+        },
+        {
           "id": "injury-nhl-sjs-zackostapchuk",
           "team": "SJS",
           "teamName": "San Jose Sharks",
@@ -2148,6 +2218,16 @@
           "injury": "Neck",
           "updated": "2026-12-07T18:05Z",
           "updatedCt": "Mon 12:05 PM CT"
+        },
+        {
+          "id": "injury-nhl-stl-toreykrug",
+          "team": "STL",
+          "teamName": "St. Louis Blues",
+          "player": "Torey Krug",
+          "status": "IR",
+          "injury": "Ankle",
+          "updated": "2026-10-13T01:42Z",
+          "updatedCt": "Mon 8:42 PM CT"
         },
         {
           "id": "injury-nhl-tbl-brandonhagel",
@@ -2248,6 +2328,26 @@
           "injury": "Lower Body",
           "updated": "2026-10-23T02:22Z",
           "updatedCt": "Thu 9:22 PM CT"
+        },
+        {
+          "id": "injury-nhl-tor-maxdomi",
+          "team": "TOR",
+          "teamName": "Toronto Maple Leafs",
+          "player": "Max Domi",
+          "status": "IR",
+          "injury": "Back Surgery",
+          "updated": "2026-09-30T18:51Z",
+          "updatedCt": "Wed 1:51 PM CT"
+        },
+        {
+          "id": "injury-nhl-tor-mileswood",
+          "team": "TOR",
+          "teamName": "Toronto Maple Leafs",
+          "player": "Miles Wood",
+          "status": "IR",
+          "injury": "Undisclosed",
+          "updated": "2026-10-29T00:11Z",
+          "updatedCt": "Wed 7:11 PM CT"
         },
         {
           "id": "injury-nhl-tor-nickpaul",
@@ -2380,6 +2480,16 @@
           "updatedCt": "Tue 12:03 PM CT"
         },
         {
+          "id": "injury-nhl-van-thatcherdemko",
+          "team": "VAN",
+          "teamName": "Vancouver Canucks",
+          "player": "Thatcher Demko",
+          "status": "IR",
+          "injury": "Hip Surgery",
+          "updated": "2026-09-28T17:58Z",
+          "updatedCt": "Mon 12:58 PM CT"
+        },
+        {
           "id": "injury-nhl-van-zeevbuium",
           "team": "VAN",
           "teamName": "Vancouver Canucks",
@@ -2438,9 +2548,91 @@
           "injury": "Undisclosed",
           "updated": "2026-12-25T23:13Z",
           "updatedCt": "Fri 5:13 PM CT"
+        },
+        {
+          "id": "injury-nhl-wpg-nickbjugstad",
+          "team": "WPG",
+          "teamName": "Winnipeg Jets",
+          "player": "Nick Bjugstad",
+          "status": "IR",
+          "injury": "Pectoral Surgery",
+          "updated": "2026-10-23T16:48Z",
+          "updatedCt": "Fri 11:48 AM CT"
         }
       ],
       "headlines": [
+        {
+          "id": "headline-50943703",
+          "headline": "Stars bring losing streak into home matchup against the Blackhawks",
+          "blurb": "Chicago Blackhawks (15-22-2, in the Central Division) vs. Dallas Stars (22-14-3, in the Central Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401893056",
+          "published": "2027-01-02T09:11:40Z",
+          "timeCt": "Sat 3:11 AM CT"
+        },
+        {
+          "id": "headline-50943702",
+          "headline": "Blue Jackets play the Bruins following Coyle's 2-goal showing",
+          "blurb": "Boston Bruins (21-19-1, in the Atlantic Division) vs. Columbus Blue Jackets (19-19-2, in the Metropolitan Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401893052",
+          "published": "2027-01-02T09:11:39Z",
+          "timeCt": "Sat 3:11 AM CT"
+        },
+        {
+          "id": "headline-50943701",
+          "headline": "Ducks take on the Flyers in a non-conference matchup",
+          "blurb": "Philadelphia Flyers (16-19-7, in the Metropolitan Division) vs. Anaheim Ducks (20-19-3, in the Pacific Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401893064",
+          "published": "2027-01-02T09:11:38Z",
+          "timeCt": "Sat 3:11 AM CT"
+        },
+        {
+          "id": "headline-50943700",
+          "headline": "Wild play the Blues after Hughes' 2-goal showing",
+          "blurb": "St. Louis Blues (22-16-4, in the Central Division) vs. Minnesota Wild (26-9-7, in the Central Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401893053",
+          "published": "2027-01-02T09:11:37Z",
+          "timeCt": "Sat 3:11 AM CT"
+        },
+        {
+          "id": "headline-50943699",
+          "headline": "Sharks and Maple Leafs take the ice for non-conference matchup",
+          "blurb": "Toronto Maple Leafs (13-22-7, in the Atlantic Division) vs. San Jose Sharks (21-20-3, in the Pacific Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401893055",
+          "published": "2027-01-02T09:11:36Z",
+          "timeCt": "Sat 3:11 AM CT"
+        },
+        {
+          "id": "headline-50943698",
+          "headline": "Predators visit the Hurricanes after shootout win",
+          "blurb": "Nashville Predators (22-10-9, in the Central Division) vs. Carolina Hurricanes (31-6-3, in the Metropolitan Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401893051",
+          "published": "2027-01-02T09:11:34Z",
+          "timeCt": "Sat 3:11 AM CT"
+        },
+        {
+          "id": "headline-50943697",
+          "headline": "Panthers take home winning streak into matchup with the Canadiens",
+          "blurb": "Montreal Canadiens (21-13-8, in the Atlantic Division) vs. Florida Panthers (24-11-6, in the Atlantic Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401893048",
+          "published": "2027-01-02T09:11:33Z",
+          "timeCt": "Sat 3:11 AM CT"
+        },
+        {
+          "id": "headline-50943696",
+          "headline": "Kings bring win streak into game against the Devils",
+          "blurb": "New Jersey Devils (27-15, in the Metropolitan Division) vs. Los Angeles Kings (18-17-3, in the Pacific Division)",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/preview?gameId=401893057",
+          "published": "2027-01-02T09:11:32Z",
+          "timeCt": "Sat 3:11 AM CT"
+        },
         {
           "id": "headline-50942357",
           "headline": "Quinn Hughes scores twice and adds an assist to power the Wild past the Penguins 5-2",
@@ -2476,86 +2668,14 @@
           "url": "https://www.espn.com/nhl/story/_/id/50941633/2027-iihf-world-junior-championship-top-teams-players-medals-predictions-picks",
           "published": "2027-01-02T01:49:21Z",
           "timeCt": "Fri 7:49 PM CT"
-        },
-        {
-          "id": "headline-50941707",
-          "headline": "Blackhawks goalie Drew Commesso gets win against hometown Bruins",
-          "blurb": "Drew Commesso faced his hometown team for the first time and helped the Blackhawks to a 3-2 win over Jeremy Swayman and the Bruins.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/story/_/id/50941707/blackhawks-goalie-drew-commesso-win-hometown-bruins",
-          "published": "2027-01-02T01:11:35Z",
-          "timeCt": "Fri 7:11 PM CT"
-        },
-        {
-          "id": "headline-50941582",
-          "headline": "Macklin Celebrini’s point streak ends as Flyers top Sharks 2-1 to stop 3-game slide",
-          "blurb": "Noah Cates and Tyson Foerster scored to help the Philadelphia Flyers beat the San Jose Sharks 2-1 on Friday.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/recap?gameId=401893045",
-          "published": "2027-01-02T00:08:33Z",
-          "timeCt": "Fri 6:08 PM CT"
-        },
-        {
-          "id": "headline-50941548",
-          "headline": "Ducks rally with 3 straight goals in 3-1 win over Devils",
-          "blurb": "Tristan Luneau scored the go-ahead goal in a three-goal third period and the Anaheim Ducks rallied for a 3-1 victory to extend the New Jersey Devils’ losing streak to six games…",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/recap?gameId=401893044",
-          "published": "2027-01-02T00:01:42Z",
-          "timeCt": "Fri 6:01 PM CT"
-        },
-        {
-          "id": "headline-50941504",
-          "headline": "New Jersey Devils vs. Anaheim Ducks: Game Highlights",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50941504/game-highlights",
-          "published": "2027-01-01T23:52:55Z",
-          "timeCt": "Fri 5:52 PM CT"
-        },
-        {
-          "id": "headline-50941407",
-          "headline": "Philadelphia Flyers vs. San Jose Sharks: Game Highlights",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50941407/game-highlights",
-          "published": "2027-01-01T23:40:32Z",
-          "timeCt": "Fri 5:40 PM CT"
-        },
-        {
-          "id": "headline-50940987",
-          "headline": "Oliver Moore and Drew Commesso help the Blackhawks beat the Bruins 3-2",
-          "blurb": "Oliver Moore scored twice in the second period, and the Chicago Blackhawks held off the Boston Bruins for a 3-2 win on Friday.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/recap?gameId=401893043",
-          "published": "2027-01-01T23:30:32Z",
-          "timeCt": "Fri 5:30 PM CT"
-        },
-        {
-          "id": "headline-50940984",
-          "headline": "Boston Bruins vs. Chicago Blackhawks: Game Highlights",
-          "blurb": null,
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50940984/game-highlights",
-          "published": "2027-01-01T22:53:09Z",
-          "timeCt": "Fri 4:53 PM CT"
-        },
-        {
-          "id": "headline-50940800",
-          "headline": "Stamkos gets shootout winner as Predators defeat Panthers 4-3",
-          "blurb": "Steven Stamkos scored in the fifth round of the shootout to lead the Nashville Predators to a 4-3 victory over the Florida Panthers on Friday.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nhl/recap?gameId=401893042",
-          "published": "2027-01-01T22:29:33Z",
-          "timeCt": "Fri 4:29 PM CT"
         }
       ]
     },
     "NFL": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2027-01-02T03:34:47Z",
-      "updatedAtCt": "Jan 1, 9:34 PM CT",
+      "updatedAt": "2027-01-02T11:00:02Z",
+      "updatedAtCt": "Jan 2, 5:00 AM CT",
       "note": null,
       "injuries": [
         {
@@ -2675,8 +2795,8 @@
           "player": "Jedrick Wills Jr.",
           "status": "Out",
           "injury": "Foot",
-          "updated": "2027-01-01T22:46Z",
-          "updatedCt": "Fri 4:46 PM CT"
+          "updated": "2027-01-02T03:26Z",
+          "updatedCt": "Fri 9:26 PM CT"
         },
         {
           "id": "injury-nfl-ari-jeremiyahlove",
@@ -2725,8 +2845,8 @@
           "player": "Karson Sharar",
           "status": "Active",
           "injury": null,
-          "updated": "2027-01-01T22:47Z",
-          "updatedCt": "Fri 4:47 PM CT"
+          "updated": "2027-01-02T03:25Z",
+          "updatedCt": "Fri 9:25 PM CT"
         },
         {
           "id": "injury-nfl-ari-keshawnwilliams",
@@ -4795,8 +4915,8 @@
           "player": "Tyler Guyton",
           "status": "Questionable",
           "injury": "Shoulder",
-          "updated": "2026-12-30T21:53Z",
-          "updatedCt": "Wed 3:53 PM CT"
+          "updated": "2027-01-02T03:24Z",
+          "updatedCt": "Fri 9:24 PM CT"
         },
         {
           "id": "injury-nfl-dal-zacchpickens",
@@ -8865,8 +8985,8 @@
           "player": "DeVonta Smith",
           "status": "Out",
           "injury": "Calf",
-          "updated": "2027-01-01T21:19Z",
-          "updatedCt": "Fri 3:19 PM CT"
+          "updated": "2027-01-01T17:23Z",
+          "updatedCt": "Fri 11:23 AM CT"
         },
         {
           "id": "injury-nfl-phi-elijahmoore",
@@ -9375,8 +9495,8 @@
           "player": "Dominick Puni",
           "status": "Out",
           "injury": "Knee",
-          "updated": "2027-01-01T23:11Z",
-          "updatedCt": "Fri 5:11 PM CT"
+          "updated": "2027-01-02T03:29Z",
+          "updatedCt": "Fri 9:29 PM CT"
         },
         {
           "id": "injury-nfl-sf-dregreenlaw",
@@ -9559,6 +9679,16 @@
           "updatedCt": "Wed 7:01 PM CT"
         },
         {
+          "id": "injury-nfl-sea-ajbarner",
+          "team": "SEA",
+          "teamName": "Seattle Seahawks",
+          "player": "AJ Barner",
+          "status": "Active",
+          "injury": null,
+          "updated": "2026-12-26T06:25Z",
+          "updatedCt": "Sat 12:25 AM CT"
+        },
+        {
           "id": "injury-nfl-sea-abrahamlucas",
           "team": "SEA",
           "teamName": "Seattle Seahawks",
@@ -9627,16 +9757,6 @@
           "injury": null,
           "updated": "2027-01-01T00:27Z",
           "updatedCt": "Thu 6:27 PM CT"
-        },
-        {
-          "id": "injury-nfl-sea-deveneastern",
-          "team": "SEA",
-          "teamName": "Seattle Seahawks",
-          "player": "Deven Eastern",
-          "status": "Active",
-          "injury": null,
-          "updated": "2026-12-28T18:43Z",
-          "updatedCt": "Mon 12:43 PM CT"
         },
         {
           "id": "injury-nfl-sea-devonwitherspoon",
@@ -9755,8 +9875,8 @@
           "player": "Quenton Nelson",
           "status": "Active",
           "injury": null,
-          "updated": "2027-01-01T23:03Z",
-          "updatedCt": "Fri 5:03 PM CT"
+          "updated": "2027-01-02T03:34Z",
+          "updatedCt": "Fri 9:34 PM CT"
         },
         {
           "id": "injury-nfl-sea-rashidshaheed",
@@ -10593,8 +10713,8 @@
           "blurb": "Jack Campbell, the Lions star who suffered a serious neck injury in a game two months ago, said Friday he has \"full movement and mobility in all extremities.\"",
           "source": "ESPN",
           "url": "https://www.espn.com/nfl/story/_/id/50940981/lions-jack-campbell-gives-positive-update-health",
-          "published": "2027-01-02T01:46:21Z",
-          "timeCt": "Fri 7:46 PM CT"
+          "published": "2027-01-02T06:16:44Z",
+          "timeCt": "Sat 12:16 AM CT"
         },
         {
           "id": "headline-50940355",
@@ -10673,8 +10793,8 @@
     "CFB": {
       "ok": true,
       "stale": false,
-      "updatedAt": "2027-01-02T03:34:47Z",
-      "updatedAtCt": "Jan 1, 9:34 PM CT",
+      "updatedAt": "2027-01-02T11:00:02Z",
+      "updatedAtCt": "Jan 2, 5:00 AM CT",
       "note": null,
       "injuries": [
         {
@@ -10710,13 +10830,22 @@
       ],
       "headlines": [
         {
+          "id": "headline-47282655",
+          "headline": "College football bowl game history: Notable records to know",
+          "blurb": "College football bowl games regularly provide eye-popping entertainment and record-breaking performances. Check out all-time highlights now.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/47282655/college-football-bowl-game-history-notable-records",
+          "published": "2027-01-02T04:19:23Z",
+          "timeCt": "Fri 10:19 PM CT"
+        },
+        {
           "id": "headline-50942302",
           "headline": "Georgia's Rasean Dinkins acknowledges CFP handcuffs celebration in poor taste",
           "blurb": "Georgia safety Rasean Dinkins acknowledged after Friday's Peach Bowl win that he erred in making a handcuffs celebration following a first-half INT.",
           "source": "ESPN",
           "url": "https://www.espn.com/college-football/story/_/id/50942302/georgia-rasean-dinkins-handcuffs-celebration-was-dumb",
-          "published": "2027-01-02T02:33:55Z",
-          "timeCt": "Fri 8:33 PM CT"
+          "published": "2027-01-02T06:51:03Z",
+          "timeCt": "Sat 12:51 AM CT"
         },
         {
           "id": "headline-50942123",
@@ -10807,15 +10936,6 @@
           "url": "https://www.espn.com/college-football/story/_/id/50941592/backup-qb-tramell-jones-three-gators-portal",
           "published": "2027-01-02T00:56:39Z",
           "timeCt": "Fri 6:56 PM CT"
-        },
-        {
-          "id": "headline-50941556",
-          "headline": "Utah undefeated again to Sugar Bowl, this time with title chance in CFP semi against Notre Dame",
-          "blurb": "The first and only time Utah played in the Sugar Bowl 18 years ago, the Utes won to cap an undefeated season when they had no way to win the national championship.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/ncf/preview?gameId=401874432",
-          "published": "2027-01-02T00:03:24Z",
-          "timeCt": "Fri 6:03 PM CT"
         }
       ]
     }

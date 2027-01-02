@@ -1,1006 +1,8 @@
 {
-  "updatedAt": "2027-01-02T03:34:47Z",
-  "updatedAtCt": "Jan 1, 9:34 PM CT",
+  "updatedAt": "2027-01-02T11:00:02Z",
+  "updatedAtCt": "Jan 2, 5:00 AM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
-    {
-      "slateDate": "2027-01-01",
-      "sport": "NBA",
-      "sections": [
-        {
-          "id": "highlights",
-          "title": "Highlights",
-          "notes": [
-            {
-              "id": "edge-2027-01-01|NBA|5104157|double_double|OVER|0.5|main",
-              "text": "Victor Wembanyama OVER Yes Double-Double. Projection 80%, Bot 80%, L10 9/10, edge 97.",
-              "facts": [
-                "Bot 80%",
-                "L10 9/10",
-                "edge 97"
-              ],
-              "pickId": "2027-01-01|NBA|5104157|double_double|OVER|0.5|main",
-              "playerId": "5104157",
-              "gameId": "401910235",
-              "sport": "NBA",
-              "stat": "double_double"
-            },
-            {
-              "id": "edge-2027-01-01|NBA|6478|rebounds|OVER|4.5|main",
-              "text": "Nikola Vucevic OVER 6.5 Rebounds. Projection 6.8, Bot 86%, L10 8/10, edge 93.",
-              "facts": [
-                "Bot 86%",
-                "L10 8/10",
-                "edge 93"
-              ],
-              "pickId": "2027-01-01|NBA|6478|rebounds|OVER|4.5|main",
-              "playerId": "6478",
-              "gameId": "401910236",
-              "sport": "NBA",
-              "stat": "rebounds"
-            },
-            {
-              "id": "edge-2027-01-01|NBA|4871144|double_double|OVER|0.5|main",
-              "text": "Alperen Sengun OVER Yes Double-Double. Projection 64%, Bot 64%, L10 7/10, edge 90.",
-              "facts": [
-                "Bot 64%",
-                "L10 7/10",
-                "edge 90"
-              ],
-              "pickId": "2027-01-01|NBA|4871144|double_double|OVER|0.5|main",
-              "playerId": "4871144",
-              "gameId": "401910239",
-              "sport": "NBA",
-              "stat": "double_double"
-            },
-            {
-              "id": "hot-2027-01-01|NBA|5093267|points|OVER|11.5|main",
-              "text": "Collin Murray-Boyles has cleared 11.5 Points in 8 straight counted games (W8). Bot 76% at that line.",
-              "facts": [
-                "W8",
-                "Bot 76%"
-              ],
-              "pickId": "2027-01-01|NBA|5093267|points|OVER|11.5|main",
-              "playerId": "5093267",
-              "gameId": "401910237",
-              "sport": "NBA",
-              "stat": "points"
-            },
-            {
-              "id": "hot-2027-01-01|NBA|5082206|points|OVER|12.5|main",
-              "text": "Brayden Burries has cleared 12.5 Points in 5 straight counted games (W5). Bot 73% at that line.",
-              "facts": [
-                "W5",
-                "Bot 73%"
-              ],
-              "pickId": "2027-01-01|NBA|5082206|points|OVER|12.5|main",
-              "playerId": "5082206",
-              "gameId": "401910238",
-              "sport": "NBA",
-              "stat": "points"
-            },
-            {
-              "id": "hot-2027-01-01|NBA|6478|rebounds|OVER|4.5|main",
-              "text": "Nikola Vucevic has cleared 6.5 Rebounds in 8 straight counted games (W8). Bot 86% at that line.",
-              "facts": [
-                "W8",
-                "Bot 86%"
-              ],
-              "pickId": "2027-01-01|NBA|6478|rebounds|OVER|4.5|main",
-              "playerId": "6478",
-              "gameId": "401910236",
-              "sport": "NBA",
-              "stat": "rebounds"
-            },
-            {
-              "id": "story-story-nba-5142718-career-assists-100",
-              "text": "AJ Dybantsa has 96 career assists and averages 3.2 per game. Needs 4 more for 100. That is inside 1.5× the average (4.8).",
-              "facts": [
-                "ESPN career totals"
-              ],
-              "pickId": null,
-              "playerId": "5142718",
-              "gameId": "401910235",
-              "sport": "NBA",
-              "stat": "assists",
-              "storyId": "story-nba-5142718-career-assists-100"
-            },
-            {
-              "id": "story-story-nba-5160992-career-blocks-250",
-              "text": "Alex Sarr has 248 career blocks and averages 1.58 per game. Needs 2 more for 250. That is inside 1.5× the average (2.37).",
-              "facts": [
-                "ESPN career totals"
-              ],
-              "pickId": null,
-              "playerId": "5160992",
-              "gameId": "401910235",
-              "sport": "NBA",
-              "stat": "blocks",
-              "storyId": "story-nba-5160992-career-blocks-250"
-            }
-          ]
-        },
-        {
-          "id": "attack",
-          "title": "Weaknesses to attack",
-          "notes": [
-            {
-              "id": "dvp-2027-01-01|NBA|5093267|points|OVER|11.5|main",
-              "text": "LAC allows 35.2 points per game to Fs, +4.7 versus the 30.5 league average, rank 3 of the teams with 28 games. Collin Murray-Boyles is a F.",
-              "facts": [
-                "rank 3",
-                "35.2 allowed",
-                "+4.7 vs avg"
-              ],
-              "pickId": "2027-01-01|NBA|5093267|points|OVER|11.5|main",
-              "playerId": "5093267",
-              "gameId": "401910237",
-              "sport": "NBA",
-              "stat": "points"
-            },
-            {
-              "id": "dvp-2027-01-01|NBA|6478|rebounds|OVER|4.5|main",
-              "text": "DET allows 11.0 rebounds per game to Cs, +1.2 versus the 9.8 league average, rank 4 of the teams with 26 games. Nikola Vucevic is a C.",
-              "facts": [
-                "rank 4",
-                "11.0 allowed",
-                "+1.2 vs avg"
-              ],
-              "pickId": "2027-01-01|NBA|6478|rebounds|OVER|4.5|main",
-              "playerId": "6478",
-              "gameId": "401910236",
-              "sport": "NBA",
-              "stat": "rebounds"
-            },
-            {
-              "id": "dvp-2027-01-01|NBA|5105623|rebounds|OVER|8.5|main",
-              "text": "PHI allows 11.0 rebounds per game to Cs, +1.2 versus the 9.8 league average, rank 4 of the teams with 24 games. Kel'el Ware is a C.",
-              "facts": [
-                "rank 4",
-                "11.0 allowed",
-                "+1.2 vs avg"
-              ],
-              "pickId": "2027-01-01|NBA|5105623|rebounds|OVER|8.5|main",
-              "playerId": "5105623",
-              "gameId": "401910238",
-              "sport": "NBA",
-              "stat": "rebounds"
-            },
-            {
-              "id": "dvp-2027-01-01|NBA|4845367|rebounds|UNDER|4.5|main",
-              "text": "WSH allows 13.5 rebounds per game to Gs, +2.6 versus the 10.9 league average, rank 1 of the teams with 33 games. Stephon Castle is a G.",
-              "facts": [
-                "rank 1",
-                "13.5 allowed",
-                "+2.6 vs avg"
-              ],
-              "pickId": "2027-01-01|NBA|4845367|rebounds|UNDER|4.5|main",
-              "playerId": "4845367",
-              "gameId": "401910235",
-              "sport": "NBA",
-              "stat": "rebounds"
-            },
-            {
-              "id": "pace-401910237",
-              "text": "LAC pace 225.9 and TOR pace 221.5 differ by 4.4. Pace is points scored plus points allowed per game.",
-              "facts": [
-                "225.9",
-                "221.5"
-              ],
-              "pickId": null,
-              "playerId": null,
-              "gameId": "401910237",
-              "sport": "NBA",
-              "stat": null
-            },
-            {
-              "id": "pace-401910238",
-              "text": "PHI pace 223.2 and MIL pace 228.0 differ by 4.8. Pace is points scored plus points allowed per game.",
-              "facts": [
-                "223.2",
-                "228.0"
-              ],
-              "pickId": null,
-              "playerId": null,
-              "gameId": "401910238",
-              "sport": "NBA",
-              "stat": null
-            }
-          ]
-        },
-        {
-          "id": "caution",
-          "title": "Caution",
-          "notes": [
-            {
-              "id": "b2b-2027-01-01|NBA|4395725|points|UNDER|20.5|main",
-              "text": "Tyler Herro is on a back-to-back, 0 days between games. The points projection is 16.7 against 20.5.",
-              "facts": [
-                "0 days rest",
-                "16.7"
-              ],
-              "pickId": "2027-01-01|NBA|4395725|points|UNDER|20.5|main",
-              "playerId": "4395725",
-              "gameId": "401910238",
-              "sport": "NBA",
-              "stat": "points"
-            },
-            {
-              "id": "b2b-2027-01-01|NBA|5082206|points|OVER|12.5|main",
-              "text": "Brayden Burries is on a back-to-back, 0 days between games. The points projection is 16.3 against 12.5.",
-              "facts": [
-                "0 days rest",
-                "16.3"
-              ],
-              "pickId": "2027-01-01|NBA|5082206|points|OVER|12.5|main",
-              "playerId": "5082206",
-              "gameId": "401910238",
-              "sport": "NBA",
-              "stat": "points"
-            },
-            {
-              "id": "b2b-2027-01-01|NBA|5104157|double_double|OVER|0.5|main",
-              "text": "Victor Wembanyama is on a back-to-back, 0 days between games. The double-double projection is 80% against Yes.",
-              "facts": [
-                "0 days rest",
-                "80%"
-              ],
-              "pickId": "2027-01-01|NBA|5104157|double_double|OVER|0.5|main",
-              "playerId": "5104157",
-              "gameId": "401910235",
-              "sport": "NBA",
-              "stat": "double_double"
-            },
-            {
-              "id": "b2b-2027-01-01|NBA|6478|rebounds|OVER|4.5|main",
-              "text": "Nikola Vucevic is on a back-to-back, 0 days between games. The rebounds projection is 6.8 against 6.5.",
-              "facts": [
-                "0 days rest",
-                "6.8"
-              ],
-              "pickId": "2027-01-01|NBA|6478|rebounds|OVER|4.5|main",
-              "playerId": "6478",
-              "gameId": "401910236",
-              "sport": "NBA",
-              "stat": "rebounds"
-            },
-            {
-              "id": "b2b-2027-01-01|NBA|4702382|threes|UNDER|3.5|main",
-              "text": "Tristan da Silva is on a back-to-back, 0 days between games. The 3-pointers projection is 2.9 against 2.5.",
-              "facts": [
-                "0 days rest",
-                "2.9"
-              ],
-              "pickId": "2027-01-01|NBA|4702382|threes|UNDER|3.5|main",
-              "playerId": "4702382",
-              "gameId": "401910236",
-              "sport": "NBA",
-              "stat": "threes"
-            },
-            {
-              "id": "b2b-2027-01-01|NBA|4397475|threes|OVER|1.5|main",
-              "text": "AJ Green is on a back-to-back, 0 days between games. The 3-pointers projection is 2.4 against 1.5.",
-              "facts": [
-                "0 days rest",
-                "2.4"
-              ],
-              "pickId": "2027-01-01|NBA|4397475|threes|OVER|1.5|main",
-              "playerId": "4397475",
-              "gameId": "401910238",
-              "sport": "NBA",
-              "stat": "threes"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slateDate": "2027-01-01",
-      "sport": "NHL",
-      "sections": [
-        {
-          "id": "highlights",
-          "title": "Highlights",
-          "notes": [
-            {
-              "id": "edge-2027-01-01|NHL|8484227|points|OVER|0.5|main",
-              "text": "Will Smith OVER 0.5 Points. Projection 1.07, Bot 85%, L10 10/10, edge 94.",
-              "facts": [
-                "Bot 85%",
-                "L10 10/10",
-                "edge 94"
-              ],
-              "pickId": "2027-01-01|NHL|8484227|points|OVER|0.5|main",
-              "playerId": "8484227",
-              "gameId": "2026020653",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
-              "id": "edge-2027-01-01|NHL|8484227|goals|OVER|0.5|longshot",
-              "text": "Will Smith OVER 1+ Anytime Goal. Projection 43%, Bot 43%, L10 8/10, edge 93.",
-              "facts": [
-                "Bot 43%",
-                "L10 8/10",
-                "edge 93"
-              ],
-              "pickId": "2027-01-01|NHL|8484227|goals|OVER|0.5|longshot",
-              "playerId": "8484227",
-              "gameId": "2026020653",
-              "sport": "NHL",
-              "stat": "goals"
-            },
-            {
-              "id": "edge-2027-01-01|NHL|8483445|goals|OVER|0.5|longshot",
-              "text": "Cutter Gauthier OVER 1+ Anytime Goal. Projection 50%, Bot 50%, L10 6/10, edge 86.",
-              "facts": [
-                "Bot 50%",
-                "L10 6/10",
-                "edge 86"
-              ],
-              "pickId": "2027-01-01|NHL|8483445|goals|OVER|0.5|longshot",
-              "playerId": "8483445",
-              "gameId": "2026020652",
-              "sport": "NHL",
-              "stat": "goals"
-            },
-            {
-              "id": "hot-2027-01-01|NHL|8484227|points|OVER|0.5|main",
-              "text": "Will Smith has cleared 0.5 Points in 11 straight counted games (W11). Bot 85% at that line.",
-              "facts": [
-                "W11",
-                "Bot 85%"
-              ],
-              "pickId": "2027-01-01|NHL|8484227|points|OVER|0.5|main",
-              "playerId": "8484227",
-              "gameId": "2026020653",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
-              "id": "hot-2027-01-01|NHL|8477493|points|OVER|0.5|main",
-              "text": "Aleksander Barkov has cleared 0.5 Points in 11 straight counted games (W11). Bot 75% at that line.",
-              "facts": [
-                "W11",
-                "Bot 75%"
-              ],
-              "pickId": "2027-01-01|NHL|8477493|points|OVER|0.5|main",
-              "playerId": "8477493",
-              "gameId": "2026020650",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
-              "id": "hot-2027-01-01|NHL|8481721|points|UNDER|1.5|main",
-              "text": "Arseny Gritsyuk has cleared 1.5 Points in 5 straight counted games (W5). Bot 78% at that line.",
-              "facts": [
-                "W5",
-                "Bot 78%"
-              ],
-              "pickId": "2027-01-01|NHL|8481721|points|UNDER|1.5|main",
-              "playerId": "8481721",
-              "gameId": "2026020652",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
-              "id": "story-story-nhl-8477932-season-sog-50",
-              "text": "Aaron Ekblad has 49 season shots and averages 1.29 per game. Needs 1 more for 50. That is inside 1.5× the average (1.94).",
-              "facts": [
-                "player game log"
-              ],
-              "pickId": null,
-              "playerId": "8477932",
-              "gameId": "2026020650",
-              "sport": "NHL",
-              "stat": "sog",
-              "storyId": "story-nhl-8477932-season-sog-50"
-            },
-            {
-              "id": "story-story-nhl-8477505-season-sog-50",
-              "text": "Alexander Wennberg has 49 season shots and averages 1.58 per game. Needs 1 more for 50. That is inside 1.5× the average (2.37).",
-              "facts": [
-                "player game log"
-              ],
-              "pickId": null,
-              "playerId": "8477505",
-              "gameId": "2026020653",
-              "sport": "NHL",
-              "stat": "sog",
-              "storyId": "story-nhl-8477505-season-sog-50"
-            }
-          ]
-        },
-        {
-          "id": "attack",
-          "title": "Weaknesses to attack",
-          "notes": [
-            {
-              "id": "dvp-2027-01-01|NHL|8481721|points|UNDER|1.5|main",
-              "text": "ANA allows 4.42 points per game to Fs, +0.6 versus the 3.84 league average, rank 5 of the teams with 40 games. Arseny Gritsyuk is a R.",
-              "facts": [
-                "rank 5",
-                "4.42 allowed",
-                "+0.58 vs avg"
-              ],
-              "pickId": "2027-01-01|NHL|8481721|points|UNDER|1.5|main",
-              "playerId": "8481721",
-              "gameId": "2026020652",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
-              "id": "dvp-2027-01-01|NHL|8481557|points|OVER|1.5|longshot",
-              "text": "PIT allows 5.0 2+ points per game to Fs, +1.2 versus the 3.84 league average, rank 2 of the teams with 40 games. Matt Boldy is a L.",
-              "facts": [
-                "rank 2",
-                "5.0 allowed",
-                "+1.16 vs avg"
-              ],
-              "pickId": "2027-01-01|NHL|8481557|points|OVER|1.5|longshot",
-              "playerId": "8481557",
-              "gameId": "2026020654",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
-              "id": "usage-2027-01-01|NHL|8477479|sog|OVER|1.5|main",
-              "text": "Connor Bedard listed out for CHI. Their combined season rate on the absence model is 1.2 points per game. Tyler Bertuzzi OVER 1.5 Shots on Goal is on the board.",
-              "facts": [
-                "1.2 ppg out",
-                "Connor Bedard"
-              ],
-              "pickId": "2027-01-01|NHL|8477479|sog|OVER|1.5|main",
-              "playerId": "8477479",
-              "gameId": "2026020651",
-              "sport": "NHL",
-              "stat": "sog"
-            },
-            {
-              "id": "usage-2027-01-01|NHL|8474141|assists|OVER|0.5|main",
-              "text": "Connor Bedard listed out for CHI. Their combined season rate on the absence model is 1.2 points per game. Patrick Kane OVER 0.5 Assists is on the board.",
-              "facts": [
-                "1.2 ppg out",
-                "Connor Bedard"
-              ],
-              "pickId": "2027-01-01|NHL|8474141|assists|OVER|0.5|main",
-              "playerId": "8474141",
-              "gameId": "2026020651",
-              "sport": "NHL",
-              "stat": "assists"
-            }
-          ]
-        },
-        {
-          "id": "caution",
-          "title": "Caution",
-          "notes": [
-            {
-              "id": "l10-2027-01-01|NHL|8481557|points|OVER|1.5|longshot",
-              "text": "Matt Boldy OVER 1.5 2+ Points is 3/10 over the last 10 counted games.",
-              "facts": [
-                "L10 3/10"
-              ],
-              "pickId": "2027-01-01|NHL|8481557|points|OVER|1.5|longshot",
-              "playerId": "8481557",
-              "gameId": "2026020654",
-              "sport": "NHL",
-              "stat": "points"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slateDate": "2027-01-01",
-      "sport": "NFL",
-      "sections": [
-        {
-          "id": "highlights",
-          "title": "Highlights",
-          "notes": [
-            {
-              "id": "edge-2027-01-03|NFL|4379399|anytime_td|OVER|0.5|longshot",
-              "text": "James Cook III OVER Yes Anytime TD. Projection 69%, Bot 69%, L10 8/10, edge 93.",
-              "facts": [
-                "Bot 69%",
-                "L10 8/10",
-                "edge 93"
-              ],
-              "pickId": "2027-01-03|NFL|4379399|anytime_td|OVER|0.5|longshot",
-              "playerId": "4379399",
-              "gameId": "401873161",
-              "sport": "NFL",
-              "stat": "anytime_td"
-            },
-            {
-              "id": "edge-2027-01-03|NFL|4259545|anytime_td|OVER|0.5|longshot",
-              "text": "D'Andre Swift OVER Yes Anytime TD. Projection 62%, Bot 62%, L10 8/10, edge 93.",
-              "facts": [
-                "Bot 62%",
-                "L10 8/10",
-                "edge 93"
-              ],
-              "pickId": "2027-01-03|NFL|4259545|anytime_td|OVER|0.5|longshot",
-              "playerId": "4259545",
-              "gameId": "401873169",
-              "sport": "NFL",
-              "stat": "anytime_td"
-            },
-            {
-              "id": "edge-2027-01-03|NFL|4429096|anytime_td|OVER|0.5|longshot",
-              "text": "Blake Corum OVER Yes Anytime TD. Projection 52%, Bot 52%, L10 8/10, edge 93.",
-              "facts": [
-                "Bot 52%",
-                "L10 8/10",
-                "edge 93"
-              ],
-              "pickId": "2027-01-03|NFL|4429096|anytime_td|OVER|0.5|longshot",
-              "playerId": "4429096",
-              "gameId": "401873159",
-              "sport": "NFL",
-              "stat": "anytime_td"
-            },
-            {
-              "id": "story-story-nfl-3068267-career-receptions-500",
-              "text": "Austin Ekeler has 498 career receptions and averages 1.5 per game. Needs 2 more for 500. That is inside 1.5× the average (2.25).",
-              "facts": [
-                "ESPN season rows summed"
-              ],
-              "pickId": null,
-              "playerId": "3068267",
-              "gameId": "401873160",
-              "sport": "NFL",
-              "stat": "receptions",
-              "storyId": "story-nfl-3068267-career-receptions-500"
-            },
-            {
-              "id": "story-story-nfl-4430807-career-receptions-250",
-              "text": "Bijan Robinson has 247 career receptions and averages 3.5 per game. Needs 3 more for 250. That is inside 1.5× the average (5.25).",
-              "facts": [
-                "ESPN season rows summed"
-              ],
-              "pickId": null,
-              "playerId": "4430807",
-              "gameId": "401873164",
-              "sport": "NFL",
-              "stat": "receptions",
-              "storyId": "story-nfl-4430807-career-receptions-250"
-            },
-            {
-              "id": "story-story-nfl-4432665-career-receptions-250",
-              "text": "Brock Bowers has 247 career receptions and averages 6.45 per game. Needs 3 more for 250. That is inside 1.5× the average (9.68).",
-              "facts": [
-                "ESPN season rows summed"
-              ],
-              "pickId": null,
-              "playerId": "4432665",
-              "gameId": "401873168",
-              "sport": "NFL",
-              "stat": "receptions",
-              "storyId": "story-nfl-4432665-career-receptions-250"
-            },
-            {
-              "id": "story-story-nfl-2577417-career-pass_yds-40000",
-              "text": "Dak Prescott has 39,990 career passing yards and averages 266.73 per game. Needs 10 more for 40,000. That is inside 1.5× the average (400.1).",
-              "facts": [
-                "ESPN season rows summed"
-              ],
-              "pickId": null,
-              "playerId": "2577417",
-              "gameId": "401873165",
-              "sport": "NFL",
-              "stat": "pass_yds",
-              "storyId": "story-nfl-2577417-career-pass_yds-40000"
-            },
-            {
-              "id": "story-story-nfl-3915511-career-pass_tds-200",
-              "text": "Joe Burrow has 197 career passing touchdowns and averages 2.5 per game. Needs 3 more for 200. That is inside 1.5× the average (3.75).",
-              "facts": [
-                "ESPN season rows summed"
-              ],
-              "pickId": null,
-              "playerId": "3915511",
-              "gameId": "401873156",
-              "sport": "NFL",
-              "stat": "pass_tds",
-              "storyId": "story-nfl-3915511-career-pass_tds-200"
-            }
-          ]
-        },
-        {
-          "id": "attack",
-          "title": "Weaknesses to attack",
-          "notes": [
-            {
-              "id": "dvp-2027-01-03|NFL|4883647|receptions|OVER|2.5|main",
-              "text": "PIT allows 12.3 receptions per game to WRs, +2.6 versus the 9.7 league average, rank 2 of the teams with 15 games. Elic Ayomanor is a WR.",
-              "facts": [
-                "rank 2",
-                "12.3 allowed",
-                "+2.6 vs avg"
-              ],
-              "pickId": "2027-01-03|NFL|4883647|receptions|OVER|2.5|main",
-              "playerId": "4883647",
-              "gameId": "401873166",
-              "sport": "NFL",
-              "stat": "receptions"
-            },
-            {
-              "id": "dvp-2027-01-02|NFL|4697815|receptions|UNDER|2.5|main",
-              "text": "JAX allows 4.4 receptions per game to RBs, +0.7 versus the 3.7 league average, rank 5 of the teams with 14 games. Rachaad White is a RB.",
-              "facts": [
-                "rank 5",
-                "4.4 allowed",
-                "+0.7 vs avg"
-              ],
-              "pickId": "2027-01-02|NFL|4697815|receptions|UNDER|2.5|main",
-              "playerId": "4697815",
-              "gameId": "401873160",
-              "sport": "NFL",
-              "stat": "receptions"
-            },
-            {
-              "id": "dvp-2027-01-03|NFL|4431611|pass_tds|OVER|1.5|main",
-              "text": "DET allows 2.1 passing tds per game to QBs, +0.7 versus the 1.4 league average, rank 2 of the teams with 14 games. Caleb Williams is a QB.",
-              "facts": [
-                "rank 2",
-                "2.1 allowed",
-                "+0.7 vs avg"
-              ],
-              "pickId": "2027-01-03|NFL|4431611|pass_tds|OVER|1.5|main",
-              "playerId": "4431611",
-              "gameId": "401873169",
-              "sport": "NFL",
-              "stat": "pass_tds"
-            },
-            {
-              "id": "usage-2027-01-03|NFL|4688380|pass_tds|OVER|0.5|main",
-              "text": "Carnell Tate listed out for TEN. Their combined season rate on the absence model is 77.7 points per game. Cam Ward OVER 0.5 Passing TDs is on the board.",
-              "facts": [
-                "77.7 ppg out",
-                "Carnell Tate"
-              ],
-              "pickId": "2027-01-03|NFL|4688380|pass_tds|OVER|0.5|main",
-              "playerId": "4688380",
-              "gameId": "401873166",
-              "sport": "NFL",
-              "stat": "pass_tds"
-            },
-            {
-              "id": "usage-2027-01-03|NFL|4883647|receptions|OVER|2.5|main",
-              "text": "Carnell Tate listed out for TEN. Their combined season rate on the absence model is 77.7 points per game. Elic Ayomanor OVER 2.5 Receptions is on the board.",
-              "facts": [
-                "77.7 ppg out",
-                "Carnell Tate"
-              ],
-              "pickId": "2027-01-03|NFL|4883647|receptions|OVER|2.5|main",
-              "playerId": "4883647",
-              "gameId": "401873166",
-              "sport": "NFL",
-              "stat": "receptions"
-            },
-            {
-              "id": "pace-401873164",
-              "text": "NO pace 49.9 and ATL pace 43.4 differ by 6.5. Pace is goals scored plus goals allowed per game.",
-              "facts": [
-                "49.9",
-                "43.4"
-              ],
-              "pickId": null,
-              "playerId": null,
-              "gameId": "401873164",
-              "sport": "NFL",
-              "stat": null
-            },
-            {
-              "id": "pace-401873162",
-              "text": "IND pace 46.5 and CLE pace 39.4 differ by 7.1. Pace is goals scored plus goals allowed per game.",
-              "facts": [
-                "46.5",
-                "39.4"
-              ],
-              "pickId": null,
-              "playerId": null,
-              "gameId": "401873162",
-              "sport": "NFL",
-              "stat": null
-            }
-          ]
-        },
-        {
-          "id": "caution",
-          "title": "Caution",
-          "notes": [
-            {
-              "id": "l10-2027-01-03|NFL|4361579|two_td|OVER|1.5|longshot",
-              "text": "Javonte Williams OVER 2+ 2+ TDs is 2/10 over the last 10 counted games.",
-              "facts": [
-                "L10 2/10"
-              ],
-              "pickId": "2027-01-03|NFL|4361579|two_td|OVER|1.5|longshot",
-              "playerId": "4361579",
-              "gameId": "401873165",
-              "sport": "NFL",
-              "stat": "two_td"
-            },
-            {
-              "id": "l10-2027-01-03|NFL|4569682|two_td|OVER|1.5|longshot",
-              "text": "Audric Estime OVER 2+ 2+ TDs is 2/8 over the last 8 counted games.",
-              "facts": [
-                "L10 2/8"
-              ],
-              "pickId": "2027-01-03|NFL|4569682|two_td|OVER|1.5|longshot",
-              "playerId": "4569682",
-              "gameId": "401873164",
-              "sport": "NFL",
-              "stat": "two_td"
-            },
-            {
-              "id": "l10-2027-01-03|NFL|4431299|two_td|OVER|1.5|longshot",
-              "text": "Rome Odunze OVER 2+ 2+ TDs is 2/10 over the last 10 counted games.",
-              "facts": [
-                "L10 2/10"
-              ],
-              "pickId": "2027-01-03|NFL|4431299|two_td|OVER|1.5|longshot",
-              "playerId": "4431299",
-              "gameId": "401873169",
-              "sport": "NFL",
-              "stat": "two_td"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "slateDate": "2027-01-01",
-      "sport": "CFB",
-      "sections": [
-        {
-          "id": "highlights",
-          "title": "Highlights",
-          "notes": [
-            {
-              "id": "edge-2027-01-02|CFB|5186586|anytime_td|OVER|0.5|longshot",
-              "text": "Ty Clark III OVER Yes Anytime TD. Projection 68%, Bot 68%, L10 7/10, edge 90.",
-              "facts": [
-                "Bot 68%",
-                "L10 7/10",
-                "edge 90"
-              ],
-              "pickId": "2027-01-02|CFB|5186586|anytime_td|OVER|0.5|longshot",
-              "playerId": "5186586",
-              "gameId": "401874321",
-              "sport": "CFB",
-              "stat": "anytime_td"
-            },
-            {
-              "id": "edge-2027-01-02|CFB|5079482|anytime_td|OVER|0.5|longshot",
-              "text": "Dilin Jones OVER Yes Anytime TD. Projection 66%, Bot 66%, L10 7/10, edge 90.",
-              "facts": [
-                "Bot 66%",
-                "L10 7/10",
-                "edge 90"
-              ],
-              "pickId": "2027-01-02|CFB|5079482|anytime_td|OVER|0.5|longshot",
-              "playerId": "5079482",
-              "gameId": "401874395",
-              "sport": "CFB",
-              "stat": "anytime_td"
-            },
-            {
-              "id": "edge-2027-01-02|CFB|4832952|anytime_td|OVER|0.5|longshot",
-              "text": "Mekhi Collins OVER Yes Anytime TD. Projection 63%, Bot 63%, L10 7/10, edge 90.",
-              "facts": [
-                "Bot 63%",
-                "L10 7/10",
-                "edge 90"
-              ],
-              "pickId": "2027-01-02|CFB|4832952|anytime_td|OVER|0.5|longshot",
-              "playerId": "4832952",
-              "gameId": "401923399",
-              "sport": "CFB",
-              "stat": "anytime_td"
-            },
-            {
-              "id": "hot-2027-01-01|CFB|5221043|rec_yds|OVER|40.5|main",
-              "text": "Walker Lyons has cleared 40.5 Receiving Yards in 6 straight counted games (W6). Bot 69% at that line.",
-              "facts": [
-                "W6",
-                "Bot 69%"
-              ],
-              "pickId": "2027-01-01|CFB|5221043|rec_yds|OVER|40.5|main",
-              "playerId": "5221043",
-              "gameId": "401874342",
-              "sport": "CFB",
-              "stat": "rec_yds"
-            },
-            {
-              "id": "story-story-cfb-5296374-season-rush_yds-500",
-              "text": "Andrew Burnette has 450 season rushing yards and averages 34.62 per game. Needs 50 more for 500. That is inside 1.5× the average (51.93).",
-              "facts": [
-                "player game log"
-              ],
-              "pickId": null,
-              "playerId": "5296374",
-              "gameId": "401874433",
-              "sport": "CFB",
-              "stat": "rush_yds",
-              "storyId": "story-cfb-5296374-season-rush_yds-500"
-            },
-            {
-              "id": "story-story-cfb-5141367-season-pass_yds-3000",
-              "text": "Bear Bachmeier has 2,800 season passing yards and averages 215.38 per game. Needs 200 more for 3,000. That is inside 1.5× the average (323.07).",
-              "facts": [
-                "player game log"
-              ],
-              "pickId": null,
-              "playerId": "5141367",
-              "gameId": "401874342",
-              "sport": "CFB",
-              "stat": "pass_yds",
-              "storyId": "story-cfb-5141367-season-pass_yds-3000"
-            },
-            {
-              "id": "story-story-cfb-5150998-season-completions-200",
-              "text": "Blake Baker has 190 season completions and averages 15.83 per game. Needs 10 more for 200. That is inside 1.5× the average (23.75).",
-              "facts": [
-                "player game log"
-              ],
-              "pickId": null,
-              "playerId": "5150998",
-              "gameId": "401874433",
-              "sport": "CFB",
-              "stat": "completions",
-              "storyId": "story-cfb-5150998-season-completions-200"
-            },
-            {
-              "id": "story-story-cfb-5079500-season-rush_yds-250",
-              "text": "Bryan Jackson II has 236 season rushing yards and averages 26.22 per game. Needs 14 more for 250. That is inside 1.5× the average (39.33).",
-              "facts": [
-                "player game log"
-              ],
-              "pickId": null,
-              "playerId": "5079500",
-              "gameId": "401874432",
-              "sport": "CFB",
-              "stat": "rush_yds",
-              "storyId": "story-cfb-5079500-season-rush_yds-250"
-            }
-          ]
-        },
-        {
-          "id": "attack",
-          "title": "Weaknesses to attack",
-          "notes": [
-            {
-              "id": "dvp-2027-01-02|CFB|5125715|pass_tds|UNDER|1.5|main",
-              "text": "OU allows 1.3 passing tds per game to QBs, +0.2 versus the 1.1 league average, rank 3 of the teams with 12 games. Colton Joseph is a QB.",
-              "facts": [
-                "rank 3",
-                "1.3 allowed",
-                "+0.2 vs avg"
-              ],
-              "pickId": "2027-01-02|CFB|5125715|pass_tds|UNDER|1.5|main",
-              "playerId": "5125715",
-              "gameId": "401874432",
-              "sport": "CFB",
-              "stat": "pass_tds"
-            },
-            {
-              "id": "dvp-2027-01-02|CFB|5114311|receptions|OVER|4.5|main",
-              "text": "ISU allows 18.4 receptions per game to WRs, +0.4 versus the 18.0 league average, rank 5 of the teams with 12 games. Jackson Harris is a WR.",
-              "facts": [
-                "rank 5",
-                "18.4 allowed",
-                "+0.4 vs avg"
-              ],
-              "pickId": "2027-01-02|CFB|5114311|receptions|OVER|4.5|main",
-              "playerId": "5114311",
-              "gameId": "401874395",
-              "sport": "CFB",
-              "stat": "receptions"
-            },
-            {
-              "id": "dvp-2027-01-02|CFB|5297931|rush_yds|UNDER|50.5|main",
-              "text": "OHIO allows 155.5 rushing yards per game to RBs, +36.1 versus the 119.4 league average, rank 3 of the teams with 12 games. Myles Mitchell is a RB.",
-              "facts": [
-                "rank 3",
-                "155.5 allowed",
-                "+36.1 vs avg"
-              ],
-              "pickId": "2027-01-02|CFB|5297931|rush_yds|UNDER|50.5|main",
-              "playerId": "5297931",
-              "gameId": "401923399",
-              "sport": "CFB",
-              "stat": "rush_yds"
-            },
-            {
-              "id": "dvp-2027-01-02|CFB|5153074|rec_yds|UNDER|120.5|main",
-              "text": "TEX allows 204.0 receiving yards per game to WRs, +13.8 versus the 190.2 league average, rank 5 of the teams with 14 games. Carlos Hernandez is a WR.",
-              "facts": [
-                "rank 5",
-                "204.0 allowed",
-                "+13.8 vs avg"
-              ],
-              "pickId": "2027-01-02|CFB|5153074|rec_yds|UNDER|120.5|main",
-              "playerId": "5153074",
-              "gameId": "401874321",
-              "sport": "CFB",
-              "stat": "rec_yds"
-            },
-            {
-              "id": "pace-401874320",
-              "text": "IOWA pace 41.0 and ND pace 52.4 differ by 11.4. Pace is goals scored plus goals allowed per game.",
-              "facts": [
-                "41.0",
-                "52.4"
-              ],
-              "pickId": null,
-              "playerId": null,
-              "gameId": "401874320",
-              "sport": "CFB",
-              "stat": null
-            },
-            {
-              "id": "pace-401874342",
-              "text": "BYU pace 50.5 and UGA pace 55.3 differ by 4.8. Pace is goals scored plus goals allowed per game.",
-              "facts": [
-                "50.5",
-                "55.3"
-              ],
-              "pickId": null,
-              "playerId": null,
-              "gameId": "401874342",
-              "sport": "CFB",
-              "stat": null
-            }
-          ]
-        },
-        {
-          "id": "caution",
-          "title": "Caution",
-          "notes": [
-            {
-              "id": "l10-2027-01-01|CFB|5189515|two_td|OVER|1.5|longshot",
-              "text": "Nolan James Jr. OVER 2+ 2+ TDs is 3/10 over the last 10 counted games.",
-              "facts": [
-                "L10 3/10"
-              ],
-              "pickId": "2027-01-01|CFB|5189515|two_td|OVER|1.5|longshot",
-              "playerId": "5189515",
-              "gameId": "401874320",
-              "sport": "CFB",
-              "stat": "two_td"
-            },
-            {
-              "id": "l10-2027-01-01|CFB|5084047|two_td|OVER|1.5|longshot",
-              "text": "Nate Frazier OVER 2+ 2+ TDs is 3/10 over the last 10 counted games.",
-              "facts": [
-                "L10 3/10"
-              ],
-              "pickId": "2027-01-01|CFB|5084047|two_td|OVER|1.5|longshot",
-              "playerId": "5084047",
-              "gameId": "401874342",
-              "sport": "CFB",
-              "stat": "two_td"
-            },
-            {
-              "id": "l10-2027-01-02|CFB|5294438|two_td|OVER|1.5|longshot",
-              "text": "Jemyri Davis OVER 2+ 2+ TDs is 2/10 over the last 10 counted games.",
-              "facts": [
-                "L10 2/10"
-              ],
-              "pickId": "2027-01-02|CFB|5294438|two_td|OVER|1.5|longshot",
-              "playerId": "5294438",
-              "gameId": "401874433",
-              "sport": "CFB",
-              "stat": "two_td"
-            }
-          ]
-        }
-      ]
-    },
     {
       "slateDate": "2027-01-02",
       "sport": "NBA",
@@ -1053,10 +55,10 @@
             },
             {
               "id": "hot-2027-01-02|NBA|5149077|points|OVER|9.5|main",
-              "text": "Kingston Flemings has cleared 9.5 Points in 10 straight counted games (W10). Bot 78% at that line.",
+              "text": "Kingston Flemings has cleared 9.5 Points in 10 straight counted games (W10). Bot 77% at that line.",
               "facts": [
                 "W10",
-                "Bot 78%"
+                "Bot 77%"
               ],
               "pickId": "2027-01-02|NBA|5149077|points|OVER|9.5|main",
               "playerId": "5149077",
@@ -1065,15 +67,15 @@
               "stat": "points"
             },
             {
-              "id": "hot-2027-01-02|NBA|4278053|points|UNDER|14.5|main",
-              "text": "Davion Mitchell has cleared 14.5 Points in 7 straight counted games (W7). Bot 80% at that line.",
+              "id": "hot-2027-01-02|NBA|5041939|points|OVER|26.5|main",
+              "text": "Cooper Flagg has cleared 26.5 Points in 5 straight counted games (W5). Bot 80% at that line.",
               "facts": [
-                "W7",
+                "W5",
                 "Bot 80%"
               ],
-              "pickId": "2027-01-02|NBA|4278053|points|UNDER|14.5|main",
-              "playerId": "4278053",
-              "gameId": "401910244",
+              "pickId": "2027-01-02|NBA|5041939|points|OVER|26.5|main",
+              "playerId": "5041939",
+              "gameId": "401910245",
               "sport": "NBA",
               "stat": "points"
             },
@@ -1124,28 +126,15 @@
           "notes": [
             {
               "id": "dvp-2027-01-02|NBA|4278053|points|UNDER|14.5|main",
-              "text": "NO allows 48.2 points per game to Gs, +5.8 versus the 42.4 league average, rank 2 of the teams with 32 games. Davion Mitchell is a G.",
+              "text": "NO allows 46.3 points per game to Gs, +4.1 versus the 42.2 league average, rank 4 of the teams with 35 games. Davion Mitchell is a G.",
               "facts": [
-                "rank 2",
-                "48.2 allowed",
-                "+5.8 vs avg"
+                "rank 4",
+                "46.3 allowed",
+                "+4.1 vs avg"
               ],
               "pickId": "2027-01-02|NBA|4278053|points|UNDER|14.5|main",
               "playerId": "4278053",
               "gameId": "401910244",
-              "sport": "NBA",
-              "stat": "points"
-            },
-            {
-              "id": "usage-2027-01-02|NBA|5149077|points|OVER|9.5|main",
-              "text": "Jalen Johnson listed out for ATL. Their combined season rate on the absence model is 19.7 points per game. Kingston Flemings OVER 9.5 Points is on the board.",
-              "facts": [
-                "19.7 ppg out",
-                "Jalen Johnson"
-              ],
-              "pickId": "2027-01-02|NBA|5149077|points|OVER|9.5|main",
-              "playerId": "5149077",
-              "gameId": "401910245",
               "sport": "NBA",
               "stat": "points"
             },
@@ -1320,43 +309,17 @@
           "notes": [
             {
               "id": "dvp-2027-01-02|NHL|8479343|points|UNDER|1.5|main",
-              "text": "VAN allows 5.33 points per game to Fs, +1.5 versus the 3.84 league average, rank 1 of the teams with 40 games. Clayton Keller is a R.",
+              "text": "VAN allows 5.52 points per game to Fs, +1.6 versus the 3.89 league average, rank 1 of the teams with 42 games. Clayton Keller is a R.",
               "facts": [
                 "rank 1",
-                "5.33 allowed",
-                "+1.49 vs avg"
+                "5.52 allowed",
+                "+1.63 vs avg"
               ],
               "pickId": "2027-01-02|NHL|8479343|points|UNDER|1.5|main",
               "playerId": "8479343",
               "gameId": "2026020666",
               "sport": "NHL",
               "stat": "points"
-            },
-            {
-              "id": "usage-2027-01-02|NHL|8483457|points|OVER|0.5|main",
-              "text": "Dylan Larkin listed out for MTL. Their combined season rate on the absence model is 0.9 points per game. Lane Hutson OVER 0.5 Points is on the board.",
-              "facts": [
-                "0.9 ppg out",
-                "Dylan Larkin"
-              ],
-              "pickId": "2027-01-02|NHL|8483457|points|OVER|0.5|main",
-              "playerId": "8483457",
-              "gameId": "2026020656",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
-              "id": "usage-2027-01-02|NHL|8482740|goals|OVER|0.5|longshot",
-              "text": "Mikko Rantanen, Jason Robertson listed out for DAL. Their combined season rate on the absence model is 2.5 points per game. Wyatt Johnston OVER 1+ Anytime Goal is on the board.",
-              "facts": [
-                "2.5 ppg out",
-                "Mikko Rantanen, Jason Robertson"
-              ],
-              "pickId": "2027-01-02|NHL|8482740|goals|OVER|0.5|longshot",
-              "playerId": "8482740",
-              "gameId": "2026020664",
-              "sport": "NHL",
-              "stat": "goals"
             }
           ]
         },
@@ -1438,6 +401,961 @@
               "pickId": "2027-01-02|NHL|8484801|points|OVER|1.5|longshot",
               "playerId": "8484801",
               "gameId": "2026020663",
+              "sport": "NHL",
+              "stat": "points"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slateDate": "2027-01-02",
+      "sport": "NFL",
+      "sections": [
+        {
+          "id": "highlights",
+          "title": "Highlights",
+          "notes": [
+            {
+              "id": "edge-2027-01-03|NFL|4379399|anytime_td|OVER|0.5|longshot",
+              "text": "James Cook III OVER Yes Anytime TD. Projection 69%, Bot 69%, L10 8/10, edge 93.",
+              "facts": [
+                "Bot 69%",
+                "L10 8/10",
+                "edge 93"
+              ],
+              "pickId": "2027-01-03|NFL|4379399|anytime_td|OVER|0.5|longshot",
+              "playerId": "4379399",
+              "gameId": "401873161",
+              "sport": "NFL",
+              "stat": "anytime_td"
+            },
+            {
+              "id": "edge-2027-01-03|NFL|4259545|anytime_td|OVER|0.5|longshot",
+              "text": "D'Andre Swift OVER Yes Anytime TD. Projection 62%, Bot 62%, L10 8/10, edge 93.",
+              "facts": [
+                "Bot 62%",
+                "L10 8/10",
+                "edge 93"
+              ],
+              "pickId": "2027-01-03|NFL|4259545|anytime_td|OVER|0.5|longshot",
+              "playerId": "4259545",
+              "gameId": "401873169",
+              "sport": "NFL",
+              "stat": "anytime_td"
+            },
+            {
+              "id": "edge-2027-01-03|NFL|4429096|anytime_td|OVER|0.5|longshot",
+              "text": "Blake Corum OVER Yes Anytime TD. Projection 52%, Bot 52%, L10 8/10, edge 93.",
+              "facts": [
+                "Bot 52%",
+                "L10 8/10",
+                "edge 93"
+              ],
+              "pickId": "2027-01-03|NFL|4429096|anytime_td|OVER|0.5|longshot",
+              "playerId": "4429096",
+              "gameId": "401873159",
+              "sport": "NFL",
+              "stat": "anytime_td"
+            },
+            {
+              "id": "hot-2027-01-02|NFL|4697815|receptions|UNDER|2.5|main",
+              "text": "Rachaad White has cleared 2.5 Receptions in 7 straight counted games (W7). Bot 74% at that line.",
+              "facts": [
+                "W7",
+                "Bot 74%"
+              ],
+              "pickId": "2027-01-02|NFL|4697815|receptions|UNDER|2.5|main",
+              "playerId": "4697815",
+              "gameId": "401873160",
+              "sport": "NFL",
+              "stat": "receptions"
+            },
+            {
+              "id": "story-story-nfl-3068267-career-receptions-500",
+              "text": "Austin Ekeler has 498 career receptions and averages 1.5 per game. Needs 2 more for 500. That is inside 1.5× the average (2.25).",
+              "facts": [
+                "ESPN season rows summed"
+              ],
+              "pickId": null,
+              "playerId": "3068267",
+              "gameId": "401873160",
+              "sport": "NFL",
+              "stat": "receptions",
+              "storyId": "story-nfl-3068267-career-receptions-500"
+            },
+            {
+              "id": "story-story-nfl-4430807-career-receptions-250",
+              "text": "Bijan Robinson has 247 career receptions and averages 3.5 per game. Needs 3 more for 250. That is inside 1.5× the average (5.25).",
+              "facts": [
+                "ESPN season rows summed"
+              ],
+              "pickId": null,
+              "playerId": "4430807",
+              "gameId": "401873164",
+              "sport": "NFL",
+              "stat": "receptions",
+              "storyId": "story-nfl-4430807-career-receptions-250"
+            },
+            {
+              "id": "story-story-nfl-4432665-career-receptions-250",
+              "text": "Brock Bowers has 247 career receptions and averages 6.45 per game. Needs 3 more for 250. That is inside 1.5× the average (9.68).",
+              "facts": [
+                "ESPN season rows summed"
+              ],
+              "pickId": null,
+              "playerId": "4432665",
+              "gameId": "401873168",
+              "sport": "NFL",
+              "stat": "receptions",
+              "storyId": "story-nfl-4432665-career-receptions-250"
+            },
+            {
+              "id": "story-story-nfl-2577417-career-pass_yds-40000",
+              "text": "Dak Prescott has 39,990 career passing yards and averages 266.73 per game. Needs 10 more for 40,000. That is inside 1.5× the average (400.1).",
+              "facts": [
+                "ESPN season rows summed"
+              ],
+              "pickId": null,
+              "playerId": "2577417",
+              "gameId": "401873165",
+              "sport": "NFL",
+              "stat": "pass_yds",
+              "storyId": "story-nfl-2577417-career-pass_yds-40000"
+            }
+          ]
+        },
+        {
+          "id": "attack",
+          "title": "Weaknesses to attack",
+          "notes": [
+            {
+              "id": "dvp-2027-01-03|NFL|4883647|receptions|OVER|2.5|main",
+              "text": "PIT allows 12.3 receptions per game to WRs, +2.6 versus the 9.7 league average, rank 2 of the teams with 15 games. Elic Ayomanor is a WR.",
+              "facts": [
+                "rank 2",
+                "12.3 allowed",
+                "+2.6 vs avg"
+              ],
+              "pickId": "2027-01-03|NFL|4883647|receptions|OVER|2.5|main",
+              "playerId": "4883647",
+              "gameId": "401873166",
+              "sport": "NFL",
+              "stat": "receptions"
+            },
+            {
+              "id": "dvp-2027-01-02|NFL|4697815|receptions|UNDER|2.5|main",
+              "text": "JAX allows 4.4 receptions per game to RBs, +0.7 versus the 3.7 league average, rank 5 of the teams with 14 games. Rachaad White is a RB.",
+              "facts": [
+                "rank 5",
+                "4.4 allowed",
+                "+0.7 vs avg"
+              ],
+              "pickId": "2027-01-02|NFL|4697815|receptions|UNDER|2.5|main",
+              "playerId": "4697815",
+              "gameId": "401873160",
+              "sport": "NFL",
+              "stat": "receptions"
+            },
+            {
+              "id": "dvp-2027-01-03|NFL|4431611|pass_tds|OVER|1.5|main",
+              "text": "DET allows 2.1 passing tds per game to QBs, +0.7 versus the 1.4 league average, rank 2 of the teams with 14 games. Caleb Williams is a QB.",
+              "facts": [
+                "rank 2",
+                "2.1 allowed",
+                "+0.7 vs avg"
+              ],
+              "pickId": "2027-01-03|NFL|4431611|pass_tds|OVER|1.5|main",
+              "playerId": "4431611",
+              "gameId": "401873169",
+              "sport": "NFL",
+              "stat": "pass_tds"
+            },
+            {
+              "id": "usage-2027-01-03|NFL|4688380|pass_tds|OVER|0.5|main",
+              "text": "Carnell Tate listed out for TEN. Their combined season rate on the absence model is 77.7 points per game. Cam Ward OVER 0.5 Passing TDs is on the board.",
+              "facts": [
+                "77.7 ppg out",
+                "Carnell Tate"
+              ],
+              "pickId": "2027-01-03|NFL|4688380|pass_tds|OVER|0.5|main",
+              "playerId": "4688380",
+              "gameId": "401873166",
+              "sport": "NFL",
+              "stat": "pass_tds"
+            },
+            {
+              "id": "usage-2027-01-03|NFL|4883647|receptions|OVER|2.5|main",
+              "text": "Carnell Tate listed out for TEN. Their combined season rate on the absence model is 77.7 points per game. Elic Ayomanor OVER 2.5 Receptions is on the board.",
+              "facts": [
+                "77.7 ppg out",
+                "Carnell Tate"
+              ],
+              "pickId": "2027-01-03|NFL|4883647|receptions|OVER|2.5|main",
+              "playerId": "4883647",
+              "gameId": "401873166",
+              "sport": "NFL",
+              "stat": "receptions"
+            },
+            {
+              "id": "pace-401873164",
+              "text": "NO pace 49.9 and ATL pace 43.4 differ by 6.5. Pace is goals scored plus goals allowed per game.",
+              "facts": [
+                "49.9",
+                "43.4"
+              ],
+              "pickId": null,
+              "playerId": null,
+              "gameId": "401873164",
+              "sport": "NFL",
+              "stat": null
+            },
+            {
+              "id": "pace-401873162",
+              "text": "IND pace 46.5 and CLE pace 39.4 differ by 7.1. Pace is goals scored plus goals allowed per game.",
+              "facts": [
+                "46.5",
+                "39.4"
+              ],
+              "pickId": null,
+              "playerId": null,
+              "gameId": "401873162",
+              "sport": "NFL",
+              "stat": null
+            }
+          ]
+        },
+        {
+          "id": "caution",
+          "title": "Caution",
+          "notes": [
+            {
+              "id": "l10-2027-01-03|NFL|4361579|two_td|OVER|1.5|longshot",
+              "text": "Javonte Williams OVER 2+ 2+ TDs is 2/10 over the last 10 counted games.",
+              "facts": [
+                "L10 2/10"
+              ],
+              "pickId": "2027-01-03|NFL|4361579|two_td|OVER|1.5|longshot",
+              "playerId": "4361579",
+              "gameId": "401873165",
+              "sport": "NFL",
+              "stat": "two_td"
+            },
+            {
+              "id": "l10-2027-01-03|NFL|4569682|two_td|OVER|1.5|longshot",
+              "text": "Audric Estime OVER 2+ 2+ TDs is 2/8 over the last 8 counted games.",
+              "facts": [
+                "L10 2/8"
+              ],
+              "pickId": "2027-01-03|NFL|4569682|two_td|OVER|1.5|longshot",
+              "playerId": "4569682",
+              "gameId": "401873164",
+              "sport": "NFL",
+              "stat": "two_td"
+            },
+            {
+              "id": "l10-2027-01-03|NFL|4431299|two_td|OVER|1.5|longshot",
+              "text": "Rome Odunze OVER 2+ 2+ TDs is 2/10 over the last 10 counted games.",
+              "facts": [
+                "L10 2/10"
+              ],
+              "pickId": "2027-01-03|NFL|4431299|two_td|OVER|1.5|longshot",
+              "playerId": "4431299",
+              "gameId": "401873169",
+              "sport": "NFL",
+              "stat": "two_td"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slateDate": "2027-01-02",
+      "sport": "CFB",
+      "sections": [
+        {
+          "id": "highlights",
+          "title": "Highlights",
+          "notes": [
+            {
+              "id": "edge-2027-01-02|CFB|5186586|anytime_td|OVER|0.5|longshot",
+              "text": "Ty Clark III OVER Yes Anytime TD. Projection 68%, Bot 68%, L10 7/10, edge 90.",
+              "facts": [
+                "Bot 68%",
+                "L10 7/10",
+                "edge 90"
+              ],
+              "pickId": "2027-01-02|CFB|5186586|anytime_td|OVER|0.5|longshot",
+              "playerId": "5186586",
+              "gameId": "401874321",
+              "sport": "CFB",
+              "stat": "anytime_td"
+            },
+            {
+              "id": "edge-2027-01-02|CFB|5079482|anytime_td|OVER|0.5|longshot",
+              "text": "Dilin Jones OVER Yes Anytime TD. Projection 66%, Bot 66%, L10 7/10, edge 90.",
+              "facts": [
+                "Bot 66%",
+                "L10 7/10",
+                "edge 90"
+              ],
+              "pickId": "2027-01-02|CFB|5079482|anytime_td|OVER|0.5|longshot",
+              "playerId": "5079482",
+              "gameId": "401874395",
+              "sport": "CFB",
+              "stat": "anytime_td"
+            },
+            {
+              "id": "edge-2027-01-02|CFB|4832952|anytime_td|OVER|0.5|longshot",
+              "text": "Mekhi Collins OVER Yes Anytime TD. Projection 63%, Bot 63%, L10 7/10, edge 90.",
+              "facts": [
+                "Bot 63%",
+                "L10 7/10",
+                "edge 90"
+              ],
+              "pickId": "2027-01-02|CFB|4832952|anytime_td|OVER|0.5|longshot",
+              "playerId": "4832952",
+              "gameId": "401923399",
+              "sport": "CFB",
+              "stat": "anytime_td"
+            },
+            {
+              "id": "hot-2027-01-02|CFB|5125715|pass_tds|UNDER|1.5|main",
+              "text": "Colton Joseph has cleared 1.5 Passing TDs in 6 straight counted games (W6). Bot 74% at that line.",
+              "facts": [
+                "W6",
+                "Bot 74%"
+              ],
+              "pickId": "2027-01-02|CFB|5125715|pass_tds|UNDER|1.5|main",
+              "playerId": "5125715",
+              "gameId": "401874432",
+              "sport": "CFB",
+              "stat": "pass_tds"
+            },
+            {
+              "id": "hot-2027-01-02|CFB|5219258|rush_yds|OVER|122.5|main",
+              "text": "Aiden Flora has cleared 122.5 Rushing Yards in 5 straight counted games (W5). Bot 71% at that line.",
+              "facts": [
+                "W5",
+                "Bot 71%"
+              ],
+              "pickId": "2027-01-02|CFB|5219258|rush_yds|OVER|122.5|main",
+              "playerId": "5219258",
+              "gameId": "401874395",
+              "sport": "CFB",
+              "stat": "rush_yds"
+            },
+            {
+              "id": "hot-2027-01-02|CFB|4685268|rush_yds|UNDER|44.5|main",
+              "text": "Raleek Brown has cleared 44.5 Rushing Yards in 5 straight counted games (W5). Bot 64% at that line.",
+              "facts": [
+                "W5",
+                "Bot 64%"
+              ],
+              "pickId": "2027-01-02|CFB|4685268|rush_yds|UNDER|44.5|main",
+              "playerId": "4685268",
+              "gameId": "401874321",
+              "sport": "CFB",
+              "stat": "rush_yds"
+            },
+            {
+              "id": "story-story-cfb-5296374-season-rush_yds-500",
+              "text": "Andrew Burnette has 450 season rushing yards and averages 34.62 per game. Needs 50 more for 500. That is inside 1.5× the average (51.93).",
+              "facts": [
+                "player game log"
+              ],
+              "pickId": null,
+              "playerId": "5296374",
+              "gameId": "401874433",
+              "sport": "CFB",
+              "stat": "rush_yds",
+              "storyId": "story-cfb-5296374-season-rush_yds-500"
+            },
+            {
+              "id": "story-story-cfb-5150998-season-completions-200",
+              "text": "Blake Baker has 190 season completions and averages 15.83 per game. Needs 10 more for 200. That is inside 1.5× the average (23.75).",
+              "facts": [
+                "player game log"
+              ],
+              "pickId": null,
+              "playerId": "5150998",
+              "gameId": "401874433",
+              "sport": "CFB",
+              "stat": "completions",
+              "storyId": "story-cfb-5150998-season-completions-200"
+            }
+          ]
+        },
+        {
+          "id": "attack",
+          "title": "Weaknesses to attack",
+          "notes": [
+            {
+              "id": "dvp-2027-01-02|CFB|5125715|pass_tds|UNDER|1.5|main",
+              "text": "OU allows 1.3 passing tds per game to QBs, +0.2 versus the 1.1 league average, rank 2 of the teams with 12 games. Colton Joseph is a QB.",
+              "facts": [
+                "rank 2",
+                "1.3 allowed",
+                "+0.2 vs avg"
+              ],
+              "pickId": "2027-01-02|CFB|5125715|pass_tds|UNDER|1.5|main",
+              "playerId": "5125715",
+              "gameId": "401874432",
+              "sport": "CFB",
+              "stat": "pass_tds"
+            },
+            {
+              "id": "dvp-2027-01-02|CFB|5114311|receptions|OVER|4.5|main",
+              "text": "ISU allows 18.4 receptions per game to WRs, +0.4 versus the 18.0 league average, rank 3 of the teams with 12 games. Jackson Harris is a WR.",
+              "facts": [
+                "rank 3",
+                "18.4 allowed",
+                "+0.4 vs avg"
+              ],
+              "pickId": "2027-01-02|CFB|5114311|receptions|OVER|4.5|main",
+              "playerId": "5114311",
+              "gameId": "401874395",
+              "sport": "CFB",
+              "stat": "receptions"
+            },
+            {
+              "id": "dvp-2027-01-02|CFB|5297931|rush_yds|UNDER|50.5|main",
+              "text": "OHIO allows 155.5 rushing yards per game to RBs, +27.4 versus the 128.1 league average, rank 3 of the teams with 12 games. Myles Mitchell is a RB.",
+              "facts": [
+                "rank 3",
+                "155.5 allowed",
+                "+27.4 vs avg"
+              ],
+              "pickId": "2027-01-02|CFB|5297931|rush_yds|UNDER|50.5|main",
+              "playerId": "5297931",
+              "gameId": "401923399",
+              "sport": "CFB",
+              "stat": "rush_yds"
+            },
+            {
+              "id": "dvp-2027-01-02|CFB|5153074|rec_yds|UNDER|119.5|main",
+              "text": "TEX allows 204.0 receiving yards per game to WRs, +10.3 versus the 193.7 league average, rank 4 of the teams with 14 games. Carlos Hernandez is a WR.",
+              "facts": [
+                "rank 4",
+                "204.0 allowed",
+                "+10.3 vs avg"
+              ],
+              "pickId": "2027-01-02|CFB|5153074|rec_yds|UNDER|119.5|main",
+              "playerId": "5153074",
+              "gameId": "401874321",
+              "sport": "CFB",
+              "stat": "rec_yds"
+            },
+            {
+              "id": "pace-401874321",
+              "text": "TEX pace 47.4 and WAKE pace 59.3 differ by 12.0. Pace is goals scored plus goals allowed per game.",
+              "facts": [
+                "47.4",
+                "59.3"
+              ],
+              "pickId": null,
+              "playerId": null,
+              "gameId": "401874321",
+              "sport": "CFB",
+              "stat": null
+            },
+            {
+              "id": "pace-401874433",
+              "text": "MEM pace 65.1 and LT pace 56.4 differ by 8.7. Pace is goals scored plus goals allowed per game.",
+              "facts": [
+                "65.1",
+                "56.4"
+              ],
+              "pickId": null,
+              "playerId": null,
+              "gameId": "401874433",
+              "sport": "CFB",
+              "stat": null
+            }
+          ]
+        },
+        {
+          "id": "caution",
+          "title": "Caution",
+          "notes": [
+            {
+              "id": "l10-2027-01-02|CFB|5294438|two_td|OVER|1.5|longshot",
+              "text": "Jemyri Davis OVER 2+ 2+ TDs is 2/10 over the last 10 counted games.",
+              "facts": [
+                "L10 2/10"
+              ],
+              "pickId": "2027-01-02|CFB|5294438|two_td|OVER|1.5|longshot",
+              "playerId": "5294438",
+              "gameId": "401874433",
+              "sport": "CFB",
+              "stat": "two_td"
+            },
+            {
+              "id": "l10-2027-01-02|CFB|5154224|two_td|OVER|1.5|longshot",
+              "text": "DJ Scott OVER 2+ 2+ TDs is 2/10 over the last 10 counted games.",
+              "facts": [
+                "L10 2/10"
+              ],
+              "pickId": "2027-01-02|CFB|5154224|two_td|OVER|1.5|longshot",
+              "playerId": "5154224",
+              "gameId": "401923399",
+              "sport": "CFB",
+              "stat": "two_td"
+            },
+            {
+              "id": "l10-2027-01-02|CFB|5121453|two_td|OVER|1.5|longshot",
+              "text": "Eli Finley OVER 2+ 2+ TDs is 2/10 over the last 10 counted games.",
+              "facts": [
+                "L10 2/10"
+              ],
+              "pickId": "2027-01-02|CFB|5121453|two_td|OVER|1.5|longshot",
+              "playerId": "5121453",
+              "gameId": "401874433",
+              "sport": "CFB",
+              "stat": "two_td"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slateDate": "2027-01-03",
+      "sport": "NBA",
+      "sections": [
+        {
+          "id": "highlights",
+          "title": "Highlights",
+          "notes": [
+            {
+              "id": "edge-2027-01-03|NBA|5104157|double_double|OVER|0.5|main",
+              "text": "Victor Wembanyama OVER Yes Double-Double. Projection 79%, Bot 79%, L10 9/10, edge 97.",
+              "facts": [
+                "Bot 79%",
+                "L10 9/10",
+                "edge 97"
+              ],
+              "pickId": "2027-01-03|NBA|5104157|double_double|OVER|0.5|main",
+              "playerId": "5104157",
+              "gameId": "401910257",
+              "sport": "NBA",
+              "stat": "double_double"
+            },
+            {
+              "id": "edge-2027-01-03|NBA|6478|rebounds|OVER|5.5|main",
+              "text": "Nikola Vucevic OVER 5.5 Rebounds. Projection 7.5, Bot 83%, L10 10/10, edge 90.",
+              "facts": [
+                "Bot 83%",
+                "L10 10/10",
+                "edge 90"
+              ],
+              "pickId": "2027-01-03|NBA|6478|rebounds|OVER|5.5|main",
+              "playerId": "6478",
+              "gameId": "401910253",
+              "sport": "NBA",
+              "stat": "rebounds"
+            },
+            {
+              "id": "edge-2027-01-03|NBA|3112335|double_double|OVER|0.5|main",
+              "text": "Nikola Jokic OVER Yes Double-Double. Projection 71%, Bot 71%, L10 7/10, edge 90.",
+              "facts": [
+                "Bot 71%",
+                "L10 7/10",
+                "edge 90"
+              ],
+              "pickId": "2027-01-03|NBA|3112335|double_double|OVER|0.5|main",
+              "playerId": "3112335",
+              "gameId": "401910251",
+              "sport": "NBA",
+              "stat": "double_double"
+            },
+            {
+              "id": "hot-2027-01-03|NBA|3032976|points|OVER|9.5|main",
+              "text": "Rudy Gobert has cleared 9.5 Points in 7 straight counted games (W7). Bot 73% at that line.",
+              "facts": [
+                "W7",
+                "Bot 73%"
+              ],
+              "pickId": "2027-01-03|NBA|3032976|points|OVER|9.5|main",
+              "playerId": "3032976",
+              "gameId": "401910257",
+              "sport": "NBA",
+              "stat": "points"
+            },
+            {
+              "id": "hot-2027-01-03|NBA|5105623|points|OVER|12.5|main",
+              "text": "Kel'el Ware has cleared 12.5 Points in 5 straight counted games (W5). Bot 73% at that line.",
+              "facts": [
+                "W5",
+                "Bot 73%"
+              ],
+              "pickId": "2027-01-03|NBA|5105623|points|OVER|12.5|main",
+              "playerId": "5105623",
+              "gameId": "401910252",
+              "sport": "NBA",
+              "stat": "points"
+            },
+            {
+              "id": "hot-2027-01-03|NBA|6478|rebounds|OVER|5.5|main",
+              "text": "Nikola Vucevic has cleared 5.5 Rebounds in 10 straight counted games (W10). Bot 83% at that line.",
+              "facts": [
+                "W10",
+                "Bot 83%"
+              ],
+              "pickId": "2027-01-03|NBA|6478|rebounds|OVER|5.5|main",
+              "playerId": "6478",
+              "gameId": "401910253",
+              "sport": "NBA",
+              "stat": "rebounds"
+            },
+            {
+              "id": "story-story-nba-5142718-career-assists-100",
+              "text": "AJ Dybantsa has 96 career assists and averages 3.2 per game. Needs 4 more for 100. That is inside 1.5× the average (4.8).",
+              "facts": [
+                "ESPN career totals"
+              ],
+              "pickId": null,
+              "playerId": "5142718",
+              "gameId": "401910255",
+              "sport": "NBA",
+              "stat": "assists",
+              "storyId": "story-nba-5142718-career-assists-100"
+            },
+            {
+              "id": "story-story-nba-5160992-career-blocks-250",
+              "text": "Alex Sarr has 248 career blocks and averages 1.56 per game. Needs 2 more for 250. That is inside 1.5× the average (2.34).",
+              "facts": [
+                "ESPN career totals"
+              ],
+              "pickId": null,
+              "playerId": "5160992",
+              "gameId": "401910255",
+              "sport": "NBA",
+              "stat": "blocks",
+              "storyId": "story-nba-5160992-career-blocks-250"
+            }
+          ]
+        },
+        {
+          "id": "attack",
+          "title": "Weaknesses to attack",
+          "notes": [
+            {
+              "id": "dvp-2027-01-03|NBA|5142718|rebounds|UNDER|7.5|main",
+              "text": "LAC allows 16.6 rebounds per game to Fs, +3.2 versus the 13.4 league average, rank 2 of the teams with 30 games. AJ Dybantsa is a F.",
+              "facts": [
+                "rank 2",
+                "16.6 allowed",
+                "+3.2 vs avg"
+              ],
+              "pickId": "2027-01-03|NBA|5142718|rebounds|UNDER|7.5|main",
+              "playerId": "5142718",
+              "gameId": "401910255",
+              "sport": "NBA",
+              "stat": "rebounds"
+            },
+            {
+              "id": "usage-2027-01-03|NBA|6478|rebounds|OVER|5.5|main",
+              "text": "Franz Wagner listed out for ORL. Their combined season rate on the absence model is 24.7 points per game. Nikola Vucevic OVER 5.5 Rebounds is on the board.",
+              "facts": [
+                "24.7 ppg out",
+                "Franz Wagner"
+              ],
+              "pickId": "2027-01-03|NBA|6478|rebounds|OVER|5.5|main",
+              "playerId": "6478",
+              "gameId": "401910253",
+              "sport": "NBA",
+              "stat": "rebounds"
+            },
+            {
+              "id": "usage-2027-01-03|NBA|5041935|rebounds|UNDER|7.5|main",
+              "text": "Ty Jerome listed out for MEM. Their combined season rate on the absence model is 21.9 points per game. Cameron Boozer UNDER 7.5 Rebounds is on the board.",
+              "facts": [
+                "21.9 ppg out",
+                "Ty Jerome"
+              ],
+              "pickId": "2027-01-03|NBA|5041935|rebounds|UNDER|7.5|main",
+              "playerId": "5041935",
+              "gameId": "401910253",
+              "sport": "NBA",
+              "stat": "rebounds"
+            },
+            {
+              "id": "pace-401910251",
+              "text": "DET pace 219.0 and DEN pace 230.3 differ by 11.3. Pace is points scored plus points allowed per game.",
+              "facts": [
+                "219.0",
+                "230.3"
+              ],
+              "pickId": null,
+              "playerId": null,
+              "gameId": "401910251",
+              "sport": "NBA",
+              "stat": null
+            },
+            {
+              "id": "pace-401910252",
+              "text": "CHA pace 213.6 and MIL pace 228.0 differ by 14.4. Pace is points scored plus points allowed per game.",
+              "facts": [
+                "213.6",
+                "228.0"
+              ],
+              "pickId": null,
+              "playerId": null,
+              "gameId": "401910252",
+              "sport": "NBA",
+              "stat": null
+            }
+          ]
+        },
+        {
+          "id": "caution",
+          "title": "Caution",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "slateDate": "2027-01-03",
+      "sport": "NHL",
+      "sections": [
+        {
+          "id": "highlights",
+          "title": "Highlights",
+          "notes": [
+            {
+              "id": "edge-2027-01-03|NHL|8480803|sog|OVER|2.5|main",
+              "text": "Evan Bouchard OVER 2.5 Shots on Goal. Projection 4.2, Bot 91%, L10 9/10, edge 95.",
+              "facts": [
+                "Bot 91%",
+                "L10 9/10",
+                "edge 95"
+              ],
+              "pickId": "2027-01-03|NHL|8480803|sog|OVER|2.5|main",
+              "playerId": "8480803",
+              "gameId": "2026020669",
+              "sport": "NHL",
+              "stat": "sog"
+            },
+            {
+              "id": "edge-2027-01-03|NHL|8475798|points|UNDER|1.5|main",
+              "text": "Mikael Granlund UNDER 1.5 Points. Projection 0.87, Bot 81%, L10 9/10, edge 86.",
+              "facts": [
+                "Bot 81%",
+                "L10 9/10",
+                "edge 86"
+              ],
+              "pickId": "2027-01-03|NHL|8475798|points|UNDER|1.5|main",
+              "playerId": "8475798",
+              "gameId": "2026020672",
+              "sport": "NHL",
+              "stat": "points"
+            },
+            {
+              "id": "edge-2027-01-03|NHL|8483445|goals|OVER|0.5|longshot",
+              "text": "Cutter Gauthier OVER 1+ Anytime Goal. Projection 51%, Bot 51%, L10 6/10, edge 86.",
+              "facts": [
+                "Bot 51%",
+                "L10 6/10",
+                "edge 86"
+              ],
+              "pickId": "2027-01-03|NHL|8483445|goals|OVER|0.5|longshot",
+              "playerId": "8483445",
+              "gameId": "2026020672",
+              "sport": "NHL",
+              "stat": "goals"
+            },
+            {
+              "id": "hot-2027-01-03|NHL|8480803|sog|OVER|2.5|main",
+              "text": "Evan Bouchard has cleared 2.5 Shots on Goal in 5 straight counted games (W5). Bot 91% at that line.",
+              "facts": [
+                "W5",
+                "Bot 91%"
+              ],
+              "pickId": "2027-01-03|NHL|8480803|sog|OVER|2.5|main",
+              "playerId": "8480803",
+              "gameId": "2026020669",
+              "sport": "NHL",
+              "stat": "sog"
+            },
+            {
+              "id": "hot-2027-01-03|NHL|8479323|points|UNDER|1.5|main",
+              "text": "Adam Fox has cleared 1.5 Points in 6 straight counted games (W6). Bot 83% at that line.",
+              "facts": [
+                "W6",
+                "Bot 83%"
+              ],
+              "pickId": "2027-01-03|NHL|8479323|points|UNDER|1.5|main",
+              "playerId": "8479323",
+              "gameId": "2026020670",
+              "sport": "NHL",
+              "stat": "points"
+            },
+            {
+              "id": "hot-2027-01-03|NHL|8480803|assists|UNDER|1.5|main",
+              "text": "Evan Bouchard has cleared 1.5 Assists in 5 straight counted games (W5). Bot 78% at that line.",
+              "facts": [
+                "W5",
+                "Bot 78%"
+              ],
+              "pickId": "2027-01-03|NHL|8480803|assists|UNDER|1.5|main",
+              "playerId": "8480803",
+              "gameId": "2026020669",
+              "sport": "NHL",
+              "stat": "assists"
+            },
+            {
+              "id": "story-story-nhl-8482109-season-sog-100",
+              "text": "Alexis Lafrenière has 97 season shots and averages 2.37 per game. Needs 3 more for 100. That is inside 1.5× the average (3.56).",
+              "facts": [
+                "player game log"
+              ],
+              "pickId": null,
+              "playerId": "8482109",
+              "gameId": "2026020670",
+              "sport": "NHL",
+              "stat": "sog",
+              "storyId": "story-nhl-8482109-season-sog-100"
+            },
+            {
+              "id": "story-story-nhl-8483516-season-sog-100",
+              "text": "Jimmy Snuggerud has 98 season shots and averages 2.51 per game. Needs 2 more for 100. That is inside 1.5× the average (3.76).",
+              "facts": [
+                "player game log"
+              ],
+              "pickId": null,
+              "playerId": "8483516",
+              "gameId": "2026020671",
+              "sport": "NHL",
+              "stat": "sog",
+              "storyId": "story-nhl-8483516-season-sog-100"
+            }
+          ]
+        },
+        {
+          "id": "attack",
+          "title": "Weaknesses to attack",
+          "notes": [
+            {
+              "id": "dvp-2027-01-03|NHL|8479323|points|UNDER|1.5|main",
+              "text": "CBJ allows 2.25 points per game to Ds, +0.4 versus the 1.89 league average, rank 5 of the teams with 40 games. Adam Fox is a D.",
+              "facts": [
+                "rank 5",
+                "2.25 allowed",
+                "+0.36 vs avg"
+              ],
+              "pickId": "2027-01-03|NHL|8479323|points|UNDER|1.5|main",
+              "playerId": "8479323",
+              "gameId": "2026020670",
+              "sport": "NHL",
+              "stat": "points"
+            },
+            {
+              "id": "dvp-2027-01-03|NHL|8474586|points|OVER|0.5|main",
+              "text": "VAN allows 5.52 points per game to Fs, +1.6 versus the 3.89 league average, rank 1 of the teams with 42 games. Jordan Eberle is a R.",
+              "facts": [
+                "rank 1",
+                "5.52 allowed",
+                "+1.63 vs avg"
+              ],
+              "pickId": "2027-01-03|NHL|8474586|points|OVER|0.5|main",
+              "playerId": "8474586",
+              "gameId": "2026020673",
+              "sport": "NHL",
+              "stat": "points"
+            },
+            {
+              "id": "dvp-2027-01-03|NHL|8482665|sog|OVER|1.5|main",
+              "text": "VAN allows 12.5 shots on goal per game to Fs, +1.4 versus the 11.1 league average, rank 3 of the teams with 42 games. Matty Beniers is a C.",
+              "facts": [
+                "rank 3",
+                "12.5 allowed",
+                "+1.4 vs avg"
+              ],
+              "pickId": "2027-01-03|NHL|8482665|sog|OVER|1.5|main",
+              "playerId": "8482665",
+              "gameId": "2026020673",
+              "sport": "NHL",
+              "stat": "sog"
+            },
+            {
+              "id": "dvp-2027-01-03|NHL|8480803|points|OVER|1.5|longshot",
+              "text": "PIT allows 2.32 2+ points per game to Ds, +0.4 versus the 1.89 league average, rank 2 of the teams with 41 games. Evan Bouchard is a D.",
+              "facts": [
+                "rank 2",
+                "2.32 allowed",
+                "+0.43 vs avg"
+              ],
+              "pickId": "2027-01-03|NHL|8480803|points|OVER|1.5|longshot",
+              "playerId": "8480803",
+              "gameId": "2026020669",
+              "sport": "NHL",
+              "stat": "points"
+            },
+            {
+              "id": "usage-2027-01-03|NHL|8474586|points|OVER|0.5|main",
+              "text": "Berkly Catton listed out for SEA. Their combined season rate on the absence model is 0.8 points per game. Jordan Eberle OVER 0.5 Points is on the board.",
+              "facts": [
+                "0.8 ppg out",
+                "Berkly Catton"
+              ],
+              "pickId": "2027-01-03|NHL|8474586|points|OVER|0.5|main",
+              "playerId": "8474586",
+              "gameId": "2026020673",
+              "sport": "NHL",
+              "stat": "points"
+            },
+            {
+              "id": "usage-2027-01-03|NHL|8482665|sog|OVER|1.5|main",
+              "text": "Berkly Catton listed out for SEA. Their combined season rate on the absence model is 0.8 points per game. Matty Beniers OVER 1.5 Shots on Goal is on the board.",
+              "facts": [
+                "0.8 ppg out",
+                "Berkly Catton"
+              ],
+              "pickId": "2027-01-03|NHL|8482665|sog|OVER|1.5|main",
+              "playerId": "8482665",
+              "gameId": "2026020673",
+              "sport": "NHL",
+              "stat": "sog"
+            }
+          ]
+        },
+        {
+          "id": "caution",
+          "title": "Caution",
+          "notes": [
+            {
+              "id": "l10-2027-01-03|NHL|8480803|points|OVER|1.5|longshot",
+              "text": "Evan Bouchard OVER 1.5 2+ Points is 3/10 over the last 10 counted games.",
+              "facts": [
+                "L10 3/10"
+              ],
+              "pickId": "2027-01-03|NHL|8480803|points|OVER|1.5|longshot",
+              "playerId": "8480803",
+              "gameId": "2026020669",
+              "sport": "NHL",
+              "stat": "points"
+            },
+            {
+              "id": "l10-2027-01-03|NHL|8476459|points|OVER|1.5|longshot",
+              "text": "Mika Zibanejad OVER 1.5 2+ Points is 3/10 over the last 10 counted games.",
+              "facts": [
+                "L10 3/10"
+              ],
+              "pickId": "2027-01-03|NHL|8476459|points|OVER|1.5|longshot",
+              "playerId": "8476459",
+              "gameId": "2026020670",
+              "sport": "NHL",
+              "stat": "points"
+            },
+            {
+              "id": "l10-2027-01-03|NHL|8480023|points|OVER|1.5|longshot",
+              "text": "Robert Thomas OVER 1.5 2+ Points is 3/10 over the last 10 counted games.",
+              "facts": [
+                "L10 3/10"
+              ],
+              "pickId": "2027-01-03|NHL|8480023|points|OVER|1.5|longshot",
+              "playerId": "8480023",
+              "gameId": "2026020671",
               "sport": "NHL",
               "stat": "points"
             }
