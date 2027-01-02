@@ -970,6 +970,25 @@
       "text": "Tre Johnson has 994 career points and averages 8.42 per game. Needs 6 more for 1,000. That is inside 1.5× the average (12.63)."
     },
     {
+      "id": "story-nba-5144126-career-threes-100",
+      "kind": "career",
+      "sport": "NBA",
+      "slateDate": "2027-01-01",
+      "playerId": "5144126",
+      "player": "Will Riley",
+      "team": "WSH",
+      "opponent": "SA",
+      "gameId": "401910235",
+      "stat": "threes",
+      "statLabel": "threes",
+      "have": 99,
+      "need": 1,
+      "target": 100,
+      "average": 0.7,
+      "source": "ESPN career totals",
+      "text": "Will Riley has 99 career threes and averages 0.7 per game. Needs 1 more for 100. That is inside 1.5× the average (1.05)."
+    },
+    {
       "id": "story-nba-5211175-career-threes-250",
       "kind": "career",
       "sport": "NBA",
@@ -1216,25 +1235,6 @@
       "average": 1.78,
       "source": "ESPN season totals",
       "text": "Collin Murray-Boyles has 48 season steals and averages 1.78 per game. Needs 2 more for 50. That is inside 1.5× the average (2.67)."
-    },
-    {
-      "id": "story-nba-5041939-season-threes-50",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2027-01-01",
-      "playerId": "5041939",
-      "player": "Cooper Flagg",
-      "team": "DAL",
-      "opponent": "HOU",
-      "gameId": "401910239",
-      "stat": "threes",
-      "statLabel": "threes",
-      "have": 49,
-      "need": 1,
-      "target": 50,
-      "average": 1.63,
-      "source": "ESPN season totals",
-      "text": "Cooper Flagg has 49 season threes and averages 1.63 per game. Needs 1 more for 50. That is inside 1.5× the average (2.44)."
     },
     {
       "id": "story-nba-3912848-season-threes-25",
@@ -1754,6 +1754,24 @@
       "target": 5,
       "average": 2.15,
       "text": "Victor Wembanyama has a three in 4 straight counted games and averages 2.15 per game. One more makes it 5."
+    },
+    {
+      "id": "story-nba-5144126-streak-threes-5",
+      "kind": "streak",
+      "sport": "NBA",
+      "slateDate": "2027-01-01",
+      "playerId": "5144126",
+      "player": "Will Riley",
+      "team": "WSH",
+      "opponent": "SA",
+      "gameId": "401910235",
+      "stat": "threes",
+      "source": "player game log",
+      "have": 4,
+      "need": 1,
+      "target": 5,
+      "average": 0.78,
+      "text": "Will Riley has a three in 4 straight counted games and averages 0.78 per game. One more makes it 5."
     },
     {
       "id": "story-nfl-3068267-career-receptions-500",
@@ -4464,6 +4482,22 @@
       "target": 32
     },
     {
+      "id": "story-nba-4698719-debut",
+      "kind": "debut",
+      "sport": "NBA",
+      "slateDate": "2027-01-02",
+      "playerId": "4698719",
+      "player": "Trevon Brazile",
+      "team": "DEN",
+      "opponent": "NY",
+      "gameId": "401910242",
+      "source": "ESPN bio",
+      "text": "Trevon Brazile is in a first season. ESPN lists 25 games played.",
+      "have": 25,
+      "need": 0,
+      "target": 25
+    },
+    {
       "id": "story-nba-5175737-debut",
       "kind": "debut",
       "sport": "NBA",
@@ -4684,25 +4718,6 @@
       "average": 1.58,
       "source": "ESPN season totals",
       "text": "Christian Braun has 49 season steals and averages 1.58 per game. Needs 1 more for 50. That is inside 1.5× the average (2.37)."
-    },
-    {
-      "id": "story-nba-5041939-season-threes-50",
-      "kind": "season",
-      "sport": "NBA",
-      "slateDate": "2027-01-02",
-      "playerId": "5041939",
-      "player": "Cooper Flagg",
-      "team": "DAL",
-      "opponent": "ATL",
-      "gameId": "401910245",
-      "stat": "threes",
-      "statLabel": "threes",
-      "have": 49,
-      "need": 1,
-      "target": 50,
-      "average": 1.63,
-      "source": "ESPN season totals",
-      "text": "Cooper Flagg has 49 season threes and averages 1.63 per game. Needs 1 more for 50. That is inside 1.5× the average (2.44)."
     },
     {
       "id": "story-nba-5142620-season-steals-25",
@@ -5706,25 +5721,6 @@
       "text": "Yaxel Lendeborg has 10 points in 4 straight counted games and averages 18.44 per game. One more makes it 5."
     },
     {
-      "id": "story-nhl-8477505-season-sog-50",
-      "kind": "season",
-      "sport": "NHL",
-      "slateDate": "2027-01-02",
-      "playerId": "8477505",
-      "player": "Alexander Wennberg",
-      "team": "SJS",
-      "opponent": "TOR",
-      "gameId": "2026020663",
-      "stat": "sog",
-      "statLabel": "shots",
-      "have": 49,
-      "need": 1,
-      "target": 50,
-      "average": 1.58,
-      "source": "player game log",
-      "text": "Alexander Wennberg has 49 season shots and averages 1.58 per game. Needs 1 more for 50. That is inside 1.5× the average (2.37)."
-    },
-    {
       "id": "story-nhl-8482113-season-sog-100",
       "kind": "season",
       "sport": "NHL",
@@ -5742,25 +5738,6 @@
       "average": 2.42,
       "source": "player game log",
       "text": "Anton Lundell has 97 season shots and averages 2.42 per game. Needs 3 more for 100. That is inside 1.5× the average (3.63)."
-    },
-    {
-      "id": "story-nhl-8481721-season-sog-100",
-      "kind": "season",
-      "sport": "NHL",
-      "slateDate": "2027-01-02",
-      "playerId": "8481721",
-      "player": "Arseny Gritsyuk",
-      "team": "NJD",
-      "opponent": "LAK",
-      "gameId": "2026020665",
-      "stat": "sog",
-      "statLabel": "shots",
-      "have": 98,
-      "need": 2,
-      "target": 100,
-      "average": 2.39,
-      "source": "player game log",
-      "text": "Arseny Gritsyuk has 98 season shots and averages 2.39 per game. Needs 2 more for 100. That is inside 1.5× the average (3.58)."
     },
     {
       "id": "story-nhl-8484759-season-sog-25",
@@ -5815,9 +5792,9 @@
       "have": 49,
       "need": 1,
       "target": 50,
-      "average": 1.14,
+      "average": 1.11,
       "source": "player game log",
-      "text": "Dmitry Orlov has 49 season shots and averages 1.14 per game. Needs 1 more for 50. That is inside 1.5× the average (1.71)."
+      "text": "Dmitry Orlov has 49 season shots and averages 1.11 per game. Needs 1 more for 50. That is inside 1.5× the average (1.67)."
     },
     {
       "id": "story-nhl-8483017-season-sog-25",
@@ -5877,25 +5854,6 @@
       "text": "Jonathan Aspirot has 24 season shots and averages 1.33 per game. Needs 1 more for 25. That is inside 1.5× the average (2.0)."
     },
     {
-      "id": "story-nhl-8478864-season-sog-100",
-      "kind": "season",
-      "sport": "NHL",
-      "slateDate": "2027-01-02",
-      "playerId": "8478864",
-      "player": "Kirill Kaprizov",
-      "team": "MIN",
-      "opponent": "STL",
-      "gameId": "2026020661",
-      "stat": "sog",
-      "statLabel": "shots",
-      "have": 98,
-      "need": 2,
-      "target": 100,
-      "average": 2.58,
-      "source": "player game log",
-      "text": "Kirill Kaprizov has 98 season shots and averages 2.58 per game. Needs 2 more for 100. That is inside 1.5× the average (3.87)."
-    },
-    {
       "id": "story-nhl-8478398-season-points-50",
       "kind": "season",
       "sport": "NHL",
@@ -5913,25 +5871,6 @@
       "average": 1.17,
       "source": "player game log",
       "text": "Kyle Connor has 49 season points and averages 1.17 per game. Needs 1 more for 50. That is inside 1.5× the average (1.75)."
-    },
-    {
-      "id": "story-nhl-8482684-season-sog-100",
-      "kind": "season",
-      "sport": "NHL",
-      "slateDate": "2027-01-02",
-      "playerId": "8482684",
-      "player": "Luke Hughes",
-      "team": "NJD",
-      "opponent": "LAK",
-      "gameId": "2026020665",
-      "stat": "sog",
-      "statLabel": "shots",
-      "have": 97,
-      "need": 3,
-      "target": 100,
-      "average": 2.42,
-      "source": "player game log",
-      "text": "Luke Hughes has 97 season shots and averages 2.42 per game. Needs 3 more for 100. That is inside 1.5× the average (3.63)."
     },
     {
       "id": "story-nhl-8480039-season-assists-25",
@@ -6067,25 +6006,6 @@
       "text": "Nikita Kucherov has 97 season shots and averages 2.94 per game. Needs 3 more for 100. That is inside 1.5× the average (4.41)."
     },
     {
-      "id": "story-nhl-8480800-season-sog-100",
-      "kind": "season",
-      "sport": "NHL",
-      "slateDate": "2027-01-02",
-      "playerId": "8480800",
-      "player": "Quinn Hughes",
-      "team": "MIN",
-      "opponent": "STL",
-      "gameId": "2026020661",
-      "stat": "sog",
-      "statLabel": "shots",
-      "have": 97,
-      "need": 3,
-      "target": 100,
-      "average": 2.77,
-      "source": "player game log",
-      "text": "Quinn Hughes has 97 season shots and averages 2.77 per game. Needs 3 more for 100. That is inside 1.5× the average (4.16)."
-    },
-    {
       "id": "story-nhl-8480873-season-sog-10",
       "kind": "season",
       "sport": "NHL",
@@ -6200,25 +6120,6 @@
       "text": "Victor Olofsson has 47 season shots and averages 2.24 per game. Needs 3 more for 50. That is inside 1.5× the average (3.36)."
     },
     {
-      "id": "story-nhl-8484227-season-sog-100",
-      "kind": "season",
-      "sport": "NHL",
-      "slateDate": "2027-01-02",
-      "playerId": "8484227",
-      "player": "Will Smith",
-      "team": "SJS",
-      "opponent": "TOR",
-      "gameId": "2026020663",
-      "stat": "sog",
-      "statLabel": "shots",
-      "have": 99,
-      "need": 1,
-      "target": 100,
-      "average": 2.3,
-      "source": "player game log",
-      "text": "Will Smith has 99 season shots and averages 2.3 per game. Needs 1 more for 100. That is inside 1.5× the average (3.45)."
-    },
-    {
       "id": "story-nhl-8477939-season-sog-100",
       "kind": "season",
       "sport": "NHL",
@@ -6257,6 +6158,6 @@
       "text": "Zac Jones has 24 season shots and averages 1.41 per game. Needs 1 more for 25. That is inside 1.5× the average (2.11)."
     }
   ],
-  "updatedAt": "2027-01-01T23:22:06Z",
-  "updatedAtCt": "Jan 1, 5:22 PM CT"
+  "updatedAt": "2027-01-02T03:34:47Z",
+  "updatedAtCt": "Jan 1, 9:34 PM CT"
 }

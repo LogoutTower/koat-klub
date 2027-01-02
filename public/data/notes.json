@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T23:22:06Z",
-  "updatedAtCt": "Jan 1, 5:22 PM CT",
+  "updatedAt": "2027-01-02T03:34:47Z",
+  "updatedAtCt": "Jan 1, 9:34 PM CT",
   "method": "Each note is a rule over the published numbers. A section stays empty when nothing clears it.",
   "days": [
     {
@@ -54,15 +54,15 @@
               "stat": "double_double"
             },
             {
-              "id": "hot-2027-01-01|NBA|5041939|points|OVER|26.5|main",
-              "text": "Cooper Flagg has cleared 26.5 Points in 5 straight counted games (W5). Bot 84% at that line.",
+              "id": "hot-2027-01-01|NBA|5093267|points|OVER|11.5|main",
+              "text": "Collin Murray-Boyles has cleared 11.5 Points in 8 straight counted games (W8). Bot 76% at that line.",
               "facts": [
-                "W5",
-                "Bot 84%"
+                "W8",
+                "Bot 76%"
               ],
-              "pickId": "2027-01-01|NBA|5041939|points|OVER|26.5|main",
-              "playerId": "5041939",
-              "gameId": "401910239",
+              "pickId": "2027-01-01|NBA|5093267|points|OVER|11.5|main",
+              "playerId": "5093267",
+              "gameId": "401910237",
               "sport": "NBA",
               "stat": "points"
             },
@@ -125,6 +125,20 @@
           "title": "Weaknesses to attack",
           "notes": [
             {
+              "id": "dvp-2027-01-01|NBA|5093267|points|OVER|11.5|main",
+              "text": "LAC allows 35.2 points per game to Fs, +4.7 versus the 30.5 league average, rank 3 of the teams with 28 games. Collin Murray-Boyles is a F.",
+              "facts": [
+                "rank 3",
+                "35.2 allowed",
+                "+4.7 vs avg"
+              ],
+              "pickId": "2027-01-01|NBA|5093267|points|OVER|11.5|main",
+              "playerId": "5093267",
+              "gameId": "401910237",
+              "sport": "NBA",
+              "stat": "points"
+            },
+            {
               "id": "dvp-2027-01-01|NBA|6478|rebounds|OVER|4.5|main",
               "text": "DET allows 11.0 rebounds per game to Cs, +1.2 versus the 9.8 league average, rank 4 of the teams with 26 games. Nikola Vucevic is a C.",
               "facts": [
@@ -139,65 +153,39 @@
               "stat": "rebounds"
             },
             {
-              "id": "dvp-2027-01-01|NBA|5104157|threes|UNDER|2.5|main",
-              "text": "WSH allows 3.9 3-pointers per game to Fs, +0.4 versus the 3.5 league average, rank 5 of the teams with 28 games. Victor Wembanyama is a F.",
+              "id": "dvp-2027-01-01|NBA|5105623|rebounds|OVER|8.5|main",
+              "text": "PHI allows 11.0 rebounds per game to Cs, +1.2 versus the 9.8 league average, rank 4 of the teams with 24 games. Kel'el Ware is a C.",
               "facts": [
-                "rank 5",
-                "3.9 allowed",
-                "+0.4 vs avg"
+                "rank 4",
+                "11.0 allowed",
+                "+1.2 vs avg"
               ],
-              "pickId": "2027-01-01|NBA|5104157|threes|UNDER|2.5|main",
-              "playerId": "5104157",
-              "gameId": "401910235",
-              "sport": "NBA",
-              "stat": "threes"
-            },
-            {
-              "id": "dvp-2027-01-01|NBA|5124612|assists|UNDER|4.5|main",
-              "text": "MIL allows 12.9 assists per game to Gs, +1.6 versus the 11.3 league average, rank 2 of the teams with 34 games. VJ Edgecombe is a G.",
-              "facts": [
-                "rank 2",
-                "12.9 allowed",
-                "+1.6 vs avg"
-              ],
-              "pickId": "2027-01-01|NBA|5124612|assists|UNDER|4.5|main",
-              "playerId": "5124612",
+              "pickId": "2027-01-01|NBA|5105623|rebounds|OVER|8.5|main",
+              "playerId": "5105623",
               "gameId": "401910238",
               "sport": "NBA",
-              "stat": "assists"
+              "stat": "rebounds"
             },
             {
-              "id": "usage-2027-01-01|NBA|5041939|points|OVER|26.5|main",
-              "text": "Kyrie Irving listed out for DAL. Their combined season rate on the absence model is 19.4 points per game. Cooper Flagg OVER 26.5 Points is on the board.",
+              "id": "dvp-2027-01-01|NBA|4845367|rebounds|UNDER|4.5|main",
+              "text": "WSH allows 13.5 rebounds per game to Gs, +2.6 versus the 10.9 league average, rank 1 of the teams with 33 games. Stephon Castle is a G.",
               "facts": [
-                "19.4 ppg out",
-                "Kyrie Irving"
+                "rank 1",
+                "13.5 allowed",
+                "+2.6 vs avg"
               ],
-              "pickId": "2027-01-01|NBA|5041939|points|OVER|26.5|main",
-              "playerId": "5041939",
-              "gameId": "401910239",
-              "sport": "NBA",
-              "stat": "points"
-            },
-            {
-              "id": "usage-2027-01-01|NBA|5041939|rebounds|OVER|6.5|main",
-              "text": "Kyrie Irving listed out for DAL. Their combined season rate on the absence model is 19.4 points per game. Cooper Flagg OVER 6.5 Rebounds is on the board.",
-              "facts": [
-                "19.4 ppg out",
-                "Kyrie Irving"
-              ],
-              "pickId": "2027-01-01|NBA|5041939|rebounds|OVER|6.5|main",
-              "playerId": "5041939",
-              "gameId": "401910239",
+              "pickId": "2027-01-01|NBA|4845367|rebounds|UNDER|4.5|main",
+              "playerId": "4845367",
+              "gameId": "401910235",
               "sport": "NBA",
               "stat": "rebounds"
             },
             {
               "id": "pace-401910237",
-              "text": "LAC pace 225.9 and TOR pace 221.4 differ by 4.5. Pace is points scored plus points allowed per game.",
+              "text": "LAC pace 225.9 and TOR pace 221.5 differ by 4.4. Pace is points scored plus points allowed per game.",
               "facts": [
                 "225.9",
-                "221.4"
+                "221.5"
               ],
               "pickId": null,
               "playerId": null,
@@ -207,10 +195,10 @@
             },
             {
               "id": "pace-401910238",
-              "text": "PHI pace 223.5 and MIL pace 228.4 differ by 4.9. Pace is points scored plus points allowed per game.",
+              "text": "PHI pace 223.2 and MIL pace 228.0 differ by 4.8. Pace is points scored plus points allowed per game.",
               "facts": [
-                "223.5",
-                "228.4"
+                "223.2",
+                "228.0"
               ],
               "pickId": null,
               "playerId": null,
@@ -316,11 +304,11 @@
           "notes": [
             {
               "id": "edge-2027-01-01|NHL|8484227|points|OVER|0.5|main",
-              "text": "Will Smith OVER 0.5 Points. Projection 1.08, Bot 86%, L10 10/10, edge 95.",
+              "text": "Will Smith OVER 0.5 Points. Projection 1.07, Bot 85%, L10 10/10, edge 94.",
               "facts": [
-                "Bot 86%",
+                "Bot 85%",
                 "L10 10/10",
-                "edge 95"
+                "edge 94"
               ],
               "pickId": "2027-01-01|NHL|8484227|points|OVER|0.5|main",
               "playerId": "8484227",
@@ -343,25 +331,25 @@
               "stat": "goals"
             },
             {
-              "id": "edge-2027-01-01|NHL|8480002|points|UNDER|1.5|main",
-              "text": "Nico Hischier UNDER 0.5 Points. Projection 0.51, Bot 85%, L10 5/10, edge 91.",
+              "id": "edge-2027-01-01|NHL|8483445|goals|OVER|0.5|longshot",
+              "text": "Cutter Gauthier OVER 1+ Anytime Goal. Projection 50%, Bot 50%, L10 6/10, edge 86.",
               "facts": [
-                "Bot 85%",
-                "L10 5/10",
-                "edge 91"
+                "Bot 50%",
+                "L10 6/10",
+                "edge 86"
               ],
-              "pickId": "2027-01-01|NHL|8480002|points|UNDER|1.5|main",
-              "playerId": "8480002",
+              "pickId": "2027-01-01|NHL|8483445|goals|OVER|0.5|longshot",
+              "playerId": "8483445",
               "gameId": "2026020652",
               "sport": "NHL",
-              "stat": "points"
+              "stat": "goals"
             },
             {
               "id": "hot-2027-01-01|NHL|8484227|points|OVER|0.5|main",
-              "text": "Will Smith has cleared 0.5 Points in 11 straight counted games (W11). Bot 86% at that line.",
+              "text": "Will Smith has cleared 0.5 Points in 11 straight counted games (W11). Bot 85% at that line.",
               "facts": [
                 "W11",
-                "Bot 86%"
+                "Bot 85%"
               ],
               "pickId": "2027-01-01|NHL|8484227|points|OVER|0.5|main",
               "playerId": "8484227",
@@ -379,6 +367,19 @@
               "pickId": "2027-01-01|NHL|8477493|points|OVER|0.5|main",
               "playerId": "8477493",
               "gameId": "2026020650",
+              "sport": "NHL",
+              "stat": "points"
+            },
+            {
+              "id": "hot-2027-01-01|NHL|8481721|points|UNDER|1.5|main",
+              "text": "Arseny Gritsyuk has cleared 1.5 Points in 5 straight counted games (W5). Bot 78% at that line.",
+              "facts": [
+                "W5",
+                "Bot 78%"
+              ],
+              "pickId": "2027-01-01|NHL|8481721|points|UNDER|1.5|main",
+              "playerId": "8481721",
+              "gameId": "2026020652",
               "sport": "NHL",
               "stat": "points"
             },
@@ -407,19 +408,6 @@
               "sport": "NHL",
               "stat": "sog",
               "storyId": "story-nhl-8477505-season-sog-50"
-            },
-            {
-              "id": "story-story-nhl-8481721-season-sog-100",
-              "text": "Arseny Gritsyuk has 98 season shots and averages 2.39 per game. Needs 2 more for 100. That is inside 1.5× the average (3.58).",
-              "facts": [
-                "player game log"
-              ],
-              "pickId": null,
-              "playerId": "8481721",
-              "gameId": "2026020652",
-              "sport": "NHL",
-              "stat": "sog",
-              "storyId": "story-nhl-8481721-season-sog-100"
             }
           ]
         },
@@ -428,15 +416,15 @@
           "title": "Weaknesses to attack",
           "notes": [
             {
-              "id": "dvp-2027-01-01|NHL|8480002|points|UNDER|1.5|main",
-              "text": "ANA allows 4.42 points per game to Fs, +0.6 versus the 3.84 league average, rank 5 of the teams with 40 games. Nico Hischier is a C.",
+              "id": "dvp-2027-01-01|NHL|8481721|points|UNDER|1.5|main",
+              "text": "ANA allows 4.42 points per game to Fs, +0.6 versus the 3.84 league average, rank 5 of the teams with 40 games. Arseny Gritsyuk is a R.",
               "facts": [
                 "rank 5",
                 "4.42 allowed",
                 "+0.58 vs avg"
               ],
-              "pickId": "2027-01-01|NHL|8480002|points|UNDER|1.5|main",
-              "playerId": "8480002",
+              "pickId": "2027-01-01|NHL|8481721|points|UNDER|1.5|main",
+              "playerId": "8481721",
               "gameId": "2026020652",
               "sport": "NHL",
               "stat": "points"
@@ -1077,15 +1065,15 @@
               "stat": "points"
             },
             {
-              "id": "hot-2027-01-02|NBA|5041939|points|OVER|26.5|main",
-              "text": "Cooper Flagg has cleared 26.5 Points in 5 straight counted games (W5). Bot 80% at that line.",
+              "id": "hot-2027-01-02|NBA|4278053|points|UNDER|14.5|main",
+              "text": "Davion Mitchell has cleared 14.5 Points in 7 straight counted games (W7). Bot 80% at that line.",
               "facts": [
-                "W5",
+                "W7",
                 "Bot 80%"
               ],
-              "pickId": "2027-01-02|NBA|5041939|points|OVER|26.5|main",
-              "playerId": "5041939",
-              "gameId": "401910245",
+              "pickId": "2027-01-02|NBA|4278053|points|UNDER|14.5|main",
+              "playerId": "4278053",
+              "gameId": "401910244",
               "sport": "NBA",
               "stat": "points"
             },
@@ -1136,11 +1124,11 @@
           "notes": [
             {
               "id": "dvp-2027-01-02|NBA|4278053|points|UNDER|14.5|main",
-              "text": "NO allows 47.1 points per game to Gs, +4.7 versus the 42.4 league average, rank 5 of the teams with 32 games. Davion Mitchell is a G.",
+              "text": "NO allows 48.2 points per game to Gs, +5.8 versus the 42.4 league average, rank 2 of the teams with 32 games. Davion Mitchell is a G.",
               "facts": [
-                "rank 5",
-                "47.1 allowed",
-                "+4.7 vs avg"
+                "rank 2",
+                "48.2 allowed",
+                "+5.8 vs avg"
               ],
               "pickId": "2027-01-02|NBA|4278053|points|UNDER|14.5|main",
               "playerId": "4278053",
@@ -1162,17 +1150,17 @@
               "stat": "points"
             },
             {
-              "id": "usage-2027-01-02|NBA|5041939|points|OVER|26.5|main",
-              "text": "Kyrie Irving listed out for DAL. Their combined season rate on the absence model is 19.4 points per game. Cooper Flagg OVER 26.5 Points is on the board.",
+              "id": "usage-2027-01-02|NBA|4396971|assists|OVER|2.5|main",
+              "text": "Coby White listed out for CHA. Their combined season rate on the absence model is 18.1 points per game. Naz Reid OVER 2.5 Assists is on the board.",
               "facts": [
-                "19.4 ppg out",
-                "Kyrie Irving"
+                "18.1 ppg out",
+                "Coby White"
               ],
-              "pickId": "2027-01-02|NBA|5041939|points|OVER|26.5|main",
-              "playerId": "5041939",
-              "gameId": "401910245",
+              "pickId": "2027-01-02|NBA|4396971|assists|OVER|2.5|main",
+              "playerId": "4396971",
+              "gameId": "401910241",
               "sport": "NBA",
-              "stat": "points"
+              "stat": "assists"
             },
             {
               "id": "pace-401910241",
@@ -1218,20 +1206,6 @@
           "title": "Highlights",
           "notes": [
             {
-              "id": "edge-2027-01-02|NHL|8484227|points|OVER|0.5|main",
-              "text": "Will Smith OVER 0.5 Points. Projection 1.13, Bot 87%, L10 10/10, edge 98.",
-              "facts": [
-                "Bot 87%",
-                "L10 10/10",
-                "edge 98"
-              ],
-              "pickId": "2027-01-02|NHL|8484227|points|OVER|0.5|main",
-              "playerId": "8484227",
-              "gameId": "2026020663",
-              "sport": "NHL",
-              "stat": "points"
-            },
-            {
               "id": "edge-2027-01-02|NHL|8478403|points|UNDER|1.5|main",
               "text": "Jack Eichel UNDER 1.5 Points. Projection 0.87, Bot 87%, L10 10/10, edge 98.",
               "facts": [
@@ -1260,15 +1234,16 @@
               "stat": "points"
             },
             {
-              "id": "hot-2027-01-02|NHL|8484227|points|OVER|0.5|main",
-              "text": "Will Smith has cleared 0.5 Points in 11 straight counted games (W11). Bot 87% at that line.",
+              "id": "edge-2027-01-02|NHL|8483457|points|OVER|0.5|main",
+              "text": "Lane Hutson OVER 0.5 Points. Projection 1.46, Bot 87%, L10 9/10, edge 94.",
               "facts": [
-                "W11",
-                "Bot 87%"
+                "Bot 87%",
+                "L10 9/10",
+                "edge 94"
               ],
-              "pickId": "2027-01-02|NHL|8484227|points|OVER|0.5|main",
-              "playerId": "8484227",
-              "gameId": "2026020663",
+              "pickId": "2027-01-02|NHL|8483457|points|OVER|0.5|main",
+              "playerId": "8483457",
+              "gameId": "2026020656",
               "sport": "NHL",
               "stat": "points"
             },
@@ -1299,17 +1274,17 @@
               "stat": "points"
             },
             {
-              "id": "story-story-nhl-8477505-season-sog-50",
-              "text": "Alexander Wennberg has 49 season shots and averages 1.58 per game. Needs 1 more for 50. That is inside 1.5× the average (2.37).",
+              "id": "hot-2027-01-02|NHL|8483457|points|OVER|0.5|main",
+              "text": "Lane Hutson has cleared 0.5 Points in 7 straight counted games (W7). Bot 87% at that line.",
               "facts": [
-                "player game log"
+                "W7",
+                "Bot 87%"
               ],
-              "pickId": null,
-              "playerId": "8477505",
-              "gameId": "2026020663",
+              "pickId": "2027-01-02|NHL|8483457|points|OVER|0.5|main",
+              "playerId": "8483457",
+              "gameId": "2026020656",
               "sport": "NHL",
-              "stat": "sog",
-              "storyId": "story-nhl-8477505-season-sog-50"
+              "stat": "points"
             },
             {
               "id": "story-story-nhl-8482113-season-sog-100",
@@ -1323,6 +1298,19 @@
               "sport": "NHL",
               "stat": "sog",
               "storyId": "story-nhl-8482113-season-sog-100"
+            },
+            {
+              "id": "story-story-nhl-8484759-season-sog-25",
+              "text": "Carter Yakemchuk has 23 season shots and averages 1.44 per game. Needs 2 more for 25. That is inside 1.5× the average (2.16).",
+              "facts": [
+                "player game log"
+              ],
+              "pickId": null,
+              "playerId": "8484759",
+              "gameId": "2026020658",
+              "sport": "NHL",
+              "stat": "sog",
+              "storyId": "story-nhl-8484759-season-sog-25"
             }
           ]
         },
@@ -1377,14 +1365,79 @@
           "title": "Caution",
           "notes": [
             {
-              "id": "l10-2027-01-02|NHL|8480803|points|OVER|1.5|longshot",
-              "text": "Evan Bouchard OVER 1.5 2+ Points is 3/10 over the last 10 counted games.",
+              "id": "b2b-2027-01-02|NHL|8481559|points|UNDER|1.5|main",
+              "text": "Jack Hughes is on a back-to-back, 0 days between games. The points projection is 0.79 against 1.5.",
+              "facts": [
+                "0 days rest",
+                "0.79"
+              ],
+              "pickId": "2027-01-02|NHL|8481559|points|UNDER|1.5|main",
+              "playerId": "8481559",
+              "gameId": "2026020665",
+              "sport": "NHL",
+              "stat": "points"
+            },
+            {
+              "id": "b2b-2027-01-02|NHL|8480800|assists|UNDER|1.5|main",
+              "text": "Quinn Hughes is on a back-to-back, 0 days between games. The assists projection is 0.88 against 1.5.",
+              "facts": [
+                "0 days rest",
+                "0.88"
+              ],
+              "pickId": "2027-01-02|NHL|8480800|assists|UNDER|1.5|main",
+              "playerId": "8480800",
+              "gameId": "2026020661",
+              "sport": "NHL",
+              "stat": "assists"
+            },
+            {
+              "id": "b2b-2027-01-02|NHL|8484227|goals|OVER|0.5|longshot",
+              "text": "Will Smith is on a back-to-back, 0 days between games. The anytime goal projection is 42% against 1+.",
+              "facts": [
+                "0 days rest",
+                "42%"
+              ],
+              "pickId": "2027-01-02|NHL|8484227|goals|OVER|0.5|longshot",
+              "playerId": "8484227",
+              "gameId": "2026020663",
+              "sport": "NHL",
+              "stat": "goals"
+            },
+            {
+              "id": "b2b-2027-01-02|NHL|8478864|points|OVER|1.5|longshot",
+              "text": "Kirill Kaprizov is on a back-to-back, 0 days between games. The 2+ points projection is 44% against 1.5.",
+              "facts": [
+                "0 days rest",
+                "44%"
+              ],
+              "pickId": "2027-01-02|NHL|8478864|points|OVER|1.5|longshot",
+              "playerId": "8478864",
+              "gameId": "2026020661",
+              "sport": "NHL",
+              "stat": "points"
+            },
+            {
+              "id": "l10-2027-01-02|NHL|8478864|points|OVER|1.5|longshot",
+              "text": "Kirill Kaprizov OVER 1.5 2+ Points is 3/10 over the last 10 counted games.",
               "facts": [
                 "L10 3/10"
               ],
-              "pickId": "2027-01-02|NHL|8480803|points|OVER|1.5|longshot",
-              "playerId": "8480803",
-              "gameId": "2026020655",
+              "pickId": "2027-01-02|NHL|8478864|points|OVER|1.5|longshot",
+              "playerId": "8478864",
+              "gameId": "2026020661",
+              "sport": "NHL",
+              "stat": "points"
+            },
+            {
+              "id": "b2b-2027-01-02|NHL|8484801|points|OVER|1.5|longshot",
+              "text": "Macklin Celebrini is on a back-to-back, 0 days between games. The 2+ points projection is 40% against 1.5.",
+              "facts": [
+                "0 days rest",
+                "40%"
+              ],
+              "pickId": "2027-01-02|NHL|8484801|points|OVER|1.5|longshot",
+              "playerId": "8484801",
+              "gameId": "2026020663",
               "sport": "NHL",
               "stat": "points"
             }
